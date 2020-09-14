@@ -9,4 +9,4 @@ Feel free to contribute, some parts would need a rewrite (I single-handedly buil
 There's a LOT of new cool features that could be added, I'd be happy to walk through the code with you if you want to get involved.
 
 Here's a small sample:
-![Live view page](/images/homepage.png)
+![Live view page](https://github.com/MarechJ/hll_rcon_tool/blob/master/images/homepage.png)
