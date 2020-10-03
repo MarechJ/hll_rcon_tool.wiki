@@ -1,0 +1,98 @@
+### Pre-requistes:
+
+  - Having some basic shell (command prompt) skills. Feel free to ask for help on the Discord
+  - Having a dedicated server - This app is meant to run 24/7 (it's a website with attached services)
+  - The below isntalled on the server where you install it:
+     - (Otionnal but recommanded) GIT: https://git-scm.com/downloads
+     - Docker Engine (Community) installed: https://docs.docker.com/install/
+     - Docker Compose installed: https://docs.docker.com/compose/install/
+
+## Install steps
+
+### 1. Get the sources
+
+    git clone https://github.com/MarechJ/hll_rcon_tool.git
+    cd hll_rcon_tool
+
+If you don't have git you can also download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest), however it's much less practical for updating.
+
+Note: If you have several servers, clone it multiple times in different directories like below (if you'd like your servers to share a DB for Blacklists contact us on discord)
+
+    git clone https://github.com/MarechJ/hll_rcon_tool.git hll_rcon_tool_server_number_2
+    cd hll_rcon_tool_server_number_2
+
+
+__From here all the commands assume that you are at the root of the repo you just cloned__
+
+### 2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:
+
+Note if you don't see the `.env` file you need to activate the show hidden files option on windows. On linux don't forget the `-a`: `ls -a`
+
+    # Ip address of the game server
+    HLL_HOST=22.33.44.55
+    # Rcon port (not the query one!)
+    HLL_PORT=20310
+    # Your rcon password (the one you use with your current Rcon)
+    HLL_PASSWORD=mypassword
+    # Choose a password for your Database (you probably won't need it)
+    HLL_DB_PASSWORD=mydatabasepassword
+
+    # The two below are the username and password that will be required to access the ronc website. 
+    # I recommand using a different password that the RCON one
+    # If you want to change it later, just change it here then run the command to start the app
+    RCONWEB_USERNAME=myteam
+    RCONWEB_PASSWORD=mynewpassword
+ 
+    # If you want all (important) actions to be sent to one of you discord channel, add the full webhook url below
+    DISCORD_WEBHOOK_AUDIT_LOG=https://discordapp.com/api/webhooks/71...515/qRfJCT...Q5T
+
+    # If you have multiple servers, also change these lines (each server must have a different port, just increment the number)
+    RCONWEB_PORT=8011
+    HLL_DB_HOST_PORT=5433
+    HLL_REDIS_HOST_PORT=6380
+
+
+Note for power users:
+
+You could also just export the variables in your terminal before running the docker-compose commands
+OR edit the `docker-compose.yml` and replace the `${variable}` directly in there, however you might have a conflic next time you update the sources.
+Alternatively you can also specify them in the command line. [More details](https://docs.docker.com/compose/environment-variables/#set-environment-variables-with-docker-compose-run)
+
+### 3. RUN it!
+
+#### Linux
+
+    docker-compose up -d 
+
+#### Windows
+
+    docker volume create redis_data
+    docker volume create postgres_data
+    docker-compose -f docker-compose.yml -f docker-compose.windows.yml up -d 
+
+#### Raspberry-Pi or any ARM32v7
+
+    docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
+    docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
+
+
+The web application will be available on `<your server ip>:$RCONWEB_PORT` (you can use http://localhost:8010 if you test from the machine where it's installed)
+
+Note: If you are running it on Windows prior to 10 docker runs in a virtual machine, so you have to [find the IP](https://devilbox.readthedocs.io/en/latest/howto/docker-toolbox/find-docker-toolbox-ip-address.html) of that VM.
+
+
+### 4. CHANGE YOUR ADMIN PASSWORD
+
+Using you browser go to `<your server ip>:$RCONWEB_PORT/admin` (8010 is default port) and login with user: `admin` password: `admin`
+FIRST THING YOU MUST DO IS CHANGE YOUR PASSWORD there: http://prntscr.com/u3t2ms
+After that you can start adding youR users with this: http://prntscr.com/u3t2u4 
+Make sure you specify their steam id it will be used in upcoming features: http://prntscr.com/u3t2yq
+Once the user is created you'll end up on that page: http://prntscr.com/u3t3to
+I recommend NOT CHANGING ANYTHING except for a select few of your most trusted staff members you can tick the `Superuser status`.
+Please note that users won't be able to change their password by themselves unless you tick the `staff status` so that they can access this admin page, however i DO NOT RECOMMEND doing as I won't be maintaining special permissions on admin models on the future (just manage password for them). 
+To change the password of one of your user, in the users list click on him, then there: http://prntscr.com/u3ytzi
+
+
+Please note that the "onlineadmins" variable in the (auto) broadcast is broken due to accounts. It will be fixed and improved later.
+
+You're done, ENJOY!
