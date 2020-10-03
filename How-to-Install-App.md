@@ -1,9 +1,9 @@
 ### Pre-requistes:
 
-  - Having some basic shell (command prompt) skills. Feel free to ask for help on the Discord
+  - Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
   - Having a dedicated server - This app is meant to run 24/7 (it's a website with attached services)
-  - The below isntalled on the server where you install it:
-     - (Otionnal but recommanded) GIT: https://git-scm.com/downloads
+  - The below is intalled on the server where you install it:
+     - (Optionnal but recommended) GIT: https://git-scm.com/downloads
      - Docker Engine (Community) installed: https://docs.docker.com/install/
      - Docker Compose installed: https://docs.docker.com/compose/install/
 
@@ -16,7 +16,7 @@
 
 If you don't have git you can also download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest), however it's much less practical for updating.
 
-Note: If you have several servers, clone it multiple times in different directories like below (if you'd like your servers to share a DB for Blacklists contact us on discord)
+*Note:* If you have several servers, clone it multiple times in different directories like below (if you'd like your servers to share a DB for Blacklists contact us on discord)
 
     git clone https://github.com/MarechJ/hll_rcon_tool.git hll_rcon_tool_server_number_2
     cd hll_rcon_tool_server_number_2
@@ -38,7 +38,7 @@ Note if you don't see the `.env` file you need to activate the show hidden files
     HLL_DB_PASSWORD=mydatabasepassword
 
     # The two below are the username and password that will be required to access the ronc website. 
-    # I recommand using a different password that the RCON one
+    # I recommend using a different password that the RCON one
     # If you want to change it later, just change it here then run the command to start the app
     RCONWEB_USERNAME=myteam
     RCONWEB_PASSWORD=mynewpassword
@@ -52,10 +52,10 @@ Note if you don't see the `.env` file you need to activate the show hidden files
     HLL_REDIS_HOST_PORT=6380
 
 
-Note for power users:
+*Note for power users:*
 
 You could also just export the variables in your terminal before running the docker-compose commands
-OR edit the `docker-compose.yml` and replace the `${variable}` directly in there, however you might have a conflic next time you update the sources.
+OR edit the `docker-compose.yml` and replace the `${variable}` directly in there, however you might have a conflict next time you update the sources.
 Alternatively you can also specify them in the command line. [More details](https://docs.docker.com/compose/environment-variables/#set-environment-variables-with-docker-compose-run)
 
 ### 3. RUN it!
@@ -76,23 +76,27 @@ Alternatively you can also specify them in the command line. [More details](http
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
 
 
-The web application will be available on `<your server ip>:$RCONWEB_PORT` (you can use http://localhost:8010 if you test from the machine where it's installed)
+The web application will be available on `<your server ip>:$RCONWEB_PORT` (you can use http://localhost:8010 if you test from the machine where it is installed)
 
-Note: If you are running it on Windows prior to 10 docker runs in a virtual machine, so you have to [find the IP](https://devilbox.readthedocs.io/en/latest/howto/docker-toolbox/find-docker-toolbox-ip-address.html) of that VM.
+*Note:* If you are running it on Windows prior to 10 docker runs in a virtual machine, so you have to [find the IP](https://devilbox.readthedocs.io/en/latest/howto/docker-toolbox/find-docker-toolbox-ip-address.html) of that VM.
 
 
 ### 4. CHANGE YOUR ADMIN PASSWORD
 
 Using you browser go to `<your server ip>:$RCONWEB_PORT/admin` (8010 is default port) and login with user: `admin` password: `admin`
-FIRST THING YOU MUST DO IS CHANGE YOUR PASSWORD there: http://prntscr.com/u3t2ms
-After that you can start adding youR users with this: http://prntscr.com/u3t2u4 
-Make sure you specify their steam id it will be used in upcoming features: http://prntscr.com/u3t2yq
-Once the user is created you'll end up on that page: http://prntscr.com/u3t3to
-I recommend NOT CHANGING ANYTHING except for a select few of your most trusted staff members you can tick the `Superuser status`.
-Please note that users won't be able to change their password by themselves unless you tick the `staff status` so that they can access this admin page, however i DO NOT RECOMMEND doing as I won't be maintaining special permissions on admin models on the future (just manage password for them). 
-To change the password of one of your user, in the users list click on him, then there: http://prntscr.com/u3ytzi
+
+* **IMPORTANT:** You MUST change your password: http://prntscr.com/u3t2ms
+* Start adding your users: http://prntscr.com/u3t2u4
+* Ensure to specify their SteamID, as it will be used in upcoming features: http://prntscr.com/u3t2yq
+* Once the user is created you'll end up on that page: http://prntscr.com/u3t3to  
+*Note:* I recommend NOT CHANGING ANYTHING except for a select few of your most trusted staff members you can tick the `Superuser status`.
+* To change the a user password: select the user from the users list, then use the form: http://prntscr.com/u3ytzi
 
 
-Please note that the "onlineadmins" variable in the (auto) broadcast is broken due to accounts. It will be fixed and improved later.
 
-You're done, ENJOY!
+__Please note__ that users won't be able to change their password by themselves unless you tick the `staff status` so that they can access this admin page. It is NOT RECOMMENDED as special permissions on admin models will not be maintained in future versions (just manage password for them). 
+
+
+__Please note__ that the "onlineadmins" variable in the (auto) broadcast is broken due to accounts. It will be fixed and improved later.
+
+You're done, __ENJOY!__
