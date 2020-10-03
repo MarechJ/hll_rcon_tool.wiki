@@ -3,7 +3,7 @@
   - Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
   - Having a dedicated server - This app is meant to run 24/7 (it's a website with attached services)
   - The below is intalled on the server where you install it:
-     - (Optionnal but recommended) GIT: https://git-scm.com/downloads
+     - (Optional, but recommended) GIT: https://git-scm.com/downloads
      - Docker Engine (Community) installed: https://docs.docker.com/install/
      - Docker Compose installed: https://docs.docker.com/compose/install/
 
@@ -23,6 +23,7 @@ If you don't have git you can also download the [latest zip release](https://git
 
 
 __From here all the commands assume that you are at the root of the repo you just cloned__
+
 
 ### 2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:
 
