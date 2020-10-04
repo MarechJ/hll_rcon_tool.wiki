@@ -1,17 +1,17 @@
 Shows a connected players list, game logs and allows for administration actions on connected players.
 
 ## Contents
-* [Players View](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#players-view)
-    - [Sort/Filter the Player List](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#sortfilter-the-player-list)
-    - [Administration Actions](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#administration-actions)
-    - [Player Flags](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#player-flags)
-    - [Steam Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#steam-integration)
-    - [Player Information](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#player-information)
-* [Logs View](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#logs--view)
-    - [Filter the Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#filter-the-logs)
-* [Other Features](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#other-features)
-    - [Group Action](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#group-action)
-    - [Unban](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#unban)
+* [Players View](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#players-view)
+    - [Sort/Filter the Player List](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#sortfilter-the-player-list)
+    - [Administration Actions](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#administration-actions)
+    - [Player Flags](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#player-flags)
+    - [Steam Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#steam-integration)
+    - [Player Information](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#player-information)
+* [Logs View](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#logs--view)
+    - [Filter the Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#filter-the-logs)
+* [Other Features](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#other-features)
+    - [Group Action](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#group-action)
+    - [Unban](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/#unban)
 
 ## Players View
 The player list automatically updates every 15 seconds, with progress until next auto-refresh indicated by a status bar.  
