@@ -8,5 +8,20 @@ Please join us on discord for feedback, troubleshooting and information about up
 Feel free to contribute, some parts would need a rewrite (I single-handedly built it so I took some shortcuts).
 There's a LOT of new cool features that could be added, I'd be happy to walk through the code with you if you want to get involved.
 
-Here's a small sample:
+## Table of Contents
+* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
+
+**Getting Started**
+* [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
+* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
+* [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
+* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
+
+**Using the Tool**
+
+**Help**
+* [Discord](https://discord.gg/hZx6gn3)
+
+***
+
 ![Live view page](https://github.com/MarechJ/hll_rcon_tool/blob/master/images/homepage.png)
