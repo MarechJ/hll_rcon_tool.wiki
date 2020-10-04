@@ -1,9 +1,9 @@
 # Hell Let Loose (HLL) Advanced RCON  
 
 An extended RCON tool for Hell Let loose.
-It's composed of HTTP API, a user-friendly GUI and if you need it a cli or use it as a library to build your own client.
+It's composed of HTTP API, a user-friendly GUI and, if needed, a CLI or a library tool to build a custom client.
 
-Please join us on discord for feedback, troubleshooting and information about updates: https://discord.gg/hZx6gn3
+Please [join us on discord](https://discord.gg/hZx6gn3) for feedback, troubleshooting and information about updates.
 
 Feel free to contribute, some parts would need a rewrite (I single-handedly built it so I took some shortcuts).
 There's a LOT of new cool features that could be added, I'd be happy to walk through the code with you if you want to get involved.
@@ -17,7 +17,11 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
-**Using the Tool**
+**User Guide**
+* [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
+* [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
+* [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
+* [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
 
 **Help**
 * [Discord](https://discord.gg/hZx6gn3)
