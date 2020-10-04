@@ -7,7 +7,11 @@
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
-**Using the Tool**
+**User Guide**
+* [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
+* [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
+* [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
+* [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
 
 **Help**
 * [Discord](https://discord.gg/hZx6gn3)
