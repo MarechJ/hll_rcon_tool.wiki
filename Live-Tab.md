@@ -45,7 +45,7 @@ Actions that can be taken:
 * __Permaban__  
     Bans a player permanently, indicating the reason.
 * __Flag__  
-    Flags, via emojis, can be added to a player. See [Player Flags](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/_edit#flagging-players).
+    Flags, via emojis, can be added to a player. See [Player Flags](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab/flagging-players).
 
 ### Player Flags
 
