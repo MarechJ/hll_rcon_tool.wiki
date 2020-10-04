@@ -1,1 +1,1 @@
-Hell Let Loose (HLL) Advanced RCON - [Discord](https://discord.gg/hZx6gn3)
+HLL Advanced RCON - Join the [discord](https://discord.gg/hZx6gn3)
