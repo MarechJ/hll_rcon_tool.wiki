@@ -73,7 +73,7 @@ Flags are removed by clicking each and accepting the confirmation dialog.
 * __Steam Profile__  
     Quick access to a steam profile by clicking the Steam icon next to the player-name.
 * __VAC/Game/Economy Bans__  
-    Bans issued by Valve are visible via a red `!` under each player. Mouse-over for details (ban type/number, days since last ban, etc.)
+    Presence of a ban issued by Valve is indicated via a red `!` under a player. Mouse-over for details (ban type/number, days since last ban, etc.)
 * __Player Country__  
     If present on a steam profile, the player country flag will be displayed next to the player-name.
     
@@ -103,7 +103,7 @@ The logs can be filtered to show:
 * Chat Allies (All/Team/Unit)
 * Chat Axis (All/Team/Unit)
 
-This can be filtered to a specific player by searching in the 1Filter by Player` box above.
+This can be filtered to a specific player by searching in the `Filter by Player` box above.
 
 
 # Other Features
