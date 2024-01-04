@@ -1,5 +1,7 @@
 # Hell Let Loose (HLL) Advanced RCON  
 
+DJ edit
+
 An extended RCON tool for Hell Let loose.
 It's composed of HTTP API, a user-friendly GUI and, if needed, a CLI or a library tool to build a custom client.
 
