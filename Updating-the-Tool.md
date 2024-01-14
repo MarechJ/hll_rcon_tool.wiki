@@ -21,11 +21,17 @@ This won't happen for every updates.
     git pull 
     docker-compose pull && docker-compose -f docker-compose.yml -f docker-compose.windows.yml up -d 
 
-#### Raspberry-Pi or any ARM32v7
+#### Raspberry-Pi (32-bits) or any ARM32v7
 
     git pull 
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
+
+#### Raspberry-Pi (64-bits) or any ARM64v8
+
+    git pull 
+    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml build
+    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml  up -d 
 
 Or download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest)
 
