@@ -76,7 +76,7 @@ Alternatively you can also specify them in the command line. [More details](http
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
 
-#### Raspberry-Pi (64-bits0 or any ARM64v8
+#### Raspberry-Pi (64-bits) or any ARM64v8
 
     docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml build
     docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml  up -d 
