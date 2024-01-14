@@ -71,10 +71,15 @@ Alternatively you can also specify them in the command line. [More details](http
     docker volume create postgres_data
     docker-compose -f docker-compose.yml -f docker-compose.windows.yml up -d 
 
-#### Raspberry-Pi or any ARM32v7
+#### Raspberry-Pi (32-bits) or any ARM32v7
 
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
+
+#### Raspberry-Pi (64-bits0 or any ARM64v8
+
+    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml build
+    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml  up -d 
 
 
 The web application will be available on `<your server ip>:$RCONWEB_PORT` (you can use http://localhost:8010 if you test from the machine where it is installed)
