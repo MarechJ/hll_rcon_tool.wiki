@@ -1,6 +1,6 @@
 # Hell Let Loose (HLL) Community RCON (CRCON)  
 
-An extended RCON tool for Hell Let loose.
+An extended RCON tool for Hell Let Loose, meant to replace the official tool and go WAY beyond.
 It's composed of HTTP API, a user-friendly GUI and, if needed, a CLI or a library tool to build a custom client.
 
 Please [join us on discord](https://discord.gg/hZx6gn3) for feedback, troubleshooting and information about updates.
