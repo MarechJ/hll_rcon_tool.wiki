@@ -13,6 +13,7 @@
 * [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
 * [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
+  * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
 
 **Help**
 * [Discord](https://discord.gg/hZx6gn3)
