@@ -1,4 +1,4 @@
-# Hell Let Loose (HLL) Advanced RCON  
+# Hell Let Loose (HLL) Community RCON (CRCON)  
 
 An extended RCON tool for Hell Let loose.
 It's composed of HTTP API, a user-friendly GUI and, if needed, a CLI or a library tool to build a custom client.
