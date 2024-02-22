@@ -1,14 +1,20 @@
 # Table of Contents
 
-- [Table of Contents](#table-of-contents)
-  * [Setting up Cloudflare's cloudflared](#setting-up-cloudflare-s-cloudflared)
-
+- [Setting up Cloudflare's cloudflared](#setting-up-cloudflare-s-cloudflared)
+  * [1. Sign up for Cloudflare](#1-sign-up-for-cloudflare)
+  * [2. Add cloudflared to docker-compose.yml](#2-add-cloudflared-to-docker-composeyml)
+  * [3. Configure Application on Cloudflare](#3-configure-application-on-cloudflare)
+- [Setting up Traefik](#setting-up-traefik)
+  * [1. Create Traefik Docker Instance](#1-create-traefik-docker-instance)
+  * [2. Add Traefik labels to CRCON docker-compose.yml](#2-add-traefik-labels-to-crcon-docker-composeyml)
+  * [3. Add traefik-proxy network to frontend service](#3-add-traefik-proxy-network-to-frontend-service)
+  * [4. Update Networks in docker-compose.yml](#4-update-networks-in-docker-composeyml)
 
 # Setting up Cloudflare's cloudflared
 The following guide will help you setup Cloudflare's Zero Trust application service tunnel called cloudflared. Typically this is used to secure internal applications using the Zero Trust authentication system, of which you can utilize Google/Microsoft authentication.
 
 
-1. Sign up for Cloudflare
+## 1. Sign up for Cloudflare
 You'll need a Cloudflare account, and you will also need a domain name setup on cloudflare.
 
 Ensure you have access Zero Trust section so that it's setup in your account.
