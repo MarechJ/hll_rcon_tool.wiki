@@ -32,7 +32,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 
 **Help**
 * [FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
-* [Troubleshooting](/wiki/FAQ)
+* [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [Discord](https://discord.gg/hZx6gn3)
 
 ***
