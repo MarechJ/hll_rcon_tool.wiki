@@ -13,6 +13,8 @@
 # Setting up Cloudflare's cloudflared
 The following guide will help you setup Cloudflare's Zero Trust application service tunnel called cloudflared. Typically this is used to secure internal applications using the Zero Trust authentication system, of which you can utilize Google/Microsoft authentication.
 
+Another reason is to expose your applications from within your home network where your service provider might block port 80/443.
+
 
 ## 1. Sign up for Cloudflare
 You'll need a Cloudflare account, and you will also need a domain name setup on cloudflare.
