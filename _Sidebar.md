@@ -16,6 +16,7 @@
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
 
 **Help**
+* [FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
 * [Discord](https://discord.gg/hZx6gn3)
 
 
