@@ -30,6 +30,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
 * [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
+  * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
 
 **Help**
