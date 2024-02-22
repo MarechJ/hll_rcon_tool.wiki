@@ -1,4 +1,7 @@
 # Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Configuration File .env](#configuration-file-env)
+  * [GTX Server Name Change](#gtx-server-name-change)
 
 # Configuration File .env
 ## GTX Server Name Change
