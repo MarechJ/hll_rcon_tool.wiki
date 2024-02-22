@@ -5,13 +5,15 @@
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
 * [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
-* [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
+* [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
 
 **Additional Setup**
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
+**Server Provider Setups**
+* [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 
 **User Guide**
 * [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
