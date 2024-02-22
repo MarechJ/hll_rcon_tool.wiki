@@ -22,5 +22,6 @@
 
 **Help**
 * [FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
+* [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [Discord](https://discord.gg/hZx6gn3)
 
