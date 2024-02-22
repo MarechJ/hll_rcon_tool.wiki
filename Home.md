@@ -18,7 +18,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 
 **Additional Setup**
-* [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups
+* [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
