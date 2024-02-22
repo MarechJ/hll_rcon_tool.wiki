@@ -3,6 +3,7 @@
 
 **Getting Started**
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
+* [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
