@@ -1,13 +1,22 @@
 # Table of Contents
+- [Migration CRCON](#migration-crcon)
+- [Install Docker on new Server](#install-docker-on-new-server)
+  * [1. Login to SSH](#1-login-to-ssh)
+  * [2. Stop CRCON](#2-stop-crcon)
+  * [3. Create an archive of CRCON Directory](#3-create-an-archive-of-crcon-directory)
+  * [4. Transfer Archive via SCP](#4-transfer-archive-via-scp)
+  * [5. Extract Archive](#5-extract-archive)
+  * [6. Start CRCON via docker compose](#6-start-crcon-via-docker-compose)
+
 
 # Migration CRCON
 The following page will discuss migrating your CRCON instance to another server.
 
 > [!WARNING]
-> Proceed at your own risk, this may lead to data loss if not done correctly.
+> Proceed at your own risk; this may lead to data loss if not done correctly.
 
-# Install Docker on new Server
-Install Docker on the new server if it's not already installed. Use the official Docker installation guide for your VPS's operating system.
+## Install Docker on new Server
+Install Docker on the new server if it still needs to be installed. Use the official Docker installation guide for your VPS's operating system.
 
 ## 1. Login to SSH
 You will need to SSH into your server hosting CRCON
