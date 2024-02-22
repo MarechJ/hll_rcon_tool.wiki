@@ -8,7 +8,7 @@
 The following guide will help you setup Cloudflare's Zero Trust application service tunnel called cloudflared. Typically this is used to secure internal applications using the Zero Trust authentication system, of which you can utilize Google/Microsoft authentication.
 
 
-## 1. Sign up for Cloudflare
+1. Sign up for Cloudflare
 You'll need a Cloudflare account, and you will also need a domain name setup on cloudflare.
 
 Ensure you have access Zero Trust section so that it's setup in your account.
