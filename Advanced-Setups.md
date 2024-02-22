@@ -4,13 +4,13 @@
   * [Setting up Cloudflare's cloudflared](#setting-up-cloudflare-s-cloudflared)
 
 
-## Setting up Cloudflare's cloudflared
-### 1. Sign up for Cloudflare
+# Setting up Cloudflare's cloudflared
+## 1. Sign up for Cloudflare
 You'll need a Cloudflare account, and you will also need a domain name setup on cloudflare.
 
 Ensure you have access Zero Trust section so that it's setup in your account.
 
-### 2. Add cloudflared to docker-compose.yml 
+## 2. Add cloudflared to docker-compose.yml 
 The cloudflared service needs to be configured in your docker-compose.yml file.
 
 ```
@@ -23,5 +23,7 @@ tunnel:
       - TUNNEL_TOKEN=mytokengoeshere
 ```
 
-### 3. Configure Application on Cloudflare
-This needs to be written up.
+## 3. Configure Application on Cloudflare
+This needs to be written up but here's quick guide.
+
+https://fossengineer.com/selfhosting-cloudflared-tunnel-docker/
