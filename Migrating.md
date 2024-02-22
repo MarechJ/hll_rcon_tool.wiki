@@ -1,6 +1,6 @@
 # Table of Contents
 - [Migration CRCON](#migration-crcon)
-- [Install Docker on new Server](#install-docker-on-new-server)
+  * [Install Docker on new Server](#install-docker-on-new-server)
   * [1. Login to SSH](#1-login-to-ssh)
   * [2. Stop CRCON](#2-stop-crcon)
   * [3. Create an archive of CRCON Directory](#3-create-an-archive-of-crcon-directory)
