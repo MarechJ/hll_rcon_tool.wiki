@@ -1,4 +1,16 @@
-### Pre-requistes:
+# Table of Contents
+- [Pre-requistes:](#pre-requistes-)
+- [Install steps](#install-steps)
+  * [1. Get the sources](#1-get-the-sources)
+  * [2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:](#2-set-your-server-informations-edit-the--env--file-and-fill-in-the-blanks--for-all-your-servers--like-so-)
+  * [3. RUN it!](#3-run-it-)
+    + [Linux](#linux)
+    + [Windows](#windows)
+    + [Raspberry-Pi (32-bits) or any ARM32v7](#raspberry-pi--32-bits--or-any-arm32v7)
+    + [Raspberry-Pi (64-bits) or any ARM64v8](#raspberry-pi--64-bits--or-any-arm64v8)
+  * [4. CHANGE YOUR ADMIN PASSWORD](#4-change-your-admin-password)
+
+# Pre-requistes:
 
   - Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
   - Having a dedicated server - This app is meant to run 24/7 (it's a website with attached services)
@@ -7,9 +19,9 @@
      - Docker Engine (Community) installed: https://docs.docker.com/install/
      - Docker Compose installed: https://docs.docker.com/compose/install/
 
-## Install steps
+# Install steps
 
-### 1. Get the sources
+## 1. Get the sources
 
     git clone https://github.com/MarechJ/hll_rcon_tool.git
     cd hll_rcon_tool
@@ -25,7 +37,7 @@ If you don't have git you can also download the [latest zip release](https://git
 __From here all the commands assume that you are at the root of the repo you just cloned__
 
 
-### 2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:
+## 2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:
 
 Note if you don't see the `.env` file you need to activate the show hidden files option on windows. On linux don't forget the `-a`: `ls -a`
 
@@ -59,24 +71,24 @@ You could also just export the variables in your terminal before running the doc
 OR edit the `docker-compose.yml` and replace the `${variable}` directly in there, however you might have a conflict next time you update the sources.
 Alternatively you can also specify them in the command line. [More details](https://docs.docker.com/compose/environment-variables/#set-environment-variables-with-docker-compose-run)
 
-### 3. RUN it!
+## 3. RUN it!
 
-#### Linux
+### Linux
 
     docker-compose up -d 
 
-#### Windows
+### Windows
 
     docker volume create redis_data
     docker volume create postgres_data
     docker-compose -f docker-compose.yml -f docker-compose.windows.yml up -d 
 
-#### Raspberry-Pi (32-bits) or any ARM32v7
+### Raspberry-Pi (32-bits) or any ARM32v7
 
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
     docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
 
-#### Raspberry-Pi (64-bits) or any ARM64v8
+### Raspberry-Pi (64-bits) or any ARM64v8
 
     docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml build
     docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml  up -d 
@@ -87,7 +99,7 @@ The web application will be available on `<your server ip>:$RCONWEB_PORT` (you c
 *Note:* If you are running it on Windows prior to 10 docker runs in a virtual machine, so you have to [find the IP](https://devilbox.readthedocs.io/en/latest/howto/docker-toolbox/find-docker-toolbox-ip-address.html) of that VM.
 
 
-### 4. CHANGE YOUR ADMIN PASSWORD
+## 4. CHANGE YOUR ADMIN PASSWORD
 
 Using you browser go to `<your server ip>:$RCONWEB_PORT/admin` (8010 is default port) and login with user: `admin` password: `admin`
 
