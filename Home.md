@@ -34,6 +34,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
 
 **Help**
+* [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
 * [FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
 * [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [Discord](https://discord.gg/hZx6gn3)
