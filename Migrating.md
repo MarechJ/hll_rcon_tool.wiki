@@ -37,7 +37,7 @@ tar -czvf crcon.tar.gz /root/hll_rcon_tool
 ## 4. Transfer Archive via SCP
 Transfer the .tar.gz file using SCP to the new server, replace ```user```, ```new_server_ip```, and ```/path/to/destination``` with your new servers details.
 ```
-scp rcon_backup.zip user@new_server_ip:/path/to/destination
+scp crcon.tar.gz user@new_server_ip:/path/to/destination
 ```
 
 ## 5. Extract Archive
