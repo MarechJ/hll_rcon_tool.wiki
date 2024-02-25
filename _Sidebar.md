@@ -20,10 +20,14 @@
 * [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
 * [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
+  * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
 
 **Help**
-* [FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
+* [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
+* [CCRON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
+* [Hell Let Loose FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseFAQ)
 * [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [Discord](https://discord.gg/hZx6gn3)
+
 
