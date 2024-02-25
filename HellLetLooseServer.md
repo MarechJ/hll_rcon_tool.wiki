@@ -9,3 +9,16 @@ This page contains information about the Hell Let Loose Server.
 # Hell Let Loose Server Ports
 The server ports can be random, there isn't a specific port set but rather a range.
 
+# Game Pass Players and Server Browser 
+The last update from Team 17 about that issue was:
+
+```You may have noticed that Game Pass PC is only showing 100 server results at a time. This is a rule that’s hardcoded into the Microsoft backend, so they don’t overload their own servers – by restricting results to 100 random servers. Not ideal for us, and something we hope to remedy ASAP. We are in contact with Microsoft to resolve this.```
+
+So, out of the +418 servers that STEAM users can see on the 'Join Server/Enlist' ingame screen, Game Pass users only see 100 random servers.
+
+The server list is entirely random for Gamepass: it can vary for each Game Pass player and it may change depending on the moment they access the Join/Enlist screen.
+
+According to the Team 17 announcement over 40 days ago:
+```Not ideal for us
+We are in contact with Microsoft to resolve this
+```
