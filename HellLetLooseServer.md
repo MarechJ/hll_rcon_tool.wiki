@@ -16,7 +16,9 @@ The server ports can be random, there isn't a specific port set but rather a ran
 ## Game Pass Players and Server Browser 
 The last update from Team 17 about that issue was:
 
-```You may have noticed that Game Pass PC is only showing 100 server results at a time. This is a rule that’s hardcoded into the Microsoft backend, so they don’t overload their own servers – by restricting results to 100 random servers. Not ideal for us, and something we hope to remedy ASAP. We are in contact with Microsoft to resolve this.```
+```
+You may have noticed that Game Pass PC is only showing 100 server results at a time. This is a rule that’s hardcoded into the Microsoft backend, so they don’t overload their own servers – by restricting results to 100 random servers. Not ideal for us, and something we hope to remedy ASAP. We are in contact with Microsoft to resolve this.
+```
 
 So, out of the +418 servers that STEAM users can see on the 'Join Server/Enlist' ingame screen, Game Pass users only see 100 random servers.
 
