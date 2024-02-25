@@ -23,6 +23,7 @@ So, out of the +418 servers that STEAM users can see on the 'Join Server/Enlist'
 The server list is entirely random for Gamepass: it can vary for each Game Pass player and it may change depending on the moment they access the Join/Enlist screen.
 
 According to the Team 17 announcement over 40 days ago:
-```Not ideal for us
+```
+Not ideal for us
 We are in contact with Microsoft to resolve this
 ```
