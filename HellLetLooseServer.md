@@ -1,15 +1,19 @@
 # TOC
+- [Hell Let Loose Server](#hell-let-loose-server)
+- [Developer Briefings](#developer-briefings)
+- [Hell Let Loose Server Ports](#hell-let-loose-server-ports)
+- [Game Pass Players and Server Browser](#game-pass-players-and-server-browser)
 
 # Hell Let Loose Server
 This page contains information about the Hell Let Loose Server.
 
-# Developer Briefings
+## Developer Briefings
 * https://store.steampowered.com/news/app/686810/view/5278738040561789350
 
-# Hell Let Loose Server Ports
+## Hell Let Loose Server Ports
 The server ports can be random, there isn't a specific port set but rather a range.
 
-# Game Pass Players and Server Browser 
+## Game Pass Players and Server Browser 
 The last update from Team 17 about that issue was:
 
 ```You may have noticed that Game Pass PC is only showing 100 server results at a time. This is a rule that’s hardcoded into the Microsoft backend, so they don’t overload their own servers – by restricting results to 100 random servers. Not ideal for us, and something we hope to remedy ASAP. We are in contact with Microsoft to resolve this.```
