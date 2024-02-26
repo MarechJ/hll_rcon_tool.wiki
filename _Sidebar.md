@@ -23,11 +23,13 @@
   * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
 
+**Developer Guide**
+* [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCONAPI)
+
 **Help**
 * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
 * [CCRON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
 * [Hell Let Loose FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseFAQ)
 * [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [Discord](https://discord.gg/hZx6gn3)
-
 
