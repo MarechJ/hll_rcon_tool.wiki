@@ -58,7 +58,7 @@ and you won't be able to update your CRCON as easily as with git)
   * You can also use Docker Desktop, but you may have issues with nested virtualization, depending on your computer/server/VPS.
 * [Docker Compose](https://docs.docker.com/compose/install/)
   * Note: `docker-compose` was a standalone tool that is now integrated into docker directly as `docker compose`
-  * This README and release announcements will show 'docker compose' examples.
+  * This README and release announcements will show `docker compose` examples.
   * We can't/won't guarantee that future releases will work appropriately with docker-compose
   * [@jordantrizz](https://github.com/jordantrizz) will be supporting this.
 
