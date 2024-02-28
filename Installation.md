@@ -34,7 +34,7 @@ You can run on as little as 3GB of memory it's better to pad it a little bit. Th
 ### Disk Space
 Regarding drive space, the CRCON database of a game server.
 * 95+ players connect for 10 hours per day may grow up to 20 GB in a year
-* > 50 GB of storage.
+* 50 GB of storage.
 
 ### VPS Cost
 You can get A VPS for around ~$5-10/month, here are such providers.
