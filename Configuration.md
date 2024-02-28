@@ -31,9 +31,9 @@ Login to the CRCON admin interface at http://123.123.123.123:8010/admin the cred
 
 2. Fill out the `Add User` form  
 * Don't forget to enter the user's Steam ID (see image below) : it will be used by CRCON to identify this user as an admin.
-> ![](images/readme_admin_account_setup_2.png)
+> ![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_2.png)
 3. Click on the `SAVE` link and you'll end up on the followingpage: 
-> ![](images/readme_admin_account_setup_3.png)
+> ![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_3.png)
 
 > [!NOTE] 
 > Please note that users won't be allowed to change their password by themselves unless you check `staff status`.
@@ -48,11 +48,11 @@ Login to the CRCON admin interface at http://123.123.123.123:8010/admin the cred
 
 ## Change Users Password
 To change the password of a user, click on its name, then on this link (see image below).
-![](images/readme_admin_account_setup_4.png)
+>![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_4.png)
 
 ## Change Your Password
 You also can change *your* current password using the dedicated link (top-right red square below) :  
-![](images/readme_admin_password_1.png)
+>![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
 
 # Configuration File Options (.env)
 ## GTX Server Name Change
