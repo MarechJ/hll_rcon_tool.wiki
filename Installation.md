@@ -32,16 +32,16 @@ If you use any CPU architecture other than x86/amd64 you have to build your own 
 You can run on as little as 3GB of memory it's better to pad it a little bit. The more game servers you use within a CRCON install, the more RAM/CPU/storage you'll utilize. It might not be easy to increase the amount of memory on your VPS. However, most providers will provide upgrades that increase the CPU and Memory of your VPS instance, and it only requires a restart.
 
 ### Disk Space
-Regarding drive space, the CRCON database of a game server.
-* 95+ players connect for 10 hours per day may grow up to 20 GB in a year
+Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
 * 50 GB of storage.
 
 ### VPS Cost
 You can get A VPS for around ~$5-10/month, here are such providers.
 
-* Vultr
+* Contabo
 * Digital Ocean
 * Racknerd
+* Vultr
 
 You can also check https://lowendbox.com/ for deals.
 
@@ -58,7 +58,7 @@ and you won't be able to update your CRCON as easily as with git)
   * You can also use Docker Desktop, but you may have issues with nested virtualization, depending on your computer/server/VPS.
 * [Docker Compose](https://docs.docker.com/compose/install/)
   * Note: `docker-compose` was a standalone tool that is now integrated into docker directly as `docker compose`
-  * This README and release announcements will show docker-compose examples.
+  * This README and release announcements will show 'docker compose' examples.
   * We can't/won't guarantee that future releases will work appropriately with docker-compose
   * [@jordantrizz](https://github.com/jordantrizz) will be supporting this.
 
