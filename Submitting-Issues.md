@@ -1,4 +1,8 @@
 # Table of Contents
+- [Submitting Issues](#submitting-issues)
+- [Retrieve CRCON Version](#retrieve-crcon-version)
+  * [User Interface](#user-interface)
+  * [git](#git)
 
 # Submitting Issues
 You can submit issues on this Github repository. Please ensure you provide the following.
