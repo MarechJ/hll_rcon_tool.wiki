@@ -42,8 +42,12 @@
   - [4. Login to the CRCON User and Admin](#4-login-to-the-crcon-user-and-admin)
     - [User Login](#user-login)
     - [Admin Login](#admin-login)
-    - [5. CSRF Setup (Required)](#5-csrf-setup-required)
-    - [6. Restart CRCON](#6-restart-crcon)
+  - [5. CSRF Setup (Required)](#5-csrf-setup-required)
+  - [6. Restart CRCON](#6-restart-crcon)
+  - [7. Secure CRCON Admin Account](#7-secure-crcon-admin-account)
+    - [1. Login to the CRCON admin interface](#1-login-to-the-crcon-admin-interface)
+    - [2. Change default admin's password](#2-change-default-admins-password)
+  - [8. Basic configuration is over !](#8-basic-configuration-is-over-)
 
 # Previous Installation Page
 Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation-Old)
@@ -308,7 +312,7 @@ Using the same URL as above, add `/admin` to the end of the URL. For example:
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
 * Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
-### 5. CSRF Setup (Required)
+## 5. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
 1. In the **SETTINGS** menu, click on **CRCON settings** submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
@@ -325,7 +329,33 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     * A green confirmation flag should pop in top-right corner of the window)
     * If a yellow or red flag pops in, you have a syntax error.
 
-### 6. Restart CRCON
+## 6. Restart CRCON
 
 Yes. Restart it. This may sound strange, but it is mandatory :  
 to be taken in account, the **server_url** value you've just set has to be declared during the CRCON Docker containers start.
+
+## 7. Secure CRCON Admin Account
+### 1. Login to the CRCON admin interface
+Login to the CRCON admin interface at http://123.123.123.123:8010/admin the credentials should not be the default admin credentials, as they should have been changed during the installation process.
+
+### 2. Change default admin's password
+
+1. Click on `Users`, then on `admin`.
+2. Change the default admin password  
+* You also can disable admin's account by unchecking the "Active" status,  
+* Just make sure there's another user having `Superuser status` and `staff status` activated)
+3. Click on the **SAVE** button
+
+## 8. Basic configuration is over !
+Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
+
+Take the time to explore all the menus and commands.
+
+We know the UI isn't always intuitive and we would be glad if someone decide to help refreshing it ;)
+
+You'll find a lot of things to customize in the "SETTINGS" menus.
+(Most of the settings are described/explained on their own page).
+
+If you have any question, do not hesitate to ask it on the CRCON Discord.
+
+Have fun !
