@@ -10,17 +10,72 @@
     + [Raspberry-Pi (64-bits) or any ARM64v8](#raspberry-pi--64-bits--or-any-arm64v8)
   * [4. CHANGE YOUR ADMIN PASSWORD](#4-change-your-admin-password)
 
-# Pre-requistes:
+# Installation Requirements
 
-  - Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
-  - Having a dedicated server - This app is meant to run 24/7 (it's a website with attached services)
-  - The below is intalled on the server where you install it:
-     - (Optional, but recommended) GIT: https://git-scm.com/downloads
-     - Docker Engine (Community) installed: https://docs.docker.com/install/
-     - Docker Compose installed: https://docs.docker.com/compose/install/
+* Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
+* Having a dedicated server such as a VPS - This app is meant to run 24/7 (it's a website with attached services)
 
-# Install steps
+## Hardware requirements
+### CPU and Memory
+* Processor: x86 
+* Minimum: 2 CPU cores and 6GB of RAM.
+* Recommended: 4 CPU cores and 8GB of RAM.
 
+If you use any CPU architecture other than x86/amd64 you have to build your own Docker images.
+
+You can run on as little as 3GB of memory it's better to pad it a little bit. The more game servers you use within a CRCON install, the more RAM/CPU/storage you'll utilize. It might not be easy to increase the amount of memory on your VPS. However, most providers will provide upgrades that increase the CPU and Memory of your VPS instance, and it only requires a restart.
+
+### Disk Space
+Regarding drive space, the CRCON database of a game server.
+* 95+ players connect for 10 hours per day may grow up to 20 GB in a year
+* >50 GB of storage.
+
+### VPS Cost
+You can get A VPS for around ~$5-10/month, here are such providers.
+
+* Vultr
+* Digital Ocean
+* Racknerd
+
+You can also check https://lowendbox.com/ for deals.
+
+## Software requirements
+* Linux OS (Ubuntu and Debian preferred)
+* Docker
+
+You can run Docker anywhere. However, Linux is preferred and will be easier to provide community support. Windows or any other operating system will work but community support on Discord or Github will be limited unless someone is running the same configuration and willing to provide support.
+
+* [git](https://git-scm.com/downloads) - Optional
+  * If you don't use git, you'll have to manually download and install the releases in .zip format,
+and you won't be able to update your CRCON as easily as with git)
+* [Docker Engine (Community)](https://docs.docker.com/engine/install/)
+  * You can also use Docker Desktop, but you may have issues with nested virtualization, depending on your computer/server/VPS.
+* [Docker Compose](https://docs.docker.com/compose/install/)
+  * Note: `docker-compose` was a standalone tool that is now integrated into docker directly as `docker compose`
+  * This README and release announcements will show docker-compose examples.
+  * We can't/won't guarantee that future releases will work appropriately with docker-compose
+  * [@jordantrizz](https://github.com/jordantrizz) will be supporting this.
+
+
+## Install on a VPS, not on your home PC
+CRCON is a website and is designed to run permanently (24/7) and be accessible on the Internet since your players (public stats) and admin accounts will connect to it.
+
+This allows you to maintain a separation between admin accounts and the game server and provides a centralized database for both game server data (logs, etc.) and admin actions
+
+You do not need to share the game server RCON password (and should avoid doing so unless you have a good reason or people can skip audit logs)
+Admin actions are recorded/logged
+Because of this, it is much easier to rent a cheap VPS and run it there than to try to install it on a home computer, ensure that connections are forwarded properly and that it is always on/available.
+
+Your users also don't need to install any software, they simply log into the website.
+
+If you decide to install it on a home computer, keep in mind you'll have to :
+
+run your computer 24/7
+hope you like noisy fans, hardware maintenance and electricity bills ;
+open your home internet access and let people connect to your computer.
+This requires network management knowledge and could lead to security risks.
+
+# Installation Steps
 ## 1. Get the sources
 
     git clone https://github.com/MarechJ/hll_rcon_tool.git
