@@ -1,9 +1,59 @@
 # Table of Contents
 - [Table of Contents](#table-of-contents)
-- [Configuration File .env](#configuration-file-env)
-  * [GTX Server Name Change](#gtx-server-name-change)
+- [User Management](#user-management)
+  - [Login to the CRCON admin interface](#login-to-the-crcon-admin-interface)
+  - [Change default admin's password](#change-default-admins-password)
+  - [Create a New User](#create-a-new-user)
+  - [Providing Superuser and Staff Status](#providing-superuser-and-staff-status)
+  - [Change Users Password](#change-users-password)
+  - [Change Your Password](#change-your-password)
+- [Configuration File Options (.env)](#configuration-file-options-env)
+  - [GTX Server Name Change](#gtx-server-name-change)
 
-# Configuration File .env
+
+# User Management
+
+## Login to the CRCON admin interface
+Login to the CRCON admin interface at http://123.123.123.123:8010/admin the credentials should not be the default admin credentials, as they should have been changed during the installation process.
+
+## Change default admin's password
+
+1. Click on `Users`, then on `admin`.
+2. Change the default admin password  
+* You also can disable admin's account by unchecking the "Active" status,  
+* Just make sure there's another user having `Superuser status` and `staff status` activated)
+3. Click on the **SAVE** button
+
+## Create a New User
+
+1. Click on the `+Add` link.
+> ![](images/readme_admin_account_setup_1.png)
+2. Fill out the `Add User` form  
+* Don't forget to enter the user's Steam ID (see image below) : it will be used by CRCON to identify this user as an admin.
+> ![](images/readme_admin_account_setup_2.png)
+3. Click on the `SAVE` link and you'll end up on the followingpage: 
+> ![](images/readme_admin_account_setup_3.png)
+
+> [!NOTE] 
+> Please note that users won't be allowed to change their password by themselves unless you check `staff status`.
+
+
+## Providing Superuser and Staff Status
+1. Click on the `Users` link.
+2. Scroll down to Permissions
+   1. Check the `Superuser status` box
+   2. Check the `Staff status` box
+3. 
+
+## Change Users Password
+To change the password of a user, click on its name, then on this link (see image below).
+![](images/readme_admin_account_setup_4.png)
+
+## Change Your Password
+You also can change *your* current password using the dedicated link (top-right red square below) :  
+![](images/readme_admin_password_1.png)
+
+# Configuration File Options (.env)
 ## GTX Server Name Change
 If you're using https://gtxgaming.co.uk as your server provider, you can change your server name within CCRON directly.
 
