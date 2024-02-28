@@ -1,20 +1,52 @@
 # Table of Contents
+- [Table of Contents](#table-of-contents)
+- [Previous Installation Page](#previous-installation-page)
 - [Installation Requirements](#installation-requirements)
-  * [Hardware requirements](#hardware-requirements)
-    + [CPU and Memory](#cpu-and-memory)
-    + [Disk Space](#disk-space)
-    + [VPS Cost](#vps-cost)
-  * [Software requirements](#software-requirements)
-  * [Install on a VPS, not on your home PC](#install-on-a-vps--not-on-your-home-pc)
-- [Installation Steps](#installation-steps)
-  * [1. Get the sources](#1-get-the-sources)
-  * [2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:](#2-set-your-server-informations-edit-the--env--file-and-fill-in-the-blanks--for-all-your-servers--like-so-)
-  * [3. RUN it!](#3-run-it-)
-    + [Linux](#linux)
-    + [Windows](#windows)
-    + [Raspberry-Pi (32-bits) or any ARM32v7](#raspberry-pi--32-bits--or-any-arm32v7)
-    + [Raspberry-Pi (64-bits) or any ARM64v8](#raspberry-pi--64-bits--or-any-arm64v8)
-  * [4. CHANGE YOUR ADMIN PASSWORD](#4-change-your-admin-password)
+  - [Hardware requirements](#hardware-requirements)
+    - [CPU and Memory](#cpu-and-memory)
+    - [Disk Space](#disk-space)
+  - [Software requirements](#software-requirements)
+    - [Opearting System](#opearting-system)
+      - [Linux (Preferred)](#linux-preferred)
+      - [Windows and Other OS](#windows-and-other-os)
+    - [Software Packages](#software-packages)
+  - [Server Requirements](#server-requirements)
+    - [Why you shouldn't install it on a home computer](#why-you-shouldnt-install-it-on-a-home-computer)
+    - [Hosting a CRCON Server](#hosting-a-crcon-server)
+  - [Recommened Server Providers (VPS, Cloud, Baremetal)](#recommened-server-providers-vps-cloud-baremetal)
+    - [Cloud](#cloud)
+    - [VPS](#vps)
+    - [Baremetal](#baremetal)
+- [Installing CRCON](#installing-crcon)
+  - [Notes Before Proceeding](#notes-before-proceeding)
+  - [1. Login to your Server via SSH](#1-login-to-your-server-via-ssh)
+    - [Suggested SSH Clients](#suggested-ssh-clients)
+    - [Root Access](#root-access)
+  - [2. Download CRCON](#2-download-crcon)
+  - [2. Create Configuration file (.env)](#2-create-configuration-file-env)
+    - [Using SCP](#using-scp)
+    - [Using a Terminal Text Editor](#using-a-terminal-text-editor)
+    - [Edit Configuration Options](#edit-configuration-options)
+      - [1. CRCON Database Passwrd (HLL\_DB\_PASSWORD)](#1-crcon-database-passwrd-hll_db_password)
+      - [2. CRCON API Secret (RCONWEB\_API\_SECRET)](#2-crcon-api-secret-rconweb_api_secret)
+      - [3. Hell Let Loose Server RCON IP (HLL\_HOST)](#3-hell-let-loose-server-rcon-ip-hll_host)
+      - [4. Hell Let Loose Server RCON Port (HLL\_PORT)](#4-hell-let-loose-server-rcon-port-hll_port)
+      - [5. Hell Let Loose Server RCON Password (HLL\_PASSWORD)](#5-hell-let-loose-server-rcon-password-hll_password)
+      - [6. Save File](#6-save-file)
+      - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
+  - [3. Run CRCON for the first time !](#3-run-crcon-for-the-first-time-)
+    - [Linux on x86 :](#linux-on-x86-)
+    - [Windows on x86 :](#windows-on-x86-)
+    - [Raspberry-Pi (32 bits) or any ARM32v7 :](#raspberry-pi-32-bits-or-any-arm32v7-)
+    - [Raspberry-Pi (64 bits) or any ARM64v8 :](#raspberry-pi-64-bits-or-any-arm64v8-)
+  - [4. Login to the CRCON User and Admin](#4-login-to-the-crcon-user-and-admin)
+    - [User Login](#user-login)
+    - [Admin Login](#admin-login)
+    - [5. CSRF Setup (Required)](#5-csrf-setup-required)
+    - [6. Restart CRCON](#6-restart-crcon)
+
+# Previous Installation Page
+Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation-Old)
 
 # Installation Requirements
 
@@ -35,21 +67,21 @@ You can run on as little as 3GB of memory it's better to pad it a little bit. Th
 Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
 * 50 GB of storage.
 
-### VPS Cost
-You can get A VPS for around ~$5-10/month, here are such providers.
-
-* Contabo
-* Digital Ocean
-* Racknerd
-* Vultr
-
-You can also check https://lowendbox.com/ for deals.
-
 ## Software requirements
+### Opearting System
+You can run CRCON anywhere there is docker available. However, Linux is preferred and will be easier to provide community support due to most users of CRCON running Linux.
+
+#### Linux (Preferred)
 * Linux OS (Ubuntu and Debian preferred)
 * Docker
 
-You can run Docker anywhere. However, Linux is preferred and will be easier to provide community support. Windows or any other operating system will work but community support on Discord or Github will be limited unless someone is running the same configuration and willing to provide support.
+#### Windows and Other OS
+
+Windows or any other operating system will work but community support on Discord and Github will be limited unless someone is running the same configuration and willing to provide support.
+
+### Software Packages
+
+The following software packages are required to run CRCON:
 
 * [git](https://git-scm.com/downloads) - Optional
   * If you don't use git, you'll have to manually download and install the releases in .zip format,
@@ -60,122 +92,240 @@ and you won't be able to update your CRCON as easily as with git)
   * Note: `docker-compose` was a standalone tool that is now integrated into docker directly as `docker compose`
   * This README and release announcements will show `docker compose` examples.
   * We can't/won't guarantee that future releases will work appropriately with docker-compose
-  * [@jordantrizz](https://github.com/jordantrizz) will be supporting this.
+  * [@jordantrizz](https://github.com/jordantrizz) can provide support.
 
 
-## Install on a VPS, not on your home PC
-CRCON is a website and is designed to run permanently (24/7) and be accessible on the Internet since your players (public stats) and admin accounts will connect to it.
+## Server Requirements
+You should install CRCON on a server, either a VPS, Cloud or baremetal instance. It is not recommended to install CRCON on your home computer.
 
-This allows you to maintain a separation between admin accounts and the game server and provides a centralized database for both game server data (logs, etc.) and admin actions
+### Why you shouldn't install it on a home computer
+If you decide to install it on a home computer, keep in mind you'll have to:
 
-You do not need to share the game server RCON password (and should avoid doing so unless you have a good reason or people can skip audit logs)
-Admin actions are recorded/logged
-Because of this, it is much easier to rent a cheap VPS and run it there than to try to install it on a home computer, ensure that connections are forwarded properly and that it is always on/available.
+* Run your computer 24/7
+* Hope you like noisy fans, hardware maintenance and electricity bills
+* Open your home internet access and let people connect to your computer.
+* This requires network management knowledge and could lead to security risks.
 
-Your users also don't need to install any software, they simply log into the website.
+### Hosting a CRCON Server
 
-If you decide to install it on a home computer, keep in mind you'll have to :
+* CRCON is a website and database application designed to run permanently (24/7).
+* CRCON needs to be accessiable by the internet to make the admin and public stats available.
+* CRCON maintains a separation between admin accounts and the game server providing a centralized database for both game server data (logs, etc.) and admin actions (audits, etc.)
+* CRCON removes the requirement to share the game server RCON password which should be avoided for many different reasons.
+* CRCON admin actions are audited and logged and as such should be stored long term on a server that is always on and accessible.
+* Your users also don't need to install any software, they simply log into the website.
 
-run your computer 24/7
-hope you like noisy fans, hardware maintenance and electricity bills ;
-open your home internet access and let people connect to your computer.
-This requires network management knowledge and could lead to security risks.
+## Recommened Server Providers (VPS, Cloud, Baremetal)
+The following is a list of recommened server providers you can get A VPS for free or around ~$5-10/month.
+### Cloud
+The following are Cloud providers that offer a free tier, similar to a VPS but are more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
 
-# Installation Steps
-## 1. Get the sources
+> [!WARNING]
+> these have not been tested with CRCON
 
-    git clone https://github.com/MarechJ/hll_rcon_tool.git
-    cd hll_rcon_tool
+* Google GCP
+  * Free tier available
+* Microsoft Azure
+  * Free tier available
+* Amazon AWS
+  * Free tier available
 
-If you don't have git you can also download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest), however it's much less practical for updating.
+### VPS
+* Hetzner
+* Contabo
+* Digital Ocean
+* Racknerd
+* Vultr
 
-*Note:* If you have several servers, clone it multiple times in different directories like below (if you'd like your servers to share a DB for Blacklists contact us on discord)
+### Baremetal
+* OVH
+* Hetzner
 
-    git clone https://github.com/MarechJ/hll_rcon_tool.git hll_rcon_tool_server_number_2
-    cd hll_rcon_tool_server_number_2
+You can also check https://lowendbox.com/ for deals. CRCON doesn't endorse any of these providers, but they are popular and have been used by the community.
 
+# Installing CRCON
 
-__From here all the commands assume that you are at the root of the repo you just cloned__
+## Notes Before Proceeding
 
+*"I don't know anything about console commands, coding and such ?"*
+- Stay cool and follow the drill. It's a simple installation, many not-so-technical people managed to do it, so you probably can too :)
+* Check the help section on the [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki)
+  * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
+  * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
+  * [Hell Let Loose FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseFAQ)
+  * [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
+  * [Submitting Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
+  * [Discord](https://discord.gg/hZx6gn3)
 
-## 2. Set your server informations. Edit the `.env` file and fill in the blanks (for all your servers) like so:
+* Search Google, Most commands/error messages can be Googled.
+* Search Discord, a *lot* of usual questions already found an answer on the CRCON's Discord. 
+* Ask for help on the tech-support channel if you can't find what you're searching for.
 
-Note if you don't see the `.env` file you need to activate the show hidden files option on windows. On linux don't forget the `-a`: `ls -a`
+> [!WARNING]
+> Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
 
-    # Ip address of the game server
-    HLL_HOST=22.33.44.55
-    # Rcon port (not the query one!)
-    HLL_PORT=20310
-    # Your rcon password (the one you use with your current Rcon)
-    HLL_PASSWORD=mypassword
-    # Choose a password for your Database (you probably won't need it)
-    HLL_DB_PASSWORD=mydatabasepassword
+## 1. Login to your Server via SSH
+The following commands given below are meant to be entered in a linux terminal using a shell such as bash.
 
-    # The two below are the username and password that will be required to access the ronc website. 
-    # I recommend using a different password that the RCON one
-    # If you want to change it later, just change it here then run the command to start the app
-    RCONWEB_USERNAME=myteam
-    RCONWEB_PASSWORD=mynewpassword
- 
-    # If you want all (important) actions to be sent to one of you discord channel, add the full webhook url below
-    DISCORD_WEBHOOK_AUDIT_LOG=https://discordapp.com/api/webhooks/71...515/qRfJCT...Q5T
+Your server provider will give you login details with a username, password and IP address.
 
-    # If you have multiple servers, also change these lines (each server must have a different port, just increment the number)
-    RCONWEB_PORT=8011
-    HLL_DB_HOST_PORT=5433
-    HLL_REDIS_HOST_PORT=6380
+### Suggested SSH Clients
+* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
+* [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
+* Windows Terminal + WSL (Advanced Setup on Windows 10/11)
+* Terminal or iTerm2 for macOS
 
+### Root Access
+You will most likely need root access to install CRCON, you will either be provided root access from your provider or a local user such as `ubuntu` or `ec2user` that has `sudo` access.
 
-*Note for power users:*
+If you don't have root access, you can use `sudo` to run commands as root or run `sudo su -` to become root.
 
-You could also just export the variables in your terminal before running the docker-compose commands
-OR edit the `docker-compose.yml` and replace the `${variable}` directly in there, however you might have a conflict next time you update the sources.
-Alternatively you can also specify them in the command line. [More details](https://docs.docker.com/compose/environment-variables/#set-environment-variables-with-docker-compose-run)
+## 2. Download CRCON
 
-## 3. RUN it!
+Enter these commands in the terminal (*press [Enter] to validate*) :
 
-### Linux
+1. Download the CRCON files :  
+  > `git clone https://github.com/MarechJ/hll_rcon_tool.git`
+2. Change Directory into the CRCON server folder:  
+  > `cd hll_rcon_tool`
 
-    docker-compose up -d 
+## 2. Create Configuration file (.env)
+You will need to create a .env file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.
 
-### Windows
+### Using SCP
+If you're not comfortiable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
 
-    docker volume create redis_data
-    docker volume create postgres_data
-    docker-compose -f docker-compose.yml -f docker-compose.windows.yml up -d 
+1. Download the [`default.env`](https://raw.githubusercontent.com/MarechJ/hll_rcon_tool/master/default.env) file from Github or view it as raw (use the link above).
+2. Upload via SCP on Windows using [Filezilla](https://filezilla-project.org) [WinSCP](https://winscp.net/eng/index.php) for macOS you can use [Cyberduck](https://cyberduck.io/) or `transmit`.
 
-### Raspberry-Pi (32-bits) or any ARM32v7
+### Using a Terminal Text Editor
+1. Install `nano`, `vim`, `joe` or `emacs` if you don't have a text editor installed.
+    - ```apt-get update && apt-get install nano```
+2. Copy the environnement config file temple 'default.env' to '.env'
+    - `cp default.env .env`
+3. launch nano to edit the .env file :  
+    - `nano .env`
+4. In nano, you can move the cursor with the arrow keys. 
+5. 
 
-    docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
-    docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
+### Edit Configuration Options
 
-### Raspberry-Pi (64-bits) or any ARM64v8
+You do not have to change all the values. Only these 5 are mandatory :
 
-    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml build
-    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml  up -d 
+#### 1. CRCON Database Passwrd (HLL_DB_PASSWORD)
+```HLL_DB_PASSWORD=anythingwithoutanyspace```
 
-
-The web application will be available on `<your server ip>:$RCONWEB_PORT` (you can use http://localhost:8010 if you test from the machine where it is installed)
-
-*Note:* If you are running it on Windows prior to 10 docker runs in a virtual machine, so you have to [find the IP](https://devilbox.readthedocs.io/en/latest/howto/docker-toolbox/find-docker-toolbox-ip-address.html) of that VM.
-
-
-## 4. CHANGE YOUR ADMIN PASSWORD
-
-Using you browser go to `<your server ip>:$RCONWEB_PORT/admin` (8010 is default port) and login with user: `admin` password: `admin`
-
-* **IMPORTANT:** You MUST change your password: http://prntscr.com/u3t2ms
-* Start adding your users: http://prntscr.com/u3t2u4
-* Ensure to specify their SteamID, as it will be used in upcoming features: http://prntscr.com/u3t2yq
-* Once the user is created you'll end up on that page: http://prntscr.com/u3t3to  
-*Note:* I recommend NOT CHANGING ANYTHING except for a select few of your most trusted staff members you can tick the `Superuser status`.
-* To change the a user password: select the user from the users list, then use the form: http://prntscr.com/u3ytzi
-
-
-
-__Please note__ that users won't be able to change their password by themselves unless you tick the `staff status` so that they can access this admin page. It is NOT RECOMMENDED as special permissions on admin models will not be maintained in future versions (just manage password for them). 
+* (No need to remember/note it : you'll never have to enter it anywhere)
+* Check the comments in the `.env` for restriction characters such as `%`.  
+* Do NOT change it after CRCON has been started at least one time : your database would not be accessible.
 
 
-__Please note__ that the "onlineadmins" variable in the (auto) broadcast is broken due to accounts. It will be fixed and improved later.
+#### 2. CRCON API Secret (RCONWEB_API_SECRET)
+```RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign```
 
-You're done, __ENJOY!__
+* Enter a long string that will be used to scramble users passwords.
+* You may want to back this up separately, if you lose it all of your admin accounts will be invalidated and need their passwords reset.
+* Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
+
+#### 3. Hell Let Loose Server RCON IP (HLL_HOST)
+```HLL_HOST=123.123.123.123```
+
+* The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
+* This is NOT the same as the game server IP
+
+#### 4. Hell Let Loose Server RCON Port (HLL_PORT)
+```HLL_PORT=12345```
+* The Hell Let Loose RCON Port will be provided to you by our Game Server Provider.
+* This is NOT the same as the game server port.
+
+#### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
+```HLL_PASSWORD=yourrconpassword```
+* The Hell Let Loose RCON Port will be provided to you by our Game Server Provider.
+* Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
+
+#### 6. Save File
+If in terminal using a text editor such as `nano`:
+1. save the changes with `Ctrl+o` (then type 'y' to validate)  
+2. exit nano with `Ctrl+x`
+
+#### Multiserver Configuration (Optional)
+You can configure up to 3 game servers with CRCON, you will see repeats of the following in the `.env` file:
+
+```
+#########################################################################################
+###                                     SERVER 2                                      ###
+#########################################################################################
+```
+
+Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd server as necessary)
+
+## 3. Run CRCON for the first time !
+
+CRCON is now configured to start and connect to your HLL game server.
+
+> [!NOTE] 
+> Launch process will display a *lot* of scrolling text. Don't panic, as you do not have to read/do anything.
+
+Enter these commands in the terminal (*press [Enter] to validate*) :
+
+### Linux on x86 :
+  > `docker compose up -d --remove-orphans`
+### Windows on x86 :
+  > `docker volume create redis_data`  
+  `docker volume create postgres_data`  
+  `docker compose -f docker-compose.yml -f docker-compose.windows.yml up -d`
+### Raspberry-Pi (32 bits) or any ARM32v7 :
+  > `docker compose -f docker-compose.yml -f docker-compose.arm32v7.yml up -d --build`
+### Raspberry-Pi (64 bits) or any ARM64v8 :
+  > `docker compose -f docker-compose.yml -f docker-compose.arm64v8.yml up -d --build`
+
+If eveything went well, you'll end up with some green lines saying "started" after a minute or two.  
+Note some lines **will** show errors if you do not have set values for 2nd (xxx **_2** -1) or 3rd (xxx **_3** -1) game server. This is normal.
+
+If some of the final lines regarding game server 1 (xxx **_1** -1) show (red) errors :  
+check the values you've entered in the **.env** file and try to start CRCON again.
+
+Then enter the start command line(s) above again.
+
+## 4. Login to the CRCON User and Admin
+
+### User Login
+
+The CRCON user interface can be reached from all over the world in any web browser. For example:
+
+* Reach ***Server 1*** with: `http://123.123.123.123:8010/` 
+* Reach ***Server 2*** with: `http://123.123.123.123:8011/` 
+* Reach ***Server 3*** with: `http://123.123.123.123:8012/`
+
+Replace `123.123.123.123` with your server (VPS) IP address.
+
+Click on **LOGIN**, in the top menu, the default credentials are `admin`/`admin`
+
+### Admin Login
+Using the same URL as above, add `/admin` to the end of the URL. For example:
+
+* Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`
+* Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
+* Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
+
+### 5. CSRF Setup (Required)
+Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
+
+1. In the **SETTINGS** menu, click on **CRCON settings** submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
+
+    * You'll see a large editable textarea.  
+    * The strange code in it is a config text, formatted in JSON.  
+
+2. Modify the `server_url` line, entering your URL `http://y123.123.123.123:8010` for example.  
+
+    * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.
+    * `"server_url": "http://yourVPSIP:8010/",`
+
+3. Click on the **SAVE** link, below the textarea  
+    * A green confirmation flag should pop in top-right corner of the window)
+    * If a yellow or red flag pops in, you have a syntax error.
+
+### 6. Restart CRCON
+
+Yes. Restart it. This may sound strange, but it is mandatory :  
+to be taken in account, the **server_url** value you've just set has to be declared during the CRCON Docker containers start.
