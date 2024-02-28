@@ -44,7 +44,7 @@ Login to the CRCON admin interface at http://123.123.123.123:8010/admin the cred
 2. Scroll down to Permissions
    1. Check the `Superuser status` box
    2. Check the `Staff status` box
-3. 
+3. Click `Save`
 
 ## Change Users Password
 To change the password of a user, click on its name, then on this link (see image below).
