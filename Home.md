@@ -42,6 +42,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
 * [Hell Let Loose FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseFAQ)
 * [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
+* [Submitting Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
 * [Discord](https://discord.gg/hZx6gn3)
 
 ***
