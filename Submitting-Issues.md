@@ -7,7 +7,7 @@ You can submit issues on this Github repository. Please ensure you provide the f
 2. Version Number (See below on getting version number)
 
 # Retrieve CRCON Version
-## UI
+## User Interface
 The bottom of each footer in the UI will provide the version number.
 ## git
 You can run ```git describe`` from your terminal to provide the version if you pulled it down via git.
