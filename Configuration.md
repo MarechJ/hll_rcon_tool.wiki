@@ -27,7 +27,8 @@ Login to the CRCON admin interface at http://123.123.123.123:8010/admin the cred
 ## Create a New User
 
 1. Click on the `+Add` link.
-> ![](images/readme_admin_account_setup_1.png)
+> ![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_1.png)
+
 2. Fill out the `Add User` form  
 * Don't forget to enter the user's Steam ID (see image below) : it will be used by CRCON to identify this user as an admin.
 > ![](images/readme_admin_account_setup_2.png)
