@@ -45,6 +45,9 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Submitting Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
 * [Discord](https://discord.gg/hZx6gn3)
 
+**Other**
+* [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
+
 ***
 
 ![Live view page](https://github.com/MarechJ/hll_rcon_tool/blob/master/images/homepage.png)
