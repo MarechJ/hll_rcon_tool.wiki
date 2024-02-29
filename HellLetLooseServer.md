@@ -9,13 +9,16 @@ This page contains information about the Hell Let Loose Server.
 
 The server is most likely the same since Hell Let Loose is based on the Unreal 4 engine. 
 ## Server Binaries
-The server binaries were never released to the community, and as such you can only run a server by going to a Game Server Provider.
+The server binaries were never released to the community, and as such, you can only run a server by going to a Game Server Provider.
 
-The server binaries released by Team17 are only for Windows, there is no Linux binaries. However, you can compile server binaries for Linux.
+The server binaries released by Team17 are only for Windows; there are no Linux binaries. However, you can compile server binaries for Linux.
 
 * https://blog.piinecone.com/post/98470361272/building-and-deploying-a-ue4-dedicated-server-for-linux
 
-## 
+## Game Server Owners Discord
+There is a discord for Hell Let Loose game server owners.
+
+
 
 ## Hell Let Loose Server Ports
 The server ports can be random, there isn't a specific port set but rather a range.
