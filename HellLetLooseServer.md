@@ -7,8 +7,15 @@
 # Hell Let Loose Server
 This page contains information about the Hell Let Loose Server.
 
-## Developer Briefings
-* https://store.steampowered.com/news/app/686810/view/5278738040561789350
+The server is most likely the same since Hell Let Loose is based on the Unreal 4 engine. 
+## Server Binaries
+The server binaries were never released to the community, and as such you can only run a server by going to a Game Server Provider.
+
+The server binaries released by Team17 are only for Windows, there is no Linux binaries. However, you can compile server binaries for Linux.
+
+* https://blog.piinecone.com/post/98470361272/building-and-deploying-a-ue4-dedicated-server-for-linux
+
+## 
 
 ## Hell Let Loose Server Ports
 The server ports can be random, there isn't a specific port set but rather a range.
@@ -26,3 +33,7 @@ The server list is entirely random for Gamepass: it can vary for each Game Pass 
 According to the Team 17 announcement over 40 days ago:
 `Not ideal for us
 We are in contact with Microsoft to resolve this`
+
+# Developer Briefings
+## Server Binary for Community
+* https://store.steampowered.com/news/app/686810/view/5278738040561789350
