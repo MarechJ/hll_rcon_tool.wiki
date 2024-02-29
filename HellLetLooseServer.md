@@ -1,8 +1,11 @@
-# TOC
+# Table of Contents
 - [Hell Let Loose Server](#hell-let-loose-server)
+  * [Server Binaries](#server-binaries)
+  * [Game Server Owners Discord](#game-server-owners-discord)
+  * [Hell Let Loose Server Ports](#hell-let-loose-server-ports)
+  * [Game Pass Players and Server Browser](#game-pass-players-and-server-browser)
 - [Developer Briefings](#developer-briefings)
-- [Hell Let Loose Server Ports](#hell-let-loose-server-ports)
-- [Game Pass Players and Server Browser](#game-pass-players-and-server-browser)
+  * [Server Binary for Community](#server-binary-for-community)
 
 # Hell Let Loose Server
 This page contains information about the Hell Let Loose Server.
