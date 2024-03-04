@@ -8,7 +8,10 @@ Please [join us on discord](https://discord.gg/hZx6gn3) for feedback, troublesho
 Feel free to contribute, some parts would need a rewrite (I single-handedly built it so I took some shortcuts).
 There's a LOT of new cool features that could be added, I'd be happy to walk through the code with you if you want to get involved.
 
-## Table of Contents
+# Credits
+* Created by [2.Fjg]bn.hall and updated by jordantrizz(dapriest_og)
+
+# Table of Contents
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
 
 **Getting Started**
