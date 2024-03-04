@@ -14,6 +14,7 @@
 
 **Server Provider Setups**
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
+* [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
 **User Guide**
 * [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
