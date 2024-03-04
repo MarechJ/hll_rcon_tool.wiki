@@ -24,6 +24,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 
 **Server Provider Setups**
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
+* [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
 **User Guide**
 * [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
