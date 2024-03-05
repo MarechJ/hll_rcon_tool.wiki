@@ -1,5 +1,11 @@
 # Table of Contents
 
+- [Table of Contents](#table-of-contents)
+- [Log Line Webhooks](#log-line-webhooks)
+- [Examples](#examples)
+  * [Single Channel](#single-channel)
+  * [Specify Multiple Channels and Types](#specify-multiple-channels-and-types)
+
 # Log Line Webhooks
 
 # Examples
