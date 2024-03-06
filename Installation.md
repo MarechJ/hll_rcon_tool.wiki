@@ -235,7 +235,7 @@ You do not have to change all the values. Only these 5 are mandatory :
 ```HLL_HOST=123.123.123.123```
 
 * The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
-* This is NOT the same as the game server IP
+* This may be NOT the same as the game server IP
 
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
 ```HLL_PORT=12345```
