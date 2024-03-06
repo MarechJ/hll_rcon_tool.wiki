@@ -1,4 +1,4 @@
-## HLL Advanced RCON
+## HLL Community RCON
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
 
 **Getting Started**
