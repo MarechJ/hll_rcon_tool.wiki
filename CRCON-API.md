@@ -18,8 +18,11 @@ You can access them through the various endpoints available at ```http://127.0.0
 
 You must generate an API token through the [CRCON Admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface).
 
-## Curl Example
+## Curl Examples
+```
 curl https://127.0.0.1:8081/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"
+curl -X POST https://127.0.0.1:8081/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", "limit":9999}'
+```
 
 ## Python Example
 ```
