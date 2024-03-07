@@ -9,7 +9,7 @@
 
 **Additional Setup**
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
-* [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCO)
+* [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCON)
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
