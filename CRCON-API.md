@@ -19,9 +19,12 @@ You can access them through the various endpoints available at ```http://127.0.0
 You must generate an API token through the [CRCON Admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface).
 
 ## Curl Examples
-* Get Current Map Rotation: ```curl https://127.0.0.1:8081/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"```
-* Get Historical Logs: ```curl -X POST https://127.0.0.1:8081/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", "limit":9999}'```
-* Get Game State (hll_seed_vip): ```curl -X POST https://127.0.0.1:8081/api/api/get_gamestate -H "Authorization: Bearer <django-api-token>"```
+### Get Current Map Rotation
+```curl https://127.0.0.1:8081/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"```
+### Get Historical Logs
+```curl -X POST https://127.0.0.1:8081/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", "limit":9999}'```
+### Get Game State (hll_seed_vip)
+```curl -X POST https://127.0.0.1:8081/api/api/get_gamestate -H "Authorization: Bearer <django-api-token>"```
 
 ## Python Example
 ```
