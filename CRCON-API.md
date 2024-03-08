@@ -44,7 +44,7 @@ Create new User with permissions you wish for the API key to have.
 3. Fill out API Details and click `Save`
   * Select the User for the API Key.
   * Add Notes (great for tracking API keys)
-  > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="300">
+  > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="500">
 
 # Accessing CRCON API
 You can access them through the various endpoints available at ```http://127.0.0.1:8081/api/``` most of which require authentication.
