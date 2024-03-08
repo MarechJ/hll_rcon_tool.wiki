@@ -37,15 +37,14 @@ Create new User with permissions you wish for the API key to have.
 ## Create API Key
 1. Login to the Admin interface at ```http://127.0.0.1:8081/admin```
 2. Click `+Add` next to `Django API Keys`
-    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/db80a036-192c-4a12-8a4f-08e67dfd2e29)
+> ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/db80a036-192c-4a12-8a4f-08e67dfd2e29)
 > [!IMPORTANT]  
 > The next step the API key will be provided, make sure you copy this down and save it. You will not see it again.
 
-3. Fill out API Details and click `Save and Continue Editing`
-    * Select the User for the API Key.
-    * Add Notes (great for tracking API keys)
-    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014)
-4. 
+3. Fill out API Details and click `Save`
+  * Select the User for the API Key.
+  * Add Notes (great for tracking API keys)
+  > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="300">
 
 # Accessing CRCON API
 You can access them through the various endpoints available at ```http://127.0.0.1:8081/api/``` most of which require authentication.
