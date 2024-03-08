@@ -14,10 +14,10 @@ There is an API for CRCON available at ```http://127.0.0.1:8081/api/```
 You'll find a list of endpoints and related documentation at ```http://127.0.0.1:8081/api/get_api_documentation```
 
 # Generation API Token
-You can generate an API token through the Admin interface at `Login to the Admin interface at ```http://127.0.0.1:8081/admin`
+You can generate an API token through the Admin interface at Login to the Admin interface at `http://127.0.0.1:8081/admin`
 
 > [!NOTE]  
-> You don't have to create a user, you can use the admin account. However, if you wish to control the permissions an API key has, you need to create a user and apply those permissions to the user and then generate an API key for the user.
+> You don't have to create a user, you can use the admin account. However, if you wish to control an API key's permissions, you need to create a user and apply those permissions to the user and then generate an API key for the user.
 
 ## Create User
 Create new User with permissions you wish for the API key to have.
