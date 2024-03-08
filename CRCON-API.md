@@ -13,6 +13,40 @@ There is an API for CRCON available at ```http://127.0.0.1:8081/api/```
 ## CRCON API Endpoint Documentation
 You'll find a list of endpoints and related documentation at ```http://127.0.0.1:8081/api/get_api_documentation```
 
+# Generation API Token
+You can generate an API token through the Admin interface at `Login to the Admin interface at ```http://127.0.0.1:8081/admin`
+
+> [!NOTE]  
+> You don't have to create a user, you can use the admin account. However, if you wish to control the permissions an API key has, you need to create a user and apply those permissions to the user and then generate an API key for the user.
+
+## Create User
+Create new User with permissions you wish for the API key to have.
+
+1. Login to the Admin interface at ```http://127.0.0.1:8081/admin```
+2. Click '+Add' next to users
+    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/c17d3a3a-0932-4ebf-b4e3-6fc03c318e7c)
+3. Enter Username and Password and Click `Save and continue editing`
+    * The password can be random and forgotten, SteamID not required.
+4. Ensure that the account has the `Active` checkbox checked.
+    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/b0106da3-1ae7-45cd-834c-30ee102c07b9)
+5. Provide Permission to User via Permissions
+    * You can give specific permissions to each user via the Permissions Section or Groups.
+    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/7f8d4ecf-bee6-4402-b2a3-20a61bd9ccfd)
+    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/67b5b5da-a5ce-451b-9d0e-918be0b2be50)
+
+## Create API Key
+1. Login to the Admin interface at ```http://127.0.0.1:8081/admin```
+2. Click `+Add` next to `Django API Keys`
+    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/db80a036-192c-4a12-8a4f-08e67dfd2e29)
+> [!IMPORTANT]  
+> The next step the API key will be provided, make sure you copy this down and save it. You will not see it again.
+
+3. Fill out API Details and click `Save and Continue Editing`
+    * Select the User for the API Key.
+    * Add Notes (great for tracking API keys)
+    * ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014)
+4. 
+
 # Accessing CRCON API
 You can access them through the various endpoints available at ```http://127.0.0.1:8081/api/``` most of which require authentication.
 
