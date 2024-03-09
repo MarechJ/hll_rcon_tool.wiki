@@ -1,4 +1,7 @@
 # Table of Contents
+- [Table of Contents](#table-of-contents)
+- [API](#api)
+  * [DNS/IP](#dns-ip)
 - [Docker](#docker)
   * ['name' does not match any of the regexes: '^x-'](#-name--does-not-match-any-of-the-regexes----x--)
 
