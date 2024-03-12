@@ -6,7 +6,7 @@
     - [CPU and Memory](#cpu-and-memory)
     - [Disk Space](#disk-space)
   - [Software requirements](#software-requirements)
-    - [Opearting System](#opearting-system)
+    - [Operating System](#operating-system)
       - [Linux (Preferred)](#linux-preferred)
       - [Windows and Other OS](#windows-and-other-os)
     - [Software Packages](#software-packages)
@@ -72,7 +72,7 @@ Regarding drive space, the CRCON database of a game server where 95+ players con
 * 50 GB of storage.
 
 ## Software requirements
-### Opearting System
+### Operating System
 You can run CRCON anywhere there is docker available. However, Linux is preferred and will be easier to provide community support due to most users of CRCON running Linux.
 
 #### Linux (Preferred)
@@ -195,6 +195,7 @@ Enter these commands in the terminal (*press [Enter] to validate*) :
 
 ## 2. Create Configuration file (.env)
 You will need to create a .env file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.
+DO NOT edit the `default.env` file ! It's only a template. Any change you'll do in it won't be taken in account.
 
 ### Using SCP
 If you're not comfortiable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
