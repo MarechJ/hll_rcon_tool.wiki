@@ -194,7 +194,7 @@ Enter these commands in the terminal (*press [Enter] to validate*) :
   > `cd hll_rcon_tool`
 
 ## 2. Create Configuration file (.env)
-You will need to create a .env file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.  
+You will need to create a `.env` file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.  
 DO NOT edit the `default.env` file ! It's only a template. Any change you'll do in it won't be taken in account.
 
 ### Using SCP
@@ -206,7 +206,7 @@ If you're not comfortiable with a terminal text editor, then you can create the 
 ### Using a Terminal Text Editor
 1. Install `nano`, `vim`, `joe` or `emacs` if you don't have a text editor installed.
     - ```apt-get update && apt-get install nano```
-2. Copy the environnement config file temple 'default.env' to '.env'
+2. Copy the environnement config file template 'default.env' to '.env'
     - `cp default.env .env`
 3. launch nano to edit the .env file :  
     - `nano .env`
