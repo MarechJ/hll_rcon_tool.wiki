@@ -239,12 +239,12 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
 ```HLL_PORT=12345```
-* The Hell Let Loose RCON Port will be provided to you by our Game Server Provider.
+* The Hell Let Loose RCON port will be provided to you by our Game Server Provider.
 * This is NOT the same as the game server port.
 
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
 ```HLL_PASSWORD=yourrconpassword```
-* The Hell Let Loose RCON Port will be provided to you by our Game Server Provider.
+* The Hell Let Loose RCON password will be provided to you by our Game Server Provider.
 * Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
 
 #### 6. Save File
