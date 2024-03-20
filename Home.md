@@ -16,6 +16,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 
 **Getting Started**
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
+  * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 * [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
 * [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
