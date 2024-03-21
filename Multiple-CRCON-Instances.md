@@ -15,22 +15,22 @@ Importantly, the **name of the repository directory matters** because `docker co
 networks, so follow the instructions here instead of the instructions in the [Download
 CRCON](https://github.com/MarechJ/hll_rcon_tool#1-download-crcon) section:
 
-These instructions assume you're starting in whichever directory you want to store them in and you can substitute whatever name(s) you want for `server_1` and `server_2`
+These instructions assume you're starting in whichever directory you want to store them in and you can substitute whatever name(s) you want for `instance_1` and `instance_2`
 
 ```shell
-git clone https://github.com/MarechJ/hll_rcon_tool.git server_1
-git clone https://github.com/MarechJ/hll_rcon_tool.git server_2
+git clone https://github.com/MarechJ/hll_rcon_tool.git instance_1
+git clone https://github.com/MarechJ/hll_rcon_tool.git instance_2
 ```
 
 ## Update Ports
 
 CRCON uses `docker compose` by default to manage all of the services CRCON depends on which does a great job of encapsulating things so that your different CRCON installs will not interfere with each other.
 
-However you **must** use different ports on your host machine for each set of servers, any overlap will cause the container(s) you try to start will fail when the port is already used.
+However you **must** use different ports on your host machine for each set of servers, any overlap will cause the container(s) you try to start to fail when the port is already used.
 
 Only you will know for sure which ports are available on the machine you are hosting on, the default values are likely to work for the first instance, but for **each** server on the second (or third, etc.) instance you would have to deconflict your ports:
 
-`server_1` with default values:
+`instance_1` with default values:
 ```
 # -----------------------------
 # RCON Web Setttings
@@ -41,7 +41,7 @@ PUBLIC_STATS_PORT=7010
 PUBLIC_STATS_PORT_HTTPS=7011
 ```
 
-`server_2` with **example** (You must pick unused ports on your machine) changed ports:
+`instance_2` with **example** (You must pick unused ports on your machine) changed ports:
 ```
 # -----------------------------
 # RCON Web Setttings
