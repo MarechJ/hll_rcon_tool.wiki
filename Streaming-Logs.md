@@ -141,3 +141,91 @@ Logs:
     "error": null
 }
 ```
+
+## Sample Python Code
+
+Courtesy of @excuseme on the Discord, this is an example of using the service
+
+```python
+import asyncio
+import json
+from datetime import datetime
+
+import logging
+
+import websockets
+from websockets.exceptions import ConnectionClosed
+
+ALL_ACTIONS_TO_MONITOR = ['KILL', 'TEAM KILL', 'MATCH ENDED']
+
+
+class CustomDecoder(json.JSONDecoder):
+    def __init__(self, *args, **kwargs):
+        super().__init__(object_hook=self.try_datetime, *args, **kwargs)
+
+    @staticmethod
+    def try_datetime(d):
+        ret = {}
+        for key, value in d.items():
+            try:
+                ret[key] = datetime.fromisoformat(value)
+            except (ValueError, TypeError):
+                ret[key] = value
+        return ret
+
+
+class CRCONWebSocketClient:
+
+    def __init__(self, server, ):
+        self.server = server
+        self.stop_event = None
+
+    async def start_socket(self, stop_event):
+        self.stop_event = stop_event
+
+        headers = {"Authorization": f"Bearer {self.server.rcon_api_key}"}
+        if self.server.rcon_login_headers:
+            headers.update(self.server.rcon_login_headers)
+        websocket_url = self.server.rcon_web_socket + "/ws/logs"
+        while not self.stop_event.is_set():
+            try:
+                async with websockets.connect(websocket_url, extra_headers=headers,
+                                              max_size=1_000_000_000) as websocket:
+                    logging.info(f"Connecting to {websocket_url}")
+                    try:
+                        await websocket.send(json.dumps({"last_seen_id": None, "actions": ALL_ACTIONS_TO_MONITOR}))
+                    except ConnectionClosed:
+                        logging.warning(
+                            f"ConnectionClosed exception",
+                            exc_info=cc)
+                        break
+                    logging.info(f"Connected to CRCON websocket {websocket_url}")
+
+                    while not self.stop_event.is_set():
+                        try:
+                            message = await asyncio.wait_for(websocket.recv(), timeout=1.0)
+                            await self.handle_incoming_message(websocket, message)
+
+                        except asyncio.TimeoutError:
+                            logging.debug("timeout error")
+                        except asyncio.exceptions.CancelledError:
+                            logging.debug("cancelled error")
+                        except ConnectionClosed as cc:
+                            logging.warning(
+                                f"ConnectionClosed exception",
+                                exc_info=cc)
+                            break
+
+                        except Exception as e:
+                            logging.error(f"Error during handling of message by {message}", exc_info=e)
+
+            except Exception as e:
+                logging.error(f"Error connecting to {websocket_url}", exc_info=e)
+            await asyncio.sleep(5)
+
+    async def handle_incoming_message(self, websocket, message):
+        json_object = json.loads(message, cls=CustomDecoder)
+        if json_object:
+            logs_bundle = json_object.get('logs', [])
+            # do stuff with the logs
+```
