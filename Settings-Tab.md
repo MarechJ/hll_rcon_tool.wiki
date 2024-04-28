@@ -12,5 +12,6 @@
         - Personal Messages
         - Shared Standard Messages
     - Blacklist by SteamID
+    - Autosettings
 * More Options
     - Clear Application Cache
