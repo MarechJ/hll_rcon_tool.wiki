@@ -57,82 +57,38 @@ Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/w
 
 # Installation requirements
 
-* Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
-* Having a dedicated server such as a VPS - This app is meant to run 24/7 (it's a website with attached services)
+## Minimum skills
 
-## Hardware requirements
+"I don't know anything about VPS, Linux, console commands, coding and such..."
 
-### CPU and Memory
+Relax :
 
-* Processor : x86-64 (AMD64) or ARM64
-* Minimum : 2 CPU cores and 6GB of RAM.
-* Recommended : 4 CPU cores and 8GB of RAM.
+- You'll only need *very limited* shell skills. Every step is explained in detail, with examples.
+- You'll find even more explanations on the [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki). But as it is not versioned, it may be a little out of date with the newer CRCON release, or contain features/informations that is not applicable to you if you are running an older one.
+  - Wiki updates are highly appreciated ! This is an easy way to contribute if you don't have any programming skills ;
+  - Translations are also very welcome, there are many people with no or limited English who use CRCON.
+- Most shell commands/error messages can be Googled, and a *lot* of usual questions already found an answer on the CRCON's Discord : search for them !
+- Please respect people's time and energy and try first to search Google/Discord for a solution.  
+If you're really stuck, you should [ask for help](https://discord.com/channels/685692524442026020/685695097349734469).
 
-If you use any other CPU architecture (ie : ARM32), you'll have to build your own Docker images.
+## Install it on a VPS, not on your home PC
 
-You can run on as little as 3.x GB of RAM, but it's better to pad it a little bit. The more game servers you use within a CRCON install, the more RAM/CPU/storage you'll utilize. It might not be easy to increase the amount of RAM on your VPS. However, most providers will provide upgrades that increase the CPU and RAM of your VPS instance, and it only requires a restart.
+CRCON is designed to run permanently (24/7) as a website,  
+being accessible on the Internet for your players (to access public stats) and game server admins (to manage the games).
 
-### Disk Space
+So, we strongly suggest you rent a cheap VPS to host your CRCON !
 
-Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
+Why is it designed this way :
 
-* 50 GB of storage.
+- Your users only need a web browser to access CRCON ;
+- You don't have to give access to the game server's provider services or RCON password  
+(you should never give these, as any admin action taken outside CRCON won't be logged) ;
+- It provides a centralized database for game server data (logs, etc.) ;
+- It allows to keep a record/log of all admin actions.
 
-## Software requirements
+### Recommended server providers (VPS, cloud, baremetal)
 
-### Operating system
-
-You can run CRCON anywhere where Docker is available. However, using Linux is preferred. That will provide a better community support due to most users of CRCON running Linux.
-
-#### Linux (preferred)
-
-* Linux OS (Ubuntu and Debian preferred)
-* Docker
-
-#### Windows and other OSes
-
-Windows or any other operating system being able to run Docker should work, but community support on Discord and Github will be limited unless someone is running the same configuration and willing to provide support.
-
-### Software packages
-
-The following software packages are required to run CRCON :
-
-* [git](https://git-scm.com/downloads) - Optional
-  * If you don't use git, you'll have to manually download and install the releases in .zip format,
-and you won't be able to update your CRCON as easily as with git)
-* [Docker Engine (Community)](https://docs.docker.com/engine/install/)
-  * You can also use Docker Desktop, but you may have issues with nested virtualization, depending on your computer/server/VPS.
-* [Docker Compose](https://docs.docker.com/compose/install/)
-  * Caution : do not use `docker-compose`. Deprecated in july 2023, this standalone tool is now integrated into Docker directly as `docker compose`
-  * This Wiki and release announcements will show `docker compose` examples.
-  * [@jordantrizz](https://github.com/jordantrizz) can provide support.
-
-
-## Server requirements
-
-You should install CRCON on a server, either a VPS, cloud-based system or baremetal instance. It is not recommended to install CRCON on your home computer.
-
-### Why you shouldn't install it on a home computer
-
-If you decide to install it on a home computer, keep in mind you'll have to:
-
-* Run your computer 24/7
-* Hope you like noisy fans, hardware maintenance and electricity bills
-* Open your home internet access and let people connect to your computer.
-* This requires network management knowledge and could lead to security risks.
-
-### Hosting a CRCON Server
-
-* CRCON is a website and database application designed to run permanently (24/7).
-* CRCON needs to be accessiable by the internet to make the admin and public stats available.
-* CRCON maintains a separation between admin accounts and the game server providing a centralized database for both game server data (logs, etc.) and admin actions (audits, etc.)
-* CRCON removes the requirement to share the game server RCON password which should be avoided for many different reasons.
-* CRCON admin actions are audited and logged and as such should be stored long term on a server that is always on and accessible.
-* Your users also don't need to install any software, they simply log into the website.
-
-## Recommended server providers (VPS, cloud, baremetal)
-
-### Cloud
+#### Cloud
 
 The following are cloud providers that offer a free tier, similar to a VPS but more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
 
@@ -146,7 +102,7 @@ The following are cloud providers that offer a free tier, similar to a VPS but m
 > [!WARNING]
 > These have not been tested with CRCON
 
-### VPS
+#### VPS
 
 * Hetzner
 * Contabo
@@ -154,12 +110,115 @@ The following are cloud providers that offer a free tier, similar to a VPS but m
 * Racknerd
 * Vultr
 
-### Baremetal
+#### Baremetal
 
 * OVH
 * Hetzner
 
 You can also check https://lowendbox.com/ for deals. CRCON doesn't endorse any of these providers, but they are popular and have been used by the community.
+
+If you still decide to install it on a home computer, keep in mind you'll have to :
+
+- run your computer 24/7  
+*Think about noisy fans, hardware maintenance and electricity bills.  
+Sum it up : renting a low-end VPS will be cheaper* ;
+- open your home internet access and let people connect to your computer.  
+*This requires real network management knowledge and could lead to security risks.*
+
+## Hardware requirements
+
+- Minimum : 2 CPU cores and 6GB of RAM.
+- **Recommended : 4 CPU cores and 8GB of RAM.**
+- Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year. As it's not easy to shrink it, you are advised to select an hosting plan with >50 GB of storage.
+
+> [!TIP]
+> Some VPS providers rent this type of services for ~$5-10/month.  
+> Some VPS providers even offer free installation of linux distributions in which Docker is already activated. Search/ask for it !
+
+> [!NOTE]
+> You *can* run CRCON on as little as 3.x GB of RAM, but as it's not easy to increase the amount of RAM your VPS has, it's better to pad it a little bit. The more game servers you manage within a CRCON install, the more RAM/CPU/storage you'll need.
+
+## Software requirements
+
+In theory, you can install CRCON on any operating system/architecture that runs [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/) plugin.  
+Unless you have a really good reason not to do so, you should use Linux.  
+This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
+If you're unfamiliar with Linux, you are advised to pick a VPS plan using a popular distribution, like [Ubuntu server](https://ubuntu.com/server) or [Debian](https://www.debian.org/).
+
+If you *really* need to run it on Windows and have no other option, try using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
+
+> [!NOTE]
+> We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
+If you use a different operating system or architecture, you will need to build your own images.
+
+#### 1. git
+
+*(optional but highly recommended)* : <https://git-scm.com/downloads>  
+
+If you don't use `git`, you'll have to manually download and install the CRCON releases in .zip format, and you won't be able to update your CRCON as easily as with `git`)
+  
+You can check if git is installed by entering this command in your terminal :  
+
+```shell
+git version
+```  
+
+You should get a reply like `git version 2.34.1`
+  
+If not : install `git` by entering this command :  
+
+```shell
+apt install git-all
+```
+
+#### 2. Docker Engine
+
+(Community edition) : <https://docs.docker.com/engine/install/>  
+
+> [!WARNING]
+> You can also try to use [Docker Desktop](https://www.docker.com/products/docker-desktop/), but you may encounter issues with nested virtualization, depending on your computer/server/VPS.
+
+You can check if `Docker engine` is installed by entering this command :  
+
+```shell
+docker version
+```  
+
+You should get a (multiline) reply like `Client: Docker Engine - Community - Version 26.1.0...`
+  
+If not : install `Docker` by entering this command :  
+
+```shell
+apt install docker.io
+```
+
+#### 3. Compose plugin for Docker
+
+Source : <https://docs.docker.com/compose/>  
+  
+> [!CAUTION]
+> `docker-compose` has been deprecated in july 2023, errors **will** occur if you try to use it.
+  
+You can check if Docker `Compose` plugin is installed by entering this command :  
+
+```shell
+docker compose version
+```  
+
+You should get a reply like `Docker Compose version v2.26.1`
+  
+If not : install the Docker `Compose` plugin by entering this command :  
+
+```shell
+apt install docker-compose-plugin
+```
+
+#### 4. Any text editor that supports syntax highlighting
+
+*(Optional but **highly** recommended)*
+
+The instructions below use `nano`, which is a tiny shell based editor that can be difficult to work with.  
+  You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
 
 # Installing CRCON
 
