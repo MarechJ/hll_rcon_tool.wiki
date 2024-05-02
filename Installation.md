@@ -189,7 +189,7 @@ If you don't have root access, you can use `sudo` to run commands as root or run
 Enter these commands in the terminal (*press [Enter] to validate*) :
 
 1. Download the CRCON files :  
-  > `git clone https://github.com/MarechJ/hll_rcon_tool.git`
+  > git clone https://github.com/MarechJ/hll_rcon_tool.git
 2. Change Directory into the CRCON server folder:  
   > `cd hll_rcon_tool`
 
