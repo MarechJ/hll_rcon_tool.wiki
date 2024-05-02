@@ -204,7 +204,7 @@ If you're not comfortiable with a terminal text editor, then you can create the 
 
 ### Using a Terminal Text Editor
 1. Install `nano`, `vim`, `joe` or `emacs` if you don't have a text editor installed.
-    - ```apt-get update && apt-get install nano```
+    - `apt-get update && apt-get install nano`
 2. Copy the environnement config file template 'default.env' to '.env'
     - `cp default.env .env`
 3. launch nano to edit the .env file :  
@@ -231,7 +231,7 @@ You do not have to change all the values. Only these 5 are mandatory :
 * Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
-```HLL_HOST=123.123.123.123```
+`HLL_HOST=123.123.123.123`
 
 * The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
 * This may be NOT the same as the game server IP
