@@ -33,11 +33,9 @@
       - [6. Save File](#6-save-file)
       - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
   - [4. Create a Docker compose file](#4-create-a-docker-compose-file)
-  - [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time-)
-    - [Linux on x86 :](#linux-on-x86-)
-    - [Windows on x86 :](#windows-on-x86-)
-    - [Raspberry-Pi (32 bits) or any ARM32v7 :](#raspberry-pi-32-bits-or-any-arm32v7-)
-    - [Raspberry-Pi (64 bits) or any ARM64v8 :](#raspberry-pi-64-bits-or-any-arm64v8-)
+  - [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time)
+    - [Linux](#linux)
+    - [Windows](#windows)
   - [6. Login to the CRCON User and Admin](#6-login-to-the-crcon-user-and-admin)
     - [User Login](#user-login)
     - [Admin Login](#admin-login)
@@ -523,7 +521,7 @@ Using the same URL as above, add `/admin` to the end of the URL. For example:
 ## 7. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
-1. In the **SETTINGS** menu, click on **CRCON settings** submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
+1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://yourVPSIP:8010/#/settings/rcon-server
 
     * You'll see a large editable textarea.  
     * The strange code in it is a config text, formatted in JSON.  
@@ -531,7 +529,10 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
 2. Modify the `server_url` line, entering your URL `http://123.123.123.123:8010` for example.  
 
     * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.
-    * `"server_url": "http://yourVPSIP:8010/",`
+
+    ```shell
+    "server_url": "http://yourVPSIP:8010/",
+    ```
 
 3. Click on the **SAVE** link, below the textarea  
     * A green confirmation flag should pop in top-right corner of the window)
