@@ -2,7 +2,13 @@
 
 - [Table of Contents](#table-of-contents)
 - [Previous Installation Page](#previous-installation-page)
-- [Installation Requirements](#installation-requirements)
+- [Installation requirements](#installation-requirements)
+  - [Minimum skills](#minimum-skills)
+  - [Install it on a VPS, not on your home PC](#install-it-on-a-vps-not-on-your-home-pc)
+    - [Recommended server providers (VPS, cloud, baremetal)](#recommended-server-providers-vps-cloud-baremetal)
+      - [Cloud](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#cloud)
+      - [VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#vps)
+      - [Baremetal](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#baremetal)
   - [Hardware requirements](#hardware-requirements)
     - [CPU and Memory](#cpu-and-memory)
     - [Disk Space](#disk-space)
@@ -86,6 +92,14 @@ Why is it designed this way :
 - It provides a centralized database for game server data (logs, etc.) ;
 - It allows to keep a record/log of all admin actions.
 
+If you still decide to install it on a home computer, keep in mind you'll have to :
+
+- run your computer 24/7  
+*Think about noisy fans, hardware maintenance and electricity bills.  
+Sum it up : renting a low-end VPS will be cheaper* ;
+- open your home internet access and let people connect to your computer.  
+*This requires real network management knowledge and could lead to security risks.*
+
 ### Recommended server providers (VPS, cloud, baremetal)
 
 #### Cloud
@@ -116,14 +130,6 @@ The following are cloud providers that offer a free tier, similar to a VPS but m
 * Hetzner
 
 You can also check https://lowendbox.com/ for deals. CRCON doesn't endorse any of these providers, but they are popular and have been used by the community.
-
-If you still decide to install it on a home computer, keep in mind you'll have to :
-
-- run your computer 24/7  
-*Think about noisy fans, hardware maintenance and electricity bills.  
-Sum it up : renting a low-end VPS will be cheaper* ;
-- open your home internet access and let people connect to your computer.  
-*This requires real network management knowledge and could lead to security risks.*
 
 ## Hardware requirements
 
