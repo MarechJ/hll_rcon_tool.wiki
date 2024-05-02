@@ -530,41 +530,64 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
 
     * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.
 
-    ```shell
+    ```json
     "server_url": "http://yourVPSIP:8010/",
     ```
 
 3. Click on the **SAVE** link, below the textarea  
     * A green confirmation flag should pop in top-right corner of the window)
-    * If a yellow or red flag pops in, you have a syntax error.
+    * If a yellow or red flag pops in, you have a syntax error : watch the example above to get it right.
 
 ## 8. Restart CRCON
 
 Yes. Restart it. This may sound strange, but it is mandatory :  
-to be taken in account, the **server_url** value you've just set has to be declared during the CRCON Docker containers start.
+to be taken in account, the `server_url` value you've just set has to be read during the CRCON Docker containers start.
+
+```shell
+docker compose restart
+```
 
 ## 9. Secure CRCON Admin Account
+
 ### 1. Login to the CRCON admin interface
-Login to the CRCON admin interface at http://123.123.123.123:8010/admin the credentials should not be the default admin credentials, as they should have been changed during the installation process.
+
+Now you can get into the CRCON users management tool, located at : <http://yourVPSIP:8010/admin>
+
+> [!NOTE]
+> You should be already logged in. If not, the credentials are still `admin`/`admin`.
 
 ### 2. Change default admin's password
 
-1. Click on `Users`, then on `admin`.
-2. Change the default admin password  
-* You also can disable admin's account by unchecking the "Active" status,  
-* Just make sure there's another user having `Superuser status` and `staff status` activated)
-3. Click on the **SAVE** button
+You **MUST** change the admin's default credentials, as they are insanely insecure.
+
+- click on the page title (`Django administration`) to get back to the main page.  
+*(This is the same as going to <http://yourVPSIP:8010/admin>)* ;
+- click on `Users`, then on `admin` ;
+- Change the admin's default password ;
+- Click on the `SAVE` button
+
+> [!TIP]
+> (you also can disable admin's account by unchecking the `Active` status.  
+> just make sure there's another user having `Superuser status` and `staff status` activated).
 
 ## 10. Basic configuration is over !
+
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
-Take the time to explore all the menus and commands.
+Take your time to explore all the menus and commands.
 
-We know the UI isn't always intuitive and we would be glad if someone decide to help refreshing it ;)
+You'll find a lot of things to customize in the `SETTINGS` menus.  
+(Most of the settings are described/explained on their own page.  
+There is a lot of questions/answers about them on Discord, too).
 
-You'll find a lot of things to customize in the "SETTINGS" menus.
-(Most of the settings are described/explained on their own page).
+We *know* the user interface isn't always intuitive :/  
+Someone is actually working on a tremendous new version (thanks @Dorf !).
 
-If you have any question, do not hesitate to ask it on the CRCON Discord.
+If you have any question (or just want to come and say hi), feel free to join us on Discord.
 
 Have fun !
+
+> [!NOTE]
+> Feel free to support CRCON's development (thanks !).  
+The money will be used to reward contributing developers and people who create video tutorials, demos, documentation, etc.  
+> [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J)
