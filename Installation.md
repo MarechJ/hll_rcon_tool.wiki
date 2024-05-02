@@ -182,14 +182,15 @@ Your server provider will give you login details with a username, password and I
 ### Root Access
 You will most likely need root access to install CRCON, you will either be provided root access from your provider or a local user such as `ubuntu` or `ec2user` that has `sudo` access.
 
-If you don't have root access, you can use `sudo` to run commands as root or run `sudo su -` to become root.
+> [!TIP] 
+> If you don't have root access, you can use `sudo` to run commands as root or run `sudo su -` to become root.
 
 ## 2. Download CRCON
 
 Enter these commands in the terminal (*press [Enter] to validate*) :
 
 1. Download the CRCON files :  
-  > git clone https://github.com/MarechJ/hll_rcon_tool.git
+  > `git clone https://github.com/MarechJ/hll_rcon_tool.git`
 2. Change Directory into the CRCON server folder:  
   > `cd hll_rcon_tool`
 
@@ -200,16 +201,20 @@ DO NOT edit the `default.env` file ! It's only a template. Any change you'll do 
 ### Using SCP
 If you're not comfortiable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
 
-1. Download the [`default.env`](https://raw.githubusercontent.com/MarechJ/hll_rcon_tool/master/default.env) file from Github or view it as raw (use the link above).
-2. Upload via SCP on Windows using [Filezilla](https://filezilla-project.org) [WinSCP](https://winscp.net/eng/index.php) for macOS you can use [Cyberduck](https://cyberduck.io/) or `transmit`.
+1. Download the [`default.env`](https://raw.githubusercontent.com/MarechJ/hll_rcon_tool/master/default.env) file from Github, or view it as raw (use the link above).
+2. Upload via SCP on Windows using [Filezilla](https://filezilla-project.org) or [WinSCP](https://winscp.net/eng/index.php). For MacOS you can use [Cyberduck](https://cyberduck.io/) or `transmit`.
 
 ### Using a Terminal Text Editor
+
 1. Install `nano`, `vim`, `joe` or `emacs` if you don't have a text editor installed.
-    - `apt-get update && apt-get install nano`
+  > `apt-get update && apt-get install nano`
+
 2. Copy the environnement config file template 'default.env' to '.env'
-    - `cp default.env .env`
+  > `cp default.env .env`
+
 3. launch nano to edit the .env file :  
-    - `nano .env`
+  > `nano .env`
+
 4. In nano, you can move the cursor with the arrow keys.
 
 ### Edit Configuration Options
@@ -220,9 +225,10 @@ You do not have to change all the values. Only these 5 are mandatory :
 `HLL_DB_PASSWORD=anythingwithoutanyspace`
 
 * (No need to remember/note it : you'll never have to enter it anywhere)
-* Check the comments in the `.env` for restriction characters such as `%`.  
-* Do NOT change it after CRCON has been started at least one time : your database would not be accessible.
+* Check the comments in the `.env` for restriction characters such as `%`.
 
+> [!WARNING] 
+> Do NOT change it after CRCON has been started at least one time : your database would not be accessible.
 
 #### 2. CRCON API Secret (RCONWEB_API_SECRET)
 `RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign`
@@ -233,7 +239,6 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
 `HLL_HOST=123.123.123.123`
-
 * The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
 * This may be NOT the same as the game server IP
 
@@ -248,9 +253,9 @@ You do not have to change all the values. Only these 5 are mandatory :
 * Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
 
 #### 6. Save File
-If in terminal using a text editor such as `nano`:
-1. save the changes with `Ctrl+o` (then type 'y' to validate)  
-2. exit nano with `Ctrl+x`
+If you're using `nano`:
+- save the changes with `Ctrl`+`o` (then type 'y' to validate)  
+- exit nano with `Ctrl`+`x`
 
 #### Multiserver Configuration (optional)
 You can configure up to 10 game servers with CRCON, you will see repeats of the following in the `.env` file:
@@ -279,7 +284,7 @@ Caution : do not edit these files.
 
 Make a copy of the `one-server.yaml` compose template :
 
-`cp docker-templates/one-server.yaml compose.yaml`
+  > `cp docker-templates/one-server.yaml compose.yaml`
 
 That's it : go to Step [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time-)
 
@@ -290,10 +295,10 @@ Make a copy of a compose template, then edit the newly created `compose.yaml` to
 You can either :
 
 - (easier) copy `ten-servers.yaml` and delete the parts about servers you don't need (see below).
-`cp docker-templates/ten-servers.yaml compose.yaml`
+  > `cp docker-templates/ten-servers.yaml compose.yaml`
 
 - copy `one-server.yaml` and add more servers in it (look at `docker-templates/ten-servers.yaml` for examples)
-`cp docker-templates/one-server.yaml compose.yaml`
+  > `cp docker-templates/one-server.yaml compose.yaml`
 
 There are two places that need to be updated for the `compose.yaml` to work properly, according to your servers number :
 
