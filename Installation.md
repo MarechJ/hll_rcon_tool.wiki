@@ -275,11 +275,13 @@ The docker-templates/ folder contains two example templates :
 
 Caution : do not edit these files.
 
-### 1. If you want to maange a single game server
+### 1. If you want to manage a single game server
 
 Make a copy of the `one-server.yaml` compose template :
 
 `cp docker-templates/one-server.yaml compose.yaml`
+
+That's it : go to Step [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time-)
 
 ### 2. If you want to manage 2 (or more) game servers
 
