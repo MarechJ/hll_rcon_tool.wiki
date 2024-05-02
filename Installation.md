@@ -216,7 +216,7 @@ If you're not comfortiable with a terminal text editor, then you can create the 
 You do not have to change all the values. Only these 5 are mandatory :
 
 #### 1. CRCON Database Passwrd (HLL_DB_PASSWORD)
-```HLL_DB_PASSWORD=anythingwithoutanyspace```
+`HLL_DB_PASSWORD=anythingwithoutanyspace`
 
 * (No need to remember/note it : you'll never have to enter it anywhere)
 * Check the comments in the `.env` for restriction characters such as `%`.  
@@ -224,7 +224,7 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 
 #### 2. CRCON API Secret (RCONWEB_API_SECRET)
-```RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign```
+`RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign`
 
 * Enter a long string that will be used to scramble users passwords.
 * You may want to back this up separately, if you lose it all of your admin accounts will be invalidated and need their passwords reset.
@@ -237,12 +237,12 @@ You do not have to change all the values. Only these 5 are mandatory :
 * This may be NOT the same as the game server IP
 
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
-```HLL_PORT=12345```
+`HLL_PORT=12345`
 * The Hell Let Loose RCON port will be provided to you by our Game Server Provider.
 * This is NOT the same as the game server port.
 
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
-```HLL_PASSWORD=yourrconpassword```
+`HLL_PASSWORD=yourrconpassword`
 * The Hell Let Loose RCON password will be provided to you by our Game Server Provider.
 * Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
 
@@ -269,16 +269,16 @@ This file will be created from a template.
 If you intend to manage more than one HLL game server, you'll have to modify it to fit your needs.
 
 The docker-templates/ folder contains two example templates :
-- one-server.yaml for a single game server ;
-- ten-servers.yaml for up to 10 game servers.
+- `one-server.yaml` for a single game server ;
+- `ten-servers.yaml` for up to 10 game servers.
 
-Caution : Do not edit these files.
+Caution : do not edit these files.
 
 ### 1. If you want to maange a single game server
 
 Make a copy of the `one-server.yaml` compose template :
 
-> cp docker-templates/one-server.yaml compose.yaml
+`cp docker-templates/one-server.yaml compose.yaml`
 
 ### 2. If you want to manage 2 or more game servers
 
@@ -287,10 +287,10 @@ Make a copy of a compose template, then edit the newly created `compose.yaml` to
 You can either :
 
 - (easier) copy `ten-servers.yaml` and delete the parts about servers you don't need (see below).
-> cp docker-templates/ten-servers.yaml compose.yaml
+`cp docker-templates/ten-servers.yaml compose.yaml`
 
 - copy `one-server.yaml` and add more servers in it (look at `docker-templates/ten-servers.yaml` for examples)
-> cp docker-templates/one-server.yaml compose.yaml
+`cp docker-templates/one-server.yaml compose.yaml`
 
 There are two places that need to be updated for the `compose.yaml` to work properly, according to your servers number :
 
@@ -300,11 +300,13 @@ The networks section (at the top) must contain a definition for each server.
 Add a network for each server you are using (look at docker-templates/ten-servers.yaml for examples)
 
 ie : for 3 game servers :
-> networks:
->   common:
->   server1:
->   server2:
->   server3:
+```
+networks:
+  common:
+  server1:
+  server2:
+  server3:
+```
 
 Do not remove the `common:` network.
 
