@@ -227,7 +227,7 @@ You can use any other tool you're used to, either local or getting the file from
 
 > [!WARNING]
 > Do not edit `default.env`  
-> The file you're about to create must be named .env or Docker will not detect it.
+> The file you're about to create must be named `.env` or Docker will not detect it.
 
 ### Using SCP
 If you're not comfortable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
@@ -356,12 +356,18 @@ Make a copy of a compose template, then edit the newly created `compose.yaml` to
 You can either :
 
 - (easier) copy `ten-servers.yaml` and delete the parts about servers you don't need (see below).
-  > `cp docker-templates/ten-servers.yaml compose.yaml`
+
+```shell
+cp docker-templates/ten-servers.yaml compose.yaml
+```shell
 
 - copy `one-server.yaml` and add more servers in it (look at `docker-templates/ten-servers.yaml` for examples)
-  > `cp docker-templates/one-server.yaml compose.yaml`
 
-There are two places that need to be updated for the `compose.yaml` to work properly, according to your servers number :
+```shell
+cp docker-templates/one-server.yaml compose.yaml
+```
+
+There are two places that need to be updated for the `compose.yaml` to work properly, according to your number of servers :
 
 #### 1. Networks
 
@@ -386,33 +392,56 @@ The services section defines what containers Docker will actually start when you
 
 For example, if you used `one-server.yaml` as your starting template for `compose.yaml` and you wanted to add a 2nd server, you would copy the 2nd server section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
 
-## 5. Run CRCON for the first time !
+## 5. Run CRCON for the first time
 
-CRCON is now configured to start and connect to your HLL game server.
+CRCON is now ready to start and connect to your HLL game server(s).
+
+> [!WARNING]
+> Do not think it's over yet, as we now have to configure CRCON's users and secure the default admin account.
 
 > [!NOTE] 
 > Launch process will display a *lot* of scrolling text. Don't panic, as you do not have to read/do anything.
 
 Enter these commands in the terminal (*press [Enter] to validate*) :
 
-### Linux on x86 :
-  > `docker compose up -d --remove-orphans`
-### Windows on x86 :
-  > `docker volume create redis_data`  
-  `docker volume create postgres_data`  
-  `docker compose -f docker-compose.yml -f docker-compose.windows.yml up -d`
-### Raspberry-Pi (32 bits) or any ARM32v7 :
-  > `docker compose -f docker-compose.yml -f docker-compose.arm32v7.yml up -d --build`
-### Raspberry-Pi (64 bits) or any ARM64v8 :
-  > `docker compose -f docker-compose.yml -f docker-compose.arm64v8.yml up -d --build`
+### Linux
 
-If eveything went well, you'll end up with some green lines saying "started" after a minute or two.  
-Note some lines **will** show errors if you do not have set values for 2nd (xxx **_2** -1) or 3rd (xxx **_3** -1) game server. This is normal.
+```shell
+docker compose up -d --remove-orphans
+```
 
-If some of the final lines regarding game server 1 (xxx **_1** -1) show (red) errors :  
-check the values you've entered in the **.env** file and try to start CRCON again.
+### Windows
 
-Then enter the start command line(s) above again.
+```shell
+docker volume create redis_data  
+docker volume create postgres_data  
+docker compose up -d --remove-orphans
+```
+
+If everything went well, you will see output similar to (this is an example for a single game server and edited to fit) :  
+
+```shell
+❯ docker compose up -d
+[+] Running 8/8
+ ✔ Network hll_rcon_tool_common            Created  0.1s
+ ✔ Network hll_rcon_tool_server1           Created  0.1s
+ ✔ Container hll_rcon_tool-redis-1         Healthy  0.2s
+ ✔ Container hll_rcon_tool-postgres-1      Healthy  0.2s
+ ✔ Container hll_rcon_tool-maintenance-1   Healthy  0.1s
+ ✔ Container hll_rcon_tool-backend_1-1     Healthy  0.1s
+ ✔ Container hll_rcon_tool-supervisor_1-1  Started  0.1s
+ ✔ Container hll_rcon_tool-frontend_1-1    Started  0.1s
+```
+
+If any of the containers report an `Error` status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
+First thing to check :  
+
+- one game server :  
+  - double check all the values in `.env` ;
+  - ensure you created `compose.yaml` from `docker-templates/one-server.yaml` (not `docker-templates/ten-servers.yaml`).
+- more than 1 game server :  
+  - double check all the values in `.env` ;
+  - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
 ## 6. Login to the CRCON User and Admin
 
