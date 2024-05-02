@@ -222,7 +222,9 @@ If you're not comfortiable with a terminal text editor, then you can create the 
 You do not have to change all the values. Only these 5 are mandatory :
 
 #### 1. CRCON Database Passwrd (HLL_DB_PASSWORD)
-`HLL_DB_PASSWORD=anythingwithoutanyspace`
+```
+HLL_DB_PASSWORD=anythingwithoutanyspace
+```
 
 * (No need to remember/note it : you'll never have to enter it anywhere)
 * Check the comments in the `.env` for restriction characters such as `%`.
