@@ -125,7 +125,7 @@ The following is a list of recommened server providers you can get A VPS for fre
 The following are Cloud providers that offer a free tier, similar to a VPS but are more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
 
 > [!WARNING]
-> these have not been tested with CRCON
+> These have not been tested with CRCON
 
 * Google GCP
   * Free tier available
@@ -228,14 +228,15 @@ You do not have to change all the values. Only these 5 are mandatory :
 * Check the comments in the `.env` for restriction characters such as `%`.
 
 > [!WARNING] 
-> Do NOT change it after CRCON has been started at least one time : your database would not be accessible.
+> Do not change it after CRCON has been started at least one time : your database would not be accessible.
 
 #### 2. CRCON API Secret (RCONWEB_API_SECRET)
 `RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign`
 
 * Enter a long string that will be used to scramble users passwords.
 * You may want to back this up separately, if you lose it all of your admin accounts will be invalidated and need their passwords reset.
-* Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
+> [!WARNING]
+> Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
 `HLL_HOST=123.123.123.123`
