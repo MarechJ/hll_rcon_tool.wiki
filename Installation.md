@@ -23,31 +23,31 @@
     - [Suggested SSH Clients](#suggested-ssh-clients)
     - [Root Access](#root-access)
   - [2. Download CRCON](#2-download-crcon)
-  - [2. Create Configuration file (.env)](#2-create-configuration-file-env)
+  - [3. Create Configuration file (.env)](#3-create-configuration-file-env)
     - [Using SCP](#using-scp)
     - [Using a Terminal Text Editor](#using-a-terminal-text-editor)
     - [Edit Configuration Options](#edit-configuration-options)
-      - [1. CRCON Database Passwrd (HLL\_DB\_PASSWORD)](#1-crcon-database-passwrd-hll_db_password)
+      - [1. CRCON Database Password (HLL\_DB\_PASSWORD)](#1-crcon-database-passwrd-hll_db_password)
       - [2. CRCON API Secret (RCONWEB\_API\_SECRET)](#2-crcon-api-secret-rconweb_api_secret)
       - [3. Hell Let Loose Server RCON IP (HLL\_HOST)](#3-hell-let-loose-server-rcon-ip-hll_host)
       - [4. Hell Let Loose Server RCON Port (HLL\_PORT)](#4-hell-let-loose-server-rcon-port-hll_port)
       - [5. Hell Let Loose Server RCON Password (HLL\_PASSWORD)](#5-hell-let-loose-server-rcon-password-hll_password)
       - [6. Save File](#6-save-file)
       - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
-  - [3. Run CRCON for the first time !](#3-run-crcon-for-the-first-time-)
+  - [4. Run CRCON for the first time !](#4-run-crcon-for-the-first-time-)
     - [Linux on x86 :](#linux-on-x86-)
     - [Windows on x86 :](#windows-on-x86-)
     - [Raspberry-Pi (32 bits) or any ARM32v7 :](#raspberry-pi-32-bits-or-any-arm32v7-)
     - [Raspberry-Pi (64 bits) or any ARM64v8 :](#raspberry-pi-64-bits-or-any-arm64v8-)
-  - [4. Login to the CRCON User and Admin](#4-login-to-the-crcon-user-and-admin)
+  - [5. Login to the CRCON User and Admin](#5-login-to-the-crcon-user-and-admin)
     - [User Login](#user-login)
     - [Admin Login](#admin-login)
-  - [5. CSRF Setup (Required)](#5-csrf-setup-required)
-  - [6. Restart CRCON](#6-restart-crcon)
-  - [7. Secure CRCON Admin Account](#7-secure-crcon-admin-account)
+  - [6. CSRF Setup (Required)](#6-csrf-setup-required)
+  - [7. Restart CRCON](#7-restart-crcon)
+  - [8. Secure CRCON Admin Account](#8-secure-crcon-admin-account)
     - [1. Login to the CRCON admin interface](#1-login-to-the-crcon-admin-interface)
     - [2. Change default admin's password](#2-change-default-admins-password)
-  - [8. Basic configuration is over !](#8-basic-configuration-is-over-)
+  - [9. Basic configuration is over !](#9-basic-configuration-is-over-)
 
 # Previous Installation Page
 Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation-Old)
@@ -93,9 +93,8 @@ and you won't be able to update your CRCON as easily as with git)
 * [Docker Engine (Community)](https://docs.docker.com/engine/install/)
   * You can also use Docker Desktop, but you may have issues with nested virtualization, depending on your computer/server/VPS.
 * [Docker Compose](https://docs.docker.com/compose/install/)
-  * Note: `docker-compose` was a standalone tool that is now integrated into docker directly as `docker compose`
-  * This README and release announcements will show `docker compose` examples.
-  * We can't/won't guarantee that future releases will work appropriately with docker-compose
+  * Note: do not use `docker-compose`. Deprecated in july 2023, this standalone tool is now integrated into Docker directly as `docker compose`
+  * This Wiki and release announcements will show `docker compose` examples.
   * [@jordantrizz](https://github.com/jordantrizz) can provide support.
 
 
@@ -252,8 +251,8 @@ If in terminal using a text editor such as `nano`:
 1. save the changes with `Ctrl+o` (then type 'y' to validate)  
 2. exit nano with `Ctrl+x`
 
-#### Multiserver Configuration (Optional)
-You can configure up to 3 game servers with CRCON, you will see repeats of the following in the `.env` file:
+#### Multiserver Configuration (optional)
+You can configure up to 10 game servers with CRCON, you will see repeats of the following in the `.env` file:
 
 ```
 #########################################################################################
@@ -261,9 +260,61 @@ You can configure up to 3 game servers with CRCON, you will see repeats of the f
 #########################################################################################
 ```
 
-Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd server as necessary)
+Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd/... server as necessary)
 
-## 4. Run CRCON for the first time !
+## 4. Create a Docker compose file
+
+`docker compose` commands need a special file to know what to do.
+This file will be created from a template.
+If you intend to manage more than one HLL game server, you'll have to modify it to fit your needs.
+
+The docker-templates/ folder contains two example templates :
+- one-server.yaml for a single game server ;
+- ten-servers.yaml for up to 10 game servers.
+
+Caution : Do not edit these files.
+
+### 1. If you want to maange a single game server
+
+Make a copy of the `one-server.yaml` compose template :
+
+> cp docker-templates/one-server.yaml compose.yaml
+
+### 2. If you want to manage 2 or more game servers
+
+Make a copy of a compose template, then edit the newly created `compose.yaml` to fit your needs.
+
+You can either :
+
+- (easier) copy `ten-servers.yaml` and delete the parts about servers you don't need (see below).
+> cp docker-templates/ten-servers.yaml compose.yaml
+
+- copy `one-server.yaml` and add more servers in it (look at `docker-templates/ten-servers.yaml` for examples)
+> cp docker-templates/one-server.yaml compose.yaml
+
+There are two places that need to be updated for the `compose.yaml` to work properly, according to your servers number :
+
+#### 1. Networks
+
+The networks section (at the top) must contain a definition for each server.
+Add a network for each server you are using (look at docker-templates/ten-servers.yaml for examples)
+
+ie : for 3 game servers :
+> networks:
+>   common:
+>   server1:
+>   server2:
+>   server3:
+
+Do not remove the `common:` network.
+
+#### 2. Services
+
+The services section defines what containers Docker will actually start when you run commands like `docker compose up -d`, so you need to add a service definition for each server you are willing to run (or delete the ones you don't use).
+
+For example, if you used `one-server.yaml` as your starting template for `compose.yaml` and you wanted to add a 2nd server, you would copy the 2nd server section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
+
+## 5. Run CRCON for the first time !
 
 CRCON is now configured to start and connect to your HLL game server.
 
@@ -291,7 +342,7 @@ check the values you've entered in the **.env** file and try to start CRCON agai
 
 Then enter the start command line(s) above again.
 
-## 5. Login to the CRCON User and Admin
+## 6. Login to the CRCON User and Admin
 
 ### User Login
 
@@ -312,7 +363,7 @@ Using the same URL as above, add `/admin` to the end of the URL. For example:
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
 * Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
-## 6. CSRF Setup (Required)
+## 7. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
 1. In the **SETTINGS** menu, click on **CRCON settings** submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
@@ -329,13 +380,12 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     * A green confirmation flag should pop in top-right corner of the window)
     * If a yellow or red flag pops in, you have a syntax error.
 
-## 7. Restart CRCON
+## 8. Restart CRCON
 
 Yes. Restart it. This may sound strange, but it is mandatory :  
 to be taken in account, the **server_url** value you've just set has to be declared during the CRCON Docker containers start.
 
-## 8. Secure CRCON Admin Account
-
+## 9. Secure CRCON Admin Account
 ### 1. Login to the CRCON admin interface
 Login to the CRCON admin interface at http://123.123.123.123:8010/admin the credentials should not be the default admin credentials, as they should have been changed during the installation process.
 
@@ -347,7 +397,7 @@ Login to the CRCON admin interface at http://123.123.123.123:8010/admin the cred
 * Just make sure there's another user having `Superuser status` and `staff status` activated)
 3. Click on the **SAVE** button
 
-## 9. Basic configuration is over !
+## 10. Basic configuration is over !
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
 Take the time to explore all the menus and commands.
