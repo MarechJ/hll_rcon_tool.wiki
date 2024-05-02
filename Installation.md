@@ -207,13 +207,19 @@ If you're not comfortiable with a terminal text editor, then you can create the 
 ### Using a Terminal Text Editor
 
 1. Install `nano`, `vim`, `joe` or `emacs` if you don't have a text editor installed.
-  > `apt-get update && apt-get install nano`
+```shell
+apt-get update && apt-get install nano
+```
 
 2. Copy the environnement config file template 'default.env' to '.env'
-  > `cp default.env .env`
+```shell
+cp default.env .env
+```
 
-3. launch nano to edit the .env file :  
-  > `nano .env`
+3. Launch nano to edit the .env file
+```shell
+nano .env
+```
 
 4. In nano, you can move the cursor with the arrow keys.
 
@@ -233,7 +239,9 @@ HLL_DB_PASSWORD=anythingwithoutanyspace
 > Do not change it after CRCON has been started at least one time : your database would not be accessible.
 
 #### 2. CRCON API Secret (RCONWEB_API_SECRET)
-`RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign`
+```
+RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
+```
 
 * Enter a long string that will be used to scramble users passwords.
 * You may want to back this up separately, if you lose it all of your admin accounts will be invalidated and need their passwords reset.
@@ -241,17 +249,23 @@ HLL_DB_PASSWORD=anythingwithoutanyspace
 > Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
-`HLL_HOST=123.123.123.123`
+```
+HLL_HOST=123.123.123.123
+```
 * The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
 * This may be NOT the same as the game server IP
 
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
-`HLL_PORT=12345`
+```
+HLL_PORT=12345
+```
 * The Hell Let Loose RCON port will be provided to you by our Game Server Provider.
 * This is NOT the same as the game server port.
 
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
-`HLL_PASSWORD=yourrconpassword`
+```
+HLL_PASSWORD=yourrconpassword
+```
 * The Hell Let Loose RCON password will be provided to you by our Game Server Provider.
 * Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
 
