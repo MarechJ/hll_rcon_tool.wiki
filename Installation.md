@@ -50,43 +50,42 @@
     - [2. Change default admin's password](#2-change-default-admins-password)
   - [10. Basic configuration is over !](#10-basic-configuration-is-over-)
 
-# Previous Installation Page
+# Previous installation page
 Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation-Old)
 
-# Installation Requirements
-
+# Installation requirements
 * Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
 * Having a dedicated server such as a VPS - This app is meant to run 24/7 (it's a website with attached services)
 
 ## Hardware requirements
 ### CPU and Memory
-* Processor: x86 
-* Minimum: 2 CPU cores and 6GB of RAM.
-* Recommended: 4 CPU cores and 8GB of RAM.
+* Processor : x86-64 (AMD64) or ARM64
+* Minimum : 2 CPU cores and 6GB of RAM.
+* Recommended : 4 CPU cores and 8GB of RAM.
 
-If you use any CPU architecture other than x86/amd64 you have to build your own Docker images.
+If you use any other CPU architecture (ie : ARM32), you'll have to build your own Docker images.
 
-You can run on as little as 3GB of memory it's better to pad it a little bit. The more game servers you use within a CRCON install, the more RAM/CPU/storage you'll utilize. It might not be easy to increase the amount of memory on your VPS. However, most providers will provide upgrades that increase the CPU and Memory of your VPS instance, and it only requires a restart.
+You can run on as little as 3.x GB of RAM, but it's better to pad it a little bit. The more game servers you use within a CRCON install, the more RAM/CPU/storage you'll utilize. It might not be easy to increase the amount of RAM on your VPS. However, most providers will provide upgrades that increase the CPU and RAM of your VPS instance, and it only requires a restart.
 
 ### Disk Space
 Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
 * 50 GB of storage.
 
 ## Software requirements
-### Operating System
-You can run CRCON anywhere there is docker available. However, Linux is preferred and will be easier to provide community support due to most users of CRCON running Linux.
+### Operating system
+You can run CRCON anywhere where Docker is available. However, using Linux is preferred. That will provide a better community support due to most users of CRCON running Linux.
 
-#### Linux (Preferred)
+#### Linux (preferred)
 * Linux OS (Ubuntu and Debian preferred)
 * Docker
 
-#### Windows and Other OS
+#### Windows and other OSes
 
-Windows or any other operating system will work but community support on Discord and Github will be limited unless someone is running the same configuration and willing to provide support.
+Windows or any other operating system being able to run Docker should work, but community support on Discord and Github will be limited unless someone is running the same configuration and willing to provide support.
 
-### Software Packages
+### Software packages
 
-The following software packages are required to run CRCON:
+The following software packages are required to run CRCON :
 
 * [git](https://git-scm.com/downloads) - Optional
   * If you don't use git, you'll have to manually download and install the releases in .zip format,
@@ -94,13 +93,13 @@ and you won't be able to update your CRCON as easily as with git)
 * [Docker Engine (Community)](https://docs.docker.com/engine/install/)
   * You can also use Docker Desktop, but you may have issues with nested virtualization, depending on your computer/server/VPS.
 * [Docker Compose](https://docs.docker.com/compose/install/)
-  * Note: do not use `docker-compose`. Deprecated in july 2023, this standalone tool is now integrated into Docker directly as `docker compose`
+  * Caution : do not use `docker-compose`. Deprecated in july 2023, this standalone tool is now integrated into Docker directly as `docker compose`
   * This Wiki and release announcements will show `docker compose` examples.
   * [@jordantrizz](https://github.com/jordantrizz) can provide support.
 
 
-## Server Requirements
-You should install CRCON on a server, either a VPS, Cloud or baremetal instance. It is not recommended to install CRCON on your home computer.
+## Server requirements
+You should install CRCON on a server, either a VPS, cloud-based system or baremetal instance. It is not recommended to install CRCON on your home computer.
 
 ### Why you shouldn't install it on a home computer
 If you decide to install it on a home computer, keep in mind you'll have to:
@@ -119,20 +118,19 @@ If you decide to install it on a home computer, keep in mind you'll have to:
 * CRCON admin actions are audited and logged and as such should be stored long term on a server that is always on and accessible.
 * Your users also don't need to install any software, they simply log into the website.
 
-## Recommened Server Providers (VPS, Cloud, Baremetal)
-The following is a list of recommened server providers you can get A VPS for free or around ~$5-10/month.
+## Recommended server providers (VPS, cloud, baremetal)
+
 ### Cloud
-The following are Cloud providers that offer a free tier, similar to a VPS but are more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
-
-> [!WARNING]
-> These have not been tested with CRCON
-
+The following are cloud providers that offer a free tier, similar to a VPS but more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
 * Google GCP
   * Free tier available
 * Microsoft Azure
   * Free tier available
 * Amazon AWS
   * Free tier available
+
+> [!WARNING]
+> These have not been tested with CRCON
 
 ### VPS
 * Hetzner
@@ -161,15 +159,15 @@ You can also check https://lowendbox.com/ for deals. CRCON doesn't endorse any o
   * [Submitting Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
   * [Discord](https://discord.gg/hZx6gn3)
 
-* Search Google, Most commands/error messages can be Googled.
+* Search Google, most commands/error messages can be Googled.
 * Search Discord, a *lot* of usual questions already found an answer on the CRCON's Discord. 
-* Ask for help on the tech-support channel if you can't find what you're searching for.
+* Ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you can't find what you're searching for.
 
-> [!WARNING]
+> [!TIP]
 > Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
 
-## 1. Login to your Server via SSH
-The following commands given below are meant to be entered in a linux terminal using a shell such as bash.
+## 1. Login to your VPS server via SSH
+The following commands given below are meant to be entered in a Linux terminal using a shell such as bash.
 
 Your server provider will give you login details with a username, password and IP address.
 
@@ -189,24 +187,29 @@ You will most likely need root access to install CRCON, you will either be provi
 
 Enter these commands in the terminal (*press [Enter] to validate*) :
 
-1. Download the CRCON files :  
-  > `git clone https://github.com/MarechJ/hll_rcon_tool.git`
-2. Change Directory into the CRCON server folder:  
-  > `cd hll_rcon_tool`
+1. Download the CRCON files
+```shell
+git clone https://github.com/MarechJ/hll_rcon_tool.git
+```
+
+2. Change directory into the CRCON server folder
+```shell
+cd hll_rcon_tool
+```
 
 ## 3. Create Configuration file (.env)
 You will need to create a `.env` file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.  
 DO NOT edit the `default.env` file ! It's only a template. Any change you'll do in it won't be taken in account.
 
 ### Using SCP
-If you're not comfortiable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
+If you're not comfortable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
 
 1. Download the [`default.env`](https://raw.githubusercontent.com/MarechJ/hll_rcon_tool/master/default.env) file from Github, or view it as raw (use the link above).
 2. Upload via SCP on Windows using [Filezilla](https://filezilla-project.org) or [WinSCP](https://winscp.net/eng/index.php). For MacOS you can use [Cyberduck](https://cyberduck.io/) or `transmit`.
 
 ### Using a Terminal Text Editor
 
-1. Install `nano`, `vim`, `joe` or `emacs` if you don't have a text editor installed.
+1. Install `nano` (this example), `vim`, `joe` or `emacs` if you don't have any text editor installed.
 ```shell
 apt-get update && apt-get install nano
 ```
