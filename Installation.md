@@ -1,4 +1,5 @@
 # Table of Contents
+
 - [Table of Contents](#table-of-contents)
 - [Previous Installation Page](#previous-installation-page)
 - [Installation Requirements](#installation-requirements)
@@ -51,14 +52,18 @@
   - [10. Basic configuration is over !](#10-basic-configuration-is-over-)
 
 # Previous installation page
+
 Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation-Old)
 
 # Installation requirements
+
 * Having some basic shell (command prompt) skills. Feel free to ask for help on the [Discord](https://discord.gg/hZx6gn3)
 * Having a dedicated server such as a VPS - This app is meant to run 24/7 (it's a website with attached services)
 
 ## Hardware requirements
+
 ### CPU and Memory
+
 * Processor : x86-64 (AMD64) or ARM64
 * Minimum : 2 CPU cores and 6GB of RAM.
 * Recommended : 4 CPU cores and 8GB of RAM.
@@ -68,14 +73,19 @@ If you use any other CPU architecture (ie : ARM32), you'll have to build your ow
 You can run on as little as 3.x GB of RAM, but it's better to pad it a little bit. The more game servers you use within a CRCON install, the more RAM/CPU/storage you'll utilize. It might not be easy to increase the amount of RAM on your VPS. However, most providers will provide upgrades that increase the CPU and RAM of your VPS instance, and it only requires a restart.
 
 ### Disk Space
+
 Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
+
 * 50 GB of storage.
 
 ## Software requirements
+
 ### Operating system
+
 You can run CRCON anywhere where Docker is available. However, using Linux is preferred. That will provide a better community support due to most users of CRCON running Linux.
 
 #### Linux (preferred)
+
 * Linux OS (Ubuntu and Debian preferred)
 * Docker
 
@@ -99,9 +109,11 @@ and you won't be able to update your CRCON as easily as with git)
 
 
 ## Server requirements
+
 You should install CRCON on a server, either a VPS, cloud-based system or baremetal instance. It is not recommended to install CRCON on your home computer.
 
 ### Why you shouldn't install it on a home computer
+
 If you decide to install it on a home computer, keep in mind you'll have to:
 
 * Run your computer 24/7
@@ -121,7 +133,9 @@ If you decide to install it on a home computer, keep in mind you'll have to:
 ## Recommended server providers (VPS, cloud, baremetal)
 
 ### Cloud
+
 The following are cloud providers that offer a free tier, similar to a VPS but more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
+
 * Google GCP
   * Free tier available
 * Microsoft Azure
@@ -133,6 +147,7 @@ The following are cloud providers that offer a free tier, similar to a VPS but m
 > These have not been tested with CRCON
 
 ### VPS
+
 * Hetzner
 * Contabo
 * Digital Ocean
@@ -140,6 +155,7 @@ The following are cloud providers that offer a free tier, similar to a VPS but m
 * Vultr
 
 ### Baremetal
+
 * OVH
 * Hetzner
 
@@ -150,7 +166,9 @@ You can also check https://lowendbox.com/ for deals. CRCON doesn't endorse any o
 ## Notes Before Proceeding
 
 *"I don't know anything about console commands, coding and such ?"*
+
 - Stay cool and follow the drill. It's a simple installation, many not-so-technical people managed to do it, so you probably can too :)
+
 * Check the help section on the [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki)
   * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
   * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
@@ -172,12 +190,14 @@ The following commands given below are meant to be entered in a Linux terminal u
 Your server provider will give you login details with a username, password and IP address.
 
 ### Suggested SSH Clients
+
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 * Windows Terminal + WSL (Advanced Setup on Windows 10/11)
 * Terminal or iTerm2 for macOS
 
 ### Root Access
+
 You will most likely need root access to install CRCON, you will either be provided root access from your provider or a local user such as `ubuntu` or `ec2user` that has `sudo` access.
 
 > [!TIP] 
@@ -188,16 +208,27 @@ You will most likely need root access to install CRCON, you will either be provi
 Enter these commands in the terminal (*press [Enter] to validate*) :
 
 1. Download the CRCON files
+
 ```shell
 git clone https://github.com/MarechJ/hll_rcon_tool.git
 ```
 
 2. Change directory into the CRCON server folder
+
 ```shell
 cd hll_rcon_tool
 ```
 
 ## 3. Create Configuration file (.env)
+
+Now, you're going to create and edit an .env file, in which you'll tell CRCON how to connect to your HLL game server(s).  
+Here we'll use nano, a simple text editor that runs in text mode.  
+You can use any other tool you're used to, either local or getting the file from a SFTP connection.
+
+> [!WARNING]
+> Do not edit `default.env`
+> The file you're about to create must be named .env or Docker will not detect it.
+
 You will need to create a `.env` file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.  
 DO NOT edit the `default.env` file ! It's only a template. Any change you'll do in it won't be taken in account.
 
@@ -248,27 +279,34 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 
 * Enter a long string that will be used to scramble users passwords.
 * You may want to back this up separately, if you lose it all of your admin accounts will be invalidated and need their passwords reset.
+
 > [!WARNING]
 > Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
+
 ```
 HLL_HOST=123.123.123.123
 ```
+
 * The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
 * This may be NOT the same as the game server IP
 
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
+
 ```
 HLL_PORT=12345
 ```
+
 * The Hell Let Loose RCON port will be provided to you by our Game Server Provider.
 * This is NOT the same as the game server port.
 
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
+
 ```
 HLL_PASSWORD=yourrconpassword
 ```
+
 * The Hell Let Loose RCON password will be provided to you by our Game Server Provider.
 * Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
 
@@ -304,9 +342,11 @@ Caution : do not edit these files.
 
 Make a copy of the `one-server.yaml` compose template :
 
-  > `cp docker-templates/one-server.yaml compose.yaml`
+```shell
+cp docker-templates/one-server.yaml compose.yaml
+```
 
-That's it : go to Step [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time-)
+That's it : go to [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time-)
 
 ### 2. If you want to manage 2 (or more) game servers
 
