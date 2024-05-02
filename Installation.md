@@ -193,7 +193,7 @@ Enter these commands in the terminal (*press [Enter] to validate*) :
 2. Change Directory into the CRCON server folder:  
   > `cd hll_rcon_tool`
 
-## 2. Create Configuration file (.env)
+## 3. Create Configuration file (.env)
 You will need to create a `.env` file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.  
 DO NOT edit the `default.env` file ! It's only a template. Any change you'll do in it won't be taken in account.
 
@@ -263,7 +263,7 @@ You can configure up to 3 game servers with CRCON, you will see repeats of the f
 
 Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd server as necessary)
 
-## 3. Run CRCON for the first time !
+## 4. Run CRCON for the first time !
 
 CRCON is now configured to start and connect to your HLL game server.
 
@@ -291,7 +291,7 @@ check the values you've entered in the **.env** file and try to start CRCON agai
 
 Then enter the start command line(s) above again.
 
-## 4. Login to the CRCON User and Admin
+## 5. Login to the CRCON User and Admin
 
 ### User Login
 
@@ -312,7 +312,7 @@ Using the same URL as above, add `/admin` to the end of the URL. For example:
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
 * Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
-## 5. CSRF Setup (Required)
+## 6. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
 1. In the **SETTINGS** menu, click on **CRCON settings** submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
@@ -329,12 +329,13 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     * A green confirmation flag should pop in top-right corner of the window)
     * If a yellow or red flag pops in, you have a syntax error.
 
-## 6. Restart CRCON
+## 7. Restart CRCON
 
 Yes. Restart it. This may sound strange, but it is mandatory :  
 to be taken in account, the **server_url** value you've just set has to be declared during the CRCON Docker containers start.
 
-## 7. Secure CRCON Admin Account
+## 8. Secure CRCON Admin Account
+
 ### 1. Login to the CRCON admin interface
 Login to the CRCON admin interface at http://123.123.123.123:8010/admin the credentials should not be the default admin credentials, as they should have been changed during the installation process.
 
@@ -346,7 +347,7 @@ Login to the CRCON admin interface at http://123.123.123.123:8010/admin the cred
 * Just make sure there's another user having `Superuser status` and `staff status` activated)
 3. Click on the **SAVE** button
 
-## 8. Basic configuration is over !
+## 9. Basic configuration is over !
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
 Take the time to explore all the menus and commands.
