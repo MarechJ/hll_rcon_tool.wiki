@@ -226,11 +226,8 @@ Here we'll use nano, a simple text editor that runs in text mode.
 You can use any other tool you're used to, either local or getting the file from a SFTP connection.
 
 > [!WARNING]
-> Do not edit `default.env`
+> Do not edit `default.env`  
 > The file you're about to create must be named .env or Docker will not detect it.
-
-You will need to create a `.env` file which will configure your CRCON instance to connect to your Hell Let Loose server via RCON.  
-DO NOT edit the `default.env` file ! It's only a template. Any change you'll do in it won't be taken in account.
 
 ### Using SCP
 If you're not comfortable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
@@ -241,21 +238,25 @@ If you're not comfortable with a terminal text editor, then you can create the f
 ### Using a Terminal Text Editor
 
 1. Install `nano` (this example), `vim`, `joe` or `emacs` if you don't have any text editor installed.
+
 ```shell
 apt-get update && apt-get install nano
 ```
 
 2. Copy the environnement config file template 'default.env' to '.env'
+
 ```shell
 cp default.env .env
 ```
 
-3. Launch nano to edit the .env file
+3. Launch nano to edit the `.env` file
+
 ```shell
 nano .env
 ```
 
-4. In nano, you can move the cursor with the arrow keys.
+> [!TIP]
+> In nano, you can move the cursor with the arrow keys.
 
 ### Edit Configuration Options
 
