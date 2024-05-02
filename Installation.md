@@ -34,7 +34,8 @@
       - [5. Hell Let Loose Server RCON Password (HLL\_PASSWORD)](#5-hell-let-loose-server-rcon-password-hll_password)
       - [6. Save File](#6-save-file)
       - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
-  - [4. Run CRCON for the first time !](#4-run-crcon-for-the-first-time-)
+  - [4. Create a Docker compose file](#4-create-a-docker-compose-file)
+  - [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time-)
     - [Linux on x86 :](#linux-on-x86-)
     - [Windows on x86 :](#windows-on-x86-)
     - [Raspberry-Pi (32 bits) or any ARM32v7 :](#raspberry-pi-32-bits-or-any-arm32v7-)
@@ -280,7 +281,7 @@ Make a copy of the `one-server.yaml` compose template :
 
 `cp docker-templates/one-server.yaml compose.yaml`
 
-### 2. If you want to manage 2 or more game servers
+### 2. If you want to manage 2 (or more) game servers
 
 Make a copy of a compose template, then edit the newly created `compose.yaml` to fit your needs.
 
