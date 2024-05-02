@@ -308,7 +308,8 @@ networks:
   server3:
 ```
 
-Do not remove the `common:` network.
+> [!WARNING] 
+> Do not delete the `common:` network.
 
 #### 2. Services
 
