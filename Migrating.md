@@ -1,6 +1,6 @@
 # Table of Contents
 
-- [Migration CRCON](#migration-crcon)
+- [CRCON migration](#crcon-migration)
   * [Install Docker on new Server](#install-docker-on-new-server)
   * [1. Login to SSH](#1-login-to-ssh)
   * [2. Stop CRCON](#2-stop-crcon)
@@ -11,24 +11,24 @@
   * [7. Change the server_url parameter in CRCON's settings](#7-change-the-server_url-parameter-in-crcons-settings)
   * [8. Restart CRCON](#8-restart-crcon)
 
-# Migration CRCON
+# CRCON migration
 
-The following page will discuss migrating your CRCON instance to another server.
+Here's the procedure to migrate your CRCON instance to another server.
 
 > [!WARNING]
 > Proceed at your own risk; this may lead to data loss if not done correctly.
 
-## Install Docker on new Server
+## Install Docker on new server
 
 Install Docker on the new server if it still needs to be installed. Use the official Docker installation guide for your VPS's operating system.
 
 ## 1. Login to SSH
 
-You will need to SSH into your server hosting CRCON
+Access you "old" server with SSH.
 
 ## 2. Stop CRCON
 
-Stop the CRCON instance on your server so that all data is written to the Postgres database.
+Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
 
 ```
 docker compose stop
@@ -36,7 +36,7 @@ docker compose stop
 
 ## 3. Create an archive of CRCON folder
 
-Run the following command (```/root/hll_rcon_tool``` is the location of the crcon directory)
+Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
 ```
 tar -czvf crcon.tar.gz /root/hll_rcon_tool
@@ -44,7 +44,9 @@ tar -czvf crcon.tar.gz /root/hll_rcon_tool
 
 ## 4. Transfer archive via SCP
 
-Transfer the .tar.gz file using SCP to the new server, replace ```user```, ```new_server_ip```, and ```/path/to/destination``` with your new servers details.
+Transfer the `crcon.tar.gz` file using SCP to the new server.
+
+Replace ```user```, ```new_server_ip```, and ```/path/to/destination``` with your new servers credentials.
 
 ```
 scp crcon.tar.gz user@new_server_ip:/path/to/destination
@@ -66,7 +68,7 @@ rm crcon.tar.gz
 
 ## 6. Start CRCON
 
-Change directory to hll_rcon_tool and launch CRCON
+Enter the `hll_rcon_tool` folder and launch CRCON
 
 ```
 cd hll_rcon_tool
