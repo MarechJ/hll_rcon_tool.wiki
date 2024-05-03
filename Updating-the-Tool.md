@@ -1,58 +1,58 @@
-### To Update to the Latest Version:
+## Update to the latest version
 
-#### In case it states local changes to the `.env` would be overridden when you git pull:
+Please join the CRCON Discord and follow [announcements](https://discord.com/channels/685692524442026020/693632529025990676).  
+Sometimes, update instructions vary from standard.  
+If you are updating from an older version, you should review the announcements in order and make any non-standard changes in order.
 
-    git stash && git pull
+### Normal (most) updates
 
-Then either: `git stash apply` edit to remove the conflict then `git reset .env`
-Or just fill the `.env` manually again.
-Then run the docker-compose commands.
-This won't happen for every updates.
+- Pull the changes from github
 
+  ```shell
+  git fetch --tags
+  ```
 
-#### Linux
+- Check out a tagged release
 
-    git pull
-    docker-compose pull && docker-compose up -d
+  ```shell
+  git checkout v9.4.1
+  ```
 
+- Get the newest Docker images
 
-#### Windows
+  ```shell
+  docker compose pull
+  ```
 
-    git pull 
-    docker-compose pull && docker-compose -f docker-compose.yml -f docker-compose.windows.yml up -d 
+- Restart your containers
 
-#### Raspberry-Pi (32-bits) or any ARM32v7
+  ```shell
+  docker compose up -d --remove-orphans
+  ```
 
-    git pull 
-    docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml build
-    docker-compose -f docker-compose.yml -f docker-compose.arm32v7.yml  up -d 
+You also can download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install it manually (NOT recommended)
 
-#### Raspberry-Pi (64-bits) or any ARM64v8
+> [!NOTE]
+> If you get `git` error messages when you pull, you have to resolve these before you can upgrade.  
+(Unless you have been changing files, this should never happen).  
+  It's important you get the sources every time, or at least the Docker compose files, as new dependancies might have been introduced.
 
-    git pull 
-    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml build
-    docker-compose -f docker-compose.yml -f docker-compose.arm64v8.yml  up -d 
+## Downgrade (in case of issue) to a previous version
 
-Or download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest)
+Check the available versions numbers on Docker hub (or Github releases) :  
+<https://hub.docker.com/r/cericmathey/hll_rcon_tool/tags>  
+<https://github.com/MarechJ/hll_rcon_tool/releases>
 
-*Note:* It is important you get the sources each time, or at least the docker-compose files, as new dependencies may be introduced.
+Edit your `.env` file and change `TAGGED_VERSION` from `latest` to a specific tagged release  
+(it **must** match the release tag on Docker hub):
 
-***
+```Dotenv
+TAGGED_VERSION=9.4.1
+```
 
-### To Downgrade to a Previous Version (in case of issue):
+Then restart
 
-Check the available versions numbers on docker hub (or GitHub releases):
-https://hub.docker.com/r/maresh/hll_rcon/tags
-https://github.com/MarechJ/hll_rcon_tool/releases
-
-Edit `docker-compose.yml` and change all the images from:
-
-    image: maresh/hll_rcon:latest
-    ...
-    image: maresh/hll_rcon_frontend:latest
-
-To the desired version (here we use v1.9):
-
-    image: maresh/hll_rcon:v1.9
-    ...
-    image: maresh/hll_rcon_frontend:v1.9
+```shell
+docker compose pull
+docker compose up -d --remove-orphans
+```
