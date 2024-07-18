@@ -81,7 +81,13 @@ Enter your new VPS IP in CRCON's settings, as described in the installation guid
 
 See : <https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#7-csrf-setup-required>
 
-## 8. Restart CRCON
+## 8 (optional). Change urls in Scorebot config
+
+Enter your new VPS IP in Scorebot's settings :
+- `base_api_url`
+- `base_scoreboard_url`
+
+## 9. Restart CRCON
 
 ```
 docker compose restart
