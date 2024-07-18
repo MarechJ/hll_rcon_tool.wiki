@@ -9,7 +9,8 @@
   * [5. Extract Archive](#5-extract-archive)
   * [6. Start CRCON](#6-start-crcon)
   * [7. Change the server_url parameter in CRCON's settings](#7-change-the-server_url-parameter-in-crcons-settings)
-  * [8. Restart CRCON](#8-restart-crcon)
+  * [8. Change urls in Scorebot config](#7-change-the-server_url-parameter-in-crcons-settings)
+  * [9. Restart CRCON](#8-restart-crcon)
 
 # CRCON migration
 
