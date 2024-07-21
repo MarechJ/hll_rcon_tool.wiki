@@ -39,6 +39,16 @@ docker compose stop
 
 Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
+> [!WARNING]
+> You can choose to send the whole `hll_rcon_tool` uncompressed folder to a new computer.
+> If you do so, keep in mind you may face file permissions issues **if the files are stored on a Windows computer**.
+> Some of them will loose the "execution" bit, leading to a non-working CRCON.
+> To fix it, you'll have to execute a `chmod +x` command on :
+> - `hll_rcon_tool/entrypoint.sh`
+> - `hll_rcon_tool/manage.py`
+> - `hll_rcon_tool/rcongui/entrypoint.sh`
+> - `hll_rcon_tool/rconweb/manage.py`
+
 ```
 tar -czvf crcon.tar.gz /root/hll_rcon_tool
 ```
