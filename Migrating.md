@@ -37,6 +37,10 @@ docker compose stop
 
 ## 3. Create an archive of CRCON folder
 
+```
+tar -czvf crcon.tar.gz /root/hll_rcon_tool
+```
+
 Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
 > [!WARNING]
@@ -48,10 +52,6 @@ Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may b
 > - `hll_rcon_tool/manage.py`
 > - `hll_rcon_tool/rcongui/entrypoint.sh`
 > - `hll_rcon_tool/rconweb/manage.py`
-
-```
-tar -czvf crcon.tar.gz /root/hll_rcon_tool
-```
 
 ## 4. Transfer archive via SCP
 
