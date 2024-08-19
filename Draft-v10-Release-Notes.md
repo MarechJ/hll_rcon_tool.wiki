@@ -98,7 +98,8 @@ Any method besides `ban immediately` will **allow a player to connect and play i
 
 ### Kick
 
-A player can join the queue and then will be kicked when they connect to the game server.
+A player can join the queue and then will be kicked when they connect to the game server. This provides full flexibility with ban reason formatting and is highly recommended if you commonly enable or disable the blacklist from specific servers.
+ 
 
 ### Ban on Connect
 
@@ -106,7 +107,7 @@ A player can join the queue and will then be banned (either `temporary` or `perm
 
 ### Ban Immediately
 
-A player can join the queue and will then be banned (either `temporary` or `permanent` based on the type of ban you applied when you created it) when they connect to the game server.
+The ban will be immediately sent to the game server (either `temporary` or `permanent` based on the type of ban you applied when you created it).
 
 # Upgrade Instructions
 
