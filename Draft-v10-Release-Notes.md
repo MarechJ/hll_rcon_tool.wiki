@@ -107,7 +107,7 @@ A player can join the queue and will then be banned (either `temporary` or `perm
 
 ### Ban Immediately
 
-The ban will be immediately sent to the game server (either `temporary` or `permanent` based on the type of ban you applied when you created it).
+The ban will immediately be propagated to the game server. This makes it significantly less likely for players to slip through due to temporary connection hiccups, and they will not be able to queue. However, they won't ever be able to see the ban reason unless they were online at the time of being blacklisted. This method is not recommended if you intend to commonly edit the blacklist or any of its bans.
 
 # Upgrade Instructions
 
