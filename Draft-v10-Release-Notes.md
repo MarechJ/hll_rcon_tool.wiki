@@ -4,7 +4,11 @@
 
 I know this is long but **please** read the release notes entirely before upgrading.
 
-We made a big refactor so that almost every feature can be controlled through Auto Settings. Abu was also kind enough to change how the `blacklist` feature works to better support multiple servers, see `Blacklist Changes` below for details.
+We made a big refactor so that almost every feature can be controlled through Auto Settings.
+
+Abu was kind enough to change how the `blacklist` feature works to better support multiple servers, see `Blacklist Changes` below for details
+
+ElGuillermo was kind enough to spend the time and effort to standardize parameters between all of the different automods and test it on his server. See `Automod Changes` below for details.
 
 We also renamed a lot of endpoints and parameter names for internal consistency since we were making breaking changes anyway, thanks to Dorf for suggesting it and providing some specific examples of what could be improved.
 
@@ -22,6 +26,7 @@ I know this is not an easy upgrade but I hope you understand this helps us put o
 * You can now manage blacklists/VIP status on the live view (Dorf)
   * The temp/perma ban buttons have been removed from the live view (you should use the blacklist button instead)
   * If you still want to perform a game server temp or perma ban the buttons are available in the `History > Players` area
+* Auto mod parameters have been standardized (see `Automod Changes` below)
 
 # 🐛 Bug Fixes
 * Scorebot will show the elapsed match time as 0 seconds if the match start time is unavailable
@@ -109,6 +114,25 @@ A player can join the queue and will then be banned (either `temporary` or `perm
 
 The ban will immediately be propagated to the game server. This makes it significantly less likely for players to slip through due to temporary connection hiccups, and they will not be able to queue. However, they won't ever be able to see the ban reason unless they were online at the time of being blacklisted. This method is not recommended if you intend to commonly edit the blacklist or any of its bans.
 
+# Automod Changes
+
+The various auto mods were written at different times by different people and thus were inconsistent.
+
+ElGuillermo spent the time to standardize parameters between them to make their behavior consistent.
+
+The following parameters were added:
+
+- `dry_run` in `Level` and `Seeding` ;
+- `whitelist_flags` in `Level`, `NoLeader` and `Seeding` ;
+- `immune_roles` in `Seeding` ;
+- `immune_player_level` in `Seeding` and `NoSoloTank` ;
+- `min_squad_players_for_punish` in `Level` and `Seeding` ;
+- `min_server_players_for_punish` in `Level`, `Seeding` and `NoSoloTank` ;
+- `min_squad_players_for_kick` in `Level` and `Seeding` ;
+- `min_server_players_for_kick` in `Level`, `Seeding` and `NoSoloTank`.
+
+The new fields should take on their default values when upgrading without you needing to do anything, but you should **back up your automod configs before upgrading** just to be safe.
+
 # Upgrade Instructions
 
 ## Blacklists
@@ -144,6 +168,8 @@ For example, `last_victim_steam_id_64` is now `last_victim_player_id`
 ## Upgrade Steps:
 
 1. Backup your auto settings for each server (just save the raw text somewhere)
+1. Backup each of your auto mod configs for each server (just save the raw text somewhere)
+  1. These should upgrade automatically, the backup is just for your reference if there are issues
 2. Follow the steps below to fetch the new images and start up CRCON again
 3. Update your auto settings for each server (you need to paste the updated version into the box on the settings page and save it)
 4. Update your chat commands if you used any of the `_steam_id_64` variables 
