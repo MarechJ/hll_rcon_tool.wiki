@@ -35,7 +35,7 @@
   * [No leader auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/No-leader-auto-mod)
   * [Seeding auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/Seeding-auto-mod)
   * [No solo tank auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/No-solo-tank-auto-mod)
-  * RCON game server configuration
+  * [RCON game server configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/RCON-game-server-configuration)
   * CRCON settings
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
   * Scorebot
