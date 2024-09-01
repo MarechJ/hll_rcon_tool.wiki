@@ -12,6 +12,6 @@ This automod has 3 steps:
 
 Note that the state cycle for a given player only resets once the rule-violation is fixed.
 
-So, for example, if you disabled the kick and have 3 punishes configured, once the 3 punishes are through that's it, nothing will happen anymore for that player, even if they still break seeding rules.
+So, for example, if you disabled the kick and have 3 punishes configured, once the 3 punishes are through : that's it, nothing will happen anymore for that player, even if they still break seeding rules.
 
 # Examples
