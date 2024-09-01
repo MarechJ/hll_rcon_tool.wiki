@@ -27,7 +27,7 @@
   * Map manager
   * [Audit webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
   * [Admin ping webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
-  * Watchlist webhooks
+  * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
   * Camera webhooks
   * Chat webhooks
   * Kill/TK webhooks
