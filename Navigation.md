@@ -11,3 +11,9 @@ The History and Settings tab can be access from the top menu bar, and light/dark
 
 * #### [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
     Contains game server setup information such as broadcast/welcome messages, auto-broadcasts, connection parameters, map rotation and VIP/Admin lists.
+
+* #### Stats
+    xxx.
+
+* #### Login/Logout
+    xxx.
