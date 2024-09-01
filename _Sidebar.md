@@ -28,7 +28,7 @@
   * [Audit webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
   * [Admin ping webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
   * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
-  * Camera webhooks
+  * [Camera webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Camera-webhooks)
   * [Chat webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks)
   * [Kill/TK webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Kill-TK-webhooks)
   * Level auto mod
