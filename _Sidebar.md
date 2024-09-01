@@ -47,7 +47,6 @@
   * [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/Expired-VIP)
   * [GTX server name change](https://github.com/MarechJ/hll_rcon_tool/wiki/GTX-server-name-change)
   * [Log stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
-  * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
 **Developer Guides**
@@ -55,6 +54,7 @@
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Streaming-Logs)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/HLL-RCON-Commands)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/v9.x-to-v10.0.0-API-Changes)
+* [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
 
 **Help**
 * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
