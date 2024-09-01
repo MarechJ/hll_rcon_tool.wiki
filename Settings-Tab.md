@@ -1,22 +1,2 @@
 ### Contents
-* HLL Game Server Settings
-    - Welcome Message
-    - Broadcast Message
-    - Manage VIPs
-    - Manage Console Admins
-    - Server Parameters
-* Advanced RCON Settings
-    - Autobroadcast Messages
-    - Stored Messages  
-        - Personal Messages
-        - Shared Standard Messages
-    - Add player to watchlist
-    - Manage services
-    - Auto votekick
-    - Camera notification
-    - Real VIP
-    - Server name
-    - Autosettings
-* More Options
-    - Clear Application Cache
-    - Reconnect to gameserver
+* https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings
