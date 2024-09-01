@@ -5,6 +5,9 @@
 - [Examples](#examples)
 
 # Watchlist webhooks
+A list of Discord webhook URLs and user/role IDs to mention when a watched player connects to the server.
+
+You can set as many URLs as you want, but these are updated sequentially not concurrently, so setting more than one will delay the updates of each one. Therefore, you should probably not set more than a few.
 
 # Examples
 ```json
