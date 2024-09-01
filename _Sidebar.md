@@ -25,7 +25,7 @@
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
   * [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
   * Map manager
-  * Audit webhooks
+  * [Audit webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
   * Admin ping webhooks
   * Watchlist webhooks
   * Camera webhooks
