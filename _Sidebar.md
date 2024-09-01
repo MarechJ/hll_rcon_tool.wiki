@@ -24,7 +24,7 @@
 * [Records tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Records-tab)
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
   * [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
-  * Map manager
+  * [Map manager](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager)
   * [Audit webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
   * [Admin ping webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
   * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
