@@ -1,10 +1,5 @@
 ## Discord Integration
 
-The app is able to forward in-game chat messages and kill log into your
-Discord server via Discord webhooks.
-
-TODO : give the list of the different available webhooks
-
 #### Creating a webhook.
 
 1. Navigate to the channel settings.
@@ -21,7 +16,7 @@ TODO : give the list of the different available webhooks
 
 #### Finding role IDs.
 
-1. Enable Developer Mode in Discord User Setting.
+1. Enable Developer Mode in Discord User Settings.
 
     ![advanced mode](https://github.com/MarechJ/hll_rcon_tool/blob/master/images/userguide_discord_advanced_mode.png)
     
