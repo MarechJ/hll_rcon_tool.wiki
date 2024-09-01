@@ -36,9 +36,31 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
 * [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
-  * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
+  * [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
+  * Map manager
+  * Audit webhooks
+  * Admin ping webhooks
+  * Watchlist webhooks
+  * Camera webhooks
+  * Chat webhooks
+  * Kill/TK webhooks
+  * Level auto mod
+  * No leader auto mod
+  * Seeding auto mod
+  * No solo tank auto mod
+  * RCON game server configuration
+  * CRCON settings
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
+  * Scorebot
+  * Steam API
+  * VAC/Game bans
+  * TK ban on connect
+  * Name kicks
   * [Log Line Webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Log-Line-Webhooks)
+  * Expired VIP
+  * GTX server name change
+  * Log stream
+  * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
 **Developer Guides**
