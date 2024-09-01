@@ -5,13 +5,18 @@
     - Manage VIPs
     - Manage Console Admins
     - Server Parameters
-    - Map Rotation
 * Advanced RCON Settings
-    - Auto-broadcast Messages
+    - Autobroadcast Messages
     - Stored Messages  
         - Personal Messages
         - Shared Standard Messages
-    - Blacklist by SteamID
+    - Add player to watchlist
+    - Manage services
+    - Auto votekick
+    - Camera notification
+    - Real VIP
+    - Server name
     - Autosettings
 * More Options
     - Clear Application Cache
+    - Reconnect to gameserver
