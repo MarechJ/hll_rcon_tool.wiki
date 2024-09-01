@@ -20,8 +20,8 @@
 
 **User Guide**
 * [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
-* [Live Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Live-Tab)
-* [History Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/History-Tab)
+* [Views tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab)
+* [Records tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Records-tab)
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
   * [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
   * Map manager
