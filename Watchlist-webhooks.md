@@ -12,9 +12,11 @@
   "hooks": [
     {
       "url": "https://discord.com/api/webhooks/...",
-      "user_mentions": [],
+      "user_mentions": [
+        "<@1234>"
+      ],
       "role_mentions": [
-        "<@&...>"
+        "<@&1234>"
       ]
     }
   ]
