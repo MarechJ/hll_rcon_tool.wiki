@@ -38,12 +38,12 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
   * [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
   * Map manager
-  * Audit webhooks
-  * Admin ping webhooks
-  * Watchlist webhooks
-  * Camera webhooks
-  * Chat webhooks
-  * Kill/TK webhooks
+  * [Audit webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
+  * [Admin ping webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
+  * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
+  * [Camera webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Camera-webhooks)
+  * [Chat webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks)
+  * [Kill/TK webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Kill-TK-webhooks)
   * Level auto mod
   * No leader auto mod
   * Seeding auto mod
