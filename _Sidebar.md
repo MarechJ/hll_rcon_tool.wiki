@@ -44,7 +44,7 @@
   * [TK ban on connect](https://github.com/MarechJ/hll_rcon_tool/wiki/TK-ban-on-connect)
   * [Name kicks](https://github.com/MarechJ/hll_rcon_tool/wiki/Name-kicks)
   * [Log Line Webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Log-Line-Webhooks)
-  * Expired VIP
+  * [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/Expired-VIP)
   * GTX server name change
   * Log stream
   * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
