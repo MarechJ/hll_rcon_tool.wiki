@@ -40,7 +40,7 @@
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
   * [Scorebot](https://github.com/MarechJ/hll_rcon_tool/wiki/Scorebot)
   * [Steam API](https://github.com/MarechJ/hll_rcon_tool/wiki/Steam-API)
-  * VAC/Game bans
+  * [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/VAC-Game-bans)
   * TK ban on connect
   * Name kicks
   * [Log Line Webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Log-Line-Webhooks)
