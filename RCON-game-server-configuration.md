@@ -5,7 +5,7 @@
 - [Examples](#examples)
 
 # RCON game server configuration
-The number of concurrent connections to the game server CRCON will open for each worker you've set in your .env (NB_API_WORKERS).
+The number of concurrent connections to the game server CRCON will open for each worker you've set in your `.env` file (NB_API_WORKERS).
 
 This affects things like the game view that uses multiple connections to pull information faster so it's less likely to be out of date.
 
