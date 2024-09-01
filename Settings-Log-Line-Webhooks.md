@@ -31,7 +31,7 @@
 ```
 ## Specify Multiple Channels and Types
 ```
-[{
+{
     "webhooks": [
         {
             "log_types": [
@@ -66,5 +66,5 @@
       }      
     }
   ]
-}](https://github.com/MarechJ/hll_rcon_tool)
+}
 ```
