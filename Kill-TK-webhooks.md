@@ -13,7 +13,9 @@ You can set as many URLs as you want, but these are updated sequentially not con
 ```json
 {
   "hooks": [
-    "url": "https://discord.com/api/webhooks/..."
+    {
+      "url": "https://discord.com/api/webhooks/..."
+    }
   ],
   "send_kills": false,
   "send_team_kills": true
