@@ -29,7 +29,7 @@
   * [Admin ping webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
   * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
   * Camera webhooks
-  * Chat webhooks
+  * [Chat webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks)
   * Kill/TK webhooks
   * Level auto mod
   * No leader auto mod
