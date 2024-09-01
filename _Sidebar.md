@@ -30,7 +30,7 @@
   * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
   * Camera webhooks
   * [Chat webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks)
-  * Kill/TK webhooks
+  * [Kill/TK webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Kill-TK-webhooks)
   * Level auto mod
   * No leader auto mod
   * Seeding auto mod
