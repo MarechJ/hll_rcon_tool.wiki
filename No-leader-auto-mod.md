@@ -6,10 +6,10 @@
 
 # No leader auto mod
 This automod has 4 steps :
-  - 1. internally noting (X times) ;
-  - 2. warning via direct message (Y times) ;
-  - 3. punish (Z times) ;
-  - 4. kick
+  1. internally noting (X times) ;
+  2. warning via direct message (Y times) ;
+  3. punish (Z times) ;
+  4. kick
 
 Note :
 
