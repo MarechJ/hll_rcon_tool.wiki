@@ -33,7 +33,7 @@
   * [Kill/TK webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Kill-TK-webhooks)
   * [Level auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod)
   * [No leader auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/No-leader-auto-mod)
-  * Seeding auto mod
+  * [Seeding auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/Seeding-auto-mod)
   * No solo tank auto mod
   * RCON game server configuration
   * CRCON settings
