@@ -32,29 +32,27 @@
 ## Specify Multiple Channels and Types
 ```
 {
-    "webhooks": [
-        {
-            "log_types": [
-                "ADMIN",
-                "ADMIN ANTI-CHEAT",
-                "ADMIN BANNED",
-                "ADMIN KICKED",
-                "ADMIN MISC",
-                "ADMIN MISC",
-                "TK AUTO",
-                "TK AUTO BANNED",
-                "TK AUTO KICKED",
-                "VOTE STARTED",
-                "VOTE PASSED"
-            ],
-            "webhook": {
-                "url": "https://discord.com/api/webhooks/<unique-webhook-url>",
-                "user_mentions": [],
-                "role_mentions": []
-            }
-        }
-    ],
   "webhooks": [
+    {
+      "log_types": [
+        "ADMIN",
+        "ADMIN ANTI-CHEAT",
+        "ADMIN BANNED",
+        "ADMIN KICKED",
+        "ADMIN MISC",
+        "ADMIN MISC",
+        "TK AUTO",
+        "TK AUTO BANNED",
+        "TK AUTO KICKED",
+        "VOTE STARTED",
+        "VOTE PASSED"
+      ],
+      "webhook": {
+        "url": "https://discord.com/api/webhooks/<unique-webhook-url>",
+        "user_mentions": [],
+        "role_mentions": []
+      }
+    },
     {
       "log_types": [
         "ADMIN PERMA BANNED"
@@ -63,7 +61,7 @@
         "url": "https://discord.com/api/webhooks/<unique-webhook-url>",
         "user_mentions": [],
         "role_mentions": []
-      }      
+      }    
     }
   ]
 }
