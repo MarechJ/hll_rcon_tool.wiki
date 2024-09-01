@@ -42,7 +42,7 @@
   * [Steam API](https://github.com/MarechJ/hll_rcon_tool/wiki/Steam-API)
   * [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/VAC-Game-bans)
   * [TK ban on connect](https://github.com/MarechJ/hll_rcon_tool/wiki/TK-ban-on-connect)
-  * Name kicks
+  * [Name kicks](https://github.com/MarechJ/hll_rcon_tool/wiki/Name-kicks)
   * [Log Line Webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Log-Line-Webhooks)
   * Expired VIP
   * GTX server name change
