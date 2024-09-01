@@ -15,7 +15,7 @@ If you are updating from an older version, you should review the announcements i
 - Check out a tagged release
 
   ```shell
-  git checkout v9.4.1
+  git checkout v10.3.0
   ```
 
 - Get the newest Docker images
