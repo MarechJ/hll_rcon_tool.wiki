@@ -187,7 +187,7 @@ ie :
 
 ### Profanities
 
-These are the words that will be redacted in game chat (ie : "*badword*" will be displayed as "*******").
+These are the words that will be redacted in game's chat (ie : `badword` will be displayed as `*******`).
 
 Beware : there is a bug in game server's code :  
 do NOT use any word that is in you game server's title, as it will be redacted too !
