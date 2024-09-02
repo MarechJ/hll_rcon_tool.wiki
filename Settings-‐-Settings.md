@@ -18,7 +18,7 @@
         - Vote kick threshold
         - Profanities
 * [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
-    - [Autobroadcast Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autobroadcast-messages)
+    - [Automated broadcast cycle](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#automated-broadcast-cycle)
     - [Stored Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#stored-messages)  
         - [Personal Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#personal-messages)
         - [Shared Standard Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#shared-standard-messages)
