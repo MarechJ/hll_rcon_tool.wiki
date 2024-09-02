@@ -20,12 +20,12 @@
 * [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
     - [Automated broadcast cycle](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#automated-broadcast-cycle)
     - [Manage your personal text history](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-your-personal-text-history)
-        - punishments
-        - welcome
+        - [punishments](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#punishments)
+        - [welcome](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome)
     - [Manage shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-shared-standard-messages)
-        - punishments
-        - welcome
-        - broadcast
+        - [punishments](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#punishments-1)
+        - [welcome](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-1)
+        - [broadcast](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#broadcast)
     - [Add player to watchlist](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#add-player-to-watchlist)
     - [Manage services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services)
     - [Auto votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#auto-votekick)
