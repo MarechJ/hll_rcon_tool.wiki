@@ -315,5 +315,13 @@ Note the new name will only be visible after a map change.
 ## Autosettings
 
 # More Options
+
 ## Clear Application Cache
+
+Clicking on this will flush the internal cache used by different CRCON parts.  
+That could be used for debugging purposes.  
+Don't use it for no reason, as it forces a lot of data to be reloaded.
+
 ## Reconnect to gameserver
+
+Same as above : don't use this until being instructed to do so by the CRCON techies :)
