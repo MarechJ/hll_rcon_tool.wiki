@@ -143,9 +143,9 @@ Recommended : 2-5
 
 ### Maximum ping (ms)
 
-The maximum latency ("ping") the player can rech to enter/stay connected to the game server.  
+The maximum latency ("ping") the player can reach to enter/stay connected to the game server.  
 This will be observed during the whole time the players is connected.  
-So beware of instable connections, where a player may reach an sudden higher ping peak during some seconds : he will be instant kicked.  
+So beware of instable connections, where a player may reach a sudden higher ping peak during some seconds : he will be instant kicked.  
 Min : 0 (disable)  
 Max : 2000  
 Recommended : whatever fits your playerbase higher latency value + 100 ms to avoid kicking them during peaks.
