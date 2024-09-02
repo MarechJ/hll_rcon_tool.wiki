@@ -109,21 +109,29 @@ You may prefer to do it in the CRCON's [admin interface](https://github.com/Mare
 
 The time, in minutes, the player has to wait before being able to change team.  
 Min : 0 (never)  
-Max : 30
+Max : 30  
+Recommended : 5-10
 
 ### Idle autokick (minutes)
 
 The time, in minutes, the server will wait to kick an idling player.  
 Min : 0 (never)  
-Max : 200
+Max : 200  
+Recommended : 5-10
 
 ### Max queue lenght
 
 The number of queue slots.  
 Min : 1  
-Max : 6
+Max : 6  
+Recommended : 6
 
 ### Autobalance threshold
+
+The maximum difference in the number of players in the two teams.  
+Min : 0 (disabled : the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
+Max : 50 (so you could have 99 players in Axis and 1 in Allies)  
+Recommended : 2-5
 
 ### Maximum ping (ms)
 
