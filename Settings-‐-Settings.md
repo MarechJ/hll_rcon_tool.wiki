@@ -289,6 +289,15 @@ Ingame moderators are those who are actually playing the game on the server.
 Online moderators ar those who are logged in CRCON's interface.
 
 ## Camera notification
+
+That will inform the players whenever an admin enters the Admin Camera mode (only available on PC-servers as of v15.2 of the game).
+
+You can choose to send a broadcast message or change the Welcome message.
+
+Be advised changing the Welcome message is NOT recommended,  
+as it will display the cam message, then the default text some seconds after,  
+hiding the left-part of all the players screen two times on each camera entrance.
+
 ## Real VIP
 ## Server name
 ## Autosettings
