@@ -222,8 +222,7 @@ You can use the same {variables} as in the [Welcome Message](https://github.com/
 
 xxx
 
-### Personal Messages
-### Shared Standard Messages
+### Manage shared standard messages
 ## Add player to watchlist
 ## Manage services
 ## Auto votekick
