@@ -87,29 +87,6 @@ These are the scrolling texts that are displayed in the top-left corner of the s
 You can set one using the "Broadcast message" text entry,  
 or as many as you want using the "Automated broadcast cycle".
 
-Auto broadcasts are defined as is :  
-- each line is a different broadcast ;
-- at the beginning of the line, you'll set the time (in seconds) the script will wait before displaying the next line.
-
-ie : 
-```
-60 This is a first thing to broadcast
-30 This is a second thing to broadcast
-50 This is a third thing to braodcast
-```  
-Here, the first broadcast will be displayed ONCE, then disappear.  
-The second line will appear 60 seconds later.  
-The third line will appear 30 seconds later.
-The first line will appear again 50 seconds later.
-
-As the text disappears after being displayed only ONE time, you'll want to repeat it on the same line to obtain a scroll effect :  
-ie : 
-```
-60 This is a first thing to broadcast --- This is a first thing to broadcast --- This is a first thing to broadcast
-30 This is a second thing to broadcast --- This is a second thing to broadcast --- This is a second thing to broadcast
-50 This is a third thing to braodcast --- This is a third thing to braodcast --- This is a third thing to braodcast
-```
-
 You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message).
 
 ## Manage VIPs
@@ -148,6 +125,30 @@ Max : 6
 
 # Advanced RCON Settings
 ## Autobroadcast Messages
+
+Auto broadcasts are defined as is :  
+- each line is a different broadcast ;
+- at the beginning of the line, you'll set the time (in seconds) the script will wait before displaying the next line.
+
+ie : 
+```
+60 This is a first thing to broadcast
+30 This is a second thing to broadcast
+50 This is a third thing to braodcast
+```  
+Here, the first broadcast will be displayed ONCE, then disappear.  
+The second line will appear 60 seconds later.  
+The third line will appear 30 seconds later.
+The first line will appear again 50 seconds later.
+
+As the text disappears after being displayed only ONE time, you'll want to repeat it on the same line to obtain a scroll effect :  
+ie : 
+```
+60 This is a first thing to broadcast --- This is a first thing to broadcast --- This is a first thing to broadcast
+30 This is a second thing to broadcast --- This is a second thing to broadcast --- This is a second thing to broadcast
+50 This is a third thing to braodcast --- This is a third thing to braodcast --- This is a third thing to braodcast
+```
+
 ## Stored Messages  
 ### Personal Messages
 ### Shared Standard Messages
