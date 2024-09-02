@@ -310,7 +310,7 @@ Note that [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2
 If your game server is hosted on GTX (maybe on others [to be confirmed], as long as they allow SFTP access to your files), you can change the server's name without restarting it.
 
 You'll first have to set :  
-- SFTP credentials in your `.env` file (refer to the [installation ](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#3-create-configuration-file-env)procedure) ;
+- the SFTP credentials in your `.env` file (refer to the [installation ](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#3-create-configuration-file-env)procedure) ;
 - the game server IP and SFTP port in the [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/GTX-server-name-change) settings.
 
 Note the new name will only be visible after a map change.
