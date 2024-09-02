@@ -20,7 +20,7 @@
 * [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
     - [Automated broadcast cycle](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#automated-broadcast-cycle)
     - [Manage your personal text history](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-your-personal-text-history)
-    - [Manage shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#shared-standard-messages)
+    - [Manage shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-shared-standard-messages)
     - [Add player to watchlist](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#add-player-to-watchlist)
     - [Manage services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services)
     - [Auto votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#auto-votekick)
