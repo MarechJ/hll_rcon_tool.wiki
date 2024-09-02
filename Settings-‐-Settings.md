@@ -87,11 +87,12 @@ ie :
 30 This is a second thing to broadcast
 50 This is a third thing to braodcast
 ```  
-Here, the first broadcat will be displayed ONCE, then disappear.  
+Here, the first broadcast will be displayed ONCE, then disappear.  
 The second line will appear 60 seconds later.  
 The third line will appear 30 seconds later.
+The first line will appear again 50 seconds later.
 
-As the text disappear after being displayed only ONE time, you'll want to repeat it on the same line to obtain a scroll effect : 
+As the text disappears after being displayed only ONE time, you'll want to repeat it on the same line to obtain a scroll effect :  
 ie : 
 ```
 60 This is a first thing to broadcast --- This is a first thing to broadcast --- This is a first thing to broadcast
