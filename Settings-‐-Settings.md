@@ -7,6 +7,16 @@
     - [Manage VIPs](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-vips)
     - [Manage Console Admins](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-console-admins)
     - [Server Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#server-parameters)
+        - [Teamswitch cooldown (minutes)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#teamswitch-cooldown-minutes)
+        - [Idle autokick (minutes)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#idle-autokick-minutes)
+        - [Max queue lenght](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#max-queue-lenght)
+        - Autobalance threshold
+        - Maximum ping (ms)
+        - Vip slots
+        - Auto balance enabled
+        - Vote kicks allowed
+        - Vote kick threshold
+        - Profanities
 * [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
     - [Autobroadcast Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autobroadcast-messages)
     - [Stored Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#stored-messages)  
