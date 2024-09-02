@@ -85,7 +85,7 @@ If you want to say something fast to all the players, prefer using a [broadcast 
 
 These are the scrolling texts that are displayed in the top-left corner of the screen.  
 You can set one using the "Broadcast message" text entry,  
-or as many as you want using the "Automated broadcast cycle".
+or as many as you want using the [Automated broadcast cycle](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#automated-broadcast-cycle).
 
 You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message).
 
