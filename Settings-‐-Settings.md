@@ -265,9 +265,20 @@ This is a text that displays this first line\nAnd this second line.
 
 If you have set [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks), you'll get a new Discord post (and ping if configured) for any watchlisted player that enters the server.
 
-Hint : You may prefer using the dedicated watchlist icon on either Live or Game views, or even the player's profile, as it won't need you to know/enter the player's ID. 
+Hint : You may prefer using the dedicated watchlist ("eye") icon on either Live or Game views, or even the player's profile, as it won't need you to know/enter the player's ID. 
 
 ## Manage services
+CRCON relies on differents services to run.  
+These switches enable/disable them on the fly, so you don't have to reload/restart the whole CRCON on your VPS.
+
+### Autosettings
+Autosettings is a set of different commands that are being applied when conditions are met.  
+They have the ability to control almost all the CRCON's features in one place.  
+ie :  
+You can have different parameters (Idle autokick, Autobalance threshold, etc) according to different hours of the day and/or the number of players on the server.
+
+Full description of the service's features can be found in the [Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autosettings) chapter.
+
 ## Auto votekick
 ## Camera notification
 ## Real VIP
