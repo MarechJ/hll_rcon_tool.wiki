@@ -26,12 +26,11 @@
 # HLL Game Server Settings
 
 ## Welcome Message
-This is the text that is displayed in transparency on the left side of the screen when a players enters the first map, after he connected to the server.  
-On PC, you'll also see it in the bottom-right corner of the deployment screen.
+This is the text that is displayed in transparency on the left side of the screen when a players enters the map, right after he has connected to the server.  
+On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen.
 
 You can enter any text you want in there.  
-Usually, you'll find the server's title, the clan's Discord url, the server's rules, etc.  
-Something like :
+ie :  
 ```
 Welcome to the XYZ server !
 Join us on discord.gg/myclan
@@ -42,6 +41,9 @@ No teamkilling, No insults, ...
 
 Be advised you can't choose the text formatting.  
 It will be displayed left-aligned in game, and centered in the deployment screen.
+
+Please keep in mind every change made in this text will trigger another display of it ingame.  
+These are quite annoying for the players, as the text hides the left side of the screen.  
 
 ## Broadcast Message
 ## Manage VIPs
