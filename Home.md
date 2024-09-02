@@ -62,6 +62,8 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
   * [Log stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
+**User Guide : Autosettings**
+
 **Developer Guides**
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Streaming-Logs)
