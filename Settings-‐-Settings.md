@@ -108,7 +108,7 @@ The VIPs are stored in a file, on your game server itself.
 Here you can download or upload a backup of this file.
 
 You can either add a VIP to any player, as long as you know its unique ID.  
-We advise you to use either Live or Game views, or even the player's profile to do so.
+Hint : You'd better use either Live or Game views, or even the player's profile to do so, as it won't need you to know/enter the ID.
 
 ## Manage Console Admins
 ## Server Parameters
