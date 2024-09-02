@@ -225,9 +225,15 @@ You can use the same {variables} as in the [Welcome Message](https://github.com/
 
 ## Manage your personal text history
 
-xxx
+### punishments
+### welcome
 
 ## Manage shared standard messages
+
+### punishments
+### welcome
+### broadcast
+
 ## Add player to watchlist
 ## Manage services
 ## Auto votekick
