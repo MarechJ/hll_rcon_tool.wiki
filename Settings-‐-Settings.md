@@ -243,10 +243,23 @@ Note these are only stored for your personal usage :
 this not the same as those in [shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-shared-standard-messages), that can be used by all the CRCON users.
 
 ## Manage shared standard messages
-
 ### punishments
 ### welcome
 ### broadcast
+
+Here you can enter any text that will be used in the shared presets, available to all CRCON users.
+
+Note :  
+You can enter different texts,  
+each individual one must be written on a SINGLE line.  
+If you want the text to be displayed on multiple lines, you'll have to use the `\n` escape sequence to indicate a new line.
+
+ie :  
+```
+This is a single line text.
+
+This is a text that displays this first line\nAnd this second line.
+```
 
 ## Add player to watchlist
 ## Manage services
