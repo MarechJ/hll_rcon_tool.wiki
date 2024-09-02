@@ -42,8 +42,29 @@ No teamkilling, No insults, ...
 Be advised you can't choose the text formatting.  
 It will be displayed left-aligned in game, and centered in the deployment screen.
 
+You can use variables to retrieve infos from the server :
+- {servername}
+- {nextmap}
+- {maprotation}
+- {vips}
+- {randomvip}
+- {votenextmap_line}
+- {votenextmap_noscroll}
+- {votenextmap_vertical}
+- {votenextmap_by_mod_line}
+- {votenextmap_by_mod_vertical}
+- {votenextmap_by_mod_vertical_all}
+- {votenextmap_by_mod_split}
+- {total_votes}
+- {winning_maps_short}
+- {winning_maps_all}
+- {scrolling_votemap}
+- {online_mods} (names of the moderators that are logged in CRCON)
+- {ingame_mods} (names of the moderators that are playing)
+
 Please keep in mind every change made in this text will trigger another display of it ingame.  
-These are quite annoying for the players, as the text hides the left side of the screen.
+That includes the changes triggered when using {variables}.
+This IS quite annoying for the players, as the displayed text hides the left side of their screen.
 
 If you want to say something to all the players, prefer using a [broadcast message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#broadcast-message) (see below).
 
