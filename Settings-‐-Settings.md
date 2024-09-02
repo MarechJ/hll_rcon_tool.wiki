@@ -1,27 +1,27 @@
 # Table of Contents
 
 - [Table of Contents](#table-of-contents)
-* HLL Game Server Settings
-    - Welcome Message
-    - Broadcast Message
-    - Manage VIPs
-    - Manage Console Admins
-    - Server Parameters
-* Advanced RCON Settings
-    - Autobroadcast Messages
-    - Stored Messages  
-        - Personal Messages
-        - Shared Standard Messages
-    - Add player to watchlist
-    - Manage services
-    - Auto votekick
-    - Camera notification
-    - Real VIP
-    - Server name
-    - Autosettings
-* More Options
-    - Clear Application Cache
-    - Reconnect to gameserver
+* [HLL Game Server Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#hll-game-server-settings)
+    - [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message)
+    - [Broadcast Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#broadcast-message)
+    - [Manage VIPs](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-vips)
+    - [Manage Console Admins](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-console-admins)
+    - [Server Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#server-parameters)
+* [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
+    - [Autobroadcast Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autobroadcast-messages)
+    - [Stored Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#stored-messages)  
+        - [Personal Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#personal-messages)
+        - [Shared Standard Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#shared-standard-messages)
+    - [Add player to watchlist](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#add-player-to-watchlist)
+    - [Manage services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services)
+    - [Auto votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#auto-votekick)
+    - [Camera notification](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#camera-notification)
+    - [Real VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#real-vip)
+    - [Server name](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#server-name)
+    - [Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autosettings)
+* [More Options](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#more-options)
+    - [Clear Application Cache](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#clear-application-cache)
+    - [Reconnect to gameserver](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#reconnect-to-gameserver)
 
 # HLL Game Server Settings
 
