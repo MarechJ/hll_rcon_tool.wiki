@@ -9,7 +9,7 @@
     - [Server Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#server-parameters)
         - [Teamswitch cooldown (minutes)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#teamswitch-cooldown-minutes)
         - [Idle autokick (minutes)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#idle-autokick-minutes)
-        - [Max queue lenght](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#max-queue-lenght)
+        - [Max queue length](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#max-queue-length)
         - [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autobalance-threshold)
         - [Maximum ping (ms)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#maximum-ping-ms)
         - [Vip slots](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vip-slots)
@@ -119,7 +119,7 @@ Min : 0 (never)
 Max : 200  
 Recommended : 5-10
 
-### Max queue lenght
+### Max queue length
 
 The number of queue slots.  
 Min : 1  
@@ -165,7 +165,24 @@ Recommended : 1
 
 ### Vote kicks allowed
 
+Enable/disable the ingame votekick feature.
+
+When enabled, any player can call for an ingame vote to kick another one out.
+
+This settings can be automatically enabled/disabled using the [Auto votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#auto-votekick) feature.
+
 ### Vote kick threshold
+
+Sets the number of votes needed to validate the kick, based on the number of players in the team.
+
+This has to be formatted as pairs :  
+ie :  
+`0,3,10,6,20,11,30,16,40,21` means :  
+- you have to obtain 3 votes to kick a player if there's 0-10 players ingame ;
+- 6 votes (10-20 players ingame) ;
+- 11 (20-30) ;
+- 16 (30-40) ;
+- 21 (>40).
 
 ### Profanities
 
