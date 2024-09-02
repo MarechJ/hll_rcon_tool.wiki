@@ -222,7 +222,7 @@ You can use the same {variables} as in the [Welcome Message](https://github.com/
 
 xxx
 
-### Manage shared standard messages
+## Manage shared standard messages
 ## Add player to watchlist
 ## Manage services
 ## Auto votekick
