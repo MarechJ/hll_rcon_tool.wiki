@@ -135,7 +135,28 @@ Recommended : 2-5
 
 ### Maximum ping (ms)
 
+The maximum latency ("ping") the player can rech to enter/stay connected to the game server.  
+This will be observed during the whole time the players is connected.  
+So beware of instable connections, where a player may reach an sudden higher ping peak during some seconds : he will be instant kicked.  
+Min : 0 (disable)  
+Max : 2000  
+Recommended : whatever fits your playerbase higher latency value + 100 ms to avoid kicking them during peaks.
+
 ### Vip slots
+
+The number of slots that will remain free to permit your VIP players to enter without being queued.
+
+This one is a bit tricky, as CRCON uses a clever way to manage the free VIP slots :  
+Any VIP player will be allowed to enter at once as long as there is a free VIP slot.  
+When entered, he will get a "non VIP" slot from a player that leaves the server, thus freeing the VIP slot for the next VIP player to enter.
+
+So, you can set only ONE VIP slot and still be able to satisfy all your VIP players : as long as there's non VIP players on the server, the VIP slot will always be free.
+
+Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot, but...).
+
+Min : 0 (disabled)  
+Max : 100 (only VIP players can enter)  
+Recommended : 1
 
 ### Auto balance enabled
 
