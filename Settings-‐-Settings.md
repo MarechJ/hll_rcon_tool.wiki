@@ -26,6 +26,9 @@
 # HLL Game Server Settings
 
 ## Welcome Message
+This is the text that is displayed in transparency on the left side of the screen when a players enters the first map, after he connected to the server.
+On PC, you'll also see it in the bottom-right corner of the deployment screen.
+You can enter any text you want in there.
 ## Broadcast Message
 ## Manage VIPs
 ## Manage Console Admins
