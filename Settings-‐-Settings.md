@@ -175,7 +175,7 @@ This settings can be automatically enabled/disabled using the [Auto votekick](ht
 
 Sets the number of votes needed to validate the kick, based on the number of players in the team.
 
-This has to be formatted as pairs (number of players + votes),
+This has to be formatted as pairs (number of players + votes),  
 the first pair must start at 0 :  
 ie :  
 `0,3,10,6,20,11,30,16,40,21` means :  
