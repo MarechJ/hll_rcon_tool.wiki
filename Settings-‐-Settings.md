@@ -1,3 +1,6 @@
+# Table of Contents
+
+- [Table of Contents](#table-of-contents)
 * HLL Game Server Settings
     - Welcome Message
     - Broadcast Message
