@@ -20,7 +20,7 @@
 * [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
     - [Automated broadcast cycle](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#automated-broadcast-cycle)
     - [Stored Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#stored-messages)  
-        - [Personal Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#personal-messages)
+        - [Manage your personal text history](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#personal-messages)
         - [Shared Standard Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#shared-standard-messages)
     - [Add player to watchlist](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#add-player-to-watchlist)
     - [Manage services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services)
@@ -190,7 +190,7 @@ ie :
 These are the words that will be redacted in game's chat (ie : `badword` will be displayed as `*******`).
 
 Beware : there is a bug in game server's code :  
-do NOT use any word that is in you game server's title, as it will be redacted too !
+do NOT use any word that is in your game server's title, as it will be redacted too !
 
 # Advanced RCON Settings
 ## Automated broadcast cycle
@@ -219,7 +219,7 @@ ie :
 ```
 You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message).
 
-## Stored Messages
+## Manage your personal text history
 
 xxx
 
