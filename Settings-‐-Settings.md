@@ -114,7 +114,7 @@ Hint : You'd better use either Live or Game views, or even the player's profile 
 
 Here you can define the players that will be allowed to use CRCON and the ingame moderation tools (mainly, the admin cam).
 
-You may prefer to it in the CRCON's [admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface).
+You may prefer to do it in the CRCON's [admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface).
 
 ## Server Parameters
 
