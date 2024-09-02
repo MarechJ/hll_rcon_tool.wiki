@@ -50,8 +50,15 @@
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
 **User Guide : Autosettings**
-
-
+* What it is and what it is for
+* Main structure
+  * Defaults
+  * Rules (commands and conditions)
+* Uses cases
+  * Seeding or seeded
+  * Map rotation based on number of players
+  * Map rotation based on time of day
+  * Map rotation based on number of players + time of day
 
 **Developer Guides**
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
