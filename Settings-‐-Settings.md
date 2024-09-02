@@ -124,7 +124,7 @@ Min : 1
 Max : 6
 
 # Advanced RCON Settings
-## Autobroadcast Messages
+## Automated broadcast cycle
 
 Auto broadcasts are defined as is :  
 - each line is a different broadcast ;
@@ -148,6 +148,7 @@ ie :
 30 This is a second thing to broadcast --- This is a second thing to broadcast --- This is a second thing to broadcast
 50 This is a third thing to braodcast --- This is a third thing to braodcast --- This is a third thing to braodcast
 ```
+You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message).
 
 ## Stored Messages  
 ### Personal Messages
