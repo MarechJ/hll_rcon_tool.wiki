@@ -325,7 +325,7 @@ xxx
 
 Clicking on this will flush the internal cache used by different CRCON parts.  
 That could be used for debugging purposes.  
-Don't use it for no reason, as it forces a lot of data to be reloaded.
+Don't use it for no reason, as it forces a lot of data to be recalculated/reloaded.
 
 ## Reconnect to gameserver
 
