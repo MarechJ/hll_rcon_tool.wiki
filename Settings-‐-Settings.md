@@ -118,6 +118,24 @@ You may prefer to do it in the CRCON's [admin interface](https://github.com/Mare
 
 ## Server Parameters
 
+### Teamswitch cooldown (minutes)
+
+The time, in minutes, the player has to wait before being able to change team.  
+Min : 0 (never)  
+Max : 30
+
+### Idle autokick (minutes)
+
+The time, in minutes, the server will wait to kick an idling player.  
+Min : 0 (never)  
+Max : 200
+
+### Max queue lenght
+
+The number of queue slots.  
+Min : 1  
+Max : 6
+
 # Advanced RCON Settings
 ## Autobroadcast Messages
 ## Stored Messages  
