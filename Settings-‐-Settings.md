@@ -226,6 +226,13 @@ You can use the same {variables} as in the [Welcome Message](https://github.com/
 ## Manage your personal text history
 
 ### punishments
+When you enter a reason in the punish form, you can choose to save it, thus being able to reuse it the next time.
+
+That's the place you can see and delete the texts you used and saved.
+
+Note these are only stored for your personal usage :  
+this not the same as those in [shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-shared-standard-messages), that can be used by all the CRCON users.
+
 ### welcome
 
 ## Manage shared standard messages
