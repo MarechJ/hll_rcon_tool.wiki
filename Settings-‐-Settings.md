@@ -226,14 +226,21 @@ You can use the same {variables} as in the [Welcome Message](https://github.com/
 ## Manage your personal text history
 
 ### punishments
-When you enter a reason in the punish form, you can choose to save it, thus being able to reuse it the next time.
+When you enter a reason in the message/punish/kick form, you can choose to "save it as a template", thus being able to reuse it later.
 
-That's the place you can see and delete the texts you used and saved.
+That's the place you can see (and delete) the texts you saved.
 
 Note these are only stored for your personal usage :  
 this not the same as those in [shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-shared-standard-messages), that can be used by all the CRCON users.
 
 ### welcome
+
+When you enter text in the [Welcome](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message) form, you can choose to "save it as a template", thus being able to reuse it later.
+
+That's the place you can see (and delete) the texts you saved.
+
+Note these are only stored for your personal usage :  
+this not the same as those in [shared standard messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-shared-standard-messages), that can be used by all the CRCON users.
 
 ## Manage shared standard messages
 
