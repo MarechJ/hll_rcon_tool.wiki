@@ -307,7 +307,7 @@ Note that [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2
 
 ## Server name
 
-If your game server is hosted on GTX (maybe on others [to be confirmed], as long as they allow SFTP access to your files), you can set SFTP credentials in your `env.` file (refer to the [installation ](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#3-create-configuration-file-env)procedure).  
+If your game server is hosted on GTX (maybe on others [to be confirmed], as long as they allow SFTP access to your files), you can set SFTP credentials in your `.env` file (refer to the [installation ](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#3-create-configuration-file-env)procedure).  
 Then you'ill be able to change the server name without restarting it.
 
 Note the new name will only be visible after a map change.
