@@ -103,6 +103,13 @@ ie :
 You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message).
 
 ## Manage VIPs
+
+The VIPs are stored in a file, on your game server itself.  
+Here you can download or upload a backup of this file.
+
+You can either add a VIP to any player, as long as you know its unique ID.  
+We advise you to use either Live or Game views, or even the player's profile to do so.
+
 ## Manage Console Admins
 ## Server Parameters
 
