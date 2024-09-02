@@ -63,6 +63,15 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
 **User Guide : Autosettings**
+* [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
+* [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
+  * [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
+  * [Rules (commands and conditions)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions)
+* [Uses cases](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#uses-cases)
+  * [Seeding or seeded](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#seeding-or-seeded)
+  * [Map rotation based on number of players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players)
+  * [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
+  * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
 
 **Developer Guides**
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
