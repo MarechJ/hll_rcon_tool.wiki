@@ -99,7 +99,7 @@ The VIPs are stored in a file, on your game server itself.
 Here you can download or upload a backup of this file.
 
 You can also add a VIP to any player, as long as you know its unique ID.  
-Hint : You'd better use either Live or Game views, or even the player's profile to do so, as it won't need you to know/enter the ID.
+You may prefer using the dedicated VIP ("star") icon on Live or Game views, or even the player's profile to do so, as it won't need you to know/enter the ID.
 
 ## Manage Console Admins
 
@@ -262,6 +262,11 @@ This is a text that displays this first line\nAnd this second line.
 ```
 
 ## Add player to watchlist
+
+If you have set [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks), you'll get a new Discord post (and ping if configured) for any watchlisted player that enters the server.
+
+Hint : You may prefer using the dedicated watchlist icon on either Live or Game views, or even the player's profile, as it won't need you to know/enter the player's ID. 
+
 ## Manage services
 ## Auto votekick
 ## Camera notification
