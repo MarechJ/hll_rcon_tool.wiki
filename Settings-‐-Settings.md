@@ -94,7 +94,7 @@ You can use the same {variables} as in the [Welcome Message](https://github.com/
 The VIPs are stored in a file, on your game server itself.  
 Here you can download or upload a backup of this file.
 
-You can either add a VIP to any player, as long as you know its unique ID.  
+You can also add a VIP to any player, as long as you know its unique ID.  
 Hint : You'd better use either Live or Game views, or even the player's profile to do so, as it won't need you to know/enter the ID.
 
 ## Manage Console Admins
@@ -123,6 +123,20 @@ The number of queue slots.
 Min : 1  
 Max : 6
 
+### Autobalance threshold
+
+### Maximum ping (ms)
+
+### Vip slots
+
+### Auto balance enabled
+
+### Vote kicks allowed
+
+### Vote kick threshold
+
+### Profanities
+
 # Advanced RCON Settings
 ## Automated broadcast cycle
 
@@ -150,7 +164,10 @@ ie :
 ```
 You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#welcome-message).
 
-## Stored Messages  
+## Stored Messages
+
+xxx
+
 ### Personal Messages
 ### Shared Standard Messages
 ## Add player to watchlist
