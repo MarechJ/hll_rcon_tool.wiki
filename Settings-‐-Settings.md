@@ -283,7 +283,7 @@ Full description of the service's features can be found in the [Autosettings](ht
 
 Here you'll set the conditions to enable/disable the [votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vote-kicks-allowed) feature.
 
-That will observe the number of ingame OR online moderators and enable/disable the votekick.
+That will observe the number of ingame OR online moderators and enable/disable the votekick accordingly.
 
 Ingame moderators are those who are actually playing the game on the server.  
 Online moderators ar those who are logged in CRCON's interface.
