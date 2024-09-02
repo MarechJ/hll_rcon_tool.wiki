@@ -43,7 +43,9 @@ Be advised you can't choose the text formatting.
 It will be displayed left-aligned in game, and centered in the deployment screen.
 
 Please keep in mind every change made in this text will trigger another display of it ingame.  
-These are quite annoying for the players, as the text hides the left side of the screen.  
+These are quite annoying for the players, as the text hides the left side of the screen.
+
+If you want to say something to all the players, prefer using a [broadcast message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#broadcast-message) (see below).
 
 ## Broadcast Message
 ## Manage VIPs
