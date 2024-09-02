@@ -299,7 +299,19 @@ as it will display the cam message, then the default text some seconds after,
 hiding the left-part of all the players screen two times on each camera entrance.
 
 ## Real VIP
+
+This is a legacy option that shouldn't be used.  
+You can set a "min" and "max" VIP slots that will allow VIP players to enter.
+
+Note that [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vip-slots) are more efficient.
+
 ## Server name
+
+If your game server is hosted on GTX (maybe on others [to be confirmed], as long as they allow SFTP to your files), you can set SFTP credentials in your `env.` file (refer to the [installation ](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#3-create-configuration-file-env)procedure).  
+Then you'ill be able to change the server name without restarting it.
+
+Note the new name will only be visible after a map change.
+
 ## Autosettings
 
 # More Options
