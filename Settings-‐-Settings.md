@@ -10,13 +10,13 @@
         - [Teamswitch cooldown (minutes)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#teamswitch-cooldown-minutes)
         - [Idle autokick (minutes)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#idle-autokick-minutes)
         - [Max queue lenght](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#max-queue-lenght)
-        - Autobalance threshold
-        - Maximum ping (ms)
-        - Vip slots
-        - Auto balance enabled
-        - Vote kicks allowed
-        - Vote kick threshold
-        - Profanities
+        - [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#autobalance-threshold)
+        - [Maximum ping (ms)](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#maximum-ping-ms)
+        - [Vip slots](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vip-slots)
+        - [Auto balance enabled](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#auto-balance-enabled)
+        - [Vote kicks allowed](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vote-kicks-allowed)
+        - [Vote kick threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vote-kick-threshold)
+        - [Profanities](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#profanities)
 * [Advanced RCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#advanced-rcon-settings)
     - [Automated broadcast cycle](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#automated-broadcast-cycle)
     - [Stored Messages](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#stored-messages)  
