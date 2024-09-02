@@ -126,10 +126,14 @@ Min : 1
 Max : 6  
 Recommended : 6
 
+### Auto balance enabled
+
+Enable/disable the [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#auto-balance-enabled) (see below).
+
 ### Autobalance threshold
 
 The maximum difference in the number of players in the two teams.  
-Min : 0 (disabled : the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
+Min : 0 (the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
 Max : 50 (so you could have 99 players in Axis and 1 in Allies)  
 Recommended : 2-5
 
@@ -148,17 +152,16 @@ The number of slots that will remain free to permit your VIP players to enter wi
 
 This one is a bit tricky, as CRCON uses a clever way to manage the free VIP slots :  
 Any VIP player will be allowed to enter at once as long as there is a free VIP slot.  
-When entered, he will get a "non VIP" slot from a player that leaves the server, thus freeing the VIP slot for the next VIP player to enter.
+When entered, he will get a "non VIP" slot as soon as a player will leave the server, thus freeing the VIP slot for the next VIP player to enter.
 
-So, you can set only ONE VIP slot and still be able to satisfy all your VIP players : as long as there's non VIP players on the server, the VIP slot will always be free.
+So, you can set only ONE VIP slot and still be able to satisfy all your VIP players : as long as there's non VIP players on the server, the VIP slot will always be free.  
+This behavior has been verified on a game server with >40 VIPs that is 99% full during 10 hours a day.
 
-Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot, but...).
+Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot...).
 
 Min : 0 (disabled)  
 Max : 100 (only VIP players can enter)  
 Recommended : 1
-
-### Auto balance enabled
 
 ### Vote kicks allowed
 
