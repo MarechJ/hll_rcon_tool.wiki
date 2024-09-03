@@ -220,10 +220,11 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
 (delete the red comments if you intend to use this as a template)
 
 As you can define multiple rules, be careful about overlapping conditions.  
-If, for example, you set :  
-- "if `player_count` is 0 < x < 50, set the parameter value to x" in a first condition,  
-- and "if `player_count` is 40 < x < 100, set the parameter value to y" in a second one,  
-Your two rules conditions will be met when `player_count` is 41 <= x <= 49.  
+If, for example, you set two rules, with these conditions :  
+- Rule 1 : "if `player_count` is 0 < x < 50, set the parameter value to x" ;  
+- Rule 2 : "if `player_count` is 40 < x < 100, set the parameter value to y".
+
+...Your two rules conditions will be met when `player_count` is 41 <= x <= 49.  
 During that time, if you set `can_invoke_multiple_rules` to `true`, the second rule will prevail (value = x).  
 if you set `can_invoke_multiple_rules` to `false`, only the first rule will be applied (value = y).
 
