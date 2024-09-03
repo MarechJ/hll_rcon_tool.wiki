@@ -219,7 +219,7 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
 ```
 (delete the red comments if you intend to use this as a template)
 
-You can define multiple rules but be careful about overlapping conditions.  
+As you can define multiple rules, be careful about overlapping conditions.  
 If, for example, you set :  
 - "`player_count` must be 0 < x < 50" in a first condition,  
 - and "`player_count` must be 40 < x < 100" in a second one,  
