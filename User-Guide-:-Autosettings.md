@@ -126,7 +126,7 @@ Here is an usual set of "defaults" commands :
 
 Now we've set the "defaults" parameters, it's time to unleash the real power of autosettings !
 
-"rules" are set of "commands" that will be applied when defined "conditions" are met.
+A "rule" is a set of "commands" that will be applied when defined "conditions" are met.
 
 Different conditions are available : 
 - `player_count` : the number of connected players, expressed from a "min" and a "max".  
@@ -218,6 +218,14 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
 }
 ```
 (delete the red comments if you intend to use this as a template)
+
+You can define multiple rules but be careful about overlapping conditions.  
+If, for example, you set :  
+- "`player_count` must be 0 < x < 50" in a first condition,  
+- and "`player_count` must be 40 < x < 100" in a second one,  
+Your two rules conditions will be met when `player_count` is 41 <= x <= 49.  
+During that time, if you set `can_invoke_multiple_rules` to `true`, the second rule will prevail.  
+if you set `can_invoke_multiple_rules` to `false`, only the first rule will be applied.
 
 ## Uses cases
 
