@@ -207,7 +207,7 @@ ie :
 ```
 60 This is a first thing to broadcast
 30 This is a second thing to broadcast
-50 This is a third thing to braodcast
+50 This is a third thing to broadcast
 ```  
 Here, the first broadcast will be displayed ONCE, then disappear.  
 The second line will appear 60 seconds later.  
