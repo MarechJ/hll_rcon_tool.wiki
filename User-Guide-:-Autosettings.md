@@ -130,7 +130,7 @@ A "rule" is a set of "commands" that will be applied when defined "conditions" a
 
 Different conditions are available : 
 - `player_count` : the number of connected players, expressed from a "min" and a "max".  
-  You can inverse the condition using the "not" parameter.
+  You can invert the condition using the "not" parameter.
   ```json
   "player_count": {
     "min": 0,
@@ -139,7 +139,7 @@ Different conditions are available :
   }
   ```
 - `online_mods` : the number of moderators logged in a CRCON session, expressed from a "min" and a "max".  
-  You can inverse the condition using the "not" parameter.
+  You can invert the condition using the "not" parameter.
   ```json
   "online_mods": {
     "min": 0,
@@ -148,7 +148,7 @@ Different conditions are available :
   }
   ```
 - `ingame_mods` : the number of moderators connected on server, expressed from a "min" and a "max".  
-  You can inverse the condition using the "not" parameter.
+  You can invert the condition using the "not" parameter.
   ```json
   "ingame_mods": {
     "min": 0,
@@ -157,7 +157,7 @@ Different conditions are available :
   }
   ```
 - `current_map` : a list of maps in which we'll search for the current one.  
-  You can inverse the condition using the "not" parameter.
+  You can invert the condition using the "not" parameter.
   ```json
   "current_map": {
     "maps": [
@@ -168,7 +168,7 @@ Different conditions are available :
   }
   ```  
 - `time_of_day` : a time period, expressed from a "min" and a "max" hour.
-  You can inverse the condition using the "not" parameter.
+  You can invert the condition using the "not" parameter.
   ```json
   "time_of_day": {
     "min": "00:00",
@@ -178,6 +178,34 @@ Different conditions are available :
   }
   ```
   You'll find your timezone code here : [https://utctime.info/timezone/](https://utctime.info/timezone/)
+
+**Using the `not` parameter**
+
+Each condition can be inverted with the special parameter `"not": true`.  
+The main use of it is for the `time_of_day` condition.
+
+For example :  
+You want to set some parameters during night hours (10pm to 5am).  
+As you cant set a `min` value higher than the `max` value, you can't define such a condition : 
+```json
+(this one won't work)
+"time_of_day": {
+  "min": "22:00",
+  "max": "5:00",
+  "timezone": "UTC"
+}
+```
+
+So, here comes `not` to the rescue :  
+We define the "other part" of the day (5am to 10pm), then invert it, making it "10pm to 5am" :  
+```json
+"time_of_day": {
+  "min": "5:00",
+  "max": "22:00",
+  "timezone": "UTC",
+  "not": true
+}
+```
 
 To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
 
