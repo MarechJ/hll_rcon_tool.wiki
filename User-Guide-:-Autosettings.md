@@ -129,6 +129,12 @@ Now we've set the "defaults" parameters, it's time to unleash the real power of 
 
 Different conditions are available : 
 - `player_count` : the number of connected players, expressed from a "min" and a "max" ;
+  ```json
+  "player_count": {
+    "max": 39,
+    "min": 0
+  }
+  ```
 - `online_mods` : the number of moderators logged in a CRCON session, expressed from a "min" and a "max" ;
 - `ingame_mods` : the number of moderators connected on server, expressed from a "min" and a "max" ;
 - `current_map` : the current map name ;
