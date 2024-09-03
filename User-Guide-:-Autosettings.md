@@ -576,3 +576,4 @@ You have to set them in "commands" parts, like this :
   ]
 }
 ```
+You can have different whitelists according to different rules conditions, exactly as map rotations.
