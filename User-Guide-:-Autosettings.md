@@ -193,20 +193,21 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
   "rules": [
 
     { <-- open a ruleset
-
       "commands": { <-- open a commands set
+
         "set_idle_autokick_time": {
           "minutes": 0
         }
-      }, <-- close the commands set
 
+      }, <-- close the commands set
       "conditions": { <-- open a conditions set
+
         "player_count": {
           "max": 39,
           "min": 0
         }
-      } <-- close the conditions set
 
+      } <-- close the conditions set
     } <-- close the ruleset
 
   ],
