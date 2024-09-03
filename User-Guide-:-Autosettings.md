@@ -23,7 +23,8 @@ They're able to change almost any setting in CRCON.
 
 They're stored as a unique text string that must obey the JSON syntax.  
 As the text could be quite large, we advise you use a JSON syntax verifier when editing it.  
-For example : [https://jsonlint.com/](https://jsonlint.com/)
+For example : [https://jsonlint.com/](https://jsonlint.com/).  
+The CRCON interface won't let you save your autosettings if they contain any syntax error.
 
 ## Main structure
 
