@@ -225,8 +225,8 @@ If, for example, you set two rules, with these conditions :
 - Rule 2 : "if `player_count` is 40 < x < 100, set the parameter value to y".
 
 ...Your two rules conditions will be met when `player_count` is 41 <= x <= 49.  
-During that time, if you set `can_invoke_multiple_rules` to `true`, the second rule will prevail (value = x).  
-if you set `can_invoke_multiple_rules` to `false`, only the first rule will be applied (value = y).
+During that time, if you set `can_invoke_multiple_rules` to `true`, the second rule will prevail (value = y).  
+if you set `can_invoke_multiple_rules` to `false`, only the first rule will be applied (value = x).
 
 ## Uses cases
 
