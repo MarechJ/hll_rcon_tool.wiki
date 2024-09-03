@@ -21,6 +21,8 @@ Autosettings contains a set of parameters and commands that will be automaticall
 They're able to change almost any setting in CRCON.  
 (You can see the "auto_settings_capable" endpoints on the `/api/get_api_documentation` endpoint).
 
+If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services), autosettings will always have the precedence over whatever you've manually set in the main [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) page.
+
 They're stored as a unique text string that must obey the JSON syntax.  
 As the text could be quite large, we advise you use a JSON syntax verifier when editing it.  
 For example : [https://jsonlint.com/](https://jsonlint.com/).  
@@ -117,7 +119,6 @@ Here is an usual set of "defaults" commands :
   "_available_conditions": {}
 }
 ```
-If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services), autosettings will always have the precedence over whatever you've manually set in the main [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) page.
 
 ### Rules (commands and conditions)
 ## Uses cases
