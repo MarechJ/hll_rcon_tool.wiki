@@ -268,8 +268,9 @@ If you have set [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wi
 Hint : You may prefer using the dedicated watchlist ("eye") icon on either Live or Game views, or even the player's profile, as it won't need you to know/enter the player's ID. 
 
 ## Manage services
-CRCON relies on differents services to run.  
-These switches enable/disable them on the fly, so you don't have to reload/restart the whole CRCON on your VPS.
+CRCON relies on different services to run.  
+These switches enable/disable them on the fly, so you don't have to reload/restart the whole CRCON on your VPS.  
+Don't try to enable/disable them if you don't know what they do, as the CRCON needs them to work as intended.
 
 ## Auto votekick
 
