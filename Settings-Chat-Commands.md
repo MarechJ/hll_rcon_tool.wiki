@@ -1,6 +1,8 @@
 # Chat Commands
 We've got an exciting new feature for you, you can now create your own custom chat commands (from a limited but will grow in the future set of info) (thanks to myself, @ElGuillermo and @FlorianSW for all their work on it)
 
+Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
+
 * They're configured under `Settings > Chat Commands`
 * Command words must start with either the `!` or `@` commands 
   * `?` is automatically available and will describe the command when triggered
