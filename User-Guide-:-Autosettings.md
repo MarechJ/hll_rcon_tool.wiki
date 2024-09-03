@@ -10,7 +10,7 @@
             - [Using the 'not' parameter](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#using-the-not-parameter)
             - [Syntax](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#syntax)
     - [Uses cases](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#uses-cases)
-        - [Seeding or seeded](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#seeding-or-seeded)
+        - [Map rotation based on the number of players (seed)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-the-number-of-players-seed)
         - [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
         - [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
 
