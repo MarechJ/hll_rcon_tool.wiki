@@ -265,7 +265,7 @@ if you set `can_invoke_multiple_rules` to `false`, only the first rule will be a
 
 ## Uses cases
 
-### Seeding or seeded
+### Map rotation based on the number of players (seed)
 As you're trying to seed your server up to 40 players :  
 - you do not want the "hard" maps to appear ;
 - you do not want the idle players to be kicked ;
