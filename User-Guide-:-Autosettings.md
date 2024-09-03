@@ -13,6 +13,7 @@
         - [Map rotation based on the number of players (seed)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-the-number-of-players-seed)
         - [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
         - [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
+        - Votemap whitelist
 
 # User Guide : Autosettings
 
@@ -551,3 +552,8 @@ So, that would give something like :
   "_available_conditions": {}
 }
 ```
+
+### Votemap whitelist
+CRCON allows the players to choose the next map to be played.  
+Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
+
