@@ -311,10 +311,8 @@ Note the new name will only be visible after a map change.
 
 Autosettings is a set of different commands that are being applied when conditions are met.  
 They have the ability to control almost all the CRCON's features in one place.  
-ie :  
-You can have different parameters (Idle autokick, Autobalance threshold, etc) according to different hours of the day and/or the number of players on the server.
 
-Full description of the service's features can be found on the [Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings) page.
+Full description of the service's features can be found on the [User Guide : Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings) page.
 
 # More Options
 
