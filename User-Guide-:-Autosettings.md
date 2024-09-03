@@ -226,11 +226,11 @@ As you're trying to seed your server up to 40 players :
 - you want allow the players to change team every 5 min ;
 - you want a broadcast message to remind the server is in seed time.
 
-So either can : 
-- (method 1) set 2 rulesets : 
+So you either can : 
+- **(method 1)** set 2 rulesets : 
   - one for 0-39 players ingame ;
   - another one for 40-100 players ingame.
-- (method 2) set defaults to the "seeded" conditions and one ruleset that will prevail the defaults if there is less than 40 players ingame.
+- **(method 2)** set defaults to the "seeded" conditions and one ruleset that will prevail the defaults if there is less than 40 players ingame.
 
 ```json
 {
