@@ -45,6 +45,7 @@ So here is a blank autosettings set, with the empty main branches :
 - `always_apply_defaults` (true/false) defines if the default parameters values are to be applied whatever the rules say.  
 - `can_invoke_multiple_rules` (true/false) allows multiple rules to be applied when their conditions are met.  
 If set to `False`, only the first rule whose conditions are met is applied.
+- `_available_commands` and `_available_conditions` may contain templates. These aren't used for real and can stay empty.
 
 ### Defaults
 ### Rules (commands and conditions)
