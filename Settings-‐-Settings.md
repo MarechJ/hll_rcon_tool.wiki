@@ -317,7 +317,7 @@ Note the new name will only be visible after a map change.
 
 ## Autosettings
 
-xxx
+Please refer to the dedicated [User Guide : Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings) page.
 
 # More Options
 
