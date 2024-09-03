@@ -128,6 +128,8 @@ Now we've set the "defaults" parameters, it's time to unleash the real power of 
 
 A "rule" is a set of "commands" that will be applied when defined "conditions" are met.
 
+#### Conditions
+
 Different conditions are available : 
 - `player_count` : the number of connected players, expressed from a "min" and a "max".  
   You can invert the condition using the "not" parameter.
@@ -179,14 +181,14 @@ Different conditions are available :
   ```
   You'll find your timezone code here : [https://utctime.info/timezone/](https://utctime.info/timezone/)
 
-**Using the `not` parameter**
+#### Using the `not` parameter
 
 Each condition can be inverted with the special parameter `"not": true`.  
 The main use of it is for the `time_of_day` condition.
 
 For example :  
 You want to set some parameters during night hours (10pm to 5am).  
-As you cant set a `min` value higher than the `max` value, you can't define such a condition : 
+As you can't set a `min` value higher than the `max` value, you can't define such a condition : 
 ```json
 (this one won't work)
 "time_of_day": {
@@ -206,6 +208,8 @@ We define the "other part" of the day (5am to 10pm), then invert it, making it "
   "not": true
 }
 ```
+
+#### Syntax
 
 To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
 
