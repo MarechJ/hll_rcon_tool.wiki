@@ -79,6 +79,45 @@ ie : if you want to set a "Max queue length" of 6 :
 }
 ```
 
+Here is an usual set of "defaults" commands : 
+```json
+{
+  "always_apply_defaults": true,
+  "can_invoke_multiple_rules": true,
+  "defaults": {
+
+    "set_profanities": {
+      "profanities": [
+        "f-word",
+        "n-word"
+      ]
+    },
+    "set_queue_length": {
+      "value": 6
+    },
+    "set_vip_slots_num": {
+      "value": 1
+    },
+    "set_max_ping_autokick": {
+      "max_ms": 600
+    },
+    "set_autobalance_enabled": {
+      "value": true
+    },
+    "set_map_shuffle_enabled": {
+      "enabled": false
+    },
+    "set_autobalance_threshold": {
+      "max_diff": 2
+    }
+
+  },
+  "rules": [],
+  "_available_commands": {},
+  "_available_conditions": {}
+}
+```
+
 ### Rules (commands and conditions)
 ## Uses cases
 ### Seeding or seeded
