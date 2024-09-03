@@ -128,17 +128,55 @@ Now we've set the "defaults" parameters, it's time to unleash the real power of 
 "rules" are set of "commands" that will be applied when defined "conditions" are met.
 
 Different conditions are available : 
-- `player_count` : the number of connected players, expressed from a "min" and a "max" ;
+- `player_count` : the number of connected players, expressed from a "min" and a "max".  
+  You can inverse the condition using the "not" parameter.
   ```json
   "player_count": {
+    "min": 0,
     "max": 39,
-    "min": 0
+    "not": false
   }
   ```
-- `online_mods` : the number of moderators logged in a CRCON session, expressed from a "min" and a "max" ;
-- `ingame_mods` : the number of moderators connected on server, expressed from a "min" and a "max" ;
-- `current_map` : the current map name ;
+- `online_mods` : the number of moderators logged in a CRCON session, expressed from a "min" and a "max".  
+  You can inverse the condition using the "not" parameter.
+  ```json
+  "online_mods": {
+    "min": 0,
+    "max": 5,
+    "not": false
+  }
+  ```
+- `ingame_mods` : the number of moderators connected on server, expressed from a "min" and a "max".  
+  You can inverse the condition using the "not" parameter.
+  ```json
+  "ingame_mods": {
+    "min": 0,
+    "max": 5,
+    "not": false
+  }
+  ```
+- `current_map` : a list of maps in which we'll search for the current one.  
+  You can inverse the condition using the "not" parameter.
+  ```json
+  "current_map": {
+    "maps": [
+      "stmariedumont_warfare",
+      "carentan_warfare"
+    ],
+    "not": false
+  }
+  ```  
 - `time_of_day` : a time period, expressed from a "min" and a "max" hour.
+  You can inverse the condition using the "not" parameter.
+  ```json
+  "time_of_day": {
+    "min": "00:00",
+    "max": "24:00",
+    "timezone": "UTC",
+    "not": false
+  }
+  ```
+  You'll find your timezone code here : [https://utctime.info/timezone/](https://utctime.info/timezone/)
 
 To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
 
