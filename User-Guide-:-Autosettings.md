@@ -465,9 +465,11 @@ You'd like to have a different map set during night hours
         }
       },
       "conditions": {
-        "player_count": {
-          "max": 100,
-          "min": 40
+        "time_of_day": {
+          "min": "5:00",
+          "max": "22:00",
+          "timezone": "UTC",
+          "not": true
         }
       }
     }
