@@ -271,14 +271,6 @@ Hint : You may prefer using the dedicated watchlist ("eye") icon on either Live 
 CRCON relies on differents services to run.  
 These switches enable/disable them on the fly, so you don't have to reload/restart the whole CRCON on your VPS.
 
-### Autosettings
-Autosettings is a set of different commands that are being applied when conditions are met.  
-They have the ability to control almost all the CRCON's features in one place.  
-ie :  
-You can have different parameters (Idle autokick, Autobalance threshold, etc) according to different hours of the day and/or the number of players on the server.
-
-Full description of the service's features can be found on the [Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings) page.
-
 ## Auto votekick
 
 Here you'll set the conditions to enable/disable the [votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#vote-kicks-allowed) feature.
@@ -317,7 +309,12 @@ Note the new name will only be visible after a map change.
 
 ## Autosettings
 
-Please refer to the dedicated [User Guide : Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings) page.
+Autosettings is a set of different commands that are being applied when conditions are met.  
+They have the ability to control almost all the CRCON's features in one place.  
+ie :  
+You can have different parameters (Idle autokick, Autobalance threshold, etc) according to different hours of the day and/or the number of players on the server.
+
+Full description of the service's features can be found on the [Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings) page.
 
 # More Options
 
