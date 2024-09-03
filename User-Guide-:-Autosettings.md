@@ -545,7 +545,7 @@ So, that would give something like :
           "min": 0
         }
       }
-    },
+    }
   ],
   "_available_commands": {},
   "_available_conditions": {}
