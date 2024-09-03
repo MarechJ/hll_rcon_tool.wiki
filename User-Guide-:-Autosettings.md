@@ -117,7 +117,7 @@ Here is an usual set of "defaults" commands :
   "_available_conditions": {}
 }
 ```
-If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services), autosettings will always be applied, whatever you manually set in the main [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) page.
+If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services), autosettings will always have the precedence over whatever you've manually set in the main [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) page.
 
 ### Rules (commands and conditions)
 ## Uses cases
