@@ -558,13 +558,14 @@ CRCON allows the players to choose the next map to be played.
 
 Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
 
-A game server can either run a maps rotation, or offer the players to choose the next map they'll be playing on.
+A game server can either run a maps rotation, or offer the players to choose the next map they'll be playing on.  
+You CAN'T mix map rotation and votemap : enabling votemap will erase your defined rotations.
 
 You first have to enable and tune the [Votemap feature in the Map manager](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager#votemap).  
 Then you'll have to decide what will be the available maps in a "whitelist".
 
 At the time of the release of CRCON v10.3.0, whitelists can only be defined via autosettings.  
-Defining a whitelists is similar as map rotation lists : 
+Defining a whitelists is similar as map rotation lists :  
 You have to set them in "commands" parts, like this :
 ```json
 "set_votemap_whitelist": {
