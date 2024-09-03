@@ -8,7 +8,6 @@
         - [Rules (commands and conditions)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions)
     - [Uses cases](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#uses-cases)
         - [Seeding or seeded](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#seeding-or-seeded)
-        - [Map rotation based on number of players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players)
         - [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
         - [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
 
@@ -386,6 +385,5 @@ So you either can :
 }
 ```
 
-### Map rotation based on number of players
 ### Map rotation based on time of day
 ### Map rotation based on number of players + time of day
