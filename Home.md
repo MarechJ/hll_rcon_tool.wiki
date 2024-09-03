@@ -72,7 +72,7 @@ There's a LOT of new cool features that could be added, I'd be happy to walk thr
   * [Map rotation based on number of players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players)
   * [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
   * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
-  * Votemap whitelist
+  * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
 
 **Developer Guides**
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
