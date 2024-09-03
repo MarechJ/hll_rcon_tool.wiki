@@ -62,7 +62,8 @@ We usually find here the main [server parameters](https://github.com/MarechJ/hll
 - Vip slots ;
 - Vote kick threshold.
 
-To define a parameter, you have to put its corresponding API command in the "defaults" branch.  
+To define a parameter, you have to put its corresponding API command in the "defaults" branch.
+
 ie : if you want to set a "Max queue length" of 6 : 
 ```json
 {
@@ -121,6 +122,21 @@ Here is an usual set of "defaults" commands :
 ```
 
 ### Rules (commands and conditions)
+
+Now we've set the "defaults" parameters, it's time to unleash the real power of autosettings !
+
+"rules" are set of "commands" that will be applied when defined "conditions" are met.
+
+Different conditions are available : 
+- `player_count` : the number of connected players ;
+- `online_mods` : the number of moderators logged in a CRCON session ;
+- `ingame_mods` : the number of moderators connected on server ;
+- `current_map` : the current map name ;
+- `time_of_day` : a time period, expressed from a "min" and a "max" hour
+
+To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
+
+
 ## Uses cases
 ### Seeding or seeded
 ### Map rotation based on number of players
