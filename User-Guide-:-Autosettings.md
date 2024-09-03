@@ -237,7 +237,7 @@ So you either can :
 ```json
 {
   "always_apply_defaults": true,
-  "can_invoke_multiple_rules": true,
+  "can_invoke_multiple_rules": false,
   "defaults": {
     "set_queue_length": {
       "value": 6
@@ -261,7 +261,6 @@ So you either can :
   "rules": [
     {
       "commands": {
-
         "set_maprotation": {
           "map_names": [
             "stmariedumont_warfare",
@@ -278,21 +277,16 @@ So you either can :
         "set_broadcast": {
           "message": "The server is seeding until 40 players are connected."
         }
-
       },
       "conditions": {
-
         "player_count": {
           "max": 39,
           "min": 0
         }
-
       }
     },
-
     {
       "commands": {
-
         "set_maprotation": {
           "map_names": [
             "elalamein_warfare",
@@ -306,18 +300,14 @@ So you either can :
         "set_team_switch_cooldown": {
           "minutes": 10
         }
-
       },
       "conditions": {
-
         "player_count": {
           "max": 100,
           "min": 40
         }
-
       }
     }
-
   ],
   "_available_commands": {},
   "_available_conditions": {}
