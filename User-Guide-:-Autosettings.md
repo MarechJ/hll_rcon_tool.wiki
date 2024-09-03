@@ -15,6 +15,16 @@
 # User Guide : Autosettings
 
 ## What it is and what it is for
+
+Autosettings contains a set of parameters and commands that will be automatically applied when defined conditions are met.
+
+They're able to change almost any setting in CRCON.  
+(You can see the "auto_settings_capable" endpoints on the `/api/get_api_documentation` endpoint).
+
+They're stored as a unique text string that must obey the JSON syntax.  
+As the text could be quite large, we advise you use a JSON syntax verifier when editing it.  
+For example : [https://jsonlint.com/](https://jsonlint.com/)
+
 ## Main structure
 ### Defaults
 ### Rules (commands and conditions)
