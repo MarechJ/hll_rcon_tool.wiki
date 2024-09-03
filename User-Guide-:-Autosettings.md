@@ -136,6 +136,42 @@ Different conditions are available :
 
 To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
 
+ie :  
+You want to set your "Idle autokick" time to 0 when there is less than 40 players connected.
+```json
+{
+  "always_apply_defaults": true,
+  "can_invoke_multiple_rules": true,
+  "defaults": {
+
+    (default command set)
+
+  },
+  "rules": [
+
+    {
+
+      "commands": {
+        "set_idle_autokick_time": {
+          "minutes": 0
+        }
+      },
+
+      "conditions": {
+        "player_count": {
+          "max": 39,
+          "min": 0
+        }
+      }
+
+    }
+
+  ],
+  "_available_commands": {},
+  "_available_conditions": {}
+}
+```
+
 
 ## Uses cases
 ### Seeding or seeded
