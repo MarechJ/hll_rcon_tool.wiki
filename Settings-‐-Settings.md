@@ -81,7 +81,7 @@ Please keep in mind every change made in this text will trigger another display 
 That includes the changes triggered when using {variables}.
 This IS quite annoying for the players, as the displayed text hides the left side of their screen.
 
-So : prefer a static, without any {variable} text.
+So : prefer a static message, without any {variable} text.
 
 If you want to say something fast to all the players, prefer using a [broadcast message](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#broadcast-message) (see below).
 
