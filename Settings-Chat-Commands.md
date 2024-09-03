@@ -12,7 +12,7 @@ Chat commmands are in the form below, the `message` is what will be sent to the 
 **The message variables** must be enclosed in brackets like `{last_nemesis_weapon}` and you can only use ones from the list below.
 
 (a partially snipped example of a specific configured chat command word)
-```
+```json
 {
   "words": [
     "!wkm",
