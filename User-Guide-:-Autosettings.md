@@ -29,10 +29,10 @@ The CRCON interface won't let you save your autosettings if they contain any syn
 ## Main structure
 
 The set has two main branches :
-- `defaults` parameters ;
-- `rules`, containing commands to be executed when various conditions are met.
+- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults) parameters ;
+- [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
 
-So here is a blank autosettings set, with the empty main branches :  
+Here is a blank autosettings set, with the empty main branches :  
 ```json
 {
   "always_apply_defaults": true,
@@ -49,6 +49,36 @@ If set to `False`, only the first rule whose conditions are met is applied.
 - `_available_commands` and `_available_conditions` may contain templates. These aren't used for real and can stay empty.
 
 ### Defaults
+
+Here you can define the default parameters settings that will be applied on your game server.
+
+We usually find here the main [server parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#server-parameters) values that should be applied at all time :
+- Max queue length ;
+- Auto balance enabled ;
+- Autobalance threshold ;
+- Maximum ping (ms) ;
+- Vip slots ;
+- Vote kick threshold.
+
+To define a parameter, you have to put its corresponding API command in the "defaults" branch.  
+ie : if you want to set a "Max queue length" of 6 : 
+```json
+{
+  "always_apply_defaults": true,
+  "can_invoke_multiple_rules": true,
+  "defaults": {
+
+    "set_queue_length": {
+      "value": 6
+    } 
+
+  },
+  "rules": [],
+  "_available_commands": {},
+  "_available_conditions": {}
+}
+```
+
 ### Rules (commands and conditions)
 ## Uses cases
 ### Seeding or seeded
