@@ -485,3 +485,69 @@ So, that would give something like :
  - "Easy" maps during night hours" ;
  - "Easy + hard maps during day time" ;
  - "Skirmish maps if there's less than 40 players, whatever the time".
+```json
+{
+  "always_apply_defaults": false,
+  "can_invoke_multiple_rules": true,
+  "defaults": {
+    "set_maprotation": {
+      "map_names": [
+        "stmariedumont_warfare",
+        "stmereeglise_warfare",
+        "carentan_warfare",
+        "elalamein_warfare",
+        "foy_warfare",
+        "kursk_warfare"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "commands": {
+        "set_maprotation": {
+          "map_names": [
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "carentan_warfare"
+          ]
+        },
+        "set_broadcast": {
+          "message": "Night time map rotation"
+        }
+      },
+      "conditions": {
+        "time_of_day": {
+          "min": "5:00",
+          "max": "22:00",
+          "timezone": "UTC",
+          "not": true
+        }
+      }
+    },
+    {
+      "commands": {
+        "set_maprotation": {
+          "map_names": [
+            "mortain_skirmish_day",
+            "mortain_skirmish_overcast",
+            "SMDM_S_1944_Day_P_Skirmish",
+            "SMDM_S_1944_Night_P_Skirmish",
+            "SMDM_S_1944_Rain_P_Skirmish"
+          ]
+        },
+        "set_broadcast": {
+          "message": "Less than 40 players ingame - Only skirmish maps"
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 39,
+          "min": 0
+        }
+      }
+    },
+  ],
+  "_available_commands": {},
+  "_available_conditions": {}
+}
+```
