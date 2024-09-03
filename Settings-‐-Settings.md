@@ -286,7 +286,7 @@ Here you'll set the conditions to enable/disable the [votekick](https://github.c
 That will observe the number of ingame OR online moderators and enable/disable the votekick accordingly.
 
 Ingame moderators are those who are actually playing the game on the server.  
-Online moderators ar those who are logged in CRCON's interface.
+Online moderators are those who are logged in CRCON's interface.
 
 ## Camera notification
 
