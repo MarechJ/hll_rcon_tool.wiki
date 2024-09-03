@@ -232,6 +232,8 @@ So you either can :
   - another one for 40-100 players ingame.
 - **(method 2)** set defaults to the "seeded" conditions and one ruleset that will prevail the defaults if there is less than 40 players ingame.
 
+**Method 1**
+
 ```json
 {
   "always_apply_defaults": true,
@@ -286,7 +288,36 @@ So you either can :
         }
 
       }
+    },
+
+    {
+      "commands": {
+
+        "set_maprotation": {
+          "map_names": [
+            "elalamein_warfare",
+            "foy_warfare",
+            "kursk_warfare"
+          ]
+        },
+        "set_idle_autokick_time": {
+          "minutes": 10
+        },
+        "set_team_switch_cooldown": {
+          "minutes": 10
+        }
+
+      },
+      "conditions": {
+
+        "player_count": {
+          "max": 100,
+          "min": 40
+        }
+
+      }
     }
+
   ],
   "_available_commands": {},
   "_available_conditions": {}
