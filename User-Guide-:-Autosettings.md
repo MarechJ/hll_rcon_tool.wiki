@@ -480,7 +480,7 @@ You'd like to have a different map set during night hours
 ```
 
 ### Map rotation based on number of players + time of day
-You'd like to have a different map set during night hours, and aslo according to the number of players.
+You'd like to have a different map set during night hours, and aslo according to the number of players.  
 So, that would give something like : 
  - "Easy" maps during night hours" ;
  - "Easy + hard maps during day time" ;
