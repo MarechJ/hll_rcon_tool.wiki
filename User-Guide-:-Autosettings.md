@@ -217,9 +217,76 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
 ```
 (delete the red comments if you intend to use this as a template)
 
-
 ## Uses cases
+
 ### Seeding or seeded
+As you're trying to seed your server up to 40 players :  
+- you do not want the "hard" maps to appear ;
+- you do not want the idle players to be kicked ;
+- you want allow the players to change team every 5 min ;
+- you want a broadcast message to remind the server is in seed time.
+
+```json
+{
+  "always_apply_defaults": true,
+  "can_invoke_multiple_rules": true,
+  "defaults": {
+    "set_queue_length": {
+      "value": 6
+    },
+    "set_vip_slots_num": {
+      "value": 1
+    },
+    "set_max_ping_autokick": {
+      "max_ms": 600
+    },
+    "set_autobalance_enabled": {
+      "value": true
+    },
+    "set_map_shuffle_enabled": {
+      "enabled": false
+    },
+    "set_autobalance_threshold": {
+      "max_diff": 2
+    }
+  },
+  "rules": [
+    {
+      "commands": {
+
+        "set_maprotation": {
+          "map_names": [
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "carentan_warfare"
+          ]
+        },
+        "set_idle_autokick_time": {
+          "minutes": 0
+        },
+        "set_team_switch_cooldown": {
+          "minutes": 5
+        },
+        "set_broadcast": {
+          "message": "The server is seeding until 40 players are connected."
+        }
+
+      },
+      "conditions": {
+
+        "player_count": {
+          "max": 39,
+          "min": 0
+        }
+
+      }
+    }
+  ],
+  "_available_commands": {},
+  "_available_conditions": {}
+}
+```
+
 ### Map rotation based on number of players
 ### Map rotation based on time of day
 ### Map rotation based on number of players + time of day
