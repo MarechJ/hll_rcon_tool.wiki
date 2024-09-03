@@ -128,11 +128,11 @@ Now we've set the "defaults" parameters, it's time to unleash the real power of 
 "rules" are set of "commands" that will be applied when defined "conditions" are met.
 
 Different conditions are available : 
-- `player_count` : the number of connected players ;
-- `online_mods` : the number of moderators logged in a CRCON session ;
-- `ingame_mods` : the number of moderators connected on server ;
+- `player_count` : the number of connected players, expressed from a "min" and a "max" ;
+- `online_mods` : the number of moderators logged in a CRCON session, expressed from a "min" and a "max" ;
+- `ingame_mods` : the number of moderators connected on server, expressed from a "min" and a "max" ;
 - `current_map` : the current map name ;
-- `time_of_day` : a time period, expressed from a "min" and a "max" hour
+- `time_of_day` : a time period, expressed from a "min" and a "max" hour.
 
 To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
 
