@@ -433,4 +433,48 @@ So you either can :
 ```
 
 ### Map rotation based on time of day
+You'd like to have a different map set during night hours
+```json
+{
+  "always_apply_defaults": false,
+  "can_invoke_multiple_rules": false,
+  "defaults": {
+    "set_maprotation": {
+      "map_names": [
+        "elalamein_warfare",
+        "foy_warfare",
+        "kursk_warfare"
+      ]
+    },
+    "set_broadcast": {
+      "message": "Day time map rotation"
+    }
+  },
+  "rules": [
+    {
+      "commands": {
+        "set_maprotation": {
+          "map_names": [
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "carentan_warfare"
+          ]
+        },
+        "set_broadcast": {
+          "message": "Night time map rotation"
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 40
+        }
+      }
+    }
+  ],
+  "_available_commands": {},
+  "_available_conditions": {}
+}
+```
+
 ### Map rotation based on number of players + time of day
