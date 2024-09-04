@@ -9,8 +9,9 @@ Launch the "PowerShell" tool you'll find in your Windows start menu.
 
 type in :
  ```
-ssh root@195.179.230.133
+ssh root@123.123.123.123
 ```
+(replace 123.123.123.123 with your VPS IP)
 validate by pressing the `[enter]` key
 
 You'll get a password prompt.
