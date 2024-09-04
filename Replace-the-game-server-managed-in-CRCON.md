@@ -11,8 +11,8 @@ type in :
  ```
 ssh root@123.123.123.123
 ```
-(replace 123.123.123.123 with your VPS IP)
-validate by pressing the `[enter]` key
+(replace 123.123.123.123 with your VPS IP)  
+Validate by pressing the `[enter]` key
 
 You'll get a password prompt.
 Enter you VPS "root" user's password (it won't be displayed for security reasons)
