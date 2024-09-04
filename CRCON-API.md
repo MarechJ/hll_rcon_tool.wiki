@@ -8,13 +8,13 @@
 - [API Browser Tools](#api-browser-tools)
 
 # CRCON API
-There is an API for CRCON available at ```http://127.0.0.1:8081/api/```
+There is an API for CRCON available at ```http://(your VPS IP):8010/api/```
 
 ## CRCON API Endpoint Documentation
-You'll find a list of endpoints and related documentation at ```http://127.0.0.1:8081/api/get_api_documentation```
+You'll find a list of endpoints and related documentation at ```http://(your VPS IP):8010/api/get_api_documentation```
 
 # Generation API Token
-You can generate an API token through the Admin interface at Login to the Admin interface at `http://127.0.0.1:8081/admin`
+You can generate an API token through the Admin interface at Login to the Admin interface at `http://(your VPS IP):8010/admin`
 
 > [!NOTE]  
 > You don't have to create a user, you can use the admin account. However, if you wish to control an API key's permissions, you need to create a user and apply those permissions to the user and then generate an API key for the user.
@@ -22,7 +22,7 @@ You can generate an API token through the Admin interface at Login to the Admin 
 ## Create User
 Create new User with permissions you wish for the API key to have.
 
-1. Login to the Admin interface at ```http://127.0.0.1:8081/admin```
+1. Login to the Admin interface at ```http://(your VPS IP):8010/admin```
 2. Click '+Add' next to users
 > <img src="https://private-user-images.githubusercontent.com/345869/311334810-c17d3a3a-0932-4ebf-b4e3-6fc03c318e7c.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDk5MjQyNTEsIm5iZiI6MTcwOTkyMzk1MSwicGF0aCI6Ii8zNDU4NjkvMzExMzM0ODEwLWMxN2QzYTNhLTA5MzItNGViZi1iNGUzLTZmYzAzYzMxOGU3Yy5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMwOFQxODUyMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0zYmRmOGUwNTQxNjA2MTJjOGQzNGM2ODhjNjA3NTMyZTZiNTA2MTZjYmM2OGJmNjFkYzBkOWI3YTQwMDFmNjQzJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.IwuX8SuzfER4PUknPXRIj-1Fqo0rkAkNbsv5UwupAEQ" width="300">
 3. Enter Username and Password and Click `Save and continue editing`
@@ -35,7 +35,7 @@ Create new User with permissions you wish for the API key to have.
 > <img src="https://private-user-images.githubusercontent.com/345869/311335876-67b5b5da-a5ce-451b-9d0e-918be0b2be50.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDk5MjQyNTEsIm5iZiI6MTcwOTkyMzk1MSwicGF0aCI6Ii8zNDU4NjkvMzExMzM1ODc2LTY3YjViNWRhLWE1Y2UtNDUxYi05ZDBlLTkxOGJlMGIyYmU1MC5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjQwMzA4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI0MDMwOFQxODUyMzFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT1jZDM3MmUzMWRmZTg3OTAxZGIyYTliMTcwMmM5YWFmMjc2OTYyMTcwZTE5MWUwNDNiZTI3OTBhYzk2OGEzYzlhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZhY3Rvcl9pZD0wJmtleV9pZD0wJnJlcG9faWQ9MCJ9.BuxG6SnuBGw8PY8vnjmvNTFKup_9Vwy_roJOgoW1RvI" width="500">
 
 ## Create API Key
-1. Login to the Admin interface at ```http://127.0.0.1:8081/admin```
+1. Login to the Admin interface at ```http://(your VPS IP):8010/admin```
 2. Click `+Add` next to `Django API Keys`
 > ![image](https://github.com/MarechJ/hll_rcon_tool/assets/345869/db80a036-192c-4a12-8a4f-08e67dfd2e29)
 > [!IMPORTANT]  
@@ -47,17 +47,17 @@ Create new User with permissions you wish for the API key to have.
   > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="500">
 
 # Accessing CRCON API
-You can access them through the various endpoints available at ```http://127.0.0.1:8081/api/``` most of which require authentication.
+You can access them through the various endpoints available at ```http://(your VPS IP):8010/api/``` most of which require authentication.
 
 You must generate an API token through the [CRCON Admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface).
 
 ## Curl Examples
 ### Get Current Map Rotation
-```curl https://127.0.0.1:8081/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"```
+```curl https://(your VPS IP):8010/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"```
 ### Get Historical Logs
-```curl -X POST https://127.0.0.1:8081/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", "limit":9999}'```
+```curl -X POST https://(your VPS IP):8010/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", "limit":9999}'```
 ### Get Game State (hll_seed_vip)
-```curl -X POST https://127.0.0.1:8081api/get_gamestate -H "Authorization: Bearer <django-api-token>"```
+```curl -X POST https://(your VPS IP):8010/api/get_gamestate -H "Authorization: Bearer <django-api-token>"```
 
 ## Python Example
 ```
@@ -75,7 +75,7 @@ data_request={
     "message": "test"
 }
 
-foo = requests.post("http://yourrconip:8010/api/do_message_player", data=json.dumps(data_request), headers=headers)
+foo = requests.post("http://(your VPS IP):8010/api/do_message_player", data=json.dumps(data_request), headers=headers)
 ```
 
 # API Browser Tools
