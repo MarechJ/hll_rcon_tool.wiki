@@ -4,8 +4,6 @@
 
 # Replace the game server managed in CRCON
 
-Until you have the time to work on it, I'll put here the steps you have to follow :
-
 ## 1. Enter a SSH session on your VPS
 Launch the "PowerShell" tool you'll find in your Windows start menu.
 
