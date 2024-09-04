@@ -7,6 +7,7 @@
 * [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
 * [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
+* [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
 
 **Additional Setup**
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
