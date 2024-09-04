@@ -1,15 +1,58 @@
 # Table of Contents
 
 - [Replace the game server managed in CRCON](#crcon-migration)
-  * [Install Docker on new Server](#install-docker-on-new-server)
-  * [1. Login to SSH](#1-login-to-ssh)
-  * [2. Stop CRCON](#2-stop-crcon)
-  * [3. Create an archive of CRCON Directory](#3-create-an-archive-of-crcon-directory)
-  * [4. Transfer Archive via SCP](#4-transfer-archive-via-scp)
-  * [5. Extract Archive](#5-extract-archive)
-  * [6. Start CRCON](#6-start-crcon)
-  * [7. Change the server_url parameter in CRCON's settings](#7-change-the-server_url-parameter-in-crcons-settings)
-  * [8. Change urls in Scorebot config](#7-change-the-server_url-parameter-in-crcons-settings)
-  * [9. Restart CRCON](#8-restart-crcon)
 
 # Replace the game server managed in CRCON
+
+Until you have the time to work on it, I'll put here the steps you have to follow :
+
+## 1. Enter a SSH session on your VPS
+Launch the "PowerShell" tool you'll find in your Windows start menu.
+
+type in :
+ ```
+ssh root@195.179.230.133
+```
+validate by pressing the `[enter]` key
+
+You'll get a password prompt.
+Enter you VPS "root" user's password (it won't be displayed for security reasons)
+validate by pressing the `[enter]` key
+
+## 2. Edit your `.env` file
+Enter this command :
+```
+nano /root/hll_rcon_tool/.env
+```
+validate by pressing the `[enter]` key
+
+Navigate through the file with the "arrow" keys.
+You're searching for this part :
+```
+########################################
+###           SERVER 1               ###
+########################################
+```
+Change the three parameters you'll find under it so they match your "new" game server's infos :
+- `HLL_HOST=` is the game server RCON IP (should be the same as the game server IP) ;
+- `HLL_PORT=` is the game server RCON port ;
+- `HLL_PASSWORD=` is the game server CRON password.
+
+Double check your entered values and make sure there is no spaces before/after the `=` sign.
+
+To save the changes :
+press `[Ctrl]` + `o`
+do NOT change the file name, just press the `[Enter]`key to confirm
+press `[Ctrl]` + `x` to exit the text editor
+
+## 3. Restart CRCON
+Enter these lines one by one
+(each one must be validated by pressing the `[enter]` key) :
+```
+cd /root/hll_rcon_tool
+docker compose down
+docker compose up -d
+```
+
+## That's it !
+Your CRCON will restart and display the "new" game server infos.
