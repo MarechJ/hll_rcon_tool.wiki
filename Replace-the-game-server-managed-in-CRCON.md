@@ -1,6 +1,9 @@
 # Table of Contents
 
 - [Replace the game server managed in CRCON](#crcon-migration)
+  - [Enter a SSH session on your VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON#1-enter-a-ssh-session-on-your-vps)
+  - [Edit your `.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON#2-edit-your-env-file)
+  - [Restart CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON#3-restart-crcon)
 
 # Replace the game server managed in CRCON
 
