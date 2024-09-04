@@ -14,11 +14,13 @@ ssh root@123.123.123.123
 (replace 123.123.123.123 with your VPS IP)  
 Validate by pressing the `[enter]` key
 
-You'll get a password prompt.
-Enter you VPS "root" user's password (it won't be displayed for security reasons)
+You'll get a password prompt.  
+Enter you VPS "root" user's password  
+(it won't be displayed for security reasons)  
 validate by pressing the `[enter]` key
 
 ## 2. Edit your `.env` file
+
 Enter this command :
 ```
 nano /root/hll_rcon_tool/.env
@@ -40,12 +42,12 @@ Change the three parameters you'll find under it so they match your "new" game s
 Double check your entered values and make sure there is no spaces before/after the `=` sign.
 
 To save the changes :
-press `[Ctrl]` + `o`
-do NOT change the file name, just press the `[Enter]`key to confirm
+press `[Ctrl]` + `o`  
+do NOT change the file name, just press the `[Enter]`key to confirm  
 press `[Ctrl]` + `x` to exit the text editor
 
 ## 3. Restart CRCON
-Enter these lines one by one
+Enter these lines one by one  
 (each one must be validated by pressing the `[enter]` key) :
 ```
 cd /root/hll_rcon_tool
