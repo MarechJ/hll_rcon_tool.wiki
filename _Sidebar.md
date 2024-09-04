@@ -48,6 +48,8 @@
   * [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/Expired-VIP)
   * [GTX server name change](https://github.com/MarechJ/hll_rcon_tool/wiki/GTX-server-name-change)
   * [Log stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
+* Stats Tab
+* Login/Logout
 
 **User Guide : Autosettings**
 * [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
