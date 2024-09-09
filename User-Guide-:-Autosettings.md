@@ -564,8 +564,11 @@ You CAN'T mix map rotation and votemap : enabling votemap will erase your define
 You first have to enable and tune the [Votemap feature in the Map manager](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager#votemap).  
 Then you'll have to decide what will be the available maps in a "whitelist".
 
-At the time of the release of CRCON v10.3.0, whitelists can only be defined via autosettings.  
-Defining a whitelists is similar as map rotation lists :  
+Starting from CRCON version >= 10.4.0, you can define whitelists from the UI.
+
+If you're using a CRCON version < 10.4.0, whitelists can only be defined via autosettings.
+
+Defining a whitelists in autosettings is similar as map rotation lists :  
 You have to set them in "commands" parts, like this :
 ```json
 "set_votemap_whitelist": {
