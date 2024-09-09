@@ -38,17 +38,12 @@ To reset an account password
 ```python rconweb/manage.p changepassword```
 
 ### Method 2 - Docker + PostgreSQL Command
-1. Login to PostgreSQL Container
+1. Login to PostgreSQL Container and send an update request
 ```
 docker exec -it hll_rcon_tool-postgres-1 bash
-
-2. Run PostgreSQL query
 psql -U rcon
-
 UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';
-
 \q
-
 exit
 ```
 
