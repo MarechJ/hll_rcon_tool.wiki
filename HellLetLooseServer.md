@@ -21,13 +21,14 @@ The server binaries released by Team17 are only for Windows; there are no Linux 
 ## Game Server Owners Discord
 There is a discord for Hell Let Loose game server owners.
 
-
-
 ## Hell Let Loose Server Ports
 The server ports can be random, there isn't a specific port set but rather a range.
 
-## Game Pass Players and Server Browser 
-The last update from Team 17 about that issue was:
+## Game Pass Players and Server Browser
+
+Until version 15.2 of the HLL server, GamePass players weren't allowed to browse the full available servers list, only getting (random ?) 100 to choose from.
+
+Before 15.2, the Team 17 declaration about that issue was:
 
 `You may have noticed that Game Pass PC is only showing 100 server results at a time. This is a rule that’s hardcoded into the Microsoft backend, so they don’t overload their own servers – by restricting results to 100 random servers. Not ideal for us, and something we hope to remedy ASAP. We are in contact with Microsoft to resolve this.
 `
