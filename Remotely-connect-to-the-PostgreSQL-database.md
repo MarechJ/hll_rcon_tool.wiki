@@ -11,6 +11,12 @@ It's located on the last two lines :
       - 0.0.0.0:15432:5432
 ```
 
+You'll then be able to connect to the PostgreSQL database using the CRCON database credentials :  
+- server : your VPS IP ;
+- username : as defined in `.env` (`HLL_DB_USER`, should be `rcon`, unless you changed it) ;
+- password : as defined in `.env` (`HLL_DB_PASSWORD`) ;
+- database : as defined in `.env` (`HLL_DB_NAME`, should be `rcon`, unless you changed it).
+
 Here is the complete `postgres` part :  
 ```yaml
   postgres:
