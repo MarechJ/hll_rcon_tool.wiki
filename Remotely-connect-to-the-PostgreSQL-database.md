@@ -4,14 +4,15 @@ Exposing the `postgres` Docker container port to the outside can be done in the 
 
 ## Expose the database container port
 
-Edit `docker-compose-common-components.yaml` and define an external port in the `postgres:` part.
+Edit `docker-compose-common-components.yaml` and define an external port.
 
-It's located on the last two lines :  
+It's located at the end of the `postgres:` part :  
 (in the example below, port 15432 will be exposed)  
 ```yaml
     ports:
       - 0.0.0.0:15432:5432
 ```
+See the Complete `postgres` part example below.
 
 ## Connecting to the database
 
@@ -41,7 +42,7 @@ cp -r /root/hll_rcon_tool/db_data /root/hll_rcon_tool/db_data_backup
 cd /root/hll_rcon_tool && docker compose up -d
 ```
 
-## Here is the complete `postgres` part for reference
+## Complete `postgres` part
 ```yaml
   postgres:
     image: ${POSTGRES_IMAGE}
