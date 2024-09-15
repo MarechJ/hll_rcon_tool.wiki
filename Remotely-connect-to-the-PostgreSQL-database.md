@@ -19,7 +19,15 @@ You'll then be able to connect to the PostgreSQL database using the CRCON databa
 
 ![image](https://github.com/user-attachments/assets/84654f52-425f-4f14-9c42-bd017c274c55)
 
-Here is the complete `postgres` part :  
+As you have full access to the database, you can update or delete any table entry.  
+So don't forget to make complete backups before modifying anything.
+
+To do a backup : 
+- stop the CRCON Docker containers : `cd /root/hll_rcon_tool && docker compose down` ;
+- make a copy of the whole database : `cp -r /root/hll_rcon_tool/db_data /root/hll_rcon_tool/db_data_backup` ;
+- restart CRCON : `cd /root/hll_rcon_tool && docker compose up -d`.
+
+Here is the complete `postgres` part for reference :  
 ```yaml
   postgres:
     image: ${POSTGRES_IMAGE}
