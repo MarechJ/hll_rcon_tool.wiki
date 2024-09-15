@@ -1,0 +1,40 @@
+You can remotely access the PostgreSQL database and then be able to connect to it from a local editor software like [pgAdmin](https://www.pgadmin.org/).
+
+Exposing the `postgres` Docker container port to the outside can be done in the `docker-compose-common-components.yaml` file, located in the root folder of your CRCON installation (usually `/root/hll_rcon_tool`).
+
+Edit `docker-compose-common-components.yaml` and define an external port in the `postgres:` part.
+
+It's located on the last two lines :  
+(in the example below, port 15432 will be exposed)  
+```yaml
+    ports:
+      - 0.0.0.0:15432:5432
+```
+
+Here is the complete `postgres` part :  
+```yaml
+  postgres:
+    image: ${POSTGRES_IMAGE}
+    environment:
+      # If a password is not defined this container will fail to create
+      POSTGRES_PASSWORD: ${HLL_DB_PASSWORD}
+      POSTGRES_USER: ${HLL_DB_USER}
+      POSTGRES_DB: ${HLL_DB_NAME}
+      PGDATA: /data
+      HLL_DB_NAME: ${HLL_DB_NAME}
+      HLL_DB_USER: ${HLL_DB_USER}
+    restart: always
+    healthcheck:
+      test:
+        ["CMD", "pg_isready", "-U", "${HLL_DB_USER}", "-d", "${HLL_DB_NAME}"]
+      interval: 15s
+      timeout: 30s
+      retries: 5
+      start_period: 80s
+    volumes:
+      - ./db_data:/data
+    networks:
+      - common
+    ports:
+      - 0.0.0.0:15432:5432
+```
