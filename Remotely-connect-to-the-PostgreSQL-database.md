@@ -43,6 +43,7 @@ cd /root/hll_rcon_tool && docker compose up -d
 ```
 
 ## Complete `postgres` part
+You can refer to this to see where the lines that open the ports are to be added.
 ```yaml
   postgres:
     image: ${POSTGRES_IMAGE}
