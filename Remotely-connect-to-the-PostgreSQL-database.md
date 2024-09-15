@@ -17,6 +17,8 @@ You'll then be able to connect to the PostgreSQL database using the CRCON databa
 - password : as defined in `.env` (`HLL_DB_PASSWORD`) ;
 - database : as defined in `.env` (`HLL_DB_NAME`, should be `rcon`, unless you changed it).
 
+![image](https://github.com/user-attachments/assets/84654f52-425f-4f14-9c42-bd017c274c55)
+
 Here is the complete `postgres` part :  
 ```yaml
   postgres:
