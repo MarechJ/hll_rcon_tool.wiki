@@ -2,6 +2,8 @@ You can remotely access the PostgreSQL database and then be able to connect to i
 
 Exposing the `postgres` Docker container port to the outside can be done in the `docker-compose-common-components.yaml` file, located in the root folder of your CRCON installation (usually `/root/hll_rcon_tool`).
 
+## Expose the database container port
+
 Edit `docker-compose-common-components.yaml` and define an external port in the `postgres:` part.
 
 It's located on the last two lines :  
@@ -11,6 +13,8 @@ It's located on the last two lines :
       - 0.0.0.0:15432:5432
 ```
 
+## Connecting to the database
+
 You'll then be able to connect to the PostgreSQL database using the CRCON database credentials :  
 - server : your VPS IP ;
 - username : as defined in `.env` (`HLL_DB_USER`, should be `rcon`, unless you changed it) ;
@@ -19,10 +23,11 @@ You'll then be able to connect to the PostgreSQL database using the CRCON databa
 
 ![image](https://github.com/user-attachments/assets/84654f52-425f-4f14-9c42-bd017c274c55)
 
+## How to do a backup
+
 As you have full access to the database, you can update or delete any table entry.  
 So don't forget to make complete backups before modifying anything.
 
-To do a backup : 
 - stop the CRCON Docker containers :  
 ```shell
 cd /root/hll_rcon_tool && docker compose down
@@ -36,7 +41,7 @@ cp -r /root/hll_rcon_tool/db_data /root/hll_rcon_tool/db_data_backup
 cd /root/hll_rcon_tool && docker compose up -d
 ```
 
-Here is the complete `postgres` part for reference :  
+## Here is the complete `postgres` part for reference
 ```yaml
   postgres:
     image: ${POSTGRES_IMAGE}
