@@ -30,7 +30,7 @@ nano /root/hll_rcon_tool/.env
 ```
 validate by pressing the `[enter]` key
 
-If you get some message about "nano isn't installed", use these commands to install it : 
+If you get some message about "nano isn't installed", use these commands to install it (these are for a Debian-based Linux distribution, like Ubuntu, search for their equivalents if you're using another Linux flavor) : 
 ```shell
 apt-get update
 apt-get install nano
