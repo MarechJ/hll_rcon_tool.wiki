@@ -24,8 +24,10 @@ validate by pressing the `[enter]` key
 
 ## 2. Edit your `.env` file
 
-Enter this command :
+Enter these commands :
 ```
+apt-get update
+apt-get install nano
 nano /root/hll_rcon_tool/.env
 ```
 validate by pressing the `[enter]` key
