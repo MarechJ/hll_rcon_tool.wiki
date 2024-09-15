@@ -25,12 +25,16 @@ validate by pressing the `[enter]` key
 ## 2. Edit your `.env` file
 
 Enter these commands :
-```
-apt-get update
-apt-get install nano
+```shell
 nano /root/hll_rcon_tool/.env
 ```
 validate by pressing the `[enter]` key
+
+If you get some message about "nano isn't installed", use these commands to install it : 
+```shell
+apt-get update
+apt-get install nano
+```
 
 Navigate through the file with the "arrow" keys.
 You're searching for this part :
