@@ -23,9 +23,18 @@ As you have full access to the database, you can update or delete any table entr
 So don't forget to make complete backups before modifying anything.
 
 To do a backup : 
-- stop the CRCON Docker containers : `cd /root/hll_rcon_tool && docker compose down` ;
-- make a copy of the whole database : `cp -r /root/hll_rcon_tool/db_data /root/hll_rcon_tool/db_data_backup` ;
-- restart CRCON : `cd /root/hll_rcon_tool && docker compose up -d`.
+- stop the CRCON Docker containers :  
+```shell
+cd /root/hll_rcon_tool && docker compose down
+```
+- make a copy of the whole database :  
+```shell
+cp -r /root/hll_rcon_tool/db_data /root/hll_rcon_tool/db_data_backup
+```
+- restart CRCON :  
+```shell
+cd /root/hll_rcon_tool && docker compose up -d
+```
 
 Here is the complete `postgres` part for reference :  
 ```yaml
