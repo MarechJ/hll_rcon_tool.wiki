@@ -12,7 +12,7 @@ It's located at the end of the `postgres:` part :
     ports:
       - 0.0.0.0:15432:5432
 ```
-See the Complete `postgres` part example below.
+See the [Complete `postgres` part example](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database#complete-postgres-part) below.
 
 ## Connecting to the database
 
