@@ -18,8 +18,7 @@ ssh root@123.123.123.123
 Validate by pressing the `[enter]` key
 
 You'll get a password prompt.  
-Enter you VPS "root" user's password  
-(it won't be displayed for security reasons)  
+Enter you VPS "root" user's password (it won't be displayed for security reasons)  
 validate by pressing the `[enter]` key
 
 ## 2. Edit your `.env` file
