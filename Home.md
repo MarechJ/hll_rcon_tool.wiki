@@ -5,7 +5,7 @@ It's composed of HTTP API, a user-friendly GUI and, if needed, a CLI or a librar
 
 Please [join us on discord](https://discord.gg/hZx6gn3) for feedback, troubleshooting and information about updates.
 
-Feel free to contribute.
+Feel free to contribute to the code or the docs !
 
 # Credits
 * Created by [2.Fjg]bn.hall and updated by jordantrizz (Discord: dapriest_og)
