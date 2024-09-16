@@ -35,14 +35,13 @@ Stop the CRCON instance to ensure there is no data getting in/out the Postgres d
 cd /root/hll_rcon_tool
 docker compose stop
 ```
+Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
 ## 3. Create an archive of CRCON folder
 
 ```
 tar -czvf crcon.tar.gz /root/hll_rcon_tool
 ```
-
-Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
 > [!WARNING]
 > You can choose to send the whole `hll_rcon_tool` uncompressed folder to a new computer.
