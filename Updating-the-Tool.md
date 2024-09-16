@@ -15,7 +15,7 @@ If you are updating from an older version, you should review the announcements i
 - Check out a tagged release
 
   ```shell
-  git checkout v10.3.0
+  git checkout v10.4.0
   ```
 
 - Get the newest Docker images
@@ -47,7 +47,7 @@ Edit your `.env` file and change `TAGGED_VERSION` from `latest` to a specific ta
 (it **must** match the release tag on Docker hub):
 
 ```Dotenv
-TAGGED_VERSION=9.4.1
+TAGGED_VERSION=10.3.0
 ```
 
 Then restart
