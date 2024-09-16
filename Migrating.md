@@ -101,8 +101,6 @@ Enter your new VPS IP in Scorebot's settings :
 ## 9. Restart CRCON
 
 ```
-```
 docker compose down
 docker compose up -d
-```
 ```
