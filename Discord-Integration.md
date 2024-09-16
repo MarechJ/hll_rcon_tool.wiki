@@ -2,7 +2,7 @@
 
 #### Creating a webhook.
 
-https://github.com/user-attachments/assets/5e8d3334-48eb-42b8-b711-bf531ce00fe1
+https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
 
 #### Finding role IDs.
 
