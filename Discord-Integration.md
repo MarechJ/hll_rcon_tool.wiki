@@ -2,11 +2,7 @@
 
 #### Creating a webhook.
 
-1. Navigate to the channel settings.
-
-2. Create a webhook.
-
-3. Copy webhook URL.
+https://github.com/user-attachments/assets/5e8d3334-48eb-42b8-b711-bf531ce00fe1
 
 #### Finding role IDs.
 
