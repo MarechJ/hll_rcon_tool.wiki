@@ -32,7 +32,7 @@ Access you "old" server with SSH.
 Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
 
 ```
-cd hll_rcon_tool
+cd /root/hll_rcon_tool
 docker compose stop
 ```
 
