@@ -17,7 +17,7 @@ If you dont know how to create a Dicord webhook, you can have a look at [this vi
 Mandatory settings are :  
 - `author_name_text` : that will be the title displayed on the Discord embed.
 ```json
-"author_name_text": "A server name that will be seen in the ingame browser",
+"author_name_text": "Our server's current game stats",
 ```
 - `base_api_url` : that is the url you use to connect to CRCON's user interface.  
 If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
