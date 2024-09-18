@@ -59,7 +59,8 @@ You'll then have three CRCON folders :
 ### Delete a backup
 
 Delete the backup  
-(though we'll advise to keep it, as you want to have it handy in case of major failur of the running version) : 
+> [!TIP]
+> We advise to keep it, as you want to have it handy in case of major failur of the running version.
 ```shell
 cd /root/hll_rcon_tool
 rm -r /root/hll_rcon_tool_backup
