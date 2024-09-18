@@ -47,8 +47,10 @@ If you want to revert your CRCON back to the state it was on backup time, you'll
 ```shell
 cd /root/hll_rcon_tool
 docker compose down
+cd /
 mv /root/hll_rcon_tool /root/hll_rcon_tool_bad
 cp -r /root/hll_rcon_tool/backup /root/hll_rcon_tool
+cd /root/hll_rcon_tool
 docker compose up -d
 ```
 
