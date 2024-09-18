@@ -1,6 +1,7 @@
 ## Adding a game server to manage in CRCON
 
-You have to edit two files to add a second server part in them :
+You have to edit two files to add a second server part in them :  
+(Note : obviously, if you want to add a *third*, *fourth*, etc server, adapt this guide to your needs)
 
 First : add this at the end of your `.env` file ([see README #2 for notes](https://github.com/MarechJ/hll_rcon_tool/#2-edit-the-environment-config-file)) :
 ```
