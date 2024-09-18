@@ -24,7 +24,6 @@ Feel free to contribute to the code or the docs !
 * [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCON)
 * [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
-* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
 **Server Provider Setups**
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
@@ -79,6 +78,7 @@ Feel free to contribute to the code or the docs !
 **Developer Guides**
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Streaming-Logs)
+* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/HLL-RCON-Commands)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/v9.x-to-v10.0.0-API-Changes)
 * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
