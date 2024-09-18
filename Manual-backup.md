@@ -3,7 +3,7 @@ As CRCON is running in Docker containers, you don't have to backup anything else
 > [!CAUTION]
 > **You CAN'T backup a running CRCON**.  
 The CRCON's folder contains the database files, which are accessed multiple times per minute, **even if there's no player on your game server**.  
-**Making a copy of a running CRCON's folder WILL lead to data loss**. You could even get a corrupted database.
+Making a copy of a running CRCON's folder **WILL** lead to data loss. You could even get a corrupted database.
 
 Note : we'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon). Adapt the commands given below if necessary.
 
