@@ -8,13 +8,12 @@
 
 **Additional Setup**
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
-* [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
-* [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
+* [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Update-or-downgrade)
+* [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
-* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
+* [Automated database backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
 
 **Server Provider Setups**
-* [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCON)
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
@@ -71,6 +70,7 @@
 **Developer Guides**
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Streaming-Logs)
+* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/HLL-RCON-Commands)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/v9.x-to-v10.0.0-API-Changes)
 * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
