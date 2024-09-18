@@ -12,7 +12,7 @@
   * [8. Change urls in Scorebot config](#7-change-the-server_url-parameter-in-crcons-settings)
   * [9. Restart CRCON](#8-restart-crcon)
 
-# CRCON migration
+# Migrate CRCON to another VPS
 
 Here's the procedure to migrate your CRCON instance to another server.
 
