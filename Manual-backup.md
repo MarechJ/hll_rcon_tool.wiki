@@ -1,0 +1,69 @@
+As CRCON is running in Docker containers, you don't have to backup anything else but its own folder on your VPS.
+
+**You CAN'T backup a running CRCON** :  
+the folder contains the database files that are accessed multiple times per minute, even if there's no player on your game server.  
+**Making a copy of a running CRCON's files WILL lead to data loss**. You could even get a corrupted database.
+
+Note : we'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon). Adapt the commands given below if necessary.
+
+### Enter an SSH session on your VPS
+[See Installation step #1](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh)
+
+### Stop the CRCON Docker containers
+```shell
+cd /root/hll_rcon_tool
+docker compose down
+```
+
+### Create a backup of the CRCON's folder
+```shell
+cp -r /root/hll_rcon_tool /root/hll_rcon_tool_backup
+```
+Note : this may take some time, especially on CRCON(s) that have been managing one or several crowded game servers for a while, as their database(s) contains all the logs the game server(s) have sent.
+
+You now have a full copy of your CRCON installation on your VPS, in the `/root/hll_rcon_tool_backup` folder.
+
+### Restart the CRCON Docker containers
+```shell
+docker compose up -d
+```
+
+## Managing the backup files
+
+### Compress the backup folder
+CRCON's files aren't very large, but its database could grow to several GBs as it has been running for weeks/monthes/years.  
+So you may want to compress the backup folder, either to minimize the storage space it occupies, or to send a copy of it to another server or your personal computer.
+
+-> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating#3-create-an-archive-of-crcon-folder) steps.  
+Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup`).
+
+### Revert to the backup version
+
+If you want to revert your CRCON back to the state it was on backup time, you'll have to enter these commands : 
+```shell
+cd /root/hll_rcon_tool
+docker compose down
+mv /root/hll_rcon_tool /root/hll_rcon_tool_bad
+cp -r /root/hll_rcon_tool/backup /root/hll_rcon_tool
+docker compose up -d
+```
+
+You'll then have three CRCON folders : 
+- the running version : `/root/hll_rcon_tool` ;
+- the initial backup, similar to the running version : `/root/hll_rcon_tool/backup` ;
+- the reverted ("bad") version : `/root/hll_rcon_tool_bad`.
+
+### Delete a backup
+
+Delete the backup  
+(though we'll advise to keep it, as you want to have it handy in case of major failur of the running version) : 
+```shell
+cd /root/hll_rcon_tool
+rm -r /root/hll_rcon_tool_backup
+```
+
+Delete the "bad" version
+```shell
+cd /root/hll_rcon_tool
+rm -r /root/hll_rcon_tool_backup_bad
+```
