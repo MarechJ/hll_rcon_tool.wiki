@@ -20,7 +20,7 @@ Feel free to contribute to the code or the docs !
 
 **Additional Setup**
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
-* [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
+* [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Update-or-downgrade)
 * [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCON)
 * [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
