@@ -38,7 +38,8 @@ CRCON's files aren't very large, but its database could grow to several GBs as i
 So you may want to compress the backup folder, either to minimize the storage space it occupies, or to send a copy of it to another server or your personal computer.
 
 -> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating#3-create-an-archive-of-crcon-folder) steps.  
-Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup`).
+> [!WARNING]
+> Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup`).
 
 ### Revert to the backup version
 
