@@ -1,4 +1,4 @@
-## Upgrade and downgrade
+## Update or downgrade
 
 Please join the CRCON Discord and follow [announcements](https://discord.com/channels/685692524442026020/693632529025990676).  
 Sometimes, update instructions vary from standard.  
