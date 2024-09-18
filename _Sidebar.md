@@ -7,15 +7,15 @@
 * [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 
 **Additional Setup**
-* [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
-* [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCON)
+* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Updating the Tool](https://github.com/MarechJ/hll_rcon_tool/wiki/Updating-the-Tool)
 * [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
-* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 
 **Server Provider Setups**
+* [Backing up CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Backing-up-CRCON)
+* [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
@@ -83,7 +83,7 @@
 * [CRCON Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [CRCON Support](https://github.com/MarechJ/hll_rcon_tool/wiki/Support)
 * [Submitting Github Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
-* [Discord](https://discord.gg/hZx6gn3)
+* [HLL Community RCON Discord](https://discord.gg/hZx6gn3)
 
 **Other**
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
