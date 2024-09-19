@@ -1,11 +1,3 @@
-# Table of Contents
-
-- [Table of Contents](#table-of-contents)
-- [GTX server name change](#gtx-server-name-change)
-- [Examples](#examples)
-
-# GTX server name change
-
 If you're using [GTX](https://gtxgaming.co.uk) as your server provider, you can change your server name within CRCON.
 
 ## Configuration File Options (.env)
