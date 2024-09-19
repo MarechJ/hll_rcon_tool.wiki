@@ -1,7 +1,6 @@
 # Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Previous Installation Page](#previous-installation-page)
 - [Installation requirements](#installation-requirements)
   - [Minimum skills](#minimum-skills)
   - [Install it on a VPS, not on your home PC](#install-it-on-a-vps-not-on-your-home-pc)
@@ -45,10 +44,6 @@
     - [1. Login to the CRCON admin interface](#1-login-to-the-crcon-admin-interface)
     - [2. Change default admin's password](#2-change-default-admins-password)
   - [10. Basic configuration is over !](#10-basic-configuration-is-over-)
-
-# Previous installation page
-
-Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation-Old)
 
 # Installation requirements
 
