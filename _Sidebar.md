@@ -3,6 +3,7 @@
 
 **Getting Started**
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
+  * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installation-requirements)
   * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 
 **Additional Setup**
