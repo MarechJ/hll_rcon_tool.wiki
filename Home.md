@@ -17,7 +17,6 @@ Feel free to contribute to the code or the docs !
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
   * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installation-requirements)
   * [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon)
-* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 
 **Additional Setup**
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
@@ -28,6 +27,7 @@ Feel free to contribute to the code or the docs !
 * [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
 * [Automated database backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
 * [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
+* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 
 **Server Provider Setups**
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
