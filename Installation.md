@@ -291,7 +291,7 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 ```
 
 * Enter a long string that will be used to scramble users passwords.
-* You may want to back this up separately, if you lose it all of your admin accounts will be invalidated and need their passwords reset.
+* You may want to back this up separately : if you lose it, all of your admin accounts will be invalidated and need their passwords reset.
 
 > [!WARNING]
 > Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
@@ -302,8 +302,8 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 HLL_HOST=123.123.123.123
 ```
 
-* The Hell Let Loose RCON IP address will be provided to you by our Game Server Provider.
-* This may be NOT the same as the game server IP
+* The Hell Let Loose RCON IP will be provided by your game server provider.
+* This *may* be NOT the same as the game server's IP
 
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
 
@@ -311,7 +311,7 @@ HLL_HOST=123.123.123.123
 HLL_PORT=12345
 ```
 
-* The Hell Let Loose RCON port will be provided to you by our Game Server Provider.
+* The Hell Let Loose RCON port will be provided by your game server provider.
 * This is NOT the same as the game server port.
 
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
@@ -320,10 +320,12 @@ HLL_PORT=12345
 HLL_PASSWORD=yourrconpassword
 ```
 
-* The Hell Let Loose RCON password will be provided to you by our Game Server Provider.
-* Triple-check there is **no space before/after the `=` signs, nor in the values you've set**.
+* The Hell Let Loose RCON password will be provided by your game server provider.
 
 #### 6. Save File
+
+Triple-check there is no space before/after the `=` signs, nor in the values you've set.
+
 If you're using `nano`:
 - save the changes with `Ctrl`+`o` (then type 'y' to validate)  
 - exit nano with `Ctrl`+`x`
