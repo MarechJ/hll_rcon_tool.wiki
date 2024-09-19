@@ -62,6 +62,9 @@ Relax :
 - A *lot* of usual questions already found an answer on the [CRCON's Discord](https://discord.gg/hZx6gn3).
 - Ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you can't find what you're searching for.
 
+> [!TIP]
+> Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
+
 On Github :  
 * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
 * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
@@ -71,9 +74,6 @@ On Github :
 
 On Discord :  
 * [Discord](https://discord.gg/hZx6gn3)
-
-> [!TIP]
-> Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
 
 ## Install it on a VPS, not on your home PC
 
