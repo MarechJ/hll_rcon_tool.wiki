@@ -4,7 +4,6 @@
 **Getting Started**
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
   * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
-* [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 
 **Additional Setup**
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
@@ -16,6 +15,7 @@
 * [Automated database backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
 
 **Server Provider Setups**
+* [Configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/Configuration)
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
