@@ -20,6 +20,7 @@ docker compose down
 
 ### Create a backup of the CRCON's folder
 ```shell
+rm -r /root/hll_rcon_tool_backup
 cp -r /root/hll_rcon_tool /root/hll_rcon_tool_backup
 ```
 Note : this may take some time, especially on CRCON(s) that have been managing one or several crowded game servers for a while, as their database(s) contain(s) all the logs the game server(s) have sent.
