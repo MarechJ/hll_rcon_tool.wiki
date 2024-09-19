@@ -351,7 +351,8 @@ The docker-templates/ folder contains two example templates :
 - `one-server.yaml` for a single game server ;
 - `ten-servers.yaml` for up to 10 game servers.
 
-Caution : do not edit these files.
+> [!WARNING] 
+> Do not edit these files.
 
 ### 1. If you want to manage a single game server
 
