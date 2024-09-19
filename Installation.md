@@ -59,12 +59,23 @@ Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/w
 Relax :
 
 - You'll only need *very limited* shell skills. Every step is explained in detail, with examples.
-- You'll find even more explanations on the [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki). But as it is not versioned, it may be a little out of date with the newer CRCON release, or contain features/informations that is not applicable to you if you are running an older one.
-  - Wiki updates are highly appreciated ! This is an easy way to contribute if you don't have any programming skills ;
-  - Translations are also very welcome, there are many people with no or limited English who use CRCON.
-- Most shell commands/error messages can be Googled, and a *lot* of usual questions already found an answer on the CRCON's Discord : search for them !
-- Please respect people's time and energy and try first to search Google/Discord for a solution.  
-If you're really stuck, you should [ask for help](https://discord.com/channels/685692524442026020/685695097349734469).
+
+- Most commands/error messages can be Googled.
+- A *lot* of usual questions already found an answer on the [CRCON's Discord](https://discord.gg/hZx6gn3). 
+- Ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you can't find what you're searching for.
+
+On Github :  
+* [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
+* [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
+* [Hell Let Loose FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseFAQ)
+* [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
+* [Submitting Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
+
+On Discord :  
+* [Discord](https://discord.gg/hZx6gn3)
+
+> [!TIP]
+> Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
 
 ## Install it on a VPS, not on your home PC
 
@@ -181,31 +192,11 @@ apt install docker-compose-plugin
 
 *(Optional but **highly** recommended)*
 
-The instructions below use `nano`, which is a tiny shell based editor that can be difficult to work with.  
-  You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
+The instructions below use `nano`, which is a tiny shell based editor that can be difficult to work with.
+
+You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
 
 # Installing CRCON
-
-## Notes Before Proceeding
-
-*"I don't know anything about console commands, coding and such ?"*
-
-- Stay cool and follow the drill. It's a simple installation, many not-so-technical people managed to do it, so you probably can too :)
-
-* Check the help section on the [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki)
-  * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
-  * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
-  * [Hell Let Loose FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseFAQ)
-  * [Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
-  * [Submitting Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
-  * [Discord](https://discord.gg/hZx6gn3)
-
-* Search Google, most commands/error messages can be Googled.
-* Search Discord, a *lot* of usual questions already found an answer on the CRCON's Discord. 
-* Ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you can't find what you're searching for.
-
-> [!TIP]
-> Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
 
 ## 1. Login to your VPS server via SSH
 The following commands given below are meant to be entered in a Linux terminal using a shell such as bash.
@@ -560,4 +551,6 @@ Have fun !
 > [!NOTE]
 > Feel free to support CRCON's development (thanks !).  
 The money will be used to reward contributing developers and people who create video tutorials, demos, documentation, etc.  
-> [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J)
+> [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J)  
+> Wiki updates are highly appreciated ! This is an easy way to contribute if you don't have any programming skills !  
+> Translations are also very welcome, there are many people with no or limited English who use CRCON.
