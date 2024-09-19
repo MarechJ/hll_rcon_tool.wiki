@@ -89,37 +89,6 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 - open your home internet access and let people connect to your computer.  
 *This requires real network management knowledge and could lead to security risks.*
 
-### Recommended server providers (VPS, cloud, baremetal)
-
-#### Cloud
-
-The following are cloud providers that offer a free tier, similar to a VPS but more complicated, and expensive when you move to a paid tier. They also have low resources, but still a good place to start.
-
-* Google GCP
-  * Free tier available
-* Microsoft Azure
-  * Free tier available
-* Amazon AWS
-  * Free tier available
-
-> [!WARNING]
-> These have not been tested with CRCON
-
-#### VPS
-
-* Hetzner
-* Contabo
-* Digital Ocean
-* Racknerd
-* Vultr
-
-#### Baremetal
-
-* OVH
-* Hetzner
-
-You can also check https://lowendbox.com/ for deals. CRCON doesn't endorse any of these providers, but they are popular and have been used by the community.
-
 ## Hardware requirements
 
 - Minimum : 2 CPU cores and 6GB of RAM.
