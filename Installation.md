@@ -552,5 +552,6 @@ Have fun !
 > Feel free to support CRCON's development (thanks !).  
 The money will be used to reward contributing developers and people who create video tutorials, demos, documentation, etc.  
 > [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J)  
+>  
 > Wiki updates are highly appreciated ! This is an easy way to contribute if you don't have any programming skills !  
 > Translations are also very welcome, there are many people with no or limited English who use CRCON.
