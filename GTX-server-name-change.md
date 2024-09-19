@@ -1,6 +1,6 @@
 If you're using [GTX](https://gtxgaming.co.uk) as your server provider, you can change your server name within CRCON.
 
-## Configuration File Options (.env)
+## Configuration file (.env)
 
 You must provide the SFTP username and password in the `.env` file.  
 You'll find them within your GTX Gaming Control Panel.
