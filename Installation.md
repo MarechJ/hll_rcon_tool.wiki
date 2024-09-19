@@ -57,11 +57,9 @@ Just for reference [Installation-Old](https://github.com/MarechJ/hll_rcon_tool/w
 "I don't know anything about VPS, Linux, console commands, coding and such..."
 
 Relax :
-
 - You'll only need *very limited* shell skills. Every step is explained in detail, with examples.
-
 - Most commands/error messages can be Googled.
-- A *lot* of usual questions already found an answer on the [CRCON's Discord](https://discord.gg/hZx6gn3). 
+- A *lot* of usual questions already found an answer on the [CRCON's Discord](https://discord.gg/hZx6gn3).
 - Ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you can't find what you're searching for.
 
 On Github :  
