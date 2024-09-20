@@ -212,7 +212,7 @@ You will most likely need root access to install CRCON, you will either be provi
 
 ## 2. Download CRCON
 
-Enter these commands in the terminal (*press [Enter] to validate*) :
+Enter these commands in the terminal (*press the [Enter] key to validate*) :
 
 1. Download the CRCON files
 
