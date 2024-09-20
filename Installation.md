@@ -13,7 +13,6 @@
 - [Installing CRCON](#installing-crcon)
   - [Notes Before Proceeding](#notes-before-proceeding)
   - [1. Login to your Server via SSH](#1-login-to-your-server-via-ssh)
-    - [Suggested SSH Clients](#suggested-ssh-clients)
     - [Root Access](#root-access)
   - [2. Download CRCON](#2-download-crcon)
   - [3. Create Configuration file (.env)](#3-create-configuration-file-env)
