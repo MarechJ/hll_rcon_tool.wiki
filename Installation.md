@@ -238,13 +238,12 @@ Here we'll use "nano", a simple text editor that runs in text mode.
 > You can use any other distant files management tool you're used to.  
 > We recommend [Visual Studio Code](https://code.visualstudio.com/)
 
-1. Install `nano` (this example), `vim`, `joe` or `emacs` if you don't have any text editor installed.
-
+1. Install `nano`
 ```shell
 apt-get update && apt-get install nano
 ```
 
-2. Copy the environnement config file template 'default.env' to '.env'
+2. Copy the environnement config file template `default.env` to `.env`
 ```shell
 cp default.env .env
 ```
