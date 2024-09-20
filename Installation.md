@@ -186,19 +186,19 @@ You should try [Visual Studio Code](https://code.visualstudio.com/), which is a 
 # Installing CRCON
 
 ## 1. Login to your VPS server via SSH
-Open an SSH session on your VPS. That's a text-only based terminal we'll use to enter commands on the distant VPS.
+An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.
+
+You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
 
 > [!NOTE]
-> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".
-> All commands must be validated with the [Enter] key.
+> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
+> All commands must be validated with an [Enter] key press.
 
 ### Root access
 
 You will need "root" access to install CRCON.  
 > [!TIP] 
 > If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
-
-You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
 
 ### Entering an SSH session
 
