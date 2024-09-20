@@ -97,7 +97,8 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 
 > [!TIP]
 > Some VPS providers rent this type of services for ~$5-10/month.  
-> Some VPS providers even offer free installation of linux distributions in which Docker is already activated. Search/ask for it !
+> Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
+> Search/ask for it !
 
 > [!NOTE]
 > You *can* run CRCON on as little as 3.x GB of RAM, but as it's not easy to increase the amount of RAM your VPS has, it's better to pad it a little bit. The more game servers you manage within a CRCON install, the more RAM/CPU/storage you'll need.
