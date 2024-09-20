@@ -105,7 +105,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 
 ## Software requirements
 
-In theory, you can install CRCON on any operating system/architecture that runs [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/) plugin.  
+You can install CRCON on any operating system/architecture that is able to run [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/) plugin.  
 - Unless you have a really good reason not to do so, you should use Linux.  
   This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
 - If you're unfamiliar with Linux, you are advised to pick a VPS plan using a popular distribution, like [Ubuntu server](https://ubuntu.com/server) or [Debian](https://www.debian.org/).
