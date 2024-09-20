@@ -203,18 +203,20 @@ Windows users can use the `PowerShell` tool that's already available in their St
 To launch it, open the StartMenu, search for `PowerShell` and click on its icon.
 Then, to connect to the VPS, just enter this command, where `123.123.123.123` is the VPS IP.
 > [!NOTE]
-> all commands must be validated with the [Enter] key.
+> All commands must be validated with the [Enter] key.
 ```
 ssh root@123.123.123.123
 ```
 You'll get a password prompt.
-Type the 'root' user's password, as given by the VPS provider (it won't display for security reasons), then [Enter].
+Type the 'root' user's password, as given by the VPS provider  
+(it won't display for security reasons), then press the [Enter] key.
 
-You also can use an SSH client :  
-* (already installed in your Windows system) The "Powershell" tool available in the Windows Start menu
-* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
-* [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
-* "Terminal" or "iTerm2" available for macOS
+> [!TIP] 
+> You also can use an SSH client :  
+> * (already installed in your Windows system) The "Powershell" tool available in the Windows Start menu
+> * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
+> * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
+> * "Terminal" or "iTerm2" available for macOS
 
 Once you're in, enter these commands in the terminal (*press the [Enter] key to validate*) :
 
