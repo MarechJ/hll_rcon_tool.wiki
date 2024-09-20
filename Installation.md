@@ -230,7 +230,7 @@ git clone https://github.com/MarechJ/hll_rcon_tool.git
 cd hll_rcon_tool
 ```
 
-## 3. Create Configuration file (.env)
+## 3. Create Configuration file (`.env`)
 
 Now, you're going to create and edit an .env file, in which you'll tell CRCON how to connect to your HLL game server(s).  
 Here we'll use "nano", a simple text editor that runs in text mode.  
