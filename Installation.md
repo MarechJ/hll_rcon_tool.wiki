@@ -213,7 +213,6 @@ Type the 'root' user's password, as given by the VPS provider
 
 > [!TIP] 
 > You also can use an SSH client :  
-> * (already installed in your Windows system) The "Powershell" tool available in the Windows Start menu
 > * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 > * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 > * "Terminal" or "iTerm2" available for macOS
