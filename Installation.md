@@ -190,20 +190,21 @@ Open an SSH session on your VPS. That's a text-only based terminal we'll use to 
 
 > [!NOTE]
 > The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".
+> All commands must be validated with the [Enter] key.
 
 ### Root access
 
 You will need "root" access to install CRCON.  
-You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
-
 > [!TIP] 
 > If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
+
+You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
+
+### Entering an SSH session
 
 Windows users can use the `PowerShell` tool that's already available in their StartMenu.
 To launch it, open the StartMenu, search for `PowerShell` and click on its icon.
 Then, to connect to the VPS, just enter this command, where `123.123.123.123` is the VPS IP.
-> [!NOTE]
-> All commands must be validated with the [Enter] key.
 ```
 ssh root@123.123.123.123
 ```
@@ -217,7 +218,7 @@ Type the 'root' user's password, as given by the VPS provider
 > * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 > * "Terminal" or "iTerm2" available for macOS
 
-Once you're in, enter these commands in the terminal (*press the [Enter] key to validate*) :
+Once you're in, enter these commands in the terminal (press the [Enter] key to validate) :
 
 ## 2. Download CRCON
 
