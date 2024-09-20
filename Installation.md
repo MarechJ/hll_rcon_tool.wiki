@@ -219,8 +219,6 @@ Type the 'root' user's password, as given by the VPS provider
 > * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 > * "Terminal" or "iTerm2" available for macOS
 
-Once you're in, enter these commands in the terminal (press the [Enter] key to validate) :
-
 ## 2. Download CRCON
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
