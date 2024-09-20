@@ -196,7 +196,7 @@ The following commands given below are meant to be entered in a Linux terminal u
 * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 * "Terminal" or "iTerm2" available for macOS
 
-## Root access
+### Root access
 
 You will need "root" access to install CRCON.  
 You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
