@@ -17,16 +17,13 @@
     - [Entering an SSH session](#entering-an-ssh-session)
   - [2. Download CRCON](#2-download-crcon)
   - [3. Create Configuration file (.env)](#3-create-configuration-file-env)
-    - [Using SCP](#using-scp)
-    - [Using a Terminal Text Editor](#using-a-terminal-text-editor)
-    - [Edit Configuration Options](#edit-configuration-options)
-      - [1. CRCON Database Password (HLL\_DB\_PASSWORD)](#1-crcon-database-passwrd-hll_db_password)
-      - [2. CRCON API Secret (RCONWEB\_API\_SECRET)](#2-crcon-api-secret-rconweb_api_secret)
-      - [3. Hell Let Loose Server RCON IP (HLL\_HOST)](#3-hell-let-loose-server-rcon-ip-hll_host)
-      - [4. Hell Let Loose Server RCON Port (HLL\_PORT)](#4-hell-let-loose-server-rcon-port-hll_port)
-      - [5. Hell Let Loose Server RCON Password (HLL\_PASSWORD)](#5-hell-let-loose-server-rcon-password-hll_password)
-      - [6. Save File](#6-save-file)
-      - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
+    - [1. CRCON Database Password (HLL\_DB\_PASSWORD)](#1-crcon-database-passwrd-hll_db_password)
+    - [2. CRCON API Secret (RCONWEB\_API\_SECRET)](#2-crcon-api-secret-rconweb_api_secret)
+    - [3. Hell Let Loose Server RCON IP (HLL\_HOST)](#3-hell-let-loose-server-rcon-ip-hll_host)
+    - [4. Hell Let Loose Server RCON Port (HLL\_PORT)](#4-hell-let-loose-server-rcon-port-hll_port)
+    - [5. Hell Let Loose Server RCON Password (HLL\_PASSWORD)](#5-hell-let-loose-server-rcon-password-hll_password)
+    - [6. Save File](#6-save-file)
+    - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
   - [4. Create a Docker compose file](#4-create-a-docker-compose-file)
   - [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time)
     - [Linux](#linux)
@@ -236,20 +233,10 @@ cd hll_rcon_tool
 ## 3. Create Configuration file (.env)
 
 Now, you're going to create and edit an .env file, in which you'll tell CRCON how to connect to your HLL game server(s).  
-Here we'll use nano, a simple text editor that runs in text mode.  
-You can use any other tool you're used to, either local or getting the file from a SFTP connection.
-
-> [!WARNING]
-> Do not edit `default.env`  
-> The file you're about to create must be named `.env` or Docker will not detect it.
-
-### Using SCP
-If you're not comfortable with a terminal text editor, then you can create the file using a text editor on your computer and upload it via SCP.
-
-1. Download the [`default.env`](https://raw.githubusercontent.com/MarechJ/hll_rcon_tool/master/default.env) file from Github, or view it as raw (use the link above).
-2. Upload via SCP on Windows using [Filezilla](https://filezilla-project.org) or [WinSCP](https://winscp.net/eng/index.php). For MacOS you can use [Cyberduck](https://cyberduck.io/) or `transmit`.
-
-### Using a Terminal Text Editor
+Here we'll use "nano", a simple text editor that runs in text mode.  
+> [!TIP]
+> You can use any other distant files management tool you're used to.  
+> We recommend [Visual Studio Code](https://code.visualstudio.com/)
 
 1. Install `nano` (this example), `vim`, `joe` or `emacs` if you don't have any text editor installed.
 
@@ -258,17 +245,17 @@ apt-get update && apt-get install nano
 ```
 
 2. Copy the environnement config file template 'default.env' to '.env'
-
 ```shell
 cp default.env .env
 ```
+> [!WARNING]
+> Do not edit `default.env`  
+> The file you're about to create must be named `.env` or Docker will not detect it.
 
 3. Launch nano to edit the `.env` file
-
 ```shell
 nano .env
 ```
-
 > [!TIP]
 > In nano, you can move the cursor with the arrow keys.
 
