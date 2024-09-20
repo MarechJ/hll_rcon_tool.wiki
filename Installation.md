@@ -222,15 +222,13 @@ Once you're in, enter these commands in the terminal (press the [Enter] key to v
 
 ## 2. Download CRCON
 
-Enter these commands in the terminal (press the **[Enter]** key to validate) :
-
-1. Download the CRCON files
+1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
 
 ```shell
 git clone https://github.com/MarechJ/hll_rcon_tool.git
 ```
 
-2. Change directory into the CRCON server folder
+2. Enter the CRCON folder
 
 ```shell
 cd hll_rcon_tool
