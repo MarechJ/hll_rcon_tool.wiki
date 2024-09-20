@@ -153,11 +153,8 @@ docker version
 
 You should get a (multiline) reply like `Client: Docker Engine - Community - Version 26.1.0...`
   
-If not : install `Docker` by entering this command :  
-
-```shell
-apt install docker.io
-```
+If not : install `Docker` following the instructions on :  
+[https://docs.docker.com/engine/install/debian/](https://docs.docker.com/engine/install/debian/)
 
 ### 3. Compose plugin for Docker
 
