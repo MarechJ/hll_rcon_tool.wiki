@@ -271,7 +271,7 @@ HLL_DB_PASSWORD=anythingwithoutanyspace
 * Check the comments in the `.env` for restriction characters such as `%`.
 
 > [!WARNING] 
-> Do not change it after CRCON has been started at least one time : your database would not be accessible.
+> Do not change this password after CRCON has been started at least one time : your database would not be accessible.
 
 #### 2. CRCON API Secret (RCONWEB_API_SECRET)
 ```
@@ -282,7 +282,7 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 * You may want to back this up separately : if you lose it, all of your admin accounts will be invalidated and need their passwords reset.
 
 > [!WARNING]
-> Do NOT change it after CRCON has been started at least one time : existing passwords would be invalidated.
+> Do NOT change this password after CRCON has been started at least one time : existing passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
 
