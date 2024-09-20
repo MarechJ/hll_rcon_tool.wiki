@@ -71,8 +71,6 @@ On Discord :
 CRCON is designed to run permanently (24/7) as a website,  
 being accessible on the Internet for your players (to access public stats) and game server admins (to manage the games).
 
-So, we strongly suggest you rent a cheap VPS to host your CRCON !
-
 Why is it designed this way :
 
 - Your users only need a web browser to access CRCON ;
@@ -81,6 +79,7 @@ Why is it designed this way :
 - It provides a centralized database for game server data (logs, etc.) ;
 - It allows to keep a record/log of all admin actions.
 
+So, we strongly suggest you **rent a (cheap) VPS to host your CRCON** !  
 If you still decide to install it on a home computer, keep in mind you'll have to :
 
 - run your computer 24/7  
