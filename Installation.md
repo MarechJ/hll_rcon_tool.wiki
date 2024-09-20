@@ -116,7 +116,7 @@ If you *really* need to run it on Windows and have no other option, try using [W
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
 If you use a different operating system or architecture, you will need to build your own images.
 
-#### 1. git
+### 1. git
 
 *(optional but highly recommended)* : <https://git-scm.com/downloads>  
 
@@ -136,7 +136,7 @@ If not : install `git` by entering this command :
 apt install git-all
 ```
 
-#### 2. Docker Engine
+### 2. Docker Engine
 
 (Community edition) : <https://docs.docker.com/engine/install/>  
 
@@ -157,7 +157,7 @@ If not : install `Docker` by entering this command :
 apt install docker.io
 ```
 
-#### 3. Compose plugin for Docker
+### 3. Compose plugin for Docker
 
 Source : <https://docs.docker.com/compose/>  
   
@@ -178,7 +178,7 @@ If not : install the Docker `Compose` plugin by entering this command :
 apt install docker-compose-plugin
 ```
 
-#### 4. Any text editor that supports syntax highlighting
+### 4. Any text editor that supports syntax highlighting
 
 *(Optional but **highly** recommended)*
 
