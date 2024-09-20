@@ -187,14 +187,10 @@ You should try [Visual Studio Code](https://code.visualstudio.com/), which is a 
 # Installing CRCON
 
 ## 1. Login to your VPS server via SSH
-The following commands given below are meant to be entered in a Linux terminal using a shell such as bash.
+Open an SSH session on your VPS. That's a text-only based terminal we'll use to enter commands on the distant VPS.
 
-### Suggested SSH Clients
-
-* (already installed in your Windows system) The "Powershell" tool available in the Windows Start menu
-* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
-* [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
-* "Terminal" or "iTerm2" available for macOS
+> [!NOTE]
+> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".
 
 ### Root access
 
@@ -203,6 +199,25 @@ You will get SSH connection IP and port, and "root" user credentials from your V
 
 > [!TIP] 
 > If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
+
+Windows users can use the `PowerShell` tool that's already available in their StartMenu.
+To launch it, open the StartMenu, search for `PowerShell` and click on its icon.
+Then, to connect to the VPS, just enter this command, where `123.123.123.123` is the VPS IP.
+> [!NOTE]
+> all commands must be validated with the [Enter] key.
+```
+ssh root@123.123.123.123
+```
+You'll get a password prompt.
+Type the 'root' user's password, as given by the VPS provider (it won't display for security reasons), then [Enter].
+
+You also can use an SSH client :  
+* (already installed in your Windows system) The "Powershell" tool available in the Windows Start menu
+* [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
+* [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
+* "Terminal" or "iTerm2" available for macOS
+
+Once you're in, enter these commands in the terminal (*press the [Enter] key to validate*) :
 
 ## 2. Download CRCON
 
