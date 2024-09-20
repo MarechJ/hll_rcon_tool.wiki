@@ -189,21 +189,20 @@ You should try [Visual Studio Code](https://code.visualstudio.com/), which is a 
 ## 1. Login to your VPS server via SSH
 The following commands given below are meant to be entered in a Linux terminal using a shell such as bash.
 
-Your server provider will give you login details with a username, password and IP address.
-
 ### Suggested SSH Clients
 
+* (already installed in your Windows system) The "Powershell" tool available in the Windows Start menu
 * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
 * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
-* Windows Terminal + WSL (Advanced Setup on Windows 10/11)
-* Terminal or iTerm2 for macOS
+* "Terminal" or "iTerm2" available for macOS
 
-### Root Access
+## Root access
 
-You will most likely need root access to install CRCON, you will either be provided root access from your provider or a local user such as `ubuntu` or `ec2user` that has `sudo` access.
+You will need "root" access to install CRCON.  
+You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
 
 > [!TIP] 
-> If you don't have root access, you can use `sudo` to run commands as root or run `sudo su -` to become root.
+> If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
 
 ## 2. Download CRCON
 
