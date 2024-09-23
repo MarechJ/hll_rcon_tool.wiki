@@ -66,12 +66,10 @@ Delete the backup
 > [!TIP]
 > We advise to keep it, as you want to have it handy in case of major failure of the running version.
 ```shell
-cd /root/hll_rcon_tool
 rm -r /root/hll_rcon_tool_backup
 ```
 
 Delete the "bad" version
 ```shell
-cd /root/hll_rcon_tool
 rm -r /root/hll_rcon_tool_backup_bad
 ```
