@@ -8,18 +8,8 @@
 # Replace the game server managed in CRCON
 
 ## 1. Enter a SSH session on your VPS
-Launch the "PowerShell" tool you'll find in your Windows start menu.
 
-type in :
- ```
-ssh root@123.123.123.123
-```
-(replace 123.123.123.123 with your VPS IP)  
-Validate by pressing the `[enter]` key
-
-You'll get a password prompt.  
-Enter you VPS "root" user's password (it won't be displayed for security reasons)  
-validate by pressing the `[enter]` key
+Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
 ## 2. Edit your `.env` file
 
