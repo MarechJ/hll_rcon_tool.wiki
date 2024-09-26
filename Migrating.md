@@ -25,7 +25,7 @@ Install Docker on the new server if it still needs to be installed. Use the offi
 
 ## 1. Login to SSH
 
-Access you "old" server with SSH.
+Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual.
 
 ## 2. Stop CRCON
 
