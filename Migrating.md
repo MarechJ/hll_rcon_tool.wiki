@@ -4,7 +4,7 @@
 - On your "old" VPS
   * [1. Login to SSH](#1-login-to-ssh)
   * [2. Stop CRCON](#2-stop-crcon)
-  * [3. Create an archive of CRCON Directory](#3-create-an-archive-of-crcon-folder)
+  * [3. Create an archive of CRCON folder](#3-create-an-archive-of-crcon-folder)
   * [4. Transfer archive via SCP](#4-transfer-archive-via-scp)
 - On your "new" VPS
   * [5. Login to SSH](#5-login-to-ssh)
