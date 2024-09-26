@@ -17,7 +17,7 @@
 Here's the procedure to migrate your CRCON instance to another server.
 
 > [!WARNING]
-> Proceed at your own risk; this may lead to data loss if not done correctly.
+> Proceed at your own risk : this may lead to data loss if not done correctly.
 
 ## Install Docker on new server
 
