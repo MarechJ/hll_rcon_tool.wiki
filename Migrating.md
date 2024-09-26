@@ -67,6 +67,11 @@ Replace `user` and `new_server_ip` with your "new" VPS root credentials.
 scp crcon.tar.gz user@new_server_ip:/root
 ```
 
+Then delete the archive
+```
+rm crcon.tar.gz
+```
+
 ## 5. Extract archive
 
 On your "new" VPS :  
