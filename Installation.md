@@ -181,16 +181,16 @@ The instructions below use `nano`, which is a tiny shell based editor that can b
 
 You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
 
+> [!NOTE]
+> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
+> All commands must be validated with an [Enter] key press.
+
 # Installing CRCON
 
 ## 1. Login to your VPS server via SSH
 An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.
 
 You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
-
-> [!NOTE]
-> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
-> All commands must be validated with an [Enter] key press.
 
 ### Root access
 
