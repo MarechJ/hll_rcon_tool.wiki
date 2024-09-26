@@ -109,7 +109,7 @@ Enter your new VPS IP in CRCON's settings, as described in the [installation](ht
 
 ### 10 (optional). Change urls in Scorebot config
 
-Enter your new VPS IP in Scorebot's settings :
+Enter your new VPS IP in [Scorebot's settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Scorebot) :
 - `base_api_url`
 - `base_scoreboard_url`
 
