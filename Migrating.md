@@ -69,22 +69,22 @@ scp crcon.tar.gz user@new_server_ip:/path/to/destination
 
 ## 5. Extract archive
 
-Login to the new server and extract the archive.
+On your "new" VPS :  
+Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
+Extract the archive
 ```
 tar -xvf crcon.tar.gz
 ```
 
 Then delete the extracted archive
-
 ```
 rm crcon.tar.gz
 ```
 
 ## 6. Start CRCON
 
-Enter the `hll_rcon_tool` folder and launch CRCON
-
+Enter the `hll_rcon_tool` folder and launch CRCON.
 ```
 cd hll_rcon_tool
 docker compose up -d
