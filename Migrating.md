@@ -23,12 +23,6 @@ Here's the procedure to migrate your CRCON instance to another server.
 
 ## On your "old" VPS
 
-### Check software requirements on the "new" VPS
-
-You must have Docker and the Docker `compose` plugin installed on your "new" VPS.
-
-Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements) instructions on the installation manual.
-
 ### 1. Login to SSH
 
 On your "old" VPS :  
@@ -38,7 +32,6 @@ Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rco
 
 On your "old" VPS :  
 Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
-
 ```
 cd /root/hll_rcon_tool
 docker compose stop
@@ -71,14 +64,25 @@ Replace `user` and `new_server_ip` with your "new" VPS root credentials.
 scp crcon.tar.gz user@new_server_ip:/root
 ```
 
-Then delete the archive
+(Optional) delete the archive
 ```
 rm crcon.tar.gz
 ```
 
 ## On your "new" VPS
 
-### 5. Extract archive
+### 5. Login to SSH
+
+On your "old" VPS :  
+Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
+
+### Check software requirements
+
+You must have Docker and the Docker `compose` plugin installed on your "new" VPS.
+
+Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements) instructions on the installation manual.
+
+### 6. Extract archive
 
 On your "new" VPS :  
 Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
@@ -88,12 +92,12 @@ Extract the archive
 tar -xvf crcon.tar.gz
 ```
 
-Then delete the extracted archive
+(Optional) delete the extracted archive
 ```
 rm crcon.tar.gz
 ```
 
-### 6. Start CRCON
+### 7. Start CRCON
 
 Enter the `hll_rcon_tool` folder and launch CRCON.
 ```
@@ -101,19 +105,19 @@ cd hll_rcon_tool
 docker compose up -d
 ```
 
-### 7. Change the `server_url` parameter in CRCON's settings
+### 8. Change the `server_url` parameter in CRCON's settings
 
 Enter your new VPS IP in CRCON's settings, as described in the installation guide.
 
 See : <https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#7-csrf-setup-required>
 
-### 8 (optional). Change urls in Scorebot config
+### 9 (optional). Change urls in Scorebot config
 
 Enter your new VPS IP in Scorebot's settings :
 - `base_api_url`
 - `base_scoreboard_url`
 
-### 9. Restart CRCON
+### 10. Restart CRCON
 
 ```
 docker compose down
