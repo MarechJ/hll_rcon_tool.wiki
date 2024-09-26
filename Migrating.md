@@ -27,10 +27,12 @@ Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki
 
 ## 1. Login to SSH
 
-Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual.
+On your "old" VPS :  
+Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
 ## 2. Stop CRCON
 
+On your "old" VPS :  
 Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
 
 ```
