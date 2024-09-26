@@ -9,11 +9,11 @@
 - On your "new VPS
   * [5. Login to SSH](#5-login-to-ssh)
   * [6. Check software requirements on the "new" VPS](#6-check-software-requirements-on-the-new-vps)
-  * [7. Extract Archive](#5-extract-archive)
-  * [8. Start CRCON](#6-start-crcon)
-  * [9. Change the server_url parameter in CRCON's settings](#7-change-the-server_url-parameter-in-crcons-settings)
-  * [10. Change urls in Scorebot config](#7-change-the-server_url-parameter-in-crcons-settings)
-  * [11. Restart CRCON](#8-restart-crcon)
+  * [7. Extract Archive](#7-extract-archive)
+  * [8. Start CRCON](#8-start-crcon)
+  * [9. Change the server_url parameter in CRCON's settings](#9-change-the-server_url-parameter-in-crcons-settings)
+  * [10. Change urls in Scorebot config](#10-optional-change-urls-in-scorebot-config)
+  * [11. Restart CRCON](#11-restart-crcon)
 
 # Migrate CRCON to another VPS
 
