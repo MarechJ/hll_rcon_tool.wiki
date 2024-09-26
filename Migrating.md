@@ -9,7 +9,7 @@
 - On your "new" VPS
   * [5. Login to SSH](#5-login-to-ssh)
   * [6. Check software requirements](#6-check-software-requirements)
-  * [7. Extract Archive](#7-extract-archive)
+  * [7. Extract archive](#7-extract-archive)
   * [8. Start CRCON](#8-start-crcon)
   * [9. Change the server_url parameter in CRCON's settings](#9-change-the-server_url-parameter-in-crcons-settings)
   * [10. Change urls in Scorebot config](#10-optional-change-urls-in-scorebot-config)
