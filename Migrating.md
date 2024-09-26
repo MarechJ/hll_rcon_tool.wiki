@@ -8,7 +8,7 @@
   * [4. Transfer archive via SCP](#4-transfer-archive-via-scp)
 - On your "new" VPS
   * [5. Login to SSH](#5-login-to-ssh)
-  * [6. Check software requirements on the "new" VPS](#6-check-software-requirements)
+  * [6. Check software requirements](#6-check-software-requirements)
   * [7. Extract Archive](#7-extract-archive)
   * [8. Start CRCON](#8-start-crcon)
   * [9. Change the server_url parameter in CRCON's settings](#9-change-the-server_url-parameter-in-crcons-settings)
