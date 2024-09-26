@@ -82,8 +82,9 @@ Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki
 
 ### 7. Extract archive
 
-Extract the archive
+Enter the `/root` folder and extract the archive
 ```
+cd /root
 tar -xvf crcon.tar.gz
 ```
 
