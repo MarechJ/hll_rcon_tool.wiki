@@ -2,7 +2,6 @@
 
 - [Table of Contents](#table-of-contents)
 - [Scorebot](#scorebot)
-- [Examples](#examples)
 
 # Scorebot
 
@@ -36,5 +35,3 @@ It should look like this :
     "https://discord.com/api/webhooks/..."
   ]
 ```
-
-# Examples
