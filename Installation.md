@@ -112,6 +112,10 @@ If you *really* need to run it on Windows and have no other option, try using [W
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
 If you use a different operating system or architecture, you will need to build your own images.
 
+> [!NOTE]
+> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
+> All commands must be validated with an [Enter] key press.
+
 ### 1. git
 
 *(optional but highly recommended)* : <https://git-scm.com/downloads>  
@@ -180,10 +184,6 @@ apt install docker-compose-plugin
 The instructions below use `nano`, which is a tiny shell based editor that can be difficult to work with.
 
 You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
-
-> [!NOTE]
-> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
-> All commands must be validated with an [Enter] key press.
 
 # Installing CRCON
 
