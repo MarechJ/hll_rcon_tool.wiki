@@ -26,12 +26,10 @@ Here's the procedure to migrate your CRCON instance to another server.
 
 ### 1. Login to SSH
 
-On your "old" VPS :  
 Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
 ### 2. Stop CRCON
 
-On your "old" VPS :  
 Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
 ```
 cd /root/hll_rcon_tool
@@ -74,18 +72,16 @@ rm crcon.tar.gz
 
 ### 5. Login to SSH
 
-On your "old" VPS :  
 Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
 ### 6. Check software requirements
 
-You must have Docker and the Docker `compose` plugin installed on your "new" VPS.
+You must have Docker and the Docker `compose` plugin installed.
 
 Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements) instructions on the installation manual.
 
 ### 7. Extract archive
 
-On your "new" VPS :  
 Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
 Extract the archive
