@@ -21,7 +21,7 @@ Here's the procedure to migrate your CRCON instance to another server.
 
 ## Install Docker on new server
 
-You must have Docker and the Docker `compose` plugin installed on your new VPS.
+You must have Docker and the Docker `compose` plugin installed on your "new" VPS.
 
 Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements) instructions on the installation manual.
 
