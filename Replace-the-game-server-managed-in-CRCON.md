@@ -13,7 +13,7 @@ Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rco
 
 ## 2. Edit your `.env` file
 
-Enter these commands :
+Enter these command :
 ```shell
 nano /root/hll_rcon_tool/.env
 ```
