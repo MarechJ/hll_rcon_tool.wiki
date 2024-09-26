@@ -315,7 +315,7 @@ HLL_PASSWORD=yourrconpassword
 Triple-check there is no space before/after the `=` signs, nor in the values you've set.
 
 If you're using `nano`:
-- save the changes with `Ctrl`+`o` (then type 'y' to validate)  
+- save the changes with `Ctrl`+`o` (press the `[Enter]`key to validate)  
 - exit nano with `Ctrl`+`x`
 
 #### Multiserver Configuration (optional)
