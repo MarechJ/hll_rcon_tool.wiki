@@ -82,8 +82,6 @@ Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki
 
 ### 7. Extract archive
 
-Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
-
 Extract the archive
 ```
 tar -xvf crcon.tar.gz
