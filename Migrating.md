@@ -61,10 +61,10 @@ tar -czvf crcon.tar.gz /root/hll_rcon_tool
 
 Transfer the `crcon.tar.gz` file using SCP to the new server.
 
-Replace ```user```, ```new_server_ip```, and ```/path/to/destination``` with your new servers credentials.
+Replace `user` and `new_server_ip` with your "new" VPS root credentials.
 
 ```
-scp crcon.tar.gz user@new_server_ip:/path/to/destination
+scp crcon.tar.gz user@new_server_ip:/root
 ```
 
 ## 5. Extract archive
