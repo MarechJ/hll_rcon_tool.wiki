@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Migrate CRCON to another VPS](#https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating#migrate-crcon-to-another-vps)
-  * [Install Docker on new Server](#install-docker-on-new-server)
+  * [Check software requirements on the "new" VPS](#check-software-requirements-on-the-new-vps)
   * [1. Login to SSH](#1-login-to-ssh)
   * [2. Stop CRCON](#2-stop-crcon)
   * [3. Create an archive of CRCON Directory](#3-create-an-archive-of-crcon-directory)
