@@ -149,24 +149,6 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Apply actions (except permanent bans due to the blacklist) on a server by server basis, or forward actions to the other servers to keep them in sync
 - Create your own plugins and manage them from the Services section of the settings page
 
-## Some images
-
-### Manage your games and players in realtime
-
-![Live view page](/images/Rcon.png)
-
-### Manage your players database
-
-![Player history overview](/images/Rcon3.png)
-
-### Automatic server settings
-
-![Settings](/images/Rcon2.png)
-
-### Permanent logs
-
-![Historical logs](/images/Rcon4.png)
-
 ## Features to come (maybe)
 
 - Leaderboard and all time stats
