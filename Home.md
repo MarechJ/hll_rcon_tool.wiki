@@ -22,6 +22,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
 
 **Getting Started**
+* [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Presentation-and-features)
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
   * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installation-requirements)
     * [Minimum skills](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#minimum-skills)
