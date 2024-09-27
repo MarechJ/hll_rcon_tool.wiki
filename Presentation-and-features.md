@@ -1,6 +1,4 @@
-## Included features
-
-### Manage your games and players in realtime
+# Manage your games and players in realtime
 
 - See all the players currently in game (live view with game logs or game view with players by squad/team):
   - Unique player IDs (steam 64 ID or Windows Store ID)
@@ -28,7 +26,7 @@
   - Automatic game server actions (idle kick, high ping kick, etc.)
   - Admin actions (kick, temp bans, etc.)
 
-### Admin Accounts / Audit Trail
+# Admin Accounts / Audit Trail
 
 - Individual accounts per admin so you never need to share your game server RCON password
 - Fine grained permissions that allow you to restrict exactly what an admin can do
@@ -37,12 +35,12 @@
 - Audit logs showing which accounts performed which actions for accountability
 - Optional Discord integration to send audit actions to a webhook
 
-### API / API Keys
+# API / API Keys
 
 - An ever growing number of API endpoints to allow you to write tools without having to fully implement the RCON protocol yourself
 - Ability to generate/authenticate with API keys for easier tool access
 
-### Manage your players database
+# Manage your players database
 
 - History of all players who have connected
   - All names they've played with
@@ -56,7 +54,7 @@
 - Permanent logs : search through the entire history of the game logs of your server, export logs as CSV.
 - Bans, blacklist and VIP backup/restore
 
-### Automatic server settings
+# Automatic server settings
 
 Settings that can be applied based on different conditions (time of day, number of connected players, current map, number of connected admins, etc.)
 Change most (but not all) game server/CRCON settings, including but not limited to :  
@@ -67,9 +65,9 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - Map rotations (late night or seeding rotations, etc.) ;
 - Map shuffle.
 
-### Automatic Moderation
+# Automatic Moderation
 
-#### Auto Mods
+## Auto Mods
 
 - Automatic enforcement of various rules (within RCON limitations) with the ability to `warn` (message the player), `punish` and/or `kick` in a progressive fashion based on number of warnings/time between warnings
 - Level Enforcement
@@ -84,7 +82,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - No Solo Tank Enforcement
   - Forbid players from being in a tank squad without other players (can't determine if the squad is locked due to RCON limitations)
 
-#### Miscellaneous automatic enforcement of rules
+## Miscellaneous automatic enforcement of rules
 
 - Set [regular expressions](https://regex101.com/) to remove players based on their name, for example:
   - Remove players with only numbers in their name
@@ -98,7 +96,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - Automatically perma ban players who only team kill after connecting
 - Automatically perma ban steam players with X number of VAC and/or game bans within Y days (with a Steam API key configured)
 
-### Chat Commands
+# Chat Commands
 
 - Ability to create your own custom commands that players can trigger with chat messages.
 - A limited (but growing) number of variables can be used in the message.
@@ -106,7 +104,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - `!Discord` to display your Discord clan url,  
   - `!killer` to display the name of your last killer
 
-### Discord Integration
+# Discord Integration
 
 - Create [Discord webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) to send information from CRCON to your Discord server
   - Kills/Team kills
@@ -118,12 +116,12 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - Admin pings that will notify (ping) user or roles when certain words are used (`!admin`, etc.)
 - Ability to send any log action (map start, admin kick, etc.) with optional user/role notifications
 
-### Public stats webpage
+# Public stats webpage
 
 - Live game
 - Historical games (bookmarkable)
 
-### Power users features
+# Power users features
 
 - Supports multiple game servers within a single CRCON install
   - CRCON admin accounts/permissions are shared (and can't be limited by game server)
@@ -132,6 +130,6 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Apply actions (except permanent bans due to the blacklist) on a server by server basis, or forward actions to the other servers to keep them in sync
 - Create your own plugins and manage them from the Services section of the settings page
 
-## Features to come (maybe)
+# Features to come (maybe)
 
 - Leaderboard and all time stats
