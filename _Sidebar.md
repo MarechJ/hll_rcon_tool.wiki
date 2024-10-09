@@ -72,6 +72,7 @@
   * [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
   * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
   * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
+* [Flow chart](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#flow-chart)
 
 **User Guide : Admin interface**
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
