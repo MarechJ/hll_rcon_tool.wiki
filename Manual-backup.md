@@ -20,8 +20,7 @@ docker compose down
 
 ### Create a backup of the CRCON's folder
 ```shell
-rm -r /root/hll_rcon_tool_backup
-cp -r /root/hll_rcon_tool /root/hll_rcon_tool_backup
+cp -r /root/hll_rcon_tool "/root/hll_rcon_tool_backup_$(date '+%Y-%m-%d')"
 ```
 Note : this may take some time, especially on CRCON(s) that have been managing one or several crowded game servers for a while, as their database(s) contain(s) all the logs the game server(s) have sent.
 
@@ -29,7 +28,7 @@ You now have a full copy of your CRCON installation on your VPS, in the `/root/h
 
 ### Restart the CRCON Docker containers
 ```shell
-docker compose up -d
+docker compose up -d --remove-orphans
 ```
 
 ## Managing the backup files
@@ -40,7 +39,7 @@ So you may want to compress the backup folder, either to minimize the storage sp
 
 -> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating#3-create-an-archive-of-crcon-folder) steps.  
 > [!WARNING]
-> Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup`).
+> Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup_XXXX-XX-XX`).
 
 ### Revert to the backup version
 
@@ -50,14 +49,14 @@ cd /root/hll_rcon_tool
 docker compose down
 cd /
 mv /root/hll_rcon_tool /root/hll_rcon_tool_bad
-cp -r /root/hll_rcon_tool/backup /root/hll_rcon_tool
+cp -r /root/hll_rcon_tool/backup_XXXX-XX-XX /root/hll_rcon_tool
 cd /root/hll_rcon_tool
 docker compose up -d
 ```
 
 You'll then have three CRCON folders : 
 - the running version : `/root/hll_rcon_tool` ;
-- the initial backup, similar to the running version : `/root/hll_rcon_tool/backup` ;
+- the initial backup, similar to the running version : `/root/hll_rcon_tool/backup_XXXX-XX-XX` ;
 - the reverted ("bad") version : `/root/hll_rcon_tool_bad`.
 
 ### Delete a backup
@@ -66,7 +65,7 @@ Delete the backup
 > [!TIP]
 > We advise to keep it, as you want to have it handy in case of major failure of the running version.
 ```shell
-rm -r /root/hll_rcon_tool_backup
+rm -r /root/hll_rcon_tool_backup_XXXX-XX-XX
 ```
 
 Delete the "bad" version
