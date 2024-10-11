@@ -24,7 +24,7 @@ cp -r /root/hll_rcon_tool "/root/hll_rcon_tool_backup_$(date '+%Y-%m-%d')"
 ```
 Note : this may take some time, especially on CRCON(s) that have been managing one or several crowded game servers for a while, as their database(s) contain(s) all the logs the game server(s) have sent.
 
-You now have a full copy of your CRCON installation on your VPS, in the `/root/hll_rcon_tool_backup` folder.
+You now have a full copy of your CRCON installation on your VPS, in the `/root/hll_rcon_tool_backup_XXXX-XX-XX` folder.
 
 ### Restart the CRCON Docker containers
 ```shell
