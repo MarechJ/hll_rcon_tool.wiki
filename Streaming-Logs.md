@@ -53,7 +53,7 @@ To connect you must make a web socket connection to your CRCON at your normal `R
 
 For example: `ws://localhost:8010/ws/logs`
 
-You **must** include a valid API key for an account with the appropriate permisisons, there is no username/password based authentication.
+You **must** include a valid API key for an account with the appropriate permissions, there is no username/password based authentication.
 
 ## Request Formats
 
