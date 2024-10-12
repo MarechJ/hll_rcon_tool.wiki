@@ -7,9 +7,11 @@
 # Audit webhooks
 A list of Discord webhook URLs to send audit messages to.
 
+See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook) to learn how to create a webhook.
+
 It's recommended to set this, so that kicks, bans, map changes, etc. will be shown in Discord.
 
-You can set as many URLs as you want, but these are updated sequentially not concurrently, so setting more than one will delay the updates of each one. therefore, you should probably not set more than a few.
+You can set as many URLs as you want, but these are updated sequentially, not concurrently, so setting more than one will delay the updates of each one. Therefore, you should probably not set more than a few.
 
 # Examples
 ```json
