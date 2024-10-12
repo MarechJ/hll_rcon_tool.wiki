@@ -1,10 +1,10 @@
 ## Discord Integration
 
-## Creating a webhook.
+## Create a webhook
 
 https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
 
-## Finding role IDs.
+## Find user/role ID
 
 1. Enable Developer Mode in Discord User Settings.
 
