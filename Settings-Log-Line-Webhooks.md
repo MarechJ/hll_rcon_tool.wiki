@@ -58,7 +58,7 @@
         "ADMIN PERMA BANNED"
       ],
       "webhook": {
-        "url": "https://discord.com/api/webhooks/<unique-webhook-url>",
+        "url": "https://discord.com/api/webhooks/...",
         "user_mentions": [],
         "role_mentions": []
       }    
