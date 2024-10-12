@@ -226,7 +226,9 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
   "can_invoke_multiple_rules": true,
   "defaults": {
 
-    (defaults commands)
+    "set_idle_autokick_time": {
+      "minutes": 10
+    }
 
   },
   "rules": [
