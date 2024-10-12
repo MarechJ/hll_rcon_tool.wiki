@@ -1,5 +1,7 @@
 If you're using [GTX](https://gtxgaming.co.uk) as your server provider, you can change your server name within CRCON.
 
+The new server's name will only be seen after the next map start.
+
 You have to set some informations in two distinct places.
 
 ## Configuration file (.env)
