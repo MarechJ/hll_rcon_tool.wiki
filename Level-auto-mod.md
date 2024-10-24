@@ -16,7 +16,7 @@ This automod has 2 features :
 The state cycle for a given player only resets once the rule-violation is fixed.  
 So, for example, if you disabled the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
 
-## Parameters
+# Parameters
 
 ### "enabled"
 Enables or disables the whole automod.
@@ -125,24 +125,31 @@ Default :
   "announcement_message": "This server is under level thresholds control.\n\n{min_level_msg}{max_level_msg}{level_thresholds_msg}\nThanks for understanding.",
 ```
 
+## Warnings
 
+### "number_of_warnings"
+Send a direct warning message to the players that violate level thresholds rules.
 
-            /*
-                Step 1 of 3
-                Send a direct warning message to the players that violate level thresholds rules.
-                - set to 0 to disable (directly move to punish step) ;
-                - set to -1 for infinite warnings (will never go to punish step) ;
-                - set to 1 or Y to warn squad Y times before moving to punish step.
-                Recommended : 2
-            */
-            "number_of_warnings": 2,
+Default (disabled) :
+```json
+  "number_of_warnings": 0,
+```
+Enabled (2 warnings) :
+```json
+  "number_of_warnings": 2,
+```
+Enabled (infinite warnings) :
+```json
+  "number_of_warnings": -1,
+```
 
-            /*
-                This is the number of seconds until moving to the next warning
-                (or to the punish step if 'number_of_warnings' is reached).
-                Recommended : 60
-            */
-            "warning_interval_seconds": 60,
+### "warning_interval_seconds"
+This is the number of seconds until moving to the next warning (or to the punish step if 'number_of_warnings' is reached).
+
+Default (60 seconds) :
+```json
+  "warning_interval_seconds": 60,
+```
 
             /*
                 The following variables are available :
