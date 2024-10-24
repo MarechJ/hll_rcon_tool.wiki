@@ -84,28 +84,48 @@ Multiple whitelist flags :
 If the `enabled` parameter above is set to `true`, the automod won't do anythying below this number of players on the server.
 Set to `0` if you want the automod to be always active, regardless the number of players.
 
-            */
-            "dont_do_anything_below_this_number_of_players": 0,
+Default :
+```json
+  "dont_do_anything_below_this_number_of_players": 0,
+```
 
-            /* 
-                Announce that the server has managed level thresholds
-                when at least one level thresholds rule is enabled.
-                This message occurs only once, when a player connects to the server.
-            */
-            "announcement_enabled": false,
+### "announcement_enabled"
+Announce that the server has managed level thresholds when at least one level thresholds rule is enabled.  
+This message occurs only once, when a player connects to the server.
 
-            /*
-                Only make the announce to players that are impacted by the level thresholds rules.
-            */
-            "only_announce_impacted_players": true,
+Default :
+```json
+  "announcement_enabled": false,
+```
+To enable :
+```json
+  "announcement_enabled": true,
+```
 
-            /*
-                The following variables are available :
-                - {min_level_msg} from min_level_message value ;
-                - {max_level_msg} from max_level_message value ;
-                - {level_thresholds_msg} from level_thresholds's message value
-            */
-            "announcement_message": "This server is under level thresholds control.\n\n{min_level_msg}{max_level_msg}{level_thresholds_msg}\nThanks for understanding.",
+### "only_announce_impacted_players"
+Only make the announce to players that are impacted by the level thresholds rules.
+
+Default :
+```json
+  "only_announce_impacted_players": true,
+```
+To disable :
+```json
+  "only_announce_impacted_players": false,
+```
+
+### "announcement_message"
+The following variables are available :
+- `{min_level_msg}` from `min_level_message` value ;
+- `{max_level_msg}` from `max_level_message` value ;
+- `{level_thresholds_msg}` from `level_thresholds`'s message value
+
+Default :
+```json
+  "announcement_message": "This server is under level thresholds control.\n\n{min_level_msg}{max_level_msg}{level_thresholds_msg}\nThanks for understanding.",
+```
+
+
 
             /*
                 Step 1 of 3
