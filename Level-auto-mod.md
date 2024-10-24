@@ -89,6 +89,8 @@ Default :
   "dont_do_anything_below_this_number_of_players": 0,
 ```
 
+## Announcement
+
 ### "announcement_enabled"
 Announce that the server has managed level thresholds when at least one level thresholds rule is enabled.  
 This message occurs only once, when a player connects to the server.
