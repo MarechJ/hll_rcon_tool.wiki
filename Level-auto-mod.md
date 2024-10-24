@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- [Level auto mod](#level-auto-mod)
+
 - [Examples](#examples)
 
 This automod has 2 features:
