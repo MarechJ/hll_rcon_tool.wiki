@@ -49,17 +49,19 @@ Default : null
 ```json
   "discord_webhook_url": null,
 ```
+With a webhook :
+```json
+  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+```
 
-            /*
-                This is either an empty list [], or a list of flags
-                to exempt a player from this automod features.
-                To use, add a flag or multiple flags to the list,
-                then flag the players you want to exempt in the CRCON UI.
-            */
-            "whitelist_flags": [
-                "🚨"
-            ],
-
+## "whitelist_flags"
+This is either an empty list [], or a list of flags to exempt a player from this automod features.
+To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
+```json
+  "whitelist_flags": [
+    "🚨"
+],
+```
             /*
                 If the "enabled" parameter above is set to "true",
                 the automod won't do anythying below this number of players on the server.
