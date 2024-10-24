@@ -1,5 +1,18 @@
 # Table of Contents
 
+
+This automod has 2 features :
+- Global server min/max level :
+  - No warning, players are kick after connection if they don't match level requirements.
+- Min level by role (3 steps) :
+  - warning via direct message (Y times) ;
+  - punish (Z times) ;
+  - kick.
+
+> Note  
+The state cycle for a given player only resets once the rule-violation is fixed.  
+So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
+
 - [Table of Contents](#table-of-contents)
 - [Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#parameters)
   - ["enabled"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#enabled)
@@ -38,18 +51,6 @@
     - ["levelbug_enabled"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#levelbug_enabled)
   - [Min level by role](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#min-level-by-role)
     - ["level_thresholds"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#level_thresholds)
-
-This automod has 2 features :
-- Global server min/max level :
-  - No warning, players are kick after connection if they don't match level requirements.
-- Min level by role (3 steps) :
-  - warning via direct message (Y times) ;
-  - punish (Z times) ;
-  - kick.
-
-> Note  
-The state cycle for a given player only resets once the rule-violation is fixed.  
-So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
 
 # Parameters
 
