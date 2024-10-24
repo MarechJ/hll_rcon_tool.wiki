@@ -55,18 +55,33 @@ With a webhook :
 ```
 
 ## "whitelist_flags"
-This is either an empty list [], or a list of flags to exempt a player from this automod features.
+This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.
 To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
+
+Default :
 ```json
   "whitelist_flags": [
     "🚨"
-],
+  ],
 ```
-            /*
-                If the "enabled" parameter above is set to "true",
-                the automod won't do anythying below this number of players on the server.
-                - set to 0 if you want the automod to be always active,
-                regardless the number of players.
+
+No whitelist flag : 
+```json
+  "whitelist_flags": [],
+```
+
+Multiple whitelist flags : 
+```json
+  "whitelist_flags": [
+    "🚨",
+    "❤️"
+  ],
+```
+
+## "dont_do_anything_below_this_number_of_players"
+If the `enabled` parameter above is set to `true`, the automod won't do anythying below this number of players on the server.
+Set to `0` if you want the automod to be always active, regardless the number of players.
+
             */
             "dont_do_anything_below_this_number_of_players": 0,
 
