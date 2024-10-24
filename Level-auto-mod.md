@@ -168,6 +168,9 @@ Default :
 
 ## Punish
 
+>Note  
+If you have set `number_of_warnings` to `-1` it will never reach that step.
+
 ### "number_of_punishments"
 Start punishing if the player still violates a level thresholds rule after `number_of_warnings` * `warning_interval_seconds`
 
