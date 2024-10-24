@@ -38,7 +38,6 @@
     - ["levelbug_enabled"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#levelbug_enabled)
   - [Min level by role](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#min-level-by-role)
     - ["level_thresholds"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#level_thresholds)
-- [Examples](#examples)
 
 This automod has 2 features :
 - Global server min/max level :
