@@ -376,11 +376,11 @@ Example : Commander must be >= lvl 50, Officer >= 30
       "label": "Commander",
       "min_players": 0,
       "min_level": 50
-     },
+    },
     "officer": {
       "label": "Officer",
       "min_players": 0,
       "min_level": 30
-     }
+    }
   }
 ```
