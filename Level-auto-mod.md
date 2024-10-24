@@ -34,7 +34,7 @@ It turns the code into a "simulation" mode and only reports to the Discord audit
 
 Default (enabled) : 
 ```json
-  "dry_run": false,
+  "dry_run": true,
 ```
 To disable:
 ```json
