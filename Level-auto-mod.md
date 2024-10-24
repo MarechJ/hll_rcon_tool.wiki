@@ -148,78 +148,105 @@ Enabled (infinite warnings) :
 ### "warning_interval_seconds"
 This is the number of seconds until moving to the next warning (or to the punish step if 'number_of_warnings' is reached).
 
-Default (60 seconds) :
+Default :
 ```json
   "warning_interval_seconds": 60,
 ```
 
-            /*
-                The following variables are available :
-                - {player_name} ;
-                - {squad_name} ;
-                - {received_warnings} ;
-                - {max_warnings} ;
-                - {next_check_seconds}.
-            */
-            "warning_message": "Warning, {player_name}! You violate level thresholds rules on this server: {violation}\nYou will be punished after {max_warnings} warnings (you already received {received_warnings}), then kicked.\nNext check will happen automatically in {next_check_seconds}s.",
+### "warning_message"
+The following variables are available :
+- `{player_name}` ;
+- `{squad_name}` ;
+- `{received_warnings}` ;
+- `{max_warnings}` ;
+- `{next_check_seconds}`.
 
-            /*
-                Step 2 of 3
-                Start punishing if the player still violates a level thresholds rule
-                after 'number_of_warnings' * 'warning_interval_seconds'
-                - set to 0 to disable to punish step entirely.
-                - set to -1 for infinite punishes (will never go to kick step) ;
-                - set to Z to apply Z punishes before moving to kick step.
-                Recommended : 2
-                Advice : set 'number_of_warnings' to -1 if you set this to 0.
-            */
-            "number_of_punishments": 2,
+Default :
+```json
+  "warning_message": "Warning, {player_name}! You violate level thresholds rules on this server: {violation}\nYou will be punished after {max_warnings} warnings (you already received {received_warnings}), then kicked.\nNext check will happen automatically in {next_check_seconds}s.",
+```
 
-            /*
-                Disable the punishes until the squad has at least this number of players.
-                ie : if you set 3, a squad of 2 will be immune to punishes (and kicks).
-            */
-            "min_squad_players_for_punish": 0,
+## Punish
 
-            /*
-                This option is the same as above, but for the entire server.
-                If the server has less players than the number you set below,
-                no punishes / kicks will be applied.
-            */
-            "min_server_players_for_punish": 0,
+### "number_of_punishments"
+Start punishing if the player still violates a level thresholds rule after `number_of_warnings` * `warning_interval_seconds`
 
-            /*
-                This is the number of seconds to wait between punishes.
-                Recommended : 60
-            */
-            "punish_interval_seconds": 60,
+Default (disabled) :
+```json
+  "number_of_punishments": 0,
+```
+Advice : set `number_of_warnings` to `-1` if you set this to `0`.
+Enabled (2 punishes) :
+```json
+  "number_of_punishments": 2,
+```
+Enabled (infinite warnings) :
+```json
+  "number_of_punishments": -1,
+```
 
-            /*
-                The following variables are available :
-                - {player_name} ;
-                - {received_punishes} ;
-                - {max_punishes} ;
-                - {next_check_seconds} ;
-                - {violation}.
-            */
-            "punish_message": "You violated level thresholds rules on this server: {violation}.\nYou're being punished by a bot ({received_punishes}/{max_punishes}).\nNext check in {next_check_seconds} seconds",
+### "min_squad_players_for_punish"
+Disable the punishes until the squad has at least this number of players.  
+ie : if you set `3`, a squad of 2 will be immune to punishes (and kicks if enabled).
 
-            /*
-                Step 3 of 3
-                Note :
-                If you have set 'number_of_punishments' to -1 or 0,
-                it will never reach that step.
-                - set to 'false' if you don't want to kick players after they reached 'number_of_punishments'.
-                Advice : set 'number_of_punishments' to -1 if you set this to 'false'.
-            */
-            "kick_after_max_punish": true,
+Default :
+```json
+  "min_squad_players_for_punish": 0,
+```
 
-            /*
-                Same behavior as for the punishes :
-                if the squad has less players than this, automod won't kick.
-                ie : if you set 3, a squad of 2 will be immune to kicks.
-            */
-            "min_squad_players_for_kick": 0,
+### "min_server_players_for_punish"
+This option is the same as above, but for the entire server.  
+If the server has less players than the number you set below, no punishes / kicks will be applied.
+
+Default :
+```json
+  "min_server_players_for_punish": 0,
+```
+
+### "punish_interval_seconds"
+This is the number of seconds to wait between punishes.
+
+Default :
+```json
+  "punish_interval_seconds": 60,
+```
+
+### "punish_message"
+The following variables are available :
+- `{player_name}` ;
+- `{received_punishes}` ;
+- `{max_punishes}` ;
+- `{next_check_seconds}` ;
+- `{violation}`.
+
+Default :
+```json
+  "punish_message": "You violated level thresholds rules on this server: {violation}.\nYou're being punished by a bot ({received_punishes}/{max_punishes}).\nNext check in {next_check_seconds} seconds",
+```
+
+## Kick
+
+> Note  
+If you have set `number_of_punishments` to `-1` or `0`, it will never reach that step.  
+
+### "kick_after_max_punish"
+Set to `false` if you don't want to kick players after they reached `number_of_punishments`.  
+Advice : set `number_of_punishments` to `-1` if you set this to `false`.
+
+Default :
+```json
+  "kick_after_max_punish": true,
+```
+
+### "min_squad_players_for_kick"
+Same behavior as for the punishes :  
+if the squad has less players than this, automod won't kick.  
+ie : if you set `3`, a squad of 2 will be immune to kicks.
+
+Default :
+```json
+  "min_squad_players_for_kick": 0,
+```
 
             /*
                 Same behavior as for the punishes :
