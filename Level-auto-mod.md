@@ -4,7 +4,7 @@
 
 - [Examples](#examples)
 
-This automod has 2 features:
+This automod has 2 features :
 - Global server min/max level :
   - No warning, players are kick after connection if they don't match level requirements.
 - Min level by role (3 steps) :
@@ -36,7 +36,7 @@ Default (enabled) :
 ```json
   "dry_run": true,
 ```
-To disable:
+To disable :
 ```json
   "dry_run": false,
 ```
