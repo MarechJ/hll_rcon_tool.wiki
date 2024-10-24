@@ -279,70 +279,108 @@ Default :
 ```json
   "kick_message": "You violated level thresholds rules on this server: {violation}.\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
 ```
-            
+
+## Global server min/max level
+
 ### "force_kick_message"
+This is the message that will be used in the force kick without warnings when player does not match global level thresholds.  
+The following variables are available :
+- `{player_name}` ;
+- `{squad_name}` ;
+- `{violation}`.
 
-            /*
-                This is the message that will be used in the force kick without warnings
-                when player does not match global level thresholds.
-                The following variables are available :
-                - {player_name} ;
-                - {squad_name} ;
-                - {violation}.
-            */
-            "force_kick_message": "You violated level thresholds rules on this server: {violation}.",
+Default :
+```json
+  "force_kick_message": "You violated level thresholds rules on this server: {violation}.",
+```
+            
+### "min_level"
+This allows to configure a global minimum level on the whole server and the matching kick message to display to players.
 
-            /* 
-                This allows to configure a global minimum level on the whole server
-                and the matching kick message to display to players.
-                - set 'min_level' to 0 to disable.
-            */
-            "min_level": 0,
-            "min_level_message": "Access to this server is not allowed under level {level}",
+Default (disabled) :
+```json
+  "min_level": 0,
+```
 
-            /*
-                This allows to configure a global maximum level on the whole server
-                and the matching kick message to display to players.
-                - set 'max_level' to 0 to disable.
-            */
-            "max_level": 0,
-            "max_level_message": "Access to this server is not allowed over level {level}",
+### "min_level_message"
+The following variable is available :
+- `{level}` ;
 
-            /*
-                Violation message used as a description of the level thresholds violation
-                when player is messaged, punished and kicked.
-                Available properties:
-                - {role} matching label's value of previous map
-                - {level} matching level's value from previous map.
-            */
-            "violation_message": "{role} are not allowed under level {level}",
+Default :
+```json
+  "min_level_message": "Access to this server is not allowed under level {level}",
+```
 
-            /*
-                Enable ('true') or disable ('false') the protection against "level 1 bug" :
-                due to a missed synchro between Steam and the game server,
-                any player can log in as level 1, no matter their real level.
-                They could then be punished if violating level rules.
-                - set to 'true' to immune level 1 players from warn/punishes/kicks.
-                Recommended : false (this bug seems to have disappeared since 2023)
-            */
-            "levelbug_enabled": false,
+### "min_level"
+This allows to configure a global maximumlevel on the whole server and the matching kick message to display to players.
 
-            /*
-                Restricts access to roles when :
-                player's level is below 'min_level' AND server's players count is >= 'min_players'.
-                Available roles :
-                    'armycommander', 'officer', 'antitank', 'automaticrifleman', 'assault', 'heavymachinegunner',
-                    'support', 'sniper', 'spotter', 'rifleman', 'crewman', 'tankcommander', 'engineer', 'medic'.
-                Label's values are the roles translations in your language.
-                - To disable, leave roles's value empty. ie. "level_thresholds: {}"
-                - To enable level enforcement at all times, set 'min_players' at 0.
-            */
-            "level_thresholds": {
-                "armycommander": {
-                    "label": "Commander",
-                    "min_players": 0,
-                    "min_level": 50
-                }
-            }
-        }
-    
+Default (disabled) :
+```json
+  "max_level": 0,
+```
+
+### "max_level_message"
+The following variable is available :
+- `{level}` ;
+
+Default :
+```json
+  "max_level_message": "Access to this server is not allowed under level {level}",
+```
+
+## Global server roles levels
+
+### "violation_message"
+Violation message used as a description of the level thresholds violation when player is messaged, punished and kicked.  
+The following variables are available :
+- `{role}` matching label's value of previous map
+- `{level}` matching level's value from previous map.
+
+Default :
+```json
+  "violation_message": "{role} are not allowed under level {level}",
+```
+
+### "levelbug_enabled"
+Enable ('true') or disable ('false') the protection against "level 1 bug".
+Due to a missed synchro between Steam and the game server, any player can log in as level 1, no matter their real level.  
+They could then be punished if violating level rules.
+
+Default (protection disabled) :
+```json
+  "levelbug_enabled": false,
+```
+Immune level 1 players from warn/punishes/kicks :
+```json
+  "levelbug_enabled": true,
+```
+
+## Min level by role
+
+### "level_thresholds"
+Restricts access to roles when :  
+player's level is below 'min_level' AND server's players count is >= 'min_players'.
+- Available roles :
+  `armycommander`, `officer`, `antitank`, `automaticrifleman`, `assault`, `heavymachinegunner`,
+  `support`, `sniper`, `spotter`, `rifleman`, `crewman`, `tankcommander`, `engineer`, `medic`.
+- Label's values are the roles translations in your language.
+
+Default (disabled) :
+```json
+  "level_thresholds": {}
+```
+Example : Commander must be >= lvl 50, Officer >= 30
+```json
+  "level_thresholds": {
+    "armycommander": {
+      "label": "Commander",
+      "min_players": 0,
+      "min_level": 50
+     },
+    "officer": {
+      "label": "Commander",
+      "min_players": 0,
+      "min_level": 30
+     }
+  }
+```
