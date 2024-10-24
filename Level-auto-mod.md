@@ -311,7 +311,7 @@ Default :
   "min_level_message": "Access to this server is not allowed under level {level}",
 ```
 
-### "min_level"
+### "max_level"
 This allows to configure a global maximumlevel on the whole server and the matching kick message to display to players.
 
 Default (disabled) :
