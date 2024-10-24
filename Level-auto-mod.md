@@ -18,23 +18,38 @@ So, for example, if you disabled the kick and have 3 punishes configured, once t
 
 ## "enabled"
 Enables or disables the whole automod.
+
 Default (disabled) : 
 ```json
   "enabled": false,
+```
+To enable :
+```json
+  "enabled": true,
 ```
 
 ## "dry_run"
 If this is set to `true`, NO warning / punish / kick will be applied for real.
 It turns the code into a "simulation" mode and only reports to the Discord audit log webhook.
-Default (disabled) : 
+
+Default (enabled) : 
+```json
+  "dry_run": false,
+```
+To disable:
 ```json
   "dry_run": false,
 ```
 
-Discord Webhook URL where audit logs should be sent.
-
 ## "discord_webhook_url"
+Discord webhook URL where audit logs should be sent.
+See : [how to create a webhook](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook).
+
 Default : null
+```json
+  "discord_webhook_url": null,
+```
+
             /*
                 This is either an empty list [], or a list of flags
                 to exempt a player from this automod features.
