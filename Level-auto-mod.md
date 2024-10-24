@@ -248,26 +248,36 @@ Default :
   "min_squad_players_for_kick": 0,
 ```
 
-            /*
-                Same behavior as for the punishes :
-                kick step is disabled if the server has less players than this.
-            */
-            "min_server_players_for_kick": 0,
+### "min_server_players_for_kick"
+This option is the same as above, but for the entire server.  
+If the server has less players than the number you set below, no kicks will be applied.
 
-            /*
-                Number of seconds to wait before kicking,
-                after 'number_of_punishments' has been reached
-            */
-            "kick_grace_period_seconds": 60,
+Default :
+```json
+  "min_server_players_for_kick": 0,
+```
 
-            /*
-                The following variables are available :
-                - {player_name} ;
-                - {squad_name} ;
-                - {kick_grace_period} ;
-                - {violation}.
-            */
-            "kick_message": "You violated level thresholds rules on this server: {violation}.\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
+### "kick_grace_period_seconds"
+Number of seconds to wait before kicking after `number_of_punishments` has been reached.
+
+Default :
+```json
+  "kick_grace_period_seconds": 60,
+```
+
+### "kick_message"
+The following variables are available :
+- `{player_name}` ;
+- `{squad_name}` ;
+- `{kick_grace_period}` ;
+- `{violation}`.
+
+Default :
+```json
+  "kick_message": "You violated level thresholds rules on this server: {violation}.\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
+```
+            
+### "force_kick_message"
 
             /*
                 This is the message that will be used in the force kick without warnings
