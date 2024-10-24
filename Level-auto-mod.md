@@ -16,7 +16,9 @@ This automod has 2 features :
 The state cycle for a given player only resets once the rule-violation is fixed.  
 So, for example, if you disabled the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
 
-## "enabled"
+## Parameters
+
+### "enabled"
 Enables or disables the whole automod.
 
 Default (disabled) : 
@@ -28,7 +30,7 @@ To enable :
   "enabled": true,
 ```
 
-## "dry_run"
+### "dry_run"
 If this is set to `true`, NO warning / punish / kick will be applied for real.
 It turns the code into a "simulation" mode and only reports to the Discord audit log webhook.
 
@@ -41,7 +43,7 @@ To disable :
   "dry_run": false,
 ```
 
-## "discord_webhook_url"
+### "discord_webhook_url"
 Discord webhook URL where audit logs should be sent.  
 See : [how to create a webhook](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook).
 
@@ -54,7 +56,7 @@ With a webhook :
   "discord_webhook_url": "https://discord.com/api/webhooks/...",
 ```
 
-## "whitelist_flags"
+### "whitelist_flags"
 This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.
 To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
 
@@ -78,7 +80,7 @@ Multiple whitelist flags :
   ],
 ```
 
-## "dont_do_anything_below_this_number_of_players"
+### "dont_do_anything_below_this_number_of_players"
 If the `enabled` parameter above is set to `true`, the automod won't do anythying below this number of players on the server.
 Set to `0` if you want the automod to be always active, regardless the number of players.
 
