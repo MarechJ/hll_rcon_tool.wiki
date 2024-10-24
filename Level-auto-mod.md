@@ -359,7 +359,7 @@ Immune level 1 players from warn/punishes/kicks :
 
 ### "level_thresholds"
 Restricts access to roles when :  
-player's level is below 'min_level' AND server's players count is >= 'min_players'.
+player's level is below `min_level` AND server's players count is >= `min_players`.
 - Available roles :
   `armycommander`, `officer`, `antitank`, `automaticrifleman`, `assault`, `heavymachinegunner`,
   `support`, `sniper`, `spotter`, `rifleman`, `crewman`, `tankcommander`, `engineer`, `medic`.
