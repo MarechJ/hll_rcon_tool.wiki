@@ -49,8 +49,8 @@ So, for example, if you disable the kick and have 3 punishes configured, once th
   - [Global server roles levels](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#global-server-roles-levels)
     - ["violation_message"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#violation_message)
     - ["levelbug_enabled"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#levelbug_enabled)
-  - [Min level by role](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#min-level-by-role)
-    - ["level_thresholds"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#level_thresholds)
+    - [Min level by role](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#min-level-by-role)
+      - ["level_thresholds"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#level_thresholds)
 
 # Parameters
 
