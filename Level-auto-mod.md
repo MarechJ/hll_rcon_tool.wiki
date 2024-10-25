@@ -378,7 +378,7 @@ Default :
 ```
 
 ### "levelbug_enabled"
-Enable ('true') or disable ('false') the protection against "level 1 bug".
+Enable (`true`) or disable (`false`) the protection against "level 1 bug".  
 Due to a missed synchro between Steam and the game server, any player can log in as level 1, no matter their real level.  
 They could then be punished if violating level rules.
 
