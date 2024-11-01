@@ -19,7 +19,7 @@ nano /root/hll_rcon_tool/.env
 ```
 validate by pressing the `[enter]` key
 
-> Tip
+> Note  
 > If you get some message about "nano isn't installed", use these commands to install it  
 > (these are for a Debian-based Linux distribution, like Ubuntu.  
 > Search for their equivalents if you're using another Linux flavor) : 
