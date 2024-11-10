@@ -14,7 +14,7 @@ You have to edit two files to add a second server part in them :
 ### `.env`
 
 Add a 2nd server part at the end of the file and fill your game server RCON credentials.
-[See README #2](https://github.com/MarechJ/hll_rcon_tool/?tab=readme-ov-file#2-1-choose-a-password-to-give-crcon-access-to-its-database)
+[See these install notes](https://github.com/MarechJ/hll_rcon_tool/?tab=readme-ov-file#2-3-rcon-ip)
 ```
 #########################################################################################
 ###                                     SERVER 2                                      ###
