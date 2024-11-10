@@ -72,6 +72,8 @@ You don't have to configure users again (README step #8) : the existing ones wil
 ## Example templates for 2 servers
 
 ### `.env`
+
+(Don't forget to fill your game server RCON credentials)
 ```env
 #########################################################################################
 ###                                   GENERAL SETTINGS                                ###
@@ -139,6 +141,9 @@ HLL_REDIS_DB_2=2
 ```
 
 ### `compose.yaml`
+
+Do not edit anything in it. Just copy it in your CRCON root folder as it is.
+
 ```yaml
 include:
   - docker-compose-common-components.yaml
