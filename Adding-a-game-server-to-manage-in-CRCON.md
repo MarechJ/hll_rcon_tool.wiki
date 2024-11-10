@@ -125,7 +125,9 @@ You don't have to configure users again (README step #8) : the existing ones wil
 
 ### `.env` template
 
-(Don't forget to fill your game server RCON credentials)
+Don't forget to fill your game server RCON credentials.
+:warning: DO NOT change `HLL_DB_PASSWORD`, nor `RCONWEB_API_SECRET` : that would block database access and/or invalidate all the users passwords.
+
 ```env
 #########################################################################################
 ###                                   GENERAL SETTINGS                                ###
