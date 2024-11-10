@@ -46,17 +46,68 @@ HLL_REDIS_DB_2=2
 
 ### `compose.yaml`
 
--  add a `server2` network line on top :
-```
+Add a `server2` network line on top :
+```yaml
 networks:
   common:
   server1:
   server2:
 ```
-- add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end (do not fill any info, just copy-paste it as it is.
+
+Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end (do not fill any info, just copy-paste it as it is.
+
+```yaml
+  ########### SERVER 2  #############
+  backend_2:
+    <<: *backend
+    environment: &env_2
+      <<: *backend-env
+      SERVER_NUMBER: ${SERVER_NUMBER_2}
+      HLL_HOST: ${HLL_HOST_2}
+      HLL_PORT: ${HLL_PORT_2}
+      HLL_PASSWORD: ${HLL_PASSWORD_2}
+      HLL_REDIS_DB: ${HLL_REDIS_DB_2}
+      HLL_REDIS_URL: redis://${HLL_REDIS_HOST}:${HLL_REDIS_HOST_PORT}/${HLL_REDIS_DB_2}
+      RCONWEB_PORT: ${RCONWEB_PORT_2}
+      PUBLIC_STATS_PORT: ${PUBLIC_STATS_PORT_2}
+      PUBLIC_STATS_PORT_HTTPS: ${PUBLIC_STATS_PORT_HTTPS_2}
+      GTX_SERVER_NAME_CHANGE_USERNAME: ${GTX_SERVER_NAME_CHANGE_USERNAME_2}
+      GTX_SERVER_NAME_CHANGE_PASSWORD: ${GTX_SERVER_NAME_CHANGE_PASSWORD_2}
+      SENTRY_DSN: ${SENTRY_DSN_2}
+    hostname: api_2
+    networks:
+      common:
+      server2:
+        aliases:
+          - backend
+  supervisor_2:
+    <<: *supervisor
+    environment:
+      <<: *env_2
+    depends_on:
+      backend_2:
+        condition: service_healthy
+    networks:
+      common:
+      server2:
+        aliases:
+          - supervisor
+  frontend_2:
+    <<: *frontend
+    ports:
+      - ${RCONWEB_PORT_2}:80
+      - ${RCONWEB_PORT_HTTPS_2}:443
+      - ${PUBLIC_STATS_PORT_2}:81
+      - ${PUBLIC_STATS_PORT_HTTPS_2}:444
+    depends_on:
+      backend_2:
+        condition: service_healthy
+    networks:
+      common:
+      server2:
+
 ```
-########### SERVER 2  #############
-```
+
 Then restart CRCON :
 ```shell
 cd /root/hll_rcon_tool
