@@ -3,8 +3,8 @@
   - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
   - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
 - [Example templates for 2 servers](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers)
-  - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
-  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
+  - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env-template)
+  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml-template)
 
 ## Edit you existing files
 
@@ -71,7 +71,7 @@ You don't have to configure users again (README step #8) : the existing ones wil
 
 ## Example templates for 2 servers
 
-### `.env`
+### `.env` template
 
 (Don't forget to fill your game server RCON credentials)
 ```env
@@ -140,7 +140,7 @@ HLL_REDIS_DB_2=2
 
 ```
 
-### `compose.yaml`
+### `compose.yaml` template
 
 Do not edit anything in it. Just copy it in your CRCON root folder as it is.
 
