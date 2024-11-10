@@ -3,17 +3,17 @@
   - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
   - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
 - [Example templates for 2 servers](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers)
-  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
   - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
+  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
 
 ## Edit you existing files
 
 You have to edit two files to add a second server part in them :  
-(Note : obviously, if you want to add a *third*, *fourth*, etc server, adapt this guide to your needs)
+(Note : obviously, if you want to add a third, fourth, etc server, repeat the steps)
 
 ### `.env`
 
-First : add this at the end of your `.env` file ([see README #2 for notes](https://github.com/MarechJ/hll_rcon_tool/#2-edit-the-environment-config-file)) :
+First : add this at the end of the file ([see README #2 for notes](https://github.com/MarechJ/hll_rcon_tool/#2-edit-the-environment-config-file)) :
 ```
 #########################################################################################
 ###                                     SERVER 2                                      ###
@@ -45,22 +45,98 @@ HLL_REDIS_DB_2=2
 
 ### `compose.yaml`
 
--  add a `server2` network on top :
+-  add a `server2` network line on top :
 ```
 networks:
   common:
   server1:
   server2:
 ```
-- add the whole part you'll find in `docker-templates/ten-servers.yaml` at the end (do not fill any info, just copy-paste it as it is at the end of your `compose.yaml`).
+- add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end (do not fill any info, just copy-paste it as it is.
 ```
 ########### SERVER 2  #############
 ```
-Then restart CRCON and follow the [README steps #6 and #7](https://github.com/MarechJ/hll_rcon_tool/#6-prepare-to-configure-users) to configure the `server_url` parameter for the second server.
+Then restart CRCON :
+```shell
+cd /root/hll_rcon_tool
+docker compose down
+docker compose up -d --remove-orphans
+```
+
+Follow the [README steps #6 and #7](https://github.com/MarechJ/hll_rcon_tool/#6-prepare-to-configure-users) to configure the `server_url` parameter for the second server.
+
+You may also have to configure Scorebot's settings for the 2nd server if you intend to use it.
 
 You don't have to configure users again (README step #8) : the existing ones will have access to the second server.
 
 ## Example templates for 2 servers
+
+### `.env`
+```env
+#########################################################################################
+###                                   GENERAL SETTINGS                                ###
+#########################################################################################
+
+REDIS_IMAGE=redis:alpine
+POSTGRES_IMAGE=postgres:12-alpine
+BACKEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool
+FRONTEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool_frontend
+TAGGED_VERSION=latest
+
+HLL_DB_PASSWORD=  <- use your own if you have one, leave blank if not
+
+HLL_DB_NAME=rcon
+HLL_DB_USER=rcon
+HLL_DB_HOST=postgres
+HLL_DB_HOST_PORT=5432
+HLL_REDIS_HOST=redis
+HLL_REDIS_HOST_PORT=6379
+
+RCONWEB_API_SECRET=  <- use your own if you have one, leave blank if not
+
+NB_API_WORKERS=1
+NB_API_THREADS=8
+RCONWEB_EXTERNAL_ADDRESS=localhost
+DONT_SEED_ADMIN_USER=
+
+
+#########################################################################################
+###                                     SERVER 1                                      ###
+#########################################################################################
+
+HLL_HOST=  <- use your own
+HLL_PORT=  <- use your own
+HLL_PASSWORD=  <- use your own
+
+RCONWEB_PORT=8010
+RCONWEB_PORT_HTTPS=9010
+PUBLIC_STATS_PORT=7010
+PUBLIC_STATS_PORT_HTTPS=7011
+GTX_SERVER_NAME_CHANGE_USERNAME=
+GTX_SERVER_NAME_CHANGE_PASSWORD=
+SENTRY_DSN=
+SERVER_NUMBER=1
+HLL_REDIS_DB=1
+
+#########################################################################################
+###                                     SERVER 2                                      ###
+#########################################################################################
+
+HLL_HOST_2=  <- use your own
+HLL_PORT_2=  <- use your own
+HLL_PASSWORD_2=  <- use your own
+
+RCONWEB_PORT_2=8011
+RCONWEB_PORT_HTTPS_2=9011
+PUBLIC_STATS_PORT_2=7012
+PUBLIC_STATS_PORT_HTTPS_2=7013
+GTX_SERVER_NAME_CHANGE_USERNAME_2=
+GTX_SERVER_NAME_CHANGE_PASSWORD_2=
+SENTRY_DSN_2=
+SERVER_NUMBER_2=2
+HLL_REDIS_DB_2=2
+
+```
 
 ### `compose.yaml`
 ```yaml
@@ -238,72 +314,5 @@ services:
     networks:
       common:
       server2:
-
-```
-
-### `.env`
-```env
-#########################################################################################
-###                                   GENERAL SETTINGS                                ###
-#########################################################################################
-
-REDIS_IMAGE=redis:alpine
-POSTGRES_IMAGE=postgres:12-alpine
-BACKEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool
-FRONTEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool_frontend
-TAGGED_VERSION=latest
-
-HLL_DB_PASSWORD=  <- use your own if you have one, leave blank if not
-
-HLL_DB_NAME=rcon
-HLL_DB_USER=rcon
-HLL_DB_HOST=postgres
-HLL_DB_HOST_PORT=5432
-HLL_REDIS_HOST=redis
-HLL_REDIS_HOST_PORT=6379
-
-RCONWEB_API_SECRET=  <- use your own if you have one, leave blank if not
-
-NB_API_WORKERS=1
-NB_API_THREADS=8
-RCONWEB_EXTERNAL_ADDRESS=localhost
-DONT_SEED_ADMIN_USER=
-
-
-#########################################################################################
-###                                     SERVER 1                                      ###
-#########################################################################################
-
-HLL_HOST=  <- use your own
-HLL_PORT=  <- use your own
-HLL_PASSWORD=  <- use your own
-
-RCONWEB_PORT=8010
-RCONWEB_PORT_HTTPS=9010
-PUBLIC_STATS_PORT=7010
-PUBLIC_STATS_PORT_HTTPS=7011
-GTX_SERVER_NAME_CHANGE_USERNAME=
-GTX_SERVER_NAME_CHANGE_PASSWORD=
-SENTRY_DSN=
-SERVER_NUMBER=1
-HLL_REDIS_DB=1
-
-#########################################################################################
-###                                     SERVER 2                                      ###
-#########################################################################################
-
-HLL_HOST_2=  <- use your own
-HLL_PORT_2=  <- use your own
-HLL_PASSWORD_2=  <- use your own
-
-RCONWEB_PORT_2=8011
-RCONWEB_PORT_HTTPS_2=9011
-PUBLIC_STATS_PORT_2=7012
-PUBLIC_STATS_PORT_HTTPS_2=7013
-GTX_SERVER_NAME_CHANGE_USERNAME_2=
-GTX_SERVER_NAME_CHANGE_PASSWORD_2=
-SENTRY_DSN_2=
-SERVER_NUMBER_2=2
-HLL_REDIS_DB_2=2
 
 ```
