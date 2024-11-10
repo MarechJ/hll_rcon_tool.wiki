@@ -1,5 +1,3 @@
-# Adding a game server to manage in CRCON
-
 ## Table of contents
 - [Edit you existing files](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#edit-you-existing-files)
 - [Example templates for 2 servers](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers)
