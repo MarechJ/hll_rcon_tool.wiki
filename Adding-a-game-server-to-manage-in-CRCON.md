@@ -1,7 +1,7 @@
 ## Table of contents
 - [Edit you existing files](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#edit-you-existing-files)
-  - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env-file)
-  - compose.yaml
+  - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
+  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
 - [Example templates for 2 servers](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers)
   - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
   - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
@@ -11,7 +11,7 @@
 You have to edit two files to add a second server part in them :  
 (Note : obviously, if you want to add a *third*, *fourth*, etc server, adapt this guide to your needs)
 
-### `.env` file
+### `.env`
 
 First : add this at the end of your `.env` file ([see README #2 for notes](https://github.com/MarechJ/hll_rcon_tool/#2-edit-the-environment-config-file)) :
 ```
