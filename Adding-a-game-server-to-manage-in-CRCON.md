@@ -43,7 +43,7 @@ SERVER_NUMBER_2=2
 HLL_REDIS_DB_2=2
 ```
 
-### Edit `compose.yaml`
+### `compose.yaml`
 
 -  add a `server2` network on top :
 ```
