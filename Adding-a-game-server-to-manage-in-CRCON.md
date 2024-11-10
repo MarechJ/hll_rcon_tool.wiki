@@ -245,6 +245,8 @@ services:
 
 REDIS_IMAGE=redis:alpine
 POSTGRES_IMAGE=postgres:12-alpine
+BACKEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool
+FRONTEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool_frontend
 TAGGED_VERSION=latest
 
 HLL_DB_PASSWORD=  <- use your own if you have one, leave blank if not
