@@ -1,7 +1,15 @@
-## Adding a game server to manage in CRCON
+# Adding a game server to manage in CRCON
+
+## Table of contents
+- Edit you existing files
+- Example templates for 2 servers
+
+## Edit you existing files
 
 You have to edit two files to add a second server part in them :  
 (Note : obviously, if you want to add a *third*, *fourth*, etc server, adapt this guide to your needs)
+
+### `.env` file
 
 First : add this at the end of your `.env` file ([see README #2 for notes](https://github.com/MarechJ/hll_rcon_tool/#2-edit-the-environment-config-file)) :
 ```
@@ -32,7 +40,9 @@ SENTRY_DSN_2=
 SERVER_NUMBER_2=2
 HLL_REDIS_DB_2=2
 ```
-Then edit `compose.yaml` :
+
+### Edit `compose.yaml`
+
 -  add a `server2` network on top :
 ```
 networks:
@@ -48,9 +58,9 @@ Then restart CRCON and follow the [README steps #6 and #7](https://github.com/Ma
 
 You don't have to configure users again (README step #8) : the existing ones will have access to the second server.
 
-## Example files for 2 servers
+## Example templates for 2 servers
 
-### compose.yaml
+### `compose.yaml`
 ```yaml
 include:
   - docker-compose-common-components.yaml
