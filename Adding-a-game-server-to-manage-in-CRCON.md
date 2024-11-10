@@ -50,7 +50,7 @@ You don't have to configure users again (README step #8) : the existing ones wil
 
 ## Example files for 2 servers
 
-compose.yaml
+### compose.yaml
 ```yaml
 include:
   - docker-compose-common-components.yaml
@@ -229,7 +229,7 @@ services:
 
 ```
 
-.env
+### .env
 ```env
 #########################################################################################
 ###                                   GENERAL SETTINGS                                ###
