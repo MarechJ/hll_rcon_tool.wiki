@@ -128,8 +128,8 @@ You don't have to configure users again (README step #8) : the existing ones wil
 Don't forget to fill your game servers RCON credentials.
 
 > [!CAUTION]
-> DO NOT change `HLL_DB_PASSWORD` : that would block database access.  
-> DO NOT change `RCONWEB_API_SECRET` : that would invalidate all the users passwords.
+> DO NOT change `HLL_DB_PASSWORD` if you have it already set : that would block database access.  
+> DO NOT change `RCONWEB_API_SECRET` if you have it already set : that would invalidate all the users passwords.
 
 ```env
 #########################################################################################
