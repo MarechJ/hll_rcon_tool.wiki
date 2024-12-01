@@ -469,7 +469,7 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     * You'll see a large editable textarea.  
     * The strange code in it is a config text, formatted in JSON.  
 
-2. Modify the `server_url` line, entering your URL `http://123.123.123.123:8010` for example.  
+2. Modify the `server_url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
 
     * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.
 
