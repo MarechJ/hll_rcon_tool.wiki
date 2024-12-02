@@ -13,7 +13,7 @@ The following example uses a docker container to dump the CRCON PostgreSQL datab
 
 ## Important Notes
 * You can create a new docker container for this function or you can add it to your CRCON `compose.yaml`
-* Ensure that this service definition includes the network "common" so that it can connect to the postgresql docker container.
+* Ensure this service definition includes the `common` network, so it can connect to the `postgres` Docker container.
 
 ## docker-compose.yml
 ```
