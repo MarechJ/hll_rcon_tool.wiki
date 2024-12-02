@@ -1,15 +1,11 @@
-Enter these commands in your terminal shell :
-```shell
-cd /root/hll_rcon_tool
-docker exec -it hll_rcon_tool-postgres-1 bash
-psql -U rcon
-ALTER USER rcon WITH PASSWORD 'your new password';
-exit
-exit
-```
+You changed your PostgreSQL database password while the database has already been used ?  
+Now your CRCON can't access it anymore, as the database container still expects the "old" password.
 
-Same thing (oneliner)
+This command can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
+
+:warning: Prohibited characters for `HLL_DB_PASSWORD=`: any space or `%`
+
 ```shell
 cd /root/hll_rcon_tool
-docker compose exec -it postgres psql -U rcon -c "ALTER USER rcon WITH PASSWORD 'your new password';"
+docker compose exec -it postgres psql -U rcon -c "ALTER USER rcon WITH PASSWORD 'YourNewPassword';"
 ```
