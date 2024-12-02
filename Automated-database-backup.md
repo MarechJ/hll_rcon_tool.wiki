@@ -12,7 +12,7 @@
 The following example uses a docker container to dump the CRCON PostgreSQL database to a folder, which can then be backed up manually or via a server backup or snapshot from your server provider.
 
 ## Important Notes
-* You can create a new docker container for this function or you can add it to your CRCON docker-compose.yml
+* You can create a new docker container for this function or you can add it to your CRCON `compose.yaml`
 * Ensure that this service definition includes the network "common" so that it can connect to the postgresql docker container.
 
 ## docker-compose.yml
