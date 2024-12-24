@@ -286,7 +286,7 @@ So you either can :
 
 ```json
 {
-  "always_apply_defaults": true,
+  "always_apply_defaults": false,
   "can_invoke_multiple_rules": false,
   "defaults": {
     "set_queue_length": {
