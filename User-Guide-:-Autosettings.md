@@ -222,7 +222,7 @@ ie :
 You want to set your "Idle autokick" time to 0 when there is less than 40 players connected.
 ```json
 {
-  "always_apply_defaults": true,
+  "always_apply_defaults": false,
   "can_invoke_multiple_rules": true,
   "defaults": {
 
