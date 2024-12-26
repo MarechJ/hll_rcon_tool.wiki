@@ -1,4 +1,7 @@
-If you're using [GTX](https://gtxgaming.co.uk) as your server provider, you can change your server name within CRCON.
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Others / GTX server name change
+***
+
+If you're using [GTX](https://gtxgaming.co.uk) as your game server provider (GSP), you can change your server name within CRCON.
 
 The new server's name will only be seen after the next map start.
 
