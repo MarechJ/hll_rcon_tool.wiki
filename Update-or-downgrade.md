@@ -39,18 +39,18 @@ You also can download the [latest zip release](https://github.com/MarechJ/hll_rc
 
 ## Downgrade (in case of issue) to a previous version
 
-Check the available versions numbers on Docker hub (or Github releases) :  
+### 1. Check the available versions numbers on Docker hub (or Github releases) :  
 <https://hub.docker.com/r/cericmathey/hll_rcon_tool/tags>  
 <https://github.com/MarechJ/hll_rcon_tool/releases>
 
-Edit your `.env` file and change `TAGGED_VERSION` from `latest` to a specific tagged release  
+### 2. Edit your `.env` file and change `TAGGED_VERSION` from `latest` to a specific tagged release  
 (it **must** match the release tag on Docker hub):
 
 ```Dotenv
 TAGGED_VERSION=10.3.0
 ```
 
-Then restart
+### 3. Restart
 
 ```shell
 docker compose pull
