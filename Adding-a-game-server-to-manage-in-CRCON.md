@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
+***
+
 ## Table of contents
 - [Edit you existing files](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#edit-you-existing-files)
   - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
