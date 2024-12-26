@@ -118,6 +118,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
 * [Cloudflare](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Cloudflare)
 * [Digital Ocean](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Digital-Ocean)
+* [Traefik](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Traefik)
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 
 ## Developer Guides
