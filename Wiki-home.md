@@ -17,7 +17,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
 
-### Getting Started
+## Getting Started
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Presentation-and-features)
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
   * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installation-requirements)
@@ -27,7 +27,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
     * [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements)
   * [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon)
 
-### Additional Setup
+## Additional Setup
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
 * [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Manual-backup)
 * [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Update-or-downgrade)
@@ -38,14 +38,14 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
 * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 
-### Server Provider Setups
+## Server Provider Setups
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
-### User Guide
+## User Guide
 
-#### main interface
+### main interface
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Home)
 * [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab) (TODO - old content)
   * [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide---main-interface---Views---Live)
@@ -105,7 +105,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * (Obsolete) [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
 
 
-#### Autosettings
+### Autosettings
 * [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
 * [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
   * [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
@@ -117,10 +117,10 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
   * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
 
-#### Admin panel
+### Admin panel
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
-### Developer Guides
+## Developer Guides
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Streaming-Logs)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
@@ -129,7 +129,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
 * [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database)
 
-### Help
+## Help
 * [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
 * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
 * [CRCON Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
@@ -137,5 +137,5 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Submitting Github Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
 * [Discord](https://discord.gg/hZx6gn3)
 
-### Other
+## Other
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
