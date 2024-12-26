@@ -18,10 +18,10 @@ If you are updating from an older version, you should review the announcements i
   git checkout v10.4.0
   ```
 > [!NOTE]
-> If you get `git` error messages when you pull, you have to resolve these before you can upgrade.  
-(Unless you have been changing files, this should never happen).  
-ie, to restore the `rcon/hooks.py` file to its original version, use these commands :  
-```  
+> If you get `git` error messages, you have to resolve these before you can upgrade.
+> (Unless you have been changing files, this should never happen).  
+>  ie, to restore the `rcon/hooks.py` file to its original version, use these commands :
+>  ```
 git restore rcon/hooks.py  
 ```
 
