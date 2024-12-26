@@ -109,7 +109,6 @@ Some links may not work yet
 * [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database)
 
 ## Help
-* [Hell Let Loose Server](https://github.com/MarechJ/hll_rcon_tool/wiki/HellLetLooseServer)
 * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
 * [CRCON Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [CRCON Support](https://github.com/MarechJ/hll_rcon_tool/wiki/Support)
