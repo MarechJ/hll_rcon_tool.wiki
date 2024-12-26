@@ -110,7 +110,6 @@ Some links may not work yet
 
 ## Help
 * [CRCON FAQ](https://github.com/MarechJ/hll_rcon_tool/wiki/FAQ)
-* [CRCON Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [CRCON Support](https://github.com/MarechJ/hll_rcon_tool/wiki/Support)
 * [Submitting Github Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
 
