@@ -132,7 +132,6 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [CRCON Troubleshooting](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting)
 * [CRCON Support](https://github.com/MarechJ/hll_rcon_tool/wiki/Support)
 * [Submitting Github Issues](https://github.com/MarechJ/hll_rcon_tool/wiki/Submitting-Issues)
-* [Discord](https://discord.gg/hZx6gn3)
 
 ## Other
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
