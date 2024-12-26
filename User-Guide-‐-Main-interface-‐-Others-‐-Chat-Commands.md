@@ -6,8 +6,8 @@ Create your own custom chat commands from a (limited but will grow in the future
 > NOTE  
 Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
 
-- Command words must start with either the `!` or `@` commands 
-- `?` is automatically available and will describe the command when triggered
+- Command words must start with either a `!` or `@` character : `!word` or `@word`
+- `?word` is automatically available and will describe the command when triggered
 
 Chat commmands are in the form below, the `message` is what will be sent to the player in game and the `description` will be used when the command is described with either `?` or one of the configured `describe_words`.
 
