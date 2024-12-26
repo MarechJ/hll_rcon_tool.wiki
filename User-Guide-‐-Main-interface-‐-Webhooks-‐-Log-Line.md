@@ -1,0 +1,84 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Records / [Players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Players)
+***
+
+## You can send any type of log(s) into one or several Discord channel(s)
+See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook) to learn how to create a webhook.
+
+### Examples
+
+### Send all `TEAM KILL` to a single channel
+```
+{
+  "webhooks": [
+    {
+      "log_types": [
+        "TEAM KILL"
+      ],
+      "webhook": {
+        "url": "https://discord.com/api/webhooks/...",
+        "user_mentions": [],
+        "role_mentions": []
+      }
+    }
+  ]
+}
+```
+
+### Send differents logs to a single channel
+```
+{
+  "webhooks": [
+    {
+      "log_types": [
+        "MATCH ENDED",
+        "ADMIN PERMA BANNED",
+        "ADMIN BANNED",
+        "TK AUTO KICKED"
+      ],
+      "webhook": {
+        "url": "https://discord.com/api/webhooks/...",
+        "user_mentions": [],
+        "role_mentions": []
+      }
+    }
+  ]
+}
+```
+
+### Send some logs to a channel, some others to another channel
+```
+{
+  "webhooks": [
+    {
+      "log_types": [
+        "ADMIN",
+        "ADMIN ANTI-CHEAT",
+        "ADMIN BANNED",
+        "ADMIN KICKED",
+        "ADMIN MISC",
+        "ADMIN MISC",
+        "TK AUTO",
+        "TK AUTO BANNED",
+        "TK AUTO KICKED",
+        "VOTE STARTED",
+        "VOTE PASSED"
+      ],
+      "webhook": {
+        "url": "https://discord.com/api/webhooks/...",
+        "user_mentions": [],
+        "role_mentions": []
+      }
+    },
+    {
+      "log_types": [
+        "ADMIN PERMA BANNED"
+      ],
+      "webhook": {
+        "url": "https://discord.com/api/webhooks/...",
+        "user_mentions": [],
+        "role_mentions": []
+      }    
+    }
+  ]
+}
+```
