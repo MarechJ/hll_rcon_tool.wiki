@@ -43,7 +43,9 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
-### User Guide : main interface
+### User Guide
+
+#### main interface
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Home)
 * [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab)
   * [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Views-%E2%80%90-Live)
@@ -103,7 +105,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * (Obsolete) [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
 
 
-### User Guide : Autosettings
+#### Autosettings
 * [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
 * [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
   * [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
@@ -115,7 +117,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
   * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
 
-### User Guide : Admin panel
+#### Admin panel
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
 
 ### Developer Guides
