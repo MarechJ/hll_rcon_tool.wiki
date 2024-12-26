@@ -7,8 +7,7 @@ Some links may not work yet
 
 ## Getting Started
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Presentation-and-features)
-* [Hardware requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#hardware-requirements)
-* [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements)
+* [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installation-requirements)
 * [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon)
 
 ## User Guide
