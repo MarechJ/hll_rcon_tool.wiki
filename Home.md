@@ -137,5 +137,3 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 ### Other
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
-
-***
