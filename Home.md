@@ -97,7 +97,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding) (TODO)
   * [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-No-Solo-Tank) (TODO)
   * [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-VAC-Game-bans) (TODO)
-  * [TK Ban On Connect](https://github.com/MarechJ/hll_rcon_tool/wiki/TK-ban-on-connect) (TODO)
+  * [TK Ban On Connect](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-TK-Ban-On-Connect) (TODO)
   * [Name Kicks](https://github.com/MarechJ/hll_rcon_tool/wiki/Name-kicks) (TODO)
 * Others
   * Seeder VIP Reward
