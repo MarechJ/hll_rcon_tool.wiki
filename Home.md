@@ -59,7 +59,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Objectives](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Objectives)
   * [Votemap](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap)
 * Records
-  * Players
+  * [Players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Players)
   * Blacklist
   * Game Logs
   * Audit Logs
