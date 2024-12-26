@@ -87,7 +87,7 @@ Some links may not work yet
 * [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
 * [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Automated-backup)
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
-* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
+* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
 
 ## Specific server providers setups
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
