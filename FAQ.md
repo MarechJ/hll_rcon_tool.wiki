@@ -1,19 +1,5 @@
 The following are frequently asked questions gathered over time. Use https://ecotrust-canada.github.io/markdown-toc/ to generate Table of Contents
 
-# Table of Contents
-- [Table of Contents](#table-of-contents)
-- [CRCON Django CLI](#crcon-django-cli)
-- [Access](#access)
-  * [I'm locked out of CRCON Admin; how do I set a superuser?](#i-m-locked-out-of-crcon-admin--how-do-i-set-a-superuser-)
-    + [Method 1 - Docker + Django CLI Method](#method-1---docker---django-cli-method)
-    + [Method 2 - Docker + PostgreSQL Command](#method-2---docker---postgresql-command)
-- [Configuration](#configuration)
-  * [How do I configure whitelists with flags?](#how-do-i-configure-whitelists-with-flags-)
-- [Docker](#docker)
-- [Cloudflare](#cloudflare)
-  * [Setting up your domain on Cloudflare.](#setting-up-your-domain-on-cloudflare)
-
-
 # CRCON Django CLI
 1. Get Docker Backend Instance Name
 ```docker ps```
