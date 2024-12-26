@@ -46,10 +46,10 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 ## User Guide
 
 ### Main interface
-* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Home)
+* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide---main-interface---Home)
 * [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab) (TODO - old content)
   * [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide---main-interface---Views---Live)
-  * [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Views-%E2%80%90-Team)
+  * [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide---main-interface---Views---Team)
 * [Maps](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager)
   * Change
   * Rotation
