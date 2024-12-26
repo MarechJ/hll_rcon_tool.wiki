@@ -1,4 +1,5 @@
-# Multiple CRCON Instances 
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Multiple CRCON Instances](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
+***
 
 The standard installation instructions assume that you will be running a single instance of CRCON with one or more game server(s) managed with in it. Many things (player history, admin accounts, etc.) are shared within a single instance and it is not possible to split them down the line.
 
