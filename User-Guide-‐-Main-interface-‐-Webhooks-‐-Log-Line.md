@@ -8,7 +8,7 @@ See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integrati
 ## Examples
 
 ### Send all `TEAM KILL` to a single channel
-```
+```json
 {
   "webhooks": [
     {
