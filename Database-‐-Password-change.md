@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
+***
+
 You changed your PostgreSQL database password in `.env` while the database has already been used ?  
 Now your CRCON can't access it anymore, as the database container still expects the "old" password.
 
