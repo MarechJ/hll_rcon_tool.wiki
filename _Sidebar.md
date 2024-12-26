@@ -1,3 +1,6 @@
+⚠️ Updating in progress
+Some links may not work yet
+
 ## HLL Community RCON
 * [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
 
