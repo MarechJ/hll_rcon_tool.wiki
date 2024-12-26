@@ -109,7 +109,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Steam API](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Steam-API) (TODO)
   * [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Expired-VIP)
   * [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-GTX-server-name-change)
-  * [Log Stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
+  * [Log Stream](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Log-Stream) (TODO)
 * Stats
   * Live Sessions
   * Live Game
