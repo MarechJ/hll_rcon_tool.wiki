@@ -9,8 +9,8 @@ You'll need a Cloudflare account, and you will also need a domain name setup on 
 
 Ensure you have access Zero Trust section so that it's setup in your account.
 
-## 2. Add cloudflared to docker-compose.yml 
-The cloudflared service needs to be configured in your docker-compose.yml file.
+## 2. Add cloudflared to `compose.yaml` 
+The cloudflared service needs to be configured in your `compose.yaml` file.
 
 ```
 tunnel:
