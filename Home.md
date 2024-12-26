@@ -61,7 +61,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * Records
   * [Players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Players)
   * [Blacklist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Blacklist)
-  * Game Logs
+  * [Game Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Game-Logs)
   * Audit Logs
 * [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
   * General
