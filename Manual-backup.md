@@ -1,7 +1,7 @@
 As CRCON is running in Docker containers, you don't have to backup anything else but its own folder on your VPS.
 
 > [!CAUTION]
-> **You CAN'T backup a running CRCON**.  
+> **You SHOULD NOT backup a running CRCON**.  
 The CRCON's folder contains the database files, which are accessed multiple times per minute, **even if there's no player on your game server**.  
 Making a copy of a running CRCON's folder **WILL** lead to data loss. You could even get a corrupted database.
 
