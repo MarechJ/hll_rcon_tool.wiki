@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home#main-interface) / Views / [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Views-%E2%80%90-Team)
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home#main-interface) / Views / [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide---main-interface---Views---Team)
 ***
 
 Shows a connected players list, game logs and allows for administration actions on connected players.
