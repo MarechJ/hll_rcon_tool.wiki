@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Automated-backup)
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Automated-backup)
 ***
 
 This relies on [prodrigestivill's Github repository](https://github.com/prodrigestivill/docker-postgres-backup-local).
