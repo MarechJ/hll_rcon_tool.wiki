@@ -46,7 +46,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 ## User Guide
 
 ### Main interface
-* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide---main-interface---Home)
+* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Home)
 * [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab) (TODO - old content)
   * [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live)
   * [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team)
