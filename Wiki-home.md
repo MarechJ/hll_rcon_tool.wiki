@@ -70,6 +70,18 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * Templates
   * Profanity filter
   * Autosettings
+    * [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
+    * [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
+    * [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
+    * [Rules (commands and conditions)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions)
+    * [Uses cases](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#uses-cases)
+      * [Seeding or seeded](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#seeding-or-seeded)
+      * [Map rotation based on number of players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players)
+      * [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
+      * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
+      * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
+
+
 * Webhooks
   * [Audit](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
   * [Admin Ping](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
@@ -104,18 +116,6 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 * (Obsolete) [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
 
-
-### Autosettings
-* [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
-* [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
-  * [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
-  * [Rules (commands and conditions)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions)
-* [Uses cases](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#uses-cases)
-  * [Seeding or seeded](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#seeding-or-seeded)
-  * [Map rotation based on number of players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players)
-  * [Map rotation based on time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-time-of-day)
-  * [Map rotation based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#map-rotation-based-on-number-of-players--time-of-day)
-  * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
 
 ### Admin panel
 * [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
