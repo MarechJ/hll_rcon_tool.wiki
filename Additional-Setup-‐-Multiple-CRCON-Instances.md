@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS)
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
 ***
 
 The standard installation instructions assume that you will be running a single instance of CRCON with one or more game server(s) managed within it. Many things (player history, admin accounts, etc.) are shared within a single instance and it is not possible to split them down the line.
