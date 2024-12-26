@@ -11,22 +11,6 @@ Some links may not work yet
 * [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements)
 * [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon)
 
-## Additional Setup
-* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
-* [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Manual-backup)
-* [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Update-or-downgrade)
-* [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
-* [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
-* [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
-* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
-* [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
-* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
-
-## Server Provider Setups
-* [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
-* [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
-* [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
-
 ## User Guide
 
 ### Main interface
@@ -97,9 +81,24 @@ Some links may not work yet
   * [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games) (TODO)
 * (Obsolete) [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
 
-
 ### Admin panel
 * [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (some updates needed)
+
+## Additional Setup
+* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
+* [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Manual-backup)
+* [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Update-or-downgrade)
+* [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
+* [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
+* [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
+* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
+* [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
+* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
+
+## Server Provider Setups
+* [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
+* [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
+* [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
 ## Developer Guides
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
