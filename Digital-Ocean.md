@@ -137,5 +137,3 @@ root@docker-ubuntu-s-1vcpu-2gb-fra1-01:~/hll_rcon_tool#
 ```
 
 Now you can head over to your browser and go to: `http://droplet_IP:8010/`
-
-For further instructions visit [github.com/MarechJ/hll_rcon_tool](https://github.com/MarechJ/hll_rcon_tool)
