@@ -18,6 +18,8 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 # Credits
 * Created by [2.Fjg]bn.hall and updated by jordantrizz (Discord: dapriest_og)
 
+![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
+
 # Table of Contents
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
 
@@ -143,5 +145,3 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
 
 ***
-
-![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
