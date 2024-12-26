@@ -1,5 +1,5 @@
 ## HLL Community RCON
-* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
+* [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Wiki-home)
 
 **Getting Started**
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Presentation-and-features)
