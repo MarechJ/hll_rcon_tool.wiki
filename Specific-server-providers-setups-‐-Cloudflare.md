@@ -27,7 +27,7 @@ This needs to be written up but here's quick guide.
 
 https://fossengineer.com/selfhosting-cloudflared-tunnel-docker/
 
-## Setting up your domain on Cloudflare.
+## Setting up your domain on Cloudflare
 There are a couple of options.
 
 1. Change your name servers at your domain registrar.
