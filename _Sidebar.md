@@ -106,7 +106,6 @@ Some links may not work yet
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/HLL-RCON-Commands)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/v9.x-to-v10.0.0-API-Changes)
-* [Variables and Names](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Variables-and-Names)
 * [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database)
 
 ## Help
