@@ -1,12 +1,12 @@
-# Table of Contents
-- [Table of Contents](#table-of-contents)
-- [Notes](#notes)
-  * [Public IP's vs Elastic IP's](#public-ip-s-vs-elastic-ip-s)
+# Public IPs vs Elastic IPs
+When deploying an AWS instance, by default you will be provided with public IP addresses from a pool of available IPs.
 
-# Notes
-## Public IP's vs Elastic IP's
-When deploying an AWS instance, by default you will be provided with Public IP addresses from a pool of IP's, if you stop your instance this Public IP address will be released and a new IP will be provided. This will affect access to CRCON
+If you stop your instance this public IP address will be released and a new IP will be provided.
 
-To stop this from happening, you need to allocate and Elastic IP, which will be kept until you release it from your account. The IP will stay on your account even if you stop or destroy your instance.
+This will affect access to CRCON.
 
-Ensure that you set RCONWEB_EXTERNAL_ADDRESS to your Public IP or Elastic IP.
+To stop this from happening, you need to allocate an elastic IP, which will be kept until you release it from your account.
+
+The IP will stay on your account even if you stop or destroy your instance.
+
+Ensure that you set the `RCONWEB_EXTERNAL_ADDRESS` parameter value (in CRCON's root `.env` file) to your public or elastic IP.
