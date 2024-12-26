@@ -455,7 +455,7 @@ Using the same URL as above, add `/admin` to the end of the URL. For example:
 ## 7. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
-1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://yourVPSIP:8010/#/settings/rcon-server
+1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
 
     * You'll see a large editable textarea.  
     * The strange code in it is a config text, formatted in JSON.  
@@ -465,7 +465,7 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.
 
     ```json
-    "server_url": "http://yourVPSIP:8010/",
+    "server_url": "http://123.123.123.123:8010/",
     ```
 
 3. Click on the **SAVE** link, below the textarea  
@@ -486,7 +486,7 @@ docker compose up -d --remove-orphans
 
 ### 1. Login to the CRCON admin interface
 
-Now you can get into the CRCON users management tool, located at : <http://yourVPSIP:8010/admin>
+Now you can get into the CRCON users management tool, located at : <http://123.123.123.123:8010/admin>
 
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
@@ -496,7 +496,7 @@ Now you can get into the CRCON users management tool, located at : <http://yourV
 You **MUST** change the admin's default credentials, as they are insanely insecure.
 
 - click on the page title (`Django administration`) to get back to the main page.  
-*(This is the same as going to <http://yourVPSIP:8010/admin>)* ;
+*(This is the same as going to <http://123.123.123.123:8010/admin>)* ;
 - click on `Users`, then on `admin` ;
 - Change the admin's default password ;
 - Click on the `SAVE` button
