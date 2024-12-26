@@ -44,7 +44,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
 ### User Guide : main interface
-* Home
+* [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Home)
 * [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab)
   * Live
   * Team
