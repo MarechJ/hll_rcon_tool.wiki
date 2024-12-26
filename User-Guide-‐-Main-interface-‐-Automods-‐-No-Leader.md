@@ -26,3 +26,5 @@ So if a player joins a squad that already received 3 punishes and will be kicked
   - ["dont_do_anything_below_this_number_of_players"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#dont_do_anything_below_this_number_of_players)
 
 (TODO)
+
+Use https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level as an example
