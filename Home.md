@@ -53,7 +53,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * Maps
   * [Change](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Maps-%E2%80%90-Change)
   * [Rotation](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Rotation)
-  * Objectives
+  * [Objectives](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Objectives)
   * Votemap
 * [Records](https://github.com/MarechJ/hll_rcon_tool/wiki/Records-tab)
   * Players
