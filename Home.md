@@ -92,7 +92,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Kill/TK](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Kill-TK)
   * [Log Line](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Log-Line)
 * Automods
-  * [Level](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod)
+  * [Level](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level)
   * [No Leader](https://github.com/MarechJ/hll_rcon_tool/wiki/No-leader-auto-mod)
   * [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/Seeding-auto-mod)
   * [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/No-solo-tank-auto-mod)
