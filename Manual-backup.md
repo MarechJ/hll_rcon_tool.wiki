@@ -62,7 +62,6 @@ You'll then have three CRCON folders :
 
 ### Delete a backup
 
-Delete the backup  
 > [!TIP]
 > We advise to keep it, as you want to have it handy in case of major failure of the running version.
 ```shell
