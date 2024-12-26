@@ -114,10 +114,10 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
 * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 
-## Server Provider Setups
+## Specific server providers setups
+* [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
+* [Digital Ocean](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Digital-Ocean)
 * [Advanced Setups](https://github.com/MarechJ/hll_rcon_tool/wiki/Advanced-Setups)
-* [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
-* [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
 ## Developer Guides
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
