@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [[Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)]()
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [[Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrate-CRCON-to-another-VPS)
 ***
 
 # Table of Contents
