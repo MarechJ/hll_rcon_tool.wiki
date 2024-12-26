@@ -20,7 +20,8 @@ If you are updating from an older version, you should review the announcements i
   > NOTE  
   > If you get `git` error messages when you pull, you have to resolve these before you can upgrade.  
     (Unless you have been changing files, this should never happen).  
-    It's important you get the sources every time, or at least the Docker compose files, as new dependancies might have been introduced.
+    ie, to restore the `rcon/hooks.py` file to its original version, use these commands :  
+    `git restore rcon/hooks.py`
 
 - Get the newest Docker images
 
