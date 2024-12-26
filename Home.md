@@ -102,7 +102,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * Others
   * [Seeder VIP Reward](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Seeder-VIP-Reward) (TODO)
   * [RCON Game Server Connection](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Game-Server-Connection)
-  * [CRCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-settings)
+  * [CRCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-CRCON-Settings) (TODO)
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
   * RCON Chat Commands
   * [Scorebot](https://github.com/MarechJ/hll_rcon_tool/wiki/Scorebot)
