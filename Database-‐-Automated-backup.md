@@ -1,14 +1,7 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Database - Automated backup]()
+***
+
 This relies on [prodrigestivill's Github repository](https://github.com/prodrigestivill/docker-postgres-backup-local).
-
-## Table of Contents
-- [Table of Contents](#table-of-contents)
-- [Important Data Locations](#important-data-locations)
-- [PostgreSQL Backup via pgbackup Docker Container](#postgresql-backup-via-pgbackup-docker-container)
-  * [Important Notes](#important-notes)
-  * [docker-compose.yml](#docker-composeyml)
-
-## Important Data Locations
-* PostgreSQL Database
 
 ## PostgreSQL Backup via pgbackup Docker Container
 The following example uses a docker container to dump the CRCON PostgreSQL database to a folder, which can then be backed up manually or via a server backup or snapshot from your server provider.
