@@ -26,7 +26,7 @@ See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integrati
 ```
 
 ### Send differents logs to a single channel
-```
+```json
 {
   "webhooks": [
     {
@@ -47,7 +47,7 @@ See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integrati
 ```
 
 ### Send some logs to a channel, some others to another channel
-```
+```json
 {
   "webhooks": [
     {
