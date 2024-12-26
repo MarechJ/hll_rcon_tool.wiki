@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Update or downgrade]()
+***
+
 ## Update
 
 Please join the CRCON Discord and follow [announcements](https://discord.com/channels/685692524442026020/693632529025990676).  
