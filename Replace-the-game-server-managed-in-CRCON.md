@@ -1,13 +1,12 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
 ***
 
-## 1. Enter a SSH session on your VPS
+### 1. Enter a SSH session on your VPS
 
 Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
-## 2. Edit your `.env` file
+### 2. Edit your `.env` file
 
-Enter these command :
 ```shell
 nano /root/hll_rcon_tool/.env
 ```
@@ -41,9 +40,8 @@ press `[Ctrl]` + `o`
 do NOT change the file name, just press the `[Enter]`key to confirm  
 press `[Ctrl]` + `x` to exit the text editor
 
-## 3. Restart CRCON
-Enter these lines one by one  
-(each one must be validated by pressing the `[enter]` key) :
+### 3. Restart CRCON
+
 ```
 cd /root/hll_rcon_tool
 docker compose down
