@@ -47,37 +47,65 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Digital Ocean Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Digital-Ocean)
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/AWS)
 
-**User Guide**
-* [Navigation](https://github.com/MarechJ/hll_rcon_tool/wiki/Navigation)
-* [Views tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab)
-* [Records tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Records-tab)
-* [Settings Tab](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
-  * [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
-  * [Map manager](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager)
-  * [Audit webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
-  * [Admin ping webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
-  * [Watchlist webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
-  * [Camera webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Camera-webhooks)
-  * [Chat webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks)
-  * [Kill/TK webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Kill-TK-webhooks)
-  * [Level auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod)
-  * [No leader auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/No-leader-auto-mod)
-  * [Seeding auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/Seeding-auto-mod)
-  * [No solo tank auto mod](https://github.com/MarechJ/hll_rcon_tool/wiki/No-solo-tank-auto-mod)
-  * [RCON game server configuration](https://github.com/MarechJ/hll_rcon_tool/wiki/RCON-game-server-configuration)
-  * [CRCON settings](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-settings)
+**User Guide : main interface**
+* Home
+* [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab)
+  * Live
+  * Team
+* [Maps](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager)
+  * Change
+  * Rotation
+  * Objectives
+  * Votemap
+* [Records](https://github.com/MarechJ/hll_rcon_tool/wiki/Records-tab)
+  * Players
+  * Blacklist
+  * Game Logs
+  * Audit Logs
+* [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab)
+  * General
+  * Services
+  * Welcome message
+  * Broadcast message
+  * Console Admins
+  * Vips
+  * Templates
+  * Profanity filter
+  * Autosettings
+* Webhooks
+  * [Audit](https://github.com/MarechJ/hll_rcon_tool/wiki/Audit-webhooks)
+  * [Admin Ping](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks)
+  * [Watchlist](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks)
+  * [Camera](https://github.com/MarechJ/hll_rcon_tool/wiki/Camera-webhooks)
+  * [Chat](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks)
+  * [Kill/TK](https://github.com/MarechJ/hll_rcon_tool/wiki/Kill-TK-webhooks)
+  * [Log Line](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Log-Line-Webhooks)
+* Automods
+  * [Level](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod)
+  * [No Leader](https://github.com/MarechJ/hll_rcon_tool/wiki/No-leader-auto-mod)
+  * [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/Seeding-auto-mod)
+  * [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/No-solo-tank-auto-mod)
+  * [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/VAC-Game-bans)
+  * [TK Ban On Connect](https://github.com/MarechJ/hll_rcon_tool/wiki/TK-ban-on-connect)
+  * [Name Kicks](https://github.com/MarechJ/hll_rcon_tool/wiki/Name-kicks)
+* Others
+  * Seeder VIP Reward
+  * [RCON Game Server Connection](https://github.com/MarechJ/hll_rcon_tool/wiki/RCON-game-server-configuration)
+  * [CRCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-settings)
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Chat-Commands)
+  * RCON Chat Commands
   * [Scorebot](https://github.com/MarechJ/hll_rcon_tool/wiki/Scorebot)
   * [Steam API](https://github.com/MarechJ/hll_rcon_tool/wiki/Steam-API)
-  * [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/VAC-Game-bans)
-  * [TK ban on connect](https://github.com/MarechJ/hll_rcon_tool/wiki/TK-ban-on-connect)
-  * [Name kicks](https://github.com/MarechJ/hll_rcon_tool/wiki/Name-kicks)
-  * [Log Line Webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Log-Line-Webhooks)
   * [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/Expired-VIP)
-  * [GTX server name change](https://github.com/MarechJ/hll_rcon_tool/wiki/GTX-server-name-change)
-  * [Log stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
-* Stats Tab
-* Login/Logout
+  * [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/GTX-server-name-change)
+  * [Log Stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
+* Stats
+  * Live Sessions
+  * Live Game
+  * Games
+
+* (Obsolete) [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
+
 
 **User Guide : Autosettings**
 * [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
@@ -116,4 +144,4 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 ***
 
-![Live view page](https://github.com/MarechJ/hll_rcon_tool/blob/master/images/homepage.png)
+![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
