@@ -1,9 +1,5 @@
-# Table of Contents
-
-- [Table of Contents](#table-of-contents)
-- [Scorebot](#scorebot)
-
-# Scorebot
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Others / Scorebot
+***
 
 Scorebot is a CRCON's plugin that displays game stats in a dedicated Discord channel.
 
