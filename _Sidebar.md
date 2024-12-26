@@ -85,7 +85,7 @@ Some links may not work yet
 * [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
 * [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
-* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
+* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Automated-backup)
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
 * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
 
