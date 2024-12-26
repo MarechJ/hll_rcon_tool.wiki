@@ -94,7 +94,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * Automods
   * [Level](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level)
   * [No Leader](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-No-Leader) (TODO)
-  * [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/Seeding-auto-mod) (TODO)
+  * [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding) (TODO)
   * [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/No-solo-tank-auto-mod) (TODO)
   * [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/VAC-Game-bans) (TODO)
   * [TK Ban On Connect](https://github.com/MarechJ/hll_rcon_tool/wiki/TK-ban-on-connect) (TODO)
