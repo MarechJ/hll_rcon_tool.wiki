@@ -1,5 +1,5 @@
-# Table of Contents
-
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Automods / Level
+***
 
 This automod has 2 features :
 - Global server min/max level :
@@ -12,6 +12,8 @@ This automod has 2 features :
 > Note  
 The state cycle for a given player only resets once the rule-violation is fixed.  
 So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
+
+# Table of Contents
 
 - [Table of Contents](#table-of-contents)
 - [Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#parameters)
