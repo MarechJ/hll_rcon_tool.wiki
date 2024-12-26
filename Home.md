@@ -104,15 +104,15 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (some updates needed)
 
 ## Additional Setup
-* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
-* [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Manual-backup)
-* [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Update-or-downgrade)
-* [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating)
-* [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Replace-the-game-server-managed-in-CRCON)
-* [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON)
-* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Automated-database-backup)
-* [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Database-%E2%80%90-Password-change)
-* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Multiple-CRCON-Instances)
+* [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration)
+* [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Update-or-downgrade)
+* [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup)
+* [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS)
+* [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Replace-the-game-server-managed-in-CRCON)
+* [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON)
+* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Automated-backup)
+* [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Password-change)
+* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
 
 ## Specific server providers setups
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
