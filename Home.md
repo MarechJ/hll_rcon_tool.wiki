@@ -118,7 +118,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 
 ### Admin panel
-* [Admin Interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface)
+* [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (some updates needed)
 
 ## Developer Guides
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
