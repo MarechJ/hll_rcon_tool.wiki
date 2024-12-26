@@ -11,7 +11,7 @@ Unfortunately, as of v15.2 of the game, this feature is only available to PC (St
 
 Chat commmands are in the form below, the `message` is what will be sent to the player in game and the `description` will be used when the command is described with either `?` or one of the configured `describe_words`.
 
-**The message variables** must be enclosed in brackets like `{last_nemesis_weapon}` and you can only use ones from the list below.
+**The message variables** must be enclosed in brackets like `{last_nemesis_weapon}` and you can only use those from the list below.
 
 (a partially snipped example of a specific configured chat command word)
 ```json
