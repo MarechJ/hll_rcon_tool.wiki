@@ -7,13 +7,9 @@ Some links may not work yet
 
 ## Getting Started
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Presentation-and-features)
-* [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation)
-  * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installation-requirements)
-    * [Minimum skills](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#minimum-skills)
-    * [Install it on a VPS, not on your home PC](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#install-it-on-a-vps-not-on-your-home-pc)
-    * [Hardware requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#hardware-requirements)
-    * [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements)
-  * [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon)
+* [Hardware requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#hardware-requirements)
+* [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#software-requirements)
+* [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon)
 
 ## Additional Setup
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration)
