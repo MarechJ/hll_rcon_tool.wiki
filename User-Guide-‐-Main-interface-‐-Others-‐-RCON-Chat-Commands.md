@@ -1,11 +1,13 @@
-# Chat Commands
-We've got an exciting new feature for you, you can now create your own custom chat commands (from a limited but will grow in the future set of info) (thanks to myself, @ElGuillermo and @FlorianSW for all their work on it)
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Others / RCON Chat Commands
+***
 
+Create your own custom chat commands from (a limited but will grow in the future) set of info.
+
+> NOTE  
 Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
 
-* They're configured under `Settings > Chat Commands`
-* Command words must start with either the `!` or `@` commands 
-  * `?` is automatically available and will describe the command when triggered
+- Command words must start with either the `!` or `@` commands 
+- `?` is automatically available and will describe the command when triggered
 
 Chat commmands are in the form below, the `message` is what will be sent to the player in game and the `description` will be used when the command is described with either `?` or one of the configured `describe_words`.
 
