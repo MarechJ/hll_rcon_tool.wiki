@@ -106,7 +106,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Chat-Commands)
   * [RCON Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Chat-Commands) (TODO)
   * [Scorebot](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot)
-  * [Steam API](https://github.com/MarechJ/hll_rcon_tool/wiki/Steam-API)
+  * [Steam API](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Steam-API) (TODO)
   * [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/Expired-VIP)
   * [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/GTX-server-name-change)
   * [Log Stream](https://github.com/MarechJ/hll_rcon_tool/wiki/Log-stream)
