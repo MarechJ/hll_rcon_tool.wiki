@@ -15,16 +15,6 @@ So, for example, if you disabled the kick and have 3 punishes configured, once t
 notes, warnings, punishes and kicks are tracked per player, not at the squad level.
 So if a player joins a squad that already received 3 punishes and will be kicked next, the new player will start at the first punish (so he won't be kicked).
 
-# Table of Contents
-
-- [Table of Contents](#table-of-contents)
-- [Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#parameters)
-  - ["enabled"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#enabled)
-  - ["dry_run"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#dry_run)
-  - ["discord_webhook_url"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#discord_webhook_url)
-  - ["whitelist_flags"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#whitelist_flags)
-  - ["dont_do_anything_below_this_number_of_players"](https://github.com/MarechJ/hll_rcon_tool/wiki/Level-auto-mod#dont_do_anything_below_this_number_of_players)
-
 (TODO)
 
 Use https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level as an example
