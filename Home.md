@@ -85,7 +85,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
       * [Votemap whitelist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#votemap-whitelist)
 * Webhooks
   * [Audit](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Audit)
-  * [Admin Ping](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Ping-Webhooks) (TODO)
+  * [Admin Ping](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping)
   * [Watchlist](https://github.com/MarechJ/hll_rcon_tool/wiki/Watchlist-webhooks) (TODO)
   * [Camera](https://github.com/MarechJ/hll_rcon_tool/wiki/Camera-webhooks) (TODO)
   * [Chat](https://github.com/MarechJ/hll_rcon_tool/wiki/Chat-webhooks) (TODO)
