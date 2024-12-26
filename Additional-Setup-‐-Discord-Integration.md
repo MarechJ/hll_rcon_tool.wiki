@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Discord Integration]()
+***
+
 # Create a webhook
 
 https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
