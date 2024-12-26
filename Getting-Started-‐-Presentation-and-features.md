@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [Getting Started](https://github.com/MarechJ/hll_rcon_tool/wiki#getting-started) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Presentation-and-features)
+***
+
 # Manage your games and players in realtime
 
 - See all the players currently in game (live view with game logs or game view with players by squad/team):
