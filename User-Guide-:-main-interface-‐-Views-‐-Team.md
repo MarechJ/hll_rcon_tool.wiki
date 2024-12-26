@@ -1,3 +1,5 @@
+You are here : [Home](https://github.com/MarechJ/hll_rcon_tool/wiki) > User Guide : main interface > Views > [Teams](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-main-interface-%E2%80%90-Views-%E2%80%90-Team)
 
+Shows a connected players list, game logs and allows for administration actions on connected players.
 
 ![image](https://github.com/user-attachments/assets/2c22a48f-483a-4852-b979-8d98304c7e50)
