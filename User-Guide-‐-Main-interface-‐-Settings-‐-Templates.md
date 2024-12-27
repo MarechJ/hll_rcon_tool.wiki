@@ -8,4 +8,4 @@ Here you can save text templates for different things :
 - punish / kick / blackllist reasons
 - welcome messages
 - broadcast messages
-- Autosettings JSON
+- autosettings JSON
