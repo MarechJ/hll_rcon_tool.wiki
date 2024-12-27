@@ -27,7 +27,7 @@ For feedback, troubleshooting and information about updates and general Hell Let
 Feel free to support and contribute to CRCON's development !  
 The money will be used to reward developers and people who create video tutorials, demos, documentation, etc.  
 
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H)  
+| [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J) | [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H) |
 
 [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) contributions will be highly appreciated !  
 This is an easy way to contribute if you don't have any programming skills !  
