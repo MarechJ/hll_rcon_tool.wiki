@@ -66,6 +66,8 @@ You'll have to clear their bans if you want to allow them to enter.
 
 ## Create a new record
 
+![image](https://github.com/user-attachments/assets/daabbebe-2ba3-456b-bd03-9e4947981252)
+
 Clicking on the `Create a new record` button will display a blacklist selection list.  
 If you have more than one, select the one you want to send the player in.
 
@@ -75,6 +77,8 @@ Then you'll have to fill the form :
 - the reason why he's blacklisted (either manual or reasons [template](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates))
 
 ## Editing a blacklisted player entry
+
+![image](https://github.com/user-attachments/assets/8cb83d37-6e25-4a7e-b5af-16923da25666)
 
 Clicking on the edit button of a blacklisted player entry will allow you change :
 - the blacklist he's in
