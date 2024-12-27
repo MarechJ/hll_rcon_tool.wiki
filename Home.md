@@ -24,6 +24,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 > [!NOTE]
 > Feel free to support CRCON's development ! The money will be used to reward contributing developers and people who create video tutorials, demos, documentation, etc.  
+>   
 > [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J)  
 >  
 > [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) updates are highly appreciated ! This is an easy way to contribute if you don't have any programming skills !  
