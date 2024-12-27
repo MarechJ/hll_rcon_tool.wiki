@@ -2,13 +2,13 @@
 ***
 
 ### Reminder
-Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
+Please respect peoples time and energy and at least attempt to solve your problem by using Google/Discord/this Wiki first.
 - Most commands/error messages can be Googled.
 - A *lot* of usual CRCON related questions have already found an answer on the CRCON's Discord.
 - Please refrain to contact people in private messages :  
   - this person may not be available
-  - asking your question on a public channel may help other people in the future
-- Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information.
+  - asking your question on a public channel may help other users in the future
+- Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google/Discord/this Wiki.
 
 When you request support, it's important to provide relevant details.
 
