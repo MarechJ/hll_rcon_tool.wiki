@@ -21,7 +21,7 @@
 - Your machine specs (CPU, RAM, Storage)
 - Your operating system (Windows, Linux, etc)
 - CRCON install method (either `git clone` or zip)
-- `.env` file (:warning: this one contains some private data, as passwords, only shere it with a person you fully trust)
+- `.env` file (⚠️ this one contains some private data, as passwords, only shere it with a person you fully trust)
 - `compose.yaml` file
 - Run ```docker ps```, copy and paste to https://privatebin.net/
 - Docker logs - You can get the docker logs multiple ways.
