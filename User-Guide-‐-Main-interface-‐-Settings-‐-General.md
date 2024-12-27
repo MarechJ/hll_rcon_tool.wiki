@@ -129,7 +129,7 @@ You'll first have to set :
 - the SFTP credentials in your `.env` file (refer to the [installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env)) ;
 - the game server IP and SFTP port in the [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-GTX-server-name-change) settings.
 
-Note the new name will only be visible after a new map loading.
+Note : any new name you'll set will only be visible after a new map loading.
 
 ## CRCON Actions
 
