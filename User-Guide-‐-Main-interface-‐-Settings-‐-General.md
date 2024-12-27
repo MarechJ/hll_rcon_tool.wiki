@@ -91,7 +91,20 @@ Online moderators are those who are logged in CRCON's interface.
 
 ## Camera Notifications
 
+That will inform the players whenever an admin enters the Admin Camera mode (only available on PC-servers as of v15.2 of the game).
+
+You can choose to send a broadcast message or change the Welcome message.
+
+Be advised changing the Welcome message is NOT recommended,  
+as it will display the cam message, then the default text some seconds after,  
+hiding the left-part of all the players screen two times on each camera entrance.
+
 ## Real VIP Slots
+
+This is a legacy option that shouldn't be used.  
+You can set a "min" and "max" VIP slots that will allow VIP players to enter.
+
+Note that VIP slots are more efficient.
 
 ## Server Name
 
