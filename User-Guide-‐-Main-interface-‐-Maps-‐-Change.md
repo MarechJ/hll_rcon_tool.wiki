@@ -5,4 +5,5 @@
 
 You can choose a map to be loaded using filters or plain search.
 
-Note : the map will be loded as soon as you click on the "Confirm" button, ending the current game.
+> [!WARNING]
+> The selected map will be loaded as soon as you click on the "Confirm" button, ending the current game.
