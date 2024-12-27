@@ -104,8 +104,26 @@ hiding the left-part of all the players screen two times on each camera entrance
 This is a legacy option that shouldn't be used.  
 You can set a "min" and "max" VIP slots that will allow VIP players to enter.
 
-Note that VIP slots are more efficient.
+Note that [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#vip-slots-num) are more efficient.
 
 ## Server Name
 
+If your game server is hosted on GTX (maybe on others [to be confirmed], as long as they allow SFTP access to your files), you can change the server's name without restarting it.
+
+You'll first have to set :
+- the SFTP credentials in your `.env` file (refer to the [installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env)) ;
+- the game server IP and SFTP port in the [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-GTX-server-name-change) settings.
+
+Note the new name will only be visible after a new map loading.
+
 ## CRCON Actions
+
+Clear Application Cache
+
+Clicking on this will flush the internal cache used by different CRCON parts.  
+That could be used for debugging purposes.  
+Don't use it for no reason, as it forces a lot of data to be recalculated/reloaded.
+
+Reconnect to gameserver
+
+Same as above : don't use this until being instructed to do so by the CRCON techies :)
