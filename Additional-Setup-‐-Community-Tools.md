@@ -2,7 +2,7 @@
 ***
 
 > [!WARNING]
-> This section hasn't been updated  
+> This section hasn't been updated for a long time  
 > Some new released tools are missing
 
 You'll find the actual tools list on the dedicated CRCON Discord channel :  
