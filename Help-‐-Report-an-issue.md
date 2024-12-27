@@ -10,7 +10,7 @@
   - asking your question on a public channel may help other users in the future
 - Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google / Discord / this Wiki.
 
-### When you request support, it's important to provide relevant details
+### When you're requesting support, it's important to provide relevant details
 
 > [!TIP]  
 > You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to gather all these technical infos
