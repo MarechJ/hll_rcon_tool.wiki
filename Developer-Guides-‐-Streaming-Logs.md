@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [Streaming Logs]()
+***
+
 This is only available in version `v9.7.0` or higher.
 
 # Overview
