@@ -55,5 +55,11 @@ As a drawback, the player will occupy a queue slot on each try.
 
 If you manage more than one game server in your CRCON, you can share the blacklists between them, either choosing them one by one, either enabling the `Enable on all servers` switch.
 
+It could be useful no to share them if you manage a public server and an event server : you may have to accept blacklisted players on the second one.
+
+If you have shared blacklist on your public server, you still can let the blacklisted players to enter by disabling the `BLACKLISTS` service in [Settings / Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
+
+Note the blacklisted players will then be able to enter the public server as long as the service is disabled.
+
 # Managing blacklisted players
 
