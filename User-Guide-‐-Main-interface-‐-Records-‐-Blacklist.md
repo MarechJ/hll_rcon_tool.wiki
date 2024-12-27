@@ -26,6 +26,12 @@ You can choose any blacklist name. Even the `Default` one can be renamed.
 
 Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 
+### Kick Only
+| | Instant kick | Enter the queue next time | See reason message |
+| --- | --- | --- | --- |
+| Player on server | | | |
+| Player offline | | | |
+
 - If the player is on the server at the moment he enters the blacklist, he will be kicked at once. The reason message will be displayed on kick screen.
 
 #### Kick Only
