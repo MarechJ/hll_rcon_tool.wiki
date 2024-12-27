@@ -17,15 +17,17 @@
 > [!NOTE]  
 > You can share data using a paste bin such as https://privatebin.net/
 
-- Your machine specs (CPU, RAM, Storage)
-- Your operating system (Windows, Linux, etc)
+- Your machine specs (CPU, RAM, storage)
+- Your operating system (Windows, Linux, etc) details
 - CRCON install method (either `git clone` or zip)
 - `.env` file  
   ⚠️ this one contains some private data, as passwords : only share it with a person you fully trust
 - `compose.yaml` file
-- ```docker ps``` command output
-- Docker logs - You can get the docker logs multiple ways.
-  - Get all container logs ```docker compose logs -n 200```
-  - Get a single container log ```docker logs hllrcon-frontend_1-1 -n 200```
+- `docker ps` command output
+- `git status` command output
+- Docker logs :
+  - either all containers logs : `docker compose logs -n 200`
+  - either a single container log : `docker logs hllrcon-frontend_1-1 -n 200`
+- Relevant log files (in `logs/`)
 
 ### Try to explain what is the issue, giving details about the way to reproduce it.
