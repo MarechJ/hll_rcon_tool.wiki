@@ -14,7 +14,7 @@ Recommended : 2-5
 
 Enable/disable the ingame votekick feature.  
 When enabled, any player can call for an ingame vote to kick another one out.  
-This settings can be automatically enabled/disabled using the Auto votekick feature (see below).
+This settings can be automatically enabled/disabled using the [Auto votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#auto-votekick) feature (see below).
 
 ## Team Switch Cooldown
 
