@@ -26,17 +26,19 @@ You can choose any blacklist name. Even the `Default` one can be renamed.
 
 Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 
+- If the player is on the server at the moment he enters the blacklist, he will be kicked at once. The reason message will be displayed on kick screen.
+
 #### Kick Only
 
-The player will be allowed to enter the queue, but will be kicked when entering the server. The reason message will be displayed each time.
+- If the player isn't on the server at the moment he enters the blacklist, he will be allowed to enter the queue, but will be kicked when entering the server. The reason message will be displayed each time.
 
 #### Ban On Connect
 
-The player won't be allowed to enter the queue. He will be banned at once. The reason message will be displayed only one time.
+- If the player isn't on the server at the moment he enters the blacklist, he won't be allowed to enter the queue. He will be banned at once. The reason message will be displayed only one time.
 
 #### Ban Immediatly
 
-The player won't be allowed to enter the queue.
+- If the player isn't on the server at the moment he enters the blacklist, he won't be allowed to enter the queue. He won't see the reason message.
 
 ## Servers
 
