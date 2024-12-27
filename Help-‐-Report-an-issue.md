@@ -10,7 +10,7 @@
   - asking your question on a public channel may help other users in the future
 - Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google/Discord/this Wiki.
 
-### When you request support, it's important to provide relevant details.
+### When you request support, it's important to provide relevant details
 
 > [!NOTE]  
 > You can share data using a paste bin such as https://privatebin.net/
