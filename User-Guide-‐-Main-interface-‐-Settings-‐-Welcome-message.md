@@ -6,7 +6,7 @@
 This is the text that is displayed in transparency on the left side of the screen when a player enters the map, right after he has connected to the server.
 | Lobby | Ingame |
 | --- | --- |
-| ![image](https://github.com/user-attachments/assets/8f60c99b-db4f-4c45-a119-60d7bc1b59ea) | x |
+| ![image](https://github.com/user-attachments/assets/67674155-8d40-4de1-beec-7ae5f4e66b76) | x |
 | On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen. | x |
 
 You can enter any text you want in there.
