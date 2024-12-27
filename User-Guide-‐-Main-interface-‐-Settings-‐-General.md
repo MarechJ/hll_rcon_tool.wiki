@@ -3,12 +3,7 @@
 
 ## Autobalance enabled
 
-The maximum difference in the number of players in the two teams.  
-```
-Min : 0 (the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
-Max : 50 (so you could have 99 players in Axis and 1 in Allies)  
-Recommended : 2-5
-```
+Enable/disable the [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled) (see below).
 
 ## Votekick
 
@@ -27,7 +22,12 @@ Recommended : 5-10
 
 ## Autobalance Threshold
 
-Enable/disable the [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled) (see above).
+The maximum difference in the number of players in the two teams.  
+```
+Min : 0 (the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
+Max : 50 (so you could have 99 players in Axis and 1 in Allies)  
+Recommended : 2-5
+```
 
 ## Idle Autokick Time
 
