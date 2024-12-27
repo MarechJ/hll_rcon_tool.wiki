@@ -57,11 +57,6 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * Templates
   * Profanity filter
   * Autosettings
-    * [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
-    * [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
-    * [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
-    * [Rules (commands and conditions)](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions)
-    * [Uses cases](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#uses-cases)
 * Webhooks
   * [Audit](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Audit)
   * [Admin Ping](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping)
