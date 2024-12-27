@@ -5,7 +5,7 @@
 
 Here you can create and manage your different blacklists and the plyers that have been sent into them.
 
-# Managing blacklists
+## Managing blacklists
 
 By default, CRCON comes with a unique `Default` blacklist.  
 
@@ -18,11 +18,11 @@ As each blacklist can only have one action (`Kick Only`, `Ban On Connect`, `Ban 
 
 So if you want some of the blacklisted guys to be `Kick Only` and others to be `Ban Immediatly`, or if you don't want to apply your #server1 blacklist to your #server2, you'll have to create different blacklists.
 
-## Name
+### Name
 
 You can choose any blacklist name. Even the `Default` one can be renamed.
 
-## Action
+### Action
 
 Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 
@@ -30,7 +30,7 @@ It's always better to let the player know why he has been banned, so he *may* no
 Setting the blacklist on `Kick Only` allows him to get the message each time he tries to enter the server.  
 As a drawback, the player will occupy a queue slot on each try.
 
-### Kick Only
+#### Kick Only
 
 | | Instant kick | Enter the queue next time | See reason message |
 | --- | --- | --- | --- |
@@ -51,7 +51,7 @@ As a drawback, the player will occupy a queue slot on each try.
 | Player on server | Yes | No | Only one time |
 | Player offline | | No | Never |
 
-## Servers
+### Servers
 
 If you manage more than one game server in your CRCON, you can share the blacklists between them, either choosing them one by one, either enabling the `Enable on all servers` switch.
 
@@ -62,9 +62,9 @@ If you have shared the `Kick Only` blacklists on your public server, you still c
 Players who are on a `Ban` blacklist won't be allowed to enter, even when the service is disabled.  
 You'll have to clear their bans if you want to allow them to enter.
 
-# Managing blacklisted players
+## Managing blacklisted players
 
-## Create a new record
+### Create a new record
 
 ![image](https://github.com/user-attachments/assets/daabbebe-2ba3-456b-bd03-9e4947981252)
 
@@ -76,7 +76,7 @@ Then you'll have to fill the form :
 - expiration date (an empty date means "forever")
 - the reason why he's blacklisted (either manual or reasons [template](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates))
 
-## Editing a blacklisted player entry
+### Editing a blacklisted player entry
 
 ![image](https://github.com/user-attachments/assets/8cb83d37-6e25-4a7e-b5af-16923da25666)
 
