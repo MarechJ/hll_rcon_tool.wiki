@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This page has not been updated since major CRCON releases. As such, some of the informations mentioned here are probably no longer valid.
+
 # Table of Contents
 - [Table of Contents](#table-of-contents)
 - [Original Credit](#original-credit)
