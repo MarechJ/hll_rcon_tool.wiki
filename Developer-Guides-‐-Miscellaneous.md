@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [Miscellaneous]()
+***
+
 > [!WARNING]  
 > This page has not been updated since major CRCON and game server releases.  
 > Some of the informations mentioned here are probably no longer valid.
