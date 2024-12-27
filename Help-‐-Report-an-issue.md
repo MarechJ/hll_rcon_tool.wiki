@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Help / [Report an issue](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Report-an-issue)
 ***
 
-### Reminder
+## Reminder
 ## Please respect peoples time and energy and at least attempt to solve your problem by using Google/Discord/this Wiki first
 - Most commands/error messages can be Googled.
 - A *lot* of usual CRCON related questions have already found an answer on the CRCON's Discord.
@@ -10,7 +10,7 @@
   - asking your question on a public channel may help other users in the future
 - Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google/Discord/this Wiki.
 
-When you request support, it's important to provide relevant details.
+## When you request support, it's important to provide relevant details.
 
 > [!NOTE]  
 > You can share data using a paste bin such as https://privatebin.net/
