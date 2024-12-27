@@ -3,7 +3,8 @@
 
 A list of Discord webhook URLs and user/role IDs to send in game chat to.
 
-See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook) to learn how to create a webhook.
+> [!NOTE]
+> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#creating-a-webhook).
 
 Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
 
