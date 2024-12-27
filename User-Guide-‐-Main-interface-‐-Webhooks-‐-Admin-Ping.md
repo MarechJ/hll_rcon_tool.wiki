@@ -4,7 +4,7 @@
 A list of Discord webhook URLs and user/role IDs to mention when one of `trigger_words` is used in game chat.
 
 > [!NOTE]
-> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#creating-a-webhook).
+> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
 
