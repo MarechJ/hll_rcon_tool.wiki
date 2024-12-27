@@ -1,4 +1,12 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Settings / [Vips](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Vips)
 ***
 
-(TODO)
+![image](https://github.com/user-attachments/assets/94097780-2e87-4cec-bcd5-7bbf3631730e)
+
+The VIPs are stored in a file, on your game server.
+
+Here you can download or upload a backup of this file.
+
+You can also add a VIP to any player, as long as you know its unique ID.
+
+You may prefer using the dedicated link on [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) or [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team) views, or even the player's profile to do so, as it won't need you to know/enter the ID.
