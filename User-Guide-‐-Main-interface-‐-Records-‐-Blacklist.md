@@ -11,6 +11,7 @@ By default, CRCON comes with a unique `Default` blacklist.
 
 You can use it as your unique one, throwing all the bad guys in there, whatever the reason they deserve to be in.
 
-This has a drawback : as each blacklist can only have one action (`Kick Only`, `Ban On Connect`, `Ban Immediatly`), and only one broadcast option (`enable on all servers`), all the players will be threated the same, whatever they did.
+This has drawback, though :  
+As each blacklist can only have one action (`Kick Only`, `Ban On Connect`, `Ban Immediatly`), and only one broadcast option (`enable on all servers`), all the players will be threated the same, whatever they did.
 
-If you want some of the blacklisted guy to be `Kick Only` and others to be `Ban Immediatly`, or don't apply your #server1 blacklist to your #server2, you'll have to create different blacklists.
+So if you want some of the blacklisted guy to be `Kick Only` and others to be `Ban Immediatly`, or don't apply your #server1 blacklist to your #server2, you'll have to create different blacklists.
