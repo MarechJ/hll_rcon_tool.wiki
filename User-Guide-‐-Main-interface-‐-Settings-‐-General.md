@@ -80,6 +80,15 @@ Recommended : 1
 
 Sets the number of votes needed to validate the kick, based on the number of players in the team.
 
+![image](https://github.com/user-attachments/assets/8ab19657-2ba5-42fc-8478-bd22b8418750)
+
+In the example above : 
+- 3 votes are needed if the number of players on the server is between 0 and 9
+- 6 votes are needed if the number of players on the server is between 10 and 19
+- 11 votes are needed if the number of players on the server is between 20 and 29
+- 16 votes are needed if the number of players on the server is between 30 and 39
+- 21 votes are needed if the number of players on the server is between 40 and 109
+
 ## Auto Votekick
 
 Here you'll set the conditions to enable/disable the [Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick) feature.
@@ -105,6 +114,11 @@ This is a legacy option that shouldn't be used.
 You can set a "min" and "max" VIP slots that will allow VIP players to enter.
 
 Note that [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#vip-slots-num) are more efficient.
+```
+Min : 0 (disabled)
+Max : 100 (only VIP players can enter)
+Recommended : 0
+```
 
 ## Server Name
 
