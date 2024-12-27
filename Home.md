@@ -26,6 +26,6 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 >   
 > [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H)  
 >  
-> [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) contributions are highly appreciated !  
+> [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) contributions will be highly appreciated !  
 > This is an easy way to contribute if you don't have any programming skills !  
 > Translations are also very welcome, there are many people with no or limited English who use CRCON.
