@@ -4,7 +4,10 @@
 ![image](https://github.com/user-attachments/assets/b4d089d5-11e0-41fd-8979-2ce8409e79bb)
 
 This is the text that is displayed in transparency on the left side of the screen when a player enters the map, right after he has connected to the server.
-On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen.
+| Lobby | Ingame |
+| --- | --- |
+| ![image](https://github.com/user-attachments/assets/8f60c99b-db4f-4c45-a119-60d7bc1b59ea) | x |
+| On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen. | x |
 
 You can enter any text you want in there.
 ie :
