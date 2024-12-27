@@ -99,7 +99,7 @@ Some links may not work yet
 ## Developer Guides
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Streaming-Logs)
-* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous-(update-needed))
+* [Miscellaneous (update-needed)](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous-(update-needed))
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/HLL-RCON-Commands)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/v9.x-to-v10.0.0-API-Changes)
 * [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database)
