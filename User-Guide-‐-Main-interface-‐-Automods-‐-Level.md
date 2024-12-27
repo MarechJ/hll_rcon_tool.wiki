@@ -56,7 +56,7 @@ So, for example, if you disable the kick and have 3 punishes configured, once th
 
 # Parameters
 
-### "enabled"
+## "enabled"
 Enables or disables the whole automod.
 
 Default (disabled) : 
@@ -68,7 +68,7 @@ To enable :
   "enabled": true,
 ```
 
-### "dry_run"
+## "dry_run"
 If this is set to `true`, NO warning / punish / kick will be applied for real.
 It turns the code into a "simulation" mode and only reports to the Discord audit log webhook.
 
@@ -81,7 +81,7 @@ To disable :
   "dry_run": false,
 ```
 
-### "discord_webhook_url"
+## "discord_webhook_url"
 Discord webhook URL where audit logs should be sent.  
 See : [how to create a webhook](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook).
 
@@ -94,7 +94,7 @@ With a webhook :
   "discord_webhook_url": "https://discord.com/api/webhooks/...",
 ```
 
-### "whitelist_flags"
+## "whitelist_flags"
 This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.
 To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
 
@@ -118,7 +118,7 @@ Multiple whitelist flags :
   ],
 ```
 
-### "dont_do_anything_below_this_number_of_players"
+## "dont_do_anything_below_this_number_of_players"
 If the `enabled` parameter above is set to `true`, the automod won't do anythying below this number of players on the server.
 Set to `0` if you want the automod to be always active, regardless the number of players.
 
@@ -129,7 +129,7 @@ Default :
 
 ## Announcement
 
-### "announcement_enabled"
+## "announcement_enabled"
 Announce that the server has managed level thresholds when at least one level thresholds rule is enabled.  
 This message occurs only once, when a player connects to the server.
 
@@ -142,7 +142,7 @@ To enable :
   "announcement_enabled": true,
 ```
 
-### "only_announce_impacted_players"
+## "only_announce_impacted_players"
 Only make the announce to players that are impacted by the level thresholds rules.
 
 Default :
@@ -154,7 +154,7 @@ To disable :
   "only_announce_impacted_players": false,
 ```
 
-### "announcement_message"
+## "announcement_message"
 The following variables are available :
 - `{min_level_msg}` from `min_level_message` value ;
 - `{max_level_msg}` from `max_level_message` value ;
@@ -167,7 +167,7 @@ Default :
 
 ## Warnings
 
-### "number_of_warnings"
+## "number_of_warnings"
 Send a direct warning message to the players that violate level thresholds rules.
 
 Default (disabled) :
@@ -183,7 +183,7 @@ Enabled (infinite warnings) :
   "number_of_warnings": -1,
 ```
 
-### "warning_interval_seconds"
+## "warning_interval_seconds"
 This is the number of seconds until moving to the next warning (or to the punish step if 'number_of_warnings' is reached).
 
 Default :
@@ -191,7 +191,7 @@ Default :
   "warning_interval_seconds": 60,
 ```
 
-### "warning_message"
+## "warning_message"
 The following variables are available :
 - `{player_name}` ;
 - `{squad_name}` ;
@@ -209,7 +209,7 @@ Default :
 >Note  
 If you have set `number_of_warnings` to `-1` it will never reach that step.
 
-### "number_of_punishments"
+## "number_of_punishments"
 Start punishing if the player still violates a level thresholds rule after `number_of_warnings` * `warning_interval_seconds`
 
 Default (disabled) :
@@ -226,7 +226,7 @@ Enabled (infinite warnings) :
   "number_of_punishments": -1,
 ```
 
-### "min_squad_players_for_punish"
+## "min_squad_players_for_punish"
 Disable the punishes until the squad has at least this number of players.  
 ie : if you set `3`, a squad of 2 will be immune to punishes (and kicks if enabled).
 
@@ -235,7 +235,7 @@ Default :
   "min_squad_players_for_punish": 0,
 ```
 
-### "min_server_players_for_punish"
+## "min_server_players_for_punish"
 This option is the same as above, but for the entire server.  
 If the server has less players than the number you set below, no punishes / kicks will be applied.
 
@@ -244,7 +244,7 @@ Default :
   "min_server_players_for_punish": 0,
 ```
 
-### "punish_interval_seconds"
+## "punish_interval_seconds"
 This is the number of seconds to wait between punishes.
 
 Default :
@@ -252,7 +252,7 @@ Default :
   "punish_interval_seconds": 60,
 ```
 
-### "punish_message"
+## "punish_message"
 The following variables are available :
 - `{player_name}` ;
 - `{received_punishes}` ;
@@ -270,7 +270,7 @@ Default :
 > Note  
 If you have set `number_of_punishments` to `-1` or `0`, it will never reach that step.  
 
-### "kick_after_max_punish"
+## "kick_after_max_punish"
 Set to `false` if you don't want to kick players after they reached `number_of_punishments`.  
 Advice : set `number_of_punishments` to `-1` if you set this to `false`.
 
@@ -279,7 +279,7 @@ Default :
   "kick_after_max_punish": true,
 ```
 
-### "min_squad_players_for_kick"
+## "min_squad_players_for_kick"
 Same behavior as for the punishes :  
 if the squad has less players than this, automod won't kick.  
 ie : if you set `3`, a squad of 2 will be immune to kicks.
@@ -289,7 +289,7 @@ Default :
   "min_squad_players_for_kick": 0,
 ```
 
-### "min_server_players_for_kick"
+## "min_server_players_for_kick"
 This option is the same as above, but for the entire server.  
 If the server has less players than the number you set below, no kicks will be applied.
 
@@ -298,7 +298,7 @@ Default :
   "min_server_players_for_kick": 0,
 ```
 
-### "kick_grace_period_seconds"
+## "kick_grace_period_seconds"
 Number of seconds to wait before kicking after `number_of_punishments` has been reached.
 
 Default :
@@ -306,7 +306,7 @@ Default :
   "kick_grace_period_seconds": 60,
 ```
 
-### "kick_message"
+## "kick_message"
 The following variables are available :
 - `{player_name}` ;
 - `{squad_name}` ;
@@ -320,7 +320,7 @@ Default :
 
 ## Global server min/max level
 
-### "force_kick_message"
+## "force_kick_message"
 This is the message that will be used in the force kick without warnings when player does not match global level thresholds.  
 The following variables are available :
 - `{player_name}` ;
@@ -332,7 +332,7 @@ Default :
   "force_kick_message": "You violated level thresholds rules on this server: {violation}.",
 ```
             
-### "min_level"
+## "min_level"
 This allows to configure a global minimum level on the whole server and the matching kick message to display to players.
 
 Default (disabled) :
@@ -340,7 +340,7 @@ Default (disabled) :
   "min_level": 0,
 ```
 
-### "min_level_message"
+## "min_level_message"
 The following variable is available :
 - `{level}` ;
 
@@ -349,7 +349,7 @@ Default :
   "min_level_message": "Access to this server is not allowed under level {level}",
 ```
 
-### "max_level"
+## "max_level"
 This allows to configure a global maximumlevel on the whole server and the matching kick message to display to players.
 
 Default (disabled) :
@@ -357,7 +357,7 @@ Default (disabled) :
   "max_level": 0,
 ```
 
-### "max_level_message"
+## "max_level_message"
 The following variable is available :
 - `{level}` ;
 
@@ -368,7 +368,7 @@ Default :
 
 ## Global server roles levels
 
-### "violation_message"
+## "violation_message"
 Violation message used as a description of the level thresholds violation when player is messaged, punished and kicked.  
 The following variables are available :
 - `{role}` matching label's value of previous map
@@ -379,7 +379,7 @@ Default :
   "violation_message": "{role} are not allowed under level {level}",
 ```
 
-### "levelbug_enabled"
+## "levelbug_enabled"
 Enable (`true`) or disable (`false`) the protection against "level 1 bug".  
 Due to a missed synchro between Steam and the game server, any player can log in as level 1, no matter their real level.  
 They could then be punished if violating level rules.
@@ -395,7 +395,7 @@ Immune level 1 players from warn/punishes/kicks :
 
 ## Min level by role
 
-### "level_thresholds"
+## "level_thresholds"
 Restricts access to roles when :  
 player's level is below `min_level` AND server's players count is >= `min_players`.
 - Available roles :
