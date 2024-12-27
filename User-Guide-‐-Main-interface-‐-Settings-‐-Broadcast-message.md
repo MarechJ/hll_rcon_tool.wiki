@@ -7,4 +7,24 @@ You can set as you want.
 
 The leading number is the delay (in seconds) that will be observed before displaying the next message.
 
-You can use the same {variables} as in the [Welcome Message](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Welcome-message).
+You can use variables to retrieve infos from the server :
+```
+{servername}
+{nextmap}
+{maprotation}
+{vips}
+{randomvip}
+{votenextmap_line}
+{votenextmap_noscroll}
+{votenextmap_vertical}
+{votenextmap_by_mod_line}
+{votenextmap_by_mod_vertical}
+{votenextmap_by_mod_vertical_all}
+{votenextmap_by_mod_split}
+{total_votes}
+{winning_maps_short}
+{winning_maps_all}
+{scrolling_votemap}
+{online_mods} (names of the moderators that are logged in CRCON)
+{ingame_mods} (names of the moderators that are playing)
+```
