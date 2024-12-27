@@ -3,14 +3,14 @@
 
 # Manage your games and players in realtime
 
-- See all the players currently in game (live view with game logs or game view with players by squad/team):
-  - Unique player IDs (steam 64 ID or Windows Store ID)
-  - Steam profile (with API key configured) for steam players (country, bans, etc.)
+- See all the players currently in game ([live view](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) with game logs or [team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team) view showing players ordered by squad/team):
+  - Unique player IDs (Steam 64 ID or Windows Store ID)
+  - Steam profile (with API key configured) for Steam players (country, bans, etc.)
   - VIP status
   - Current session (connection time, play time) and session history (total play time, number of sessions, etc.)
   - Current level, team, squad, role and loadout
   - Current combat/attack/defense/support scores
-  - Current kills and deaths numbers and miscellanous other statistics like kills per minute
+  - Current kills and deaths numbers and miscellanous other statistics
 - Individual player actions or grouped (multiple players at the same time)
   - `message` the player in game
   - `team switch` the player immediately or when the player dies
@@ -37,11 +37,6 @@
   - Can create a tiered admin system (for instance if you want to allow people monitoring seeding to only be able to kick players but not ban them)
 - Audit logs showing which accounts performed which actions for accountability
 - Optional Discord integration to send audit actions to a webhook
-
-# API / API Keys
-
-- An ever growing number of API endpoints to allow you to write tools without having to fully implement the RCON protocol yourself
-- Ability to generate/authenticate with API keys for easier tool access
 
 # Manage your players database
 
@@ -96,7 +91,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Player names that end in white space (or end in white space after the game trims the name to RCONs 20 byte maximum)
   - Player names that (due to an RCON bug) have multi byte unicode code points that the game server chops off (pineapple names)
 - Remove game pass players on connect (if your GSP hasn't exposed the file to turn it off at the server level)
-- Automatically perma ban players who only team kill after connecting
+- Automatically perma ban players who only teamkill after connecting
 - Automatically perma ban steam players with X number of VAC and/or game bans within Y days (with a Steam API key configured)
 
 # Chat Commands
@@ -113,7 +108,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Kills/Team kills
   - Player chat
   - Admin cam usage
-  - Various automated actions (auto mods, etc.)
+  - Various automated actions (automods, etc.)
   - Admin actions (audit trail)
   - Live scoreboard (current map, time remaining, number of players connected, top kills, etc.) that updates in real time
 - Admin pings that will notify (ping) user or roles when certain words are used (`!admin`, etc.)
@@ -132,6 +127,8 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Shared blacklist (permanent bans stored in CRCON)
   - Apply actions (except permanent bans due to the blacklist) on a server by server basis, or forward actions to the other servers to keep them in sync
 - Create your own plugins and manage them from the Services section of the settings page
+- An ever growing number of API endpoints to allow you to write tools without having to fully implement the RCON protocol yourself
+- Ability to generate/authenticate with API keys for easier tool access
 
 # Features to come (maybe)
 
