@@ -31,7 +31,7 @@ The money will be used to reward developers and people who create video tutorial
 | --- | --- |
 | [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J) | [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H) |
 
-You're a SQL wizard ? Dreaming in Python ? You eat frontends at breakfast ?  
+You're an SQL wizard ? Dreaming in Python ? Eating frontends at breakfast ?  
 - Any code contribution to the main branch (or external tools) will be greatly appreciated !
 
 No programming skills ?
