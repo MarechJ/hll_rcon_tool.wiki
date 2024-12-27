@@ -3,7 +3,7 @@
 
 For some reason, you can't administrate CRCON users because no "Superuser" is available.
 
-### Method 1
+## Method 1
 
 This command will enable "Superuser" status on any existing "normal" CRCON account,  
 this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
@@ -14,7 +14,7 @@ this user will then be able to administrate other users in the [Admin panel](htt
 docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
 ```
 
-### Method 2
+## Method 2
 
 These commands will allow to reset an account password.
 
@@ -36,7 +36,7 @@ docker exec -it <container_name> bash
 python rconweb/manage.p changepassword
 ```
 
-### Method 3
+## Method 3
 
 These commands will allow to create a new Superuser
 
