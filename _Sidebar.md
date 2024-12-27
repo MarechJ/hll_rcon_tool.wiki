@@ -27,7 +27,7 @@ Some links may not work yet
   * [Blacklist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Blacklist) (TODO)
   * [Game Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Game-Logs) (TODO)
   * [Audit Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Audit-Logs) (TODO)
-* [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) (to be migrated)
+* [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) (TODO - migrate old content)
   * [General](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) (TODO)
   * [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services)
   * [Welcome message](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Welcome-message)
