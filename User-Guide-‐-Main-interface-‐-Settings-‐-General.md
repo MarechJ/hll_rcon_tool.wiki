@@ -4,24 +4,26 @@
 ## Autobalance enabled
 
 The maximum difference in the number of players in the two teams.  
+```
 Min : 0 (the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
 Max : 50 (so you could have 99 players in Axis and 1 in Allies)  
 Recommended : 2-5
+```
 
 ## Votekick Disabled
 
-Enable/disable the ingame votekick feature.
-
-When enabled, any player can call for an ingame vote to kick another one out.
-
+Enable/disable the ingame votekick feature.  
+When enabled, any player can call for an ingame vote to kick another one out.  
 This settings can be automatically enabled/disabled using the Auto votekick feature (see below).
 
 ## Team Switch Cooldown
 
 The time, in minutes, the player has to wait before being able to change team.  
+```
 Min : 0 (never)  
 Max : 30  
 Recommended : 5-10
+```
 
 ## Autobalance Threshold
 
@@ -30,25 +32,31 @@ Enable/disable the Autobalance threshold (see above).
 ## Idle Autokick Time
 
 The time, in minutes, the server will wait to kick an idling player.  
+```
 Min : 0 (never)  
 Max : 200  
 Recommended : 5-10
+```
 
 ## Max Ping Autokick
 
 The maximum latency ("ping") the player can reach to enter/stay connected to the game server.  
 This will be observed during the whole time the players is connected.  
 So beware of instable connections, where a player may reach a sudden higher ping peak during some seconds : he will be instant kicked.  
+```
 Min : 0 (disable)  
 Max : 2000  
 Recommended : whatever fits your playerbase higher latency value + 100 ms to avoid kicking them during peaks.
+```
 
 ## Queue Length
 
 The number of queue slots.  
+```
 Min : 1  
 Max : 6  
 Recommended : 6
+```
 
 ## Vip Slots Num
 
@@ -62,10 +70,11 @@ So, you can set only ONE VIP slot and still be able to satisfy all your VIP play
 This behavior has been verified on a game server with >40 VIPs that is 99% full during 10 hours a day.
 
 Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot...).
-
+```
 Min : 0 (disabled)
 Max : 100 (only VIP players can enter)
 Recommended : 1
+```
 
 ## Votekick Thresholds
 
