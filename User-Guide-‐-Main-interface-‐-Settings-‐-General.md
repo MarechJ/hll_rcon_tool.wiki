@@ -87,7 +87,7 @@ In the example above :
 - 6 votes are needed if the number of players on the server is between 10 and 19
 - 11 votes are needed if the number of players on the server is between 20 and 29
 - 16 votes are needed if the number of players on the server is between 30 and 39
-- 21 votes are needed if the number of players on the server is between 40 and 109
+- 21 votes are needed if the number of players on the server is between 40 and 100
 
 ## Auto Votekick
 
