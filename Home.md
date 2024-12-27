@@ -18,7 +18,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
 
-<div style="text-align: right">### Use the right-side menu to navigate through the documentation -></div>
+### Use the right-side menu to navigate through the documentation ->
 
 > [!NOTE]
 > Feel free to support and contribute to CRCON's development !  
