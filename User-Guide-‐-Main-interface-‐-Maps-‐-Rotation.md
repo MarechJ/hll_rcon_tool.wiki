@@ -5,7 +5,7 @@
 
 If you're not defining [map rotations in autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#uses-cases), nor using the [Votemap](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap) feature, you can select the maps you want to play on your game server.
 
-You can add as many as you want in the rotation list, even putting the same map multiple times in it.
+You can add as many as you want in the rotation list, even putting the same map multiple times.
 
 You can drag'n'drop maps to reorganize them.
 
