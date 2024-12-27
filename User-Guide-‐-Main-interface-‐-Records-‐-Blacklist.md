@@ -45,7 +45,7 @@ Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 | | Instant kick | Enter the queue next time | See reason message |
 | --- | --- | --- | --- |
 | Player on server | Yes | No | Only one time |
-| Player offline | | Yes | Never |
+| Player offline | | No | Never |
 
 ## Servers
 
