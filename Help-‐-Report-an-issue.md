@@ -24,7 +24,7 @@
 - `.env` file  
   ⚠️ this one contains some private data, as passwords : only share it with a person you fully trust
 - `compose.yaml` file
-- Run ```docker ps```, copy and paste to https://privatebin.net/
+- ```docker ps``` command output
 - Docker logs - You can get the docker logs multiple ways.
   - Get all container logs ```docker compose logs -n 200```
   - Get a single container log ```docker logs hllrcon-frontend_1-1 -n 200```
