@@ -1,8 +1,8 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Community Tools]()
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools)
 ***
 
 > [!WARNING]
-> This section hasn't been updated
+> This section hasn't been updated  
 > Some new released tools are missing
 
 You'll find the actual tools list on the dedicated CRCON Discord channel :  
