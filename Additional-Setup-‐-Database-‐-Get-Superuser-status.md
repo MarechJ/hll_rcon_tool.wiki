@@ -4,7 +4,7 @@
 This command will enable "Superuser" status on an existing CRCON account,  
 this user will then be able to administrate other users in the Admin panel
 
-(Change 'yourusername' to an existing 'username' account)
+(Change `yourusername` to an existing `username` account)
 
 ```
 docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
