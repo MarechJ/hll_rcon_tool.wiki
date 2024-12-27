@@ -8,7 +8,7 @@ You can send any type of log(s) into one or several Discord channel(s)
 
 ### Examples
 
-### Send all `TEAM KILL` to a single channel
+#### Send all `TEAM KILL` to a single channel
 
 ```json
 {
@@ -27,7 +27,7 @@ You can send any type of log(s) into one or several Discord channel(s)
 }
 ```
 
-### Send differents logs to a single channel
+#### Send differents logs to a single channel
 
 ```json
 {
@@ -49,7 +49,7 @@ You can send any type of log(s) into one or several Discord channel(s)
 }
 ```
 
-### Send some logs to a channel, some others to another channel
+#### Send some logs to a channel, some others to another channel
 
 ```json
 {
