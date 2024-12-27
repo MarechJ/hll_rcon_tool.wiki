@@ -5,7 +5,7 @@
 
 Here you can create and manage your different blacklists and the plyers that have been sent into them.
 
-## Managing blacklists
+# Managing blacklists
 
 By default, CRCON comes with a unique `Default` blacklist.  
 
@@ -53,4 +53,7 @@ As a drawback, the player will occupy a queue slot on each try.
 
 ## Servers
 
-If you manage more than one game server in your CRCON, you can choose to share the blacklists between them, either choosing the ones you want to share the blacklit with, either enablig the `Enable on all servers` switch.
+If you manage more than one game server in your CRCON, you can share the blacklists between them, either choosing them one by one, either enabling the `Enable on all servers` switch.
+
+# Managing blacklisted players
+
