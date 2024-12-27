@@ -3,7 +3,7 @@
 
 For some reason, you can't administrate CRCON users because no "Superuser" is available.
 
-This command will enable "Superuser" status on an existing CRCON account,  
+This command will enable "Superuser" status on any existing "normal" CRCON account,  
 this user will then be able to administrate other users in the Admin panel
 
 (Change `yourusername` to an existing `username` account)
