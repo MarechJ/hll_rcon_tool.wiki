@@ -18,6 +18,10 @@ As each blacklist can only have one action (`Kick Only`, `Ban On Connect`, `Ban 
 
 So if you want some of the blacklisted guys to be `Kick Only` and others to be `Ban Immediatly`, or if you don't want to apply your #server1 blacklist to your #server2, you'll have to create different blacklists.
 
+## Name
+
+You can choose any blacklist name. Even the `Default` one can be renamed.
+
 ## Action
 
 Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
@@ -33,3 +37,7 @@ The player won't be allowed to enter the queue. He will be banned at once. The r
 ### Ban Immediatly
 
 The player won't be allowed to enter the queue.
+
+## Servers
+
+If you manage more than one game server in your CRCON, you can choose to share the blacklists between them, either choosing the ones you want to share the blacklit with, either enablig the `Enable on all servers` switch.
