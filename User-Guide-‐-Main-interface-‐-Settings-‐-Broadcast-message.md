@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Settings / [Broadcast message](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Broadcast-message)
 ***
 
+![image](https://github.com/user-attachments/assets/e1089313-c596-4db3-acb8-b54a61e2dfd8)
+
 These are the scrolling texts that are displayed in the top-left corner of the screen.
 
 You can set as many you want.
