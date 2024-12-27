@@ -1,11 +1,11 @@
 ⚠️ Updating in progress
 
-Some links may not work yet
-
 ## HLL Community RCON
+
 * [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
 
 ## Getting Started
+
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features)
 * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installation-requirements)
 * [Installation steps](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon)
@@ -13,6 +13,7 @@ Some links may not work yet
 ## User Guide
 
 ### Main interface
+
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Home)
 * [Views](https://github.com/MarechJ/hll_rcon_tool/wiki/Views-tab) (TODO - migrate old content)
   * [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) (TODO)
@@ -68,12 +69,13 @@ Some links may not work yet
   * [Live Sessions](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Sessions) (TODO)
   * [Live Game](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Game) (TODO)
   * [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games) (TODO)
-* (Obsolete) [Settings ‐ Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings)
 
 ### Admin panel
+
 * [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (some updates needed)
 
 ## Additional Setup
+
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration)
 * [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Update-or-downgrade)
 * [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup)
@@ -87,12 +89,14 @@ Some links may not work yet
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools)
 
 ## Specific server providers setups
+
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
 * [Cloudflare](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Cloudflare)
 * [Digital Ocean](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Digital-Ocean)
 * [Traefik](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Traefik)
 
 ## Developer Guides
+
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous) (update-needed)
@@ -102,4 +106,5 @@ Some links may not work yet
 * [Draft v10 Release Notes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Draft-v10-Release-Notes)
 
 ## Help
+
 * [Report an issue](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Report-an-issue)
