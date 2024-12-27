@@ -57,9 +57,29 @@ If you manage more than one game server in your CRCON, you can share the blackli
 
 It could be useful no to share them if you manage a public server and an event server : you may have to accept blacklisted players on the second one.
 
-If you have shared blacklist on your public server, you still can let the blacklisted players to enter by disabling the `BLACKLISTS` service in [Settings / Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
+If you have shared the `Kick Only` blacklists on your public server, you still can let the blacklisted players to enter your servers by disabling the `BLACKLISTS` service in [Settings / Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
 
-Note the blacklisted players will then be able to enter the public server as long as the service is disabled.
+Players who are on a `Ban` blacklist won't be allowed to enter, even when the service is disabled.  
+You'll have to clear their bans if you want to allow them to enter.
 
 # Managing blacklisted players
 
+## Create a new record
+
+Clicking on the `Create a new record` button will display a blacklist selection list.  
+If you have more than one, select the one you want to send the player in.
+
+Then you'll have to fill the form :
+- player's ID (mandatory)
+- expiration date (an empty date means "forever")
+- the reason why he's blacklisted (either manual or reasons [template](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates))
+
+## Editing a blacklisted player entry
+
+Clicking on the edit button of a blacklisted player entry will allow you change :
+- the blacklist he's in
+- the blacklisting expiration date (an empty date means "forever")
+- the reason why he has been blacklisted (either manual or reasons [template](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates))
+
+You also can expire the blacklisting at once (the record will remain) or delete it.  
+The linked bans should be cleared on the game server(s).
