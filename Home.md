@@ -14,7 +14,8 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![README zh](https://shields.io/badge/中文文档-8A2BE2)](README.zh.md)
 
-Join us on Discord for feedback, troubleshooting and information about updates and general Hell Let Loose hosting info : <https://discord.gg/rfTaA5HF>
+### Join us on Discord
+For feedback, troubleshooting and information about updates and general Hell Let Loose hosting info : <https://discord.gg/rfTaA5HF>
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
 
