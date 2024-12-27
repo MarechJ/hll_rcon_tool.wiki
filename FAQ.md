@@ -32,11 +32,3 @@ UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';
 \q
 exit
 ```
-
-# Configuration
-## How do I configure whitelists with flags?
-You can copy-paste any Unicode emoji as
-
-```
-"whitelist_flags": [ "🚨" ],
-```
