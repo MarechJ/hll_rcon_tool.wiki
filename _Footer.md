@@ -1,1 +1,1 @@
-Hell Let Loose (HLL) Community RCON (CRCON) Wiki - [Back to Home menu](https://github.com/MarechJ/hll_rcon_tool/wiki)
+Hell Let Loose (HLL) Community RCON (CRCON) Wiki - [Back to Home](https://github.com/MarechJ/hll_rcon_tool/wiki)
