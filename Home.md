@@ -21,7 +21,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 ### Use the right-side menu to navigate through the documentation ->
 
 > [!NOTE]
-> Feel free to support CRCON's development !  
+> Feel free to support and contribute to CRCON's development !  
 > The money will be used to reward developers and people who create video tutorials, demos, documentation, etc.  
 >   
 > [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H)  
