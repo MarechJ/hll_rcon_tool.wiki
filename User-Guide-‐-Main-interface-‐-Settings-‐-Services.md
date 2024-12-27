@@ -5,4 +5,6 @@
 
 CRCON relies on different services to run.  
 These switches enable/disable them on the fly, so you don't have to reload/restart the whole CRCON on your VPS.  
-Don't try to enable/disable them if you don't know what they do, as the CRCON needs them to work as intended.
+
+> [!CAUTION]
+> Don't enable/disable them if you don't know what they do, as the CRCON needs some of them to work as intended.
