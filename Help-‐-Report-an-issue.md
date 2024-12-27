@@ -6,11 +6,13 @@ When you request support, it's important to provide relevant details.
 > [!NOTE]  
 > You can share data using a paste bin such as https://privatebin.net/
 
-1. Your machine specs (CPUs, RAM, Storage)
-1. Your Operating System (Windows, Linux, etc)
-2. CRCON install method (either `git clone` or zip)
-3. Copy and paste `compose.yaml` to https://privatebin.net/
-4. Run ```docker ps```, copy and paste to https://privatebin.net/
-5. Docker logs - You can get the docker logs multiple ways.
-  * Get all container logs ```docker compose logs -n 200```
-  * Get a single container log ```docker logs hllrcon-frontend_1-1 -n 200```
+- Your machine specs (CPUs, RAM, Storage)
+- Your Operating System (Windows, Linux, etc)
+- CRCON install method (either `git clone` or zip)
+- Copy and paste `compose.yaml` to https://privatebin.net/
+- Run ```docker ps```, copy and paste to https://privatebin.net/
+- Docker logs - You can get the docker logs multiple ways.
+  - Get all container logs ```docker compose logs -n 200```
+  - Get a single container log ```docker logs hllrcon-frontend_1-1 -n 200```
+
+Try to explain what is the issue, giving details about the way to reproduce it.
