@@ -84,6 +84,7 @@ Some links may not work yet
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Password-change)
 * [Database ‐ Get Superuser status](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Get-Superuser-status)
 * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
+* [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools)
 
 ## Specific server providers setups
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
@@ -102,6 +103,3 @@ Some links may not work yet
 
 ## Help
 * [Report an issue](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Report-an-issue)
-
-## Other
-* [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Community-Tools)
