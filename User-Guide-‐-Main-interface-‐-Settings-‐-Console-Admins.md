@@ -3,4 +3,5 @@
 
 ![image](https://github.com/user-attachments/assets/51759c8f-dc00-48ad-997a-7ba4945fbcc7)
 
-Here you can define the players that will be allowed to use the builtin ingame moderation tools (mainly, the admin cam you can enter pressing the `[End]` key).
+Here you can define the players that will be allowed to use the builtin ingame moderation tools  
+(mainly, the admin cam you can enter pressing the `[End]` key).
