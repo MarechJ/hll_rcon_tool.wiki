@@ -4,7 +4,7 @@
 When you request support, it's important to provide relevant details.
 
 > [!NOTE]  
-> You can share this data using a paste bin such as https://privatebin.net/. You can set the expiry for privacy.
+> You can share data using a paste bin such as https://privatebin.net/
 
 1. Your machine specs (CPUs, RAM, Storage)
 1. Your Operating System (Windows, Linux, etc)
