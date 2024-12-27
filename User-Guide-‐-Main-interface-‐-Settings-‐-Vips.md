@@ -9,4 +9,4 @@ Here you can download or upload a backup of this file.
 
 You can also add a VIP to any player, as long as you know its unique ID.
 
-You may prefer using the dedicated link on [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) or [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team) views, or even the player's profile to do so, as it won't need you to know/enter the ID.
+You may prefer using the dedicated link/icon on [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) or [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team) views, or even the player's profile to do so, as it won't need you to know/enter the ID.
