@@ -8,7 +8,7 @@ If you're not using the [Votemap](https://github.com/MarechJ/hll_rcon_tool/wiki/
 > [!WARNING]
 > Having defined [map rotations in autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#uses-cases) will overwrite your manual map rotation.
 
-You can add as many as you want in the rotation list, even putting the same map multiple times.
+You can add as many maps as you want in the rotation list, even putting the same map multiple times.
 
 You can drag'n'drop maps to reorganize them.
 
