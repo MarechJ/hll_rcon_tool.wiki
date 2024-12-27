@@ -110,7 +110,8 @@ hiding the left-part of all the players screen two times on each camera entrance
 
 ## Real VIP Slots
 
-This is a legacy option that shouldn't be used.  
+> [!WARNING]
+> This is a legacy option that shouldn't be used.  
 You can set a "min" and "max" VIP slots that will allow VIP players to enter.
 
 Note that [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#vip-slots-num) are more efficient.
