@@ -4,7 +4,7 @@
 # Table of Contents
 
 - [Table of Contents](#table-of-contents)
-- User Guide : Autosettings
+- [User Guide : Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#user-guide--autosettings)
     - [What it is and what it is for](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#what-it-is-and-what-it-is-for)
     - [Main structure](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#main-structure)
         - [Defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults)
