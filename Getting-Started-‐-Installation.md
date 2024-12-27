@@ -518,12 +518,9 @@ Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulati
 
 Take your time to explore all the menus and commands.
 
-You'll find a lot of things to customize in the [SETTINGS](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-Tab) menus.  
-(Most of the settings are described/explained on their own page.  
+You'll find a lot of things to customize in the menus.  
+(Most of the settings are described/explained on their own page and in this Wiki.  
 There is a lot of questions/answers about them on Discord, too).
-
-We *know* the user interface isn't always intuitive :/  
-Someone is actually working on a tremendous new version (thanks @Dorf !).
 
 If you have any question (or just want to come and say hi), feel free to join us on Discord.
 
