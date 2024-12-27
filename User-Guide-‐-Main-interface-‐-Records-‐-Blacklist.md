@@ -26,10 +26,10 @@ Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 
 The player will be allowed to enter the queue, but will be kicked when entering the server. The reason message will be displayed each time.
 
-## Ban On Connect
+### Ban On Connect
 
 The player won't be allowed to enter the queue. He will be banned at once. The reason message will be displayed only one time.
 
-## Ban Immediatly
+### Ban Immediatly
 
 The player won't be allowed to enter the queue.
