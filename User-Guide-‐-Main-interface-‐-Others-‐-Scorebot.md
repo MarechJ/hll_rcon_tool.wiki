@@ -7,7 +7,8 @@ CRCON doesn't need Scorebot to work.
 
 If you want to enable it, you have to configure your CRCON's urls and a Discord webhook in the dedicated `Scorebot` settings page.
 
-If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#creating-a-webhook).
+> [!NOTE]
+> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#creating-a-webhook).
 
 Mandatory settings are :  
 - `author_name_text` : that will be the title displayed on the Discord embed.
