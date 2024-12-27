@@ -3,7 +3,7 @@
 
 These are the scrolling texts that are displayed in the top-left corner of the screen.
 
-You can set as you want.
+You can set as many you want.
 
 The leading number is the delay (in seconds) that will be observed before displaying the next message.
 
