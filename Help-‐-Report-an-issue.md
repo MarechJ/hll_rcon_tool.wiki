@@ -13,7 +13,7 @@
 ### When you request support, it's important to provide relevant details
 
 > [!TIP]  
-> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to gather all these infos
+> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to gather all these technical infos
 
 > [!NOTE]  
 > You can share data using a paste bin such as https://privatebin.net/
