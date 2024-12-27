@@ -1,6 +1,9 @@
-# Table of Contents
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Community Tools]()
+***
 
-This section isn't kept up-to-date
+> [!WARNING]
+> This section hasn't been updated
+> Some new released tools are missing
 
 You'll find the actual tools list on the dedicated CRCON Discord channel :  
 https://discord.com/channels/685692524442026020/1214352488392556626
