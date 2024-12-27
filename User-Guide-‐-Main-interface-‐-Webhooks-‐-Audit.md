@@ -4,7 +4,7 @@
 A list of Discord webhook URLs to send audit messages to.
 
 > [!NOTE]
-> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#creating-a-webhook).
+> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 It's recommended to set this, so that kicks, bans, map changes, etc. will be shown in Discord.
 
