@@ -14,8 +14,6 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![README zh](https://shields.io/badge/中文文档-8A2BE2)](README.zh.md)
 
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H)
-
 Join us on Discord for feedback, troubleshooting and information about updates and general Hell Let Loose hosting info : <https://discord.gg/rfTaA5HF>
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
@@ -26,7 +24,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 > Feel free to support CRCON's development !  
 > The money will be used to reward developers and people who create video tutorials, demos, documentation, etc.  
 >   
-> [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J)  
+> [![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate?hosted_button_id=56MYGQ2966V7J) [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6T83KY8H)  
 >  
 > [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) contributions are highly appreciated !  
 > This is an easy way to contribute if you don't have any programming skills !  
