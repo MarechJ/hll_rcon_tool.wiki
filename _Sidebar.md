@@ -72,7 +72,7 @@
 
 ### Admin panel
 
-* [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (some updates needed)
+* [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (needs update)
 
 ## Additional Setup
 
@@ -99,8 +99,8 @@
 
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs)
-* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous) (update-needed)
-* [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands) (update-needed)
+* [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous) (needs update)
+* [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands) (needs update)
 * [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Remotely-connect-to-the-PostgreSQL-database)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-v9.x-to-v10.0.0-API-Changes)
 * [Draft v10 Release Notes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Draft-v10-Release-Notes)
