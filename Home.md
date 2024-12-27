@@ -54,7 +54,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Broadcast message](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Broadcast-message)
   * [Console Admins](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Console-Admins)
   * [Vips](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Vips)
-  * Templates
+  * [Templates](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates)
   * Profanity filter
   * Autosettings
 * Webhooks
