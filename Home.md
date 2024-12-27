@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
 ***
 
-# Hell Let Loose (HLL) Community RCON (CRCON)
+# Hell Let Loose Community RCON (CRCON)
 
 An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant to replace the official tool and go WAY beyond.
 
