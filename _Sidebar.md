@@ -98,7 +98,7 @@ Some links may not work yet
 * [Traefik](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Traefik)
 
 ## Developer Guides
-* [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/CRCON-API)
+* [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API)
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Miscellaneous-(update-needed)) (update-needed)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/HLL-RCON-Commands) (update-needed)
