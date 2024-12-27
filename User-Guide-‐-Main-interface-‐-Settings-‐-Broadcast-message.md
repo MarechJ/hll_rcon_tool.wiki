@@ -5,6 +5,8 @@
 
 These are the scrolling texts that are displayed in the top-left corner of the screen.
 
+https://github.com/user-attachments/assets/a80af36c-0acd-4532-8511-31cbdfe1df81
+
 You can set as many you want.
 
 The leading number is the delay (in seconds) that will be observed before displaying the next message.
