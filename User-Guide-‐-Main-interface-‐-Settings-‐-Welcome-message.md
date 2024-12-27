@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Settings / [Welcome message](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Welcome-message)
 ***
 
+![image](https://github.com/user-attachments/assets/b4d089d5-11e0-41fd-8979-2ce8409e79bb)
+
 This is the text that is displayed in transparency on the left side of the screen when a player enters the map, right after he has connected to the server.
 On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen.
 
