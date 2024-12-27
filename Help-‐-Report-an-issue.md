@@ -6,7 +6,7 @@
 - Most commands/error messages can be Googled.
 - Please refrain to contact people in private messages :  
   - this person may not be available
-  - asking your question on a public channel may help other users in the future
+  - getting an answer to your question on a public channel may help other users in the future
 - Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google / Discord / this Wiki.
 
 ### When you're requesting support, it's important to provide relevant details
