@@ -15,8 +15,8 @@
 > [!NOTE]  
 > You can share data using a paste bin such as https://privatebin.net/
 
-- Your machine specs (CPUs, RAM, Storage)
-- Your Operating System (Windows, Linux, etc)
+- Your machine specs (CPU, RAM, Storage)
+- Your operating system (Windows, Linux, etc)
 - CRCON install method (either `git clone` or zip)
 - `.env` file (warning : this one contains some private data, as passwords, only shere it with a person you fully trust)
 - `compose.yaml` file
