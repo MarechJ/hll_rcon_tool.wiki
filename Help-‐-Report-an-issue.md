@@ -2,7 +2,7 @@
 ***
 
 ### Reminder
-Please respect peoples time and energy and at least attempt to solve your problem by using Google/Discord/this Wiki first.
+## Please respect peoples time and energy and at least attempt to solve your problem by using Google/Discord/this Wiki first.
 - Most commands/error messages can be Googled.
 - A *lot* of usual CRCON related questions have already found an answer on the CRCON's Discord.
 - Please refrain to contact people in private messages :  
