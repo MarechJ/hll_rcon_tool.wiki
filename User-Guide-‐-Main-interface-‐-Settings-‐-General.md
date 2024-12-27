@@ -82,7 +82,7 @@ Sets the number of votes needed to validate the kick, based on the number of pla
 
 ## Auto Votekick
 
-Here you'll set the conditions to enable/disable the votekick feature.
+Here you'll set the conditions to enable/disable the [Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick) feature.
 
 That will observe the number of ingame OR online moderators and enable/disable the votekick accordingly.
 
