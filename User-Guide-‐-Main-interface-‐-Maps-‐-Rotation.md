@@ -10,3 +10,6 @@ You can add as many as you want in the rotation list, even putting the same map 
 You can drag'n'drop maps to reorganize them.
 
 Enabling the "Shuffle map rotation" will... shuffle the map rotation.
+
+> [!TIP]
+> Don't forget to click on the "SAVE ROTATION" button when done.
