@@ -4,5 +4,5 @@
 ![image](https://github.com/user-attachments/assets/51759c8f-dc00-48ad-997a-7ba4945fbcc7)
 
 Here you can define the players that will be allowed to use the builtin ingame moderation tools  
-Mainly, the admin cam you can enter pressing the `[End]` key,  
-as all other "tools" provided are quite hard to use (like manually entering a GamePass ID).
+Mainly, this allows access to the admin cam admins can enter while pressing the `[End]` key.  
+All other provided "tools" are almost impossible to use (like manually entering a GamePass ID).
