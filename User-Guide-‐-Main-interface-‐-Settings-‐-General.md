@@ -27,7 +27,7 @@ Recommended : 5-10
 
 ## Autobalance Threshold
 
-Enable/disable the Autobalance threshold (see above).
+Enable/disable the [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled) (see above).
 
 ## Idle Autokick Time
 
