@@ -6,7 +6,7 @@
 | Ingame | Lobby|
 | --- | --- |
 | ![image](https://github.com/user-attachments/assets/9b5ac69f-bc83-40a8-98ae-11a96c45a4a6) | ![image](https://github.com/user-attachments/assets/f6f29d13-6139-41ba-b746-cf98b9ff7b02) |
-| This is the text that is displayed in transparency on the left side of the screen when a player enters the map, right after he has connected to the server. | On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen. |
+| This is the text that is displayed in transparency on the left side of the screen when a player first enters the map. | On PC, you'll also see it in a beige panel, on the bottom-right corner of the deployment screen. |
 
 You can enter any text you want in there.
 ie :
