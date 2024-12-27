@@ -7,6 +7,14 @@ You can set as many you want.
 
 The leading number is the delay (in seconds) that will be observed before displaying the next message.
 
+The message's text will be scrolled only one time (no automatic repeat).  
+You'll have to repeat it yourself if you want it to stay on screen long enough.
+
+ie :
+```
+Enter @admin in chat to call a moderator.     Enter @admin in chat to call a moderator.     Enter @admin in chat to call a moderator.
+```
+
 You can use variables to retrieve infos from the server :
 ```
 {servername}
