@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [Remotely connect to the PostgreSQL database]()
+***
+
 You can remotely access the PostgreSQL database and then be able to connect to it from a local editor software like [pgAdmin](https://www.pgadmin.org/).
 
 Exposing the `postgres` Docker container port to the outside can be done in the `docker-compose-common-components.yaml` file, located in the root folder of your CRCON installation (usually `/root/hll_rcon_tool`).
