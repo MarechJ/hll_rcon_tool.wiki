@@ -3,7 +3,7 @@
 
 # Hell Let Loose (HLL) Community RCON (CRCON)
 
-An extended RCON tool for Hell Let Loose, meant to replace the official tool and go WAY beyond.
+An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant to replace the official tool and go WAY beyond.
 
 ![Website](https://img.shields.io/website?down_color=red&up_color=orange&up_message=hllrcon.app&url=https%3A%2F%2Fhllrcon.app)
 ![Discord](https://img.shields.io/discord/685692524442026020?color=%237289da&label=discord)
