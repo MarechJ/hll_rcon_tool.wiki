@@ -1,5 +1,5 @@
 > [!WARNING]  
-> This page has not been updated since major CRCON releases. As such, some of the information mentioned here is probably no longer valid.
+> This page has not been updated since major CRCON releases. As such, some of the informations mentioned here are probably no longer valid.
 
 ## Known Issues and Limitations
 * After a sometime without being used, the API will lose the connection to the game server. When you open the GUI the first time you may see an error stating it `can't fetch the list of players`. However this will recover on its own just refresh or wait until the next auto refresh.
