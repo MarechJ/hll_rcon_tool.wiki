@@ -113,7 +113,6 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 * [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Automated-backup)
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Password-change)
 * [Database ‐ Get Superuser status](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Get-Superuser-status)
-* [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database)
 * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
 
 ## Specific server providers setups
@@ -127,6 +126,7 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous) (update-needed)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands) (update-needed)
+* [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Remotely-connect-to-the-PostgreSQL-database)
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-v9.x-to-v10.0.0-API-Changes)
 
 ## Help
