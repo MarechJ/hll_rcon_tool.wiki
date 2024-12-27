@@ -9,7 +9,8 @@ When you request support, it's important to provide relevant details.
 - Your machine specs (CPUs, RAM, Storage)
 - Your Operating System (Windows, Linux, etc)
 - CRCON install method (either `git clone` or zip)
-- Copy and paste `compose.yaml` to https://privatebin.net/
+- `.env` file (warning : this one contains some private data, as passwords, only shere it with a person you fully trust)
+- `compose.yaml` file
 - Run ```docker ps```, copy and paste to https://privatebin.net/
 - Docker logs - You can get the docker logs multiple ways.
   - Get all container logs ```docker compose logs -n 200```
