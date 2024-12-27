@@ -28,4 +28,4 @@
   - Get all container logs ```docker compose logs -n 200```
   - Get a single container log ```docker logs hllrcon-frontend_1-1 -n 200```
 
-Try to explain what is the issue, giving details about the way to reproduce it.
+### Try to explain what is the issue, giving details about the way to reproduce it.
