@@ -10,7 +10,7 @@ Max : 50 (so you could have 99 players in Axis and 1 in Allies)
 Recommended : 2-5
 ```
 
-## Votekick Disabled
+## Votekick
 
 Enable/disable the ingame votekick feature.  
 When enabled, any player can call for an ingame vote to kick another one out.  
