@@ -1,3 +1,6 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [v9.x to v10.0.0 API Changes]()
+***
+
 This is a (hopefully) complete list of the API changes that occurred between `v9.x` and `v10.0.0`.
 
 This exists primarily to help any users who wrote tools to use the API to have a comprehensive source to help upgrade, any subsequent API changes (`v10.0.0` -> `v10.x.x`) will be documented in those release notes and hopefully be minimal, so please review those if applicable.
