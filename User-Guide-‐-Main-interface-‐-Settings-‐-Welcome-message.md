@@ -6,13 +6,13 @@ On PC, you'll also see it in a beige panel, on the bottom-right corner of the de
 
 You can enter any text you want in there.
 ie :
-
+```
 Welcome to the XYZ server !
 Join us on discord.gg/myclan
 
 Rules:
 No teamkilling, No insults, ...
-
+```
 Be advised you can't choose the text formatting.
 It will be displayed left-aligned in game, and centered in the deployment screen.
 
