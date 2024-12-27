@@ -31,4 +31,3 @@ It should look like this :
     "https://discord.com/api/webhooks/..."
   ]
 ```
-See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook) to learn how to create a webhook.
