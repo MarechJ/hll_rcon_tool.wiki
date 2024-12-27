@@ -1,14 +1,3 @@
-
-<html>
-<head>
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-
-</head>
-
-<body link="#467886" vlink="#96607D">
-
-
 Code | Name
 -- | --
 ar_AE | Arabic (U.A.E.)
@@ -58,8 +47,3 @@ uk_UA | Ukrainian (Ukraine)
 vi_VN | Vietnamese (Viet Nam)
 zh_CN | Chinese (S)
 zh_HK | Chinese (Hong Kong)
-
-
-
-</body>
-</html>
