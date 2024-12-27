@@ -2,3 +2,10 @@
 ***
 
 ![image](https://github.com/user-attachments/assets/a2ff5f00-b59f-4fb5-9a55-dd8918fdd97d)
+
+Here you can save text templates for different things :
+- ingame messages sent to the players
+- punish / kick / blackllist reasons
+- welcome messages
+- broadcast messages
+- Autosettings JSON
