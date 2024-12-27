@@ -15,3 +15,5 @@ This has drawback, though :
 As each blacklist can only have one action (`Kick Only`, `Ban On Connect`, `Ban Immediatly`), and only one broadcast option (`enable on all servers`), all the players will be threated the same, whatever they did.
 
 So if you want some of the blacklisted guy to be `Kick Only` and others to be `Ban Immediatly`, or don't apply your #server1 blacklist to your #server2, you'll have to create different blacklists.
+
+...To be continued...
