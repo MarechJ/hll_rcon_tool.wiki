@@ -20,4 +20,4 @@ Join us on Discord for feedback, troubleshooting and information about updates a
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
 
-## Use the right-side menu to navigate through the documentation ->
+### Use the right-side menu to navigate through the documentation ->
