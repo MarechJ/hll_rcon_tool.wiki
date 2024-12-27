@@ -3,7 +3,8 @@
 
 You can send any type of log(s) into one or several Discord channel(s)
 
-See [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook) to learn how to create a webhook.
+> [!NOTE]
+> If you dont know how to create a Dicord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#creating-a-webhook).
 
 ## Examples
 
