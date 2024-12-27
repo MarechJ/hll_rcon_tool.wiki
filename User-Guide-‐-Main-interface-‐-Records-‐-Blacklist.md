@@ -9,6 +9,8 @@ Here you can create and manage your different blacklists and the plyers that hav
 
 By default, CRCON comes with a unique `Default` blacklist.  
 
+![image](https://github.com/user-attachments/assets/9e206e5b-c983-4ac3-aee9-9b8dfbf4b316)
+
 You can use it as your unique one, throwing all the bad guys in there, whatever the reason they deserve to be in.
 
 This has drawback, though :  
