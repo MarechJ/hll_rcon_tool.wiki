@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [Miscellaneous]()
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous)
 ***
 
 > [!WARNING]  
