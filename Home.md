@@ -1,4 +1,5 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
+### 🧭 Use the right-side menu to navigate through the documentation ->
 ***
 
 # Hell Let Loose Community RCON (CRCON)
@@ -15,8 +16,6 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 [![README zh](https://shields.io/badge/中文文档-8A2BE2)](README.zh.md)
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
-
-### 🧭 Use the right-side menu to navigate through the documentation ->
 
 ## Join us on Discord
 For feedback, troubleshooting and information about updates and general Hell Let Loose hosting info :  
