@@ -48,8 +48,8 @@ Join us on Discord for feedback, troubleshooting and information about updates a
   * [Game Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Game-Logs) (TODO)
   * [Audit Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Audit-Logs) (TODO)
 * Settings
-  * General
-  * Services
+  * [General](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Settings-%E2%80%90-General)
+  * [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Settings-%E2%80%90-Services)
   * Welcome message
   * Broadcast message
   * Console Admins
