@@ -26,6 +26,10 @@ You can choose any blacklist name. Even the `Default` one can be renamed.
 
 Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 
+It's always better to let the player know why he has been banned, so he *may* not come on Discord to ask.  
+Setting the blacklist on `Kick Only` allows him to get the message each time he tries to enter the server.  
+As a drawback, the player will occupy a queue slot on each try.
+
 ### Kick Only
 
 | | Instant kick | Enter the queue next time | See reason message |
