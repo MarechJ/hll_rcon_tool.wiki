@@ -44,7 +44,9 @@ To disable :
 
 ## "discord_webhook_url"
 Discord webhook URL where audit logs should be sent.  
-See : [how to create a webhook](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
+
+> [!NOTE]
+> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 Default : `null`
 ```json
