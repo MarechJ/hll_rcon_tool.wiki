@@ -147,5 +147,5 @@ With a webhook :
 
 ## Discord Webhook Message
 ```json
-  "discord_webhook_message": "Teamkiller : `{player}` has been blacklisted."
+  "discord_webhook_message": "Teamkiller : `{player}` has been blacklisted.",
 ```
