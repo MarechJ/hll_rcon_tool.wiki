@@ -67,18 +67,22 @@ You'll find them all [here](https://github.com/MarechJ/hll_rcon_tool/wiki/Develo
 ```
 
 ## Max Time After Connect Minutes
-Every entering player will be observed during this time.  
+Every entering player will be observed during this time (minutes).  
 Default : `5`
 ```json
   "max_time_after_connect_minutes": 5,
 ```
 
 ## Ignore TK After N Kills
+Every entering player will ceased to be observed after this number of (regular) kills.  
+Default : `10`
 ```json
   "ignore_tk_after_n_kills": 10,
 ```
 
 ## Ignore TK After N Deaths
+Every entering player will ceased to be observed after this number of deaths.  
+Default : `10`
 ```json
   "ignore_tk_after_n_deaths": 10,
 ```
