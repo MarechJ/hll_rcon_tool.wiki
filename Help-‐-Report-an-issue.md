@@ -33,6 +33,6 @@
 - Docker logs :
   - either all containers logs : `docker compose logs -n 200`
   - either a single container log : `docker logs hllrcon-frontend_1-1 -n 200`
-- Relevant log files (in `logs/`)
+- Any relevant log files (in `logs/`)
 
 ### Try to explain what is the issue, giving details about the way to reproduce it.
