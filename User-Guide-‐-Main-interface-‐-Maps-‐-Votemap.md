@@ -4,7 +4,31 @@
 ![image](https://github.com/user-attachments/assets/34da5884-2a30-45ad-945c-fee2d8833bb6)
 
 > [!NOTE]
-> The votemap feature is only available on PC, as it relies on ingame keyboard inputs.  
+> The votemap feature is only available on PC, as it relies on ingame keyboard inputs in chat.  
 > A third-party tool that will allow console users to vote on Discord/web is in development.
 
-x
+Enabling votemap will allow your players to choose the next map to be played.
+
+When enabled, votemap will superseed any defined [map rotation](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Rotation).
+
+## In-Game Texts
+
+These are the messages content your players will receive ingame.
+Remember these message pop in the top-right corner of the screen :  
+most players won't read them when engaged in an intense fight,  
+so keept them as short as possible.
+
+### Reminder text sent to player to vote
+
+Make sure you add the `{map_selection}` variable in it
+
+ie :
+```
+```
+
+### Thank you for voting message
+
+### Help text
+
+## Defining a whitelist
+
