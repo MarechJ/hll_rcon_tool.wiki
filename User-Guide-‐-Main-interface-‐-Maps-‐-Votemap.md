@@ -22,7 +22,6 @@ so try to keep them as short as possible.
 
 Make sure you add the `{map_selection}` variable in it
 
-ie :
 ```
 Vote for next map
 ie. for map [2], enter: !vm 2
@@ -38,7 +37,6 @@ Hide vote calls:
 This one isn't mandatory.  
 Leaving it blank will disable it.
 
-ie :
 ```
 Thanks {player_name} !
 
