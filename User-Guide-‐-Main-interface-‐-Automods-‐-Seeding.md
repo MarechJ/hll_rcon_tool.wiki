@@ -3,7 +3,7 @@
 
 This automod enforces different seeding rules :
 - forbids defined roles
-- forbids defined weapons
+- forbids defined weapons usage
 - forbids the capture of the 4th point, forcing the fight to stay on middle point
 
 This automod has 3 steps:
