@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Help / [Report an issue](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Report-an-issue)
 ***
 
-## Please respect peoples time and energy and at least attempt to solve your problem by searching Google / Discord / this Wiki first
+## Please respect peoples time and energy and at least attempt to solve your problem by searching this Wiki / CRCON's Discord / Google first
 
 > [!WARNING]
 > Please refrain to contact people in private messages :  
@@ -12,7 +12,7 @@
 - Did you search for this issue in CRCON's Discord ?
 - Did you search for this issue in Google ?
 
-## Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on this Wiki / CRCON's Discord / Google.
+### Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on this Wiki / CRCON's Discord / Google.
 
 ### When you're requesting support, it's important to provide relevant details
 
