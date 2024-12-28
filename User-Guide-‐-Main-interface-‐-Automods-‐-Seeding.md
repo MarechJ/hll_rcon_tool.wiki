@@ -163,8 +163,8 @@ Default :
 
 ## Punish
 
->Note  
-If you have set `number_of_warnings` to `-1` it will never reach that step.
+> [!Note]  
+> If you have set `number_of_warnings` to `-1` it will never reach that step.
 
 ## "number_of_punishments"
 Start punishing if the player still violates seeding rules after `number_of_warnings` * `warning_interval_seconds`
@@ -224,8 +224,8 @@ Default :
 
 ## Kick
 
-> Note  
-If you have set `number_of_punishments` to `-1` or `0`, it will never reach that step.  
+> [!Note]  
+> If you have set `number_of_punishments` to `-1` or `0`, it will never reach that step.  
 
 ## "kick_after_max_punish"
 Set to `false` if you don't want to kick players after they reached `number_of_punishments`.  
@@ -280,9 +280,9 @@ Default :
 ### "min_players"
 The minimum number of players that have to be connected for the "Disallowed roles" rule to apply.  
 (ie : if set on `50`, the rule will be disabled until the 51st player has entered the game)  
-Disabled : 0  
-Max : 100  
-Recommended : 0  
+Disabled : `0`  
+Max : `100`  
+Recommended : `0`  
 ```json
   "min_players": 0,
 ```
@@ -290,9 +290,9 @@ Recommended : 0
 ### "max_players"
 The maximum number of players that have to be connected for the "Disallowed roles" rule to apply.  
 (ie : if set on `50`, the rule will be disabled after the 51st player has entered the game)  
-Disabled : 0  
-Max : 100  
-Recommended : 0  
+Disabled : `0`  
+Max : `100`  
+Recommended : `0`  
 ```json
   "max_players": 0,
 ```
@@ -301,8 +301,10 @@ Recommended : 0
 A list of "Disallowed roles"  
 
 Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`.  
-Note : never use `rifleman`, as it is the default role all the players get when entering the game.  
-Note : never use `officer`, as it would forbid any infantry squad to be created.  
+> [!Note]  
+> never use `rifleman`, as it is the default role all the players get when entering the game.  
+> [!Note]  
+> never use `officer`, as it would forbid any infantry squad to be created.  
 ```json
     "roles": {
       "spotter": "Reconnaissance spotter",
