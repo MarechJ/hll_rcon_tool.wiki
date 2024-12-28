@@ -24,11 +24,38 @@ Make sure you add the `{map_selection}` variable in it
 
 ie :
 ```
+Vote for next map
+ie. for map [2], enter: !vm 2
+
+{map_selection}
+
+Hide vote calls:
+!vm never
 ```
 
 ### Thank you for voting message
 
+This one isn't mandatory.  
+Leaving it blank will disable it.
+
+ie :
+```
+Thanks {player_name} !
+
+You voted for:
+{map_name}
+```
+
 ### Help text
+
+This one will be displayed when the player enters a blank vote command or a wrong vote number
+
+```
+Available maps: !vm
+Vote for map [2]: !vm 2
+Hide vote calls: !vm never
+Reenable vote calls: !vm allow
+```
 
 ## Defining a whitelist
 
