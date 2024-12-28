@@ -112,8 +112,8 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Various automated actions (automods, etc.)
   - [Admin actions](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Audit) (audit trail)
   - [Live scoreboard](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot) (current map, time remaining, number of players connected, top kills, etc.) that updates in real time
-- [Admin pings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping) that will notify (ping) user or roles when certain words are used (`!admin`, etc.)
-- Ability to send [any log action](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Log-Line) (map start, admin kick, etc.) with optional user/role notifications
+  - [Admin pings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping) that will notify (ping) user or roles when certain words are used (`!admin`, etc.)
+  - Ability to send [any log action](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Log-Line) (map start, admin kick, etc.) with optional user/role notifications
 
 # Public stats webpage
 
