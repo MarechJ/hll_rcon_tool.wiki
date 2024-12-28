@@ -90,10 +90,27 @@ Default : `10`
 ## Whitelist Players
 
 ### "has_flag"
+This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.
+To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
+
+Default :
 ```json
-    "has_flag": [
-      "🚨"
-    ],
+  "has_flag": [
+    "🚨"
+  ],
+```
+
+No whitelist flag : 
+```json
+  "has_flag": [],
+```
+
+Multiple whitelist flags : 
+```json
+  "has_flag": [
+    "🚨",
+    "❤️"
+  ],
 ```
 
 ### "is_vip"
@@ -102,16 +119,31 @@ Default : `10`
 ```
 
 ### "has_at_least_n_sessions"
+An entering player with at least this number of game sessions on this server won't be observed.  
 ```json
     "has_at_least_n_sessions": 5000
 ```
 
 ## TeamKill Tolerance Count
+The number of "tolerated" teamkills.
 ```json
   "teamkill_tolerance_count": 2,
 ```
 
 ## Discord Webhook Url
+Discord webhook URL where audit logs should be sent.  
+```json
+  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+```
+
+> [!NOTE]
+> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
+
+Default : `null`
+```json
+  "discord_webhook_url": null,
+```
+With a webhook :
 ```json
   "discord_webhook_url": "https://discord.com/api/webhooks/...",
 ```
