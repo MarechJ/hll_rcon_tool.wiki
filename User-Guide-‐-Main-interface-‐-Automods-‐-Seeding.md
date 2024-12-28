@@ -297,7 +297,7 @@ Recommended : `0`
   "max_players": 0,
 ```
 
-### "roles#
+### "roles"
 A list of "Disallowed roles"  
 
 Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`.  
