@@ -138,11 +138,11 @@ Discord webhook URL where audit logs should be sent.
 
 Default : `null`
 ```json
-  "has_flag": null,
+  "discord_webhook_url": null,
 ```
 With a webhook :
 ```json
-  "has_flag": "https://discord.com/api/webhooks/...",
+  "discord_webhook_url": "https://discord.com/api/webhooks/...",
 ```
 
 ## Discord Webhook Message
