@@ -104,9 +104,22 @@ Default :
   "dont_do_anything_below_this_number_of_players": 0,
 ```
 
-## "announcment_enabled"
+## "announcement_enabled"
+Enable/disable the ingame message that will be sent to all the players who enters the server, telling them the seed rules to apply.
 
-## "announcment_message"
+## "announcement_message"
+An ingame message will be sent to all the players who enters the server, telling them seed rules apply.
+```
+Server is seeding !
+
+You're not allowed to go beyond the mid zone.
+
+You can't play
+{disallowed_roles}.
+
+You can't use
+{disallowed_weapons}.
+```
 
 ## Warnings
 
