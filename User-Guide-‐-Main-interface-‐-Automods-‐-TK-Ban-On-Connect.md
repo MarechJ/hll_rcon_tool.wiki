@@ -63,5 +63,5 @@ You'll find them all [here](https://github.com/MarechJ/hll_rcon_tool/wiki/Develo
     "150MM HOWITZER [sFH 18]",
     "122MM HOWITZER [M1938 (M-30)]",
     "QF 25-POUNDER [QF 25-Pounder]"
-  }
+  ]
 ```
