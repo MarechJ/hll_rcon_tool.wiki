@@ -65,3 +65,52 @@ You'll find them all [here](https://github.com/MarechJ/hll_rcon_tool/wiki/Develo
     "QF 25-POUNDER [QF 25-Pounder]"
   ]
 ```
+
+## Max Time After Connect Minutes
+Every entering player will be observed during this time.  
+Default : `5`
+```json
+  "max_time_after_connect_minutes": 5,
+```
+
+
+```json
+  "ignore_tk_after_n_kills": 10,
+```
+
+
+```json
+  "ignore_tk_after_n_deaths": 10,
+```
+
+
+```json
+    "has_flag": [
+      "🚨"
+    ],
+```
+
+
+```json
+    "is_vip": false,
+```
+
+
+```json
+    "has_at_least_n_sessions": 5000
+```
+
+
+```json
+  "teamkill_tolerance_count": 2,
+```
+
+
+```json
+  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+```
+
+
+```json
+  "discord_webhook_message": "`{player}` banni pour avoir fait 3 teamkills à son entrée en jeu."
+```
