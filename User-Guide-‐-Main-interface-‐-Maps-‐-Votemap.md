@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/34da5884-2a30-45ad-945c-fee2d8833bb6)
 
 > [!NOTE]
-> The votemap feature is only available on PC, as it relies on ingame keyboard inputs.
+> The votemap feature is only available on PC, as it relies on ingame keyboard inputs.  
 > A third-party tool that will allow console users to vote on Discord/web is in development.
 
 x
