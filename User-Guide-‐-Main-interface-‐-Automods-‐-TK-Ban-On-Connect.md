@@ -28,7 +28,7 @@ Default : `0` (the default and always available blacklist)
 ## Ban Duration
 The time the player will be banned.  
 Note : all lines add up. So setting `"days": 1` and `"weeks": 1` means 8 days.  
-Default : all vaules to `0` (no expiration - permanently blacklisted)  
+Default : all values on `0` (no expiration - permanently blacklisted)  
 ```json
   "ban_duration": {
     "minutes": 0,
