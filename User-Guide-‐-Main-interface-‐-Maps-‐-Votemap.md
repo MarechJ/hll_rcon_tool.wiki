@@ -49,7 +49,7 @@ You voted for:
 
 ### Help text
 
-This one will be displayed when the player enters a blank vote command or a wrong vote number
+This one will be displayed when the player enters `!vm help`, a blank vote command or a wrong vote number.
 
 ```
 Available maps: !vm
