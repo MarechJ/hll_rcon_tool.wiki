@@ -120,5 +120,10 @@ That adds up to the current map, which is always excluded
 
 ## Defining a whitelist
 
+You can add as many maps as you want in the whitelist.
+
+> [!WARNING]
+> Having defined [votemap whitelist in autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#uses-cases) will overwrite your manual map whitelist.
+
 > [!TIP]
 > Don't forget to click on the "SAVE WHITELIST" button when done.
