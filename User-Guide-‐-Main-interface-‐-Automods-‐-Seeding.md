@@ -399,7 +399,7 @@ The number of capture points a team will be allowed to attack.
 >  
 > We only can know a player is trespassing the actual "max_cap" point by using its offense score,  
 > as he gains 20 offense points for every minute he has been in red zone (attacking).  
-> -> if its team already owns the "max_cap" point, he's not allowed to go beyond (earning offense points) and should be punished.  
+> -> if its team already owns the "max_cap" point, a player isn't allowed to go beyond (earning offense points) and should be punished.  
 >  
 > There's a limitation, though : the offense score is updated only once a minute.  
 > We can't do nothing about that : this is a server-side hardcoded timer.  
