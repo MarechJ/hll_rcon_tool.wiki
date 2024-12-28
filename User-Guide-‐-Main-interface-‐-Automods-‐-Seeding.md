@@ -413,6 +413,11 @@ Don't set it on `2` : one team will get the (neutral) mid point at start and the
 ```
 
 ### "skip_warning"
+Due to the lack of data availability (see note above), we have to immediatly punish (kill) a player who is entering the red zone, possibly capping the 4th point. Giving him some more "warning" time would allow him to cap the point (2 minutes in the "four squares" if no enemy is present).  
+(very) Recommended : `true`
+```json
+  "skip_warning": true,
+```
 
 ### "violation_message"
 This is a part of the message that will be sent to the player.  
