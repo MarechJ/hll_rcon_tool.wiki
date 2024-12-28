@@ -93,7 +93,8 @@ Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `supp
 ```
 
 ## "immune_player_level"
-Any player having a level equal or greater than this number will be exempt from this automod features.
+Any player having a level equal or greater than this number will be exempt from this automod features.  
+0 to disable
 ```json
   "immune_player_level": 0,
 ```
