@@ -407,6 +407,7 @@ The number of capture points a team will be allowed to attack.
 > -> "Clever" players can team up to capture the 4th point : a second/third one can enter the cap zone at the moment the previous capper(s) have been punished, continuing the (2 minutes) cap process until the point fall.
 
 Recommended : `3` (not beyond the middle point)  
+Don't set it on `2` : one team will get the (neutral) mid point at start and the other one won't be allowed to attack it.  
 ```json
   "max_caps": 3,
 ```
