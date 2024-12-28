@@ -5,9 +5,36 @@ This allows to automatically blacklist the players that only do teamkills when e
 
 ## Enabled
 
+## Message
+The message the player will get when kicked/banned by the blacklist.
+```json
+  "message": "You can't play on this server\nbecause you have intentionnaly teamkilled people the last time you have played on it.",
+```
+
 ## Author Name
 This is the blaklisting's author name.  
 Default : `TK Ban On Connect`
 ```json
   "author_name": "TK Ban On Connect",
+```
+
+## Blacklist Id
+The ID of the blacklist the players will be sent to.  
+Default : `0` (the default and always available blacklist)
+```json
+  "blacklist_id": 0,
+```
+
+## Ban Duration
+The time the player will be banned.  
+Note : all lines add up. So setting `"weeks": 1` and `"days": 1` means 8 days.
+Default : all vaules to `0` (no expiration - permanently blacklisted)
+```json
+  "ban_duration": {
+    "minutes": 0,
+    "hours": 0,
+    "days": 0,
+    "weeks": 0,
+    "years": 0
+  },
 ```
