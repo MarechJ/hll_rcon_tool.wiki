@@ -130,7 +130,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Apply actions (except permanent bans due to the blacklist) on a server by server basis, or forward actions to the other servers to keep them in sync
 - Create your own plugins and manage them from the [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services) section of the settings page
 - An ever growing number of [API endpoints](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API) to allow you to write tools without having to fully implement the RCON protocol yourself
-- Ability to generate/authenticate with API keys for easier tool access
+  - Ability to generate/authenticate with API keys for easier tool access
 
 # Features to come (maybe)
 
