@@ -9,9 +9,10 @@
 > - getting an answer to your question on a public channel may help other users in the future
 
 - Did you have a look at [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions) ?
-- A ***lot*** of usual CRCON related questions have already found an answer on the CRCON's Discord.
-- Most commands/error messages can be Googled.
-- Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google / Discord / this Wiki.
+- Did you search for this issue in CRCON's Discord ?
+- Did you search for this issue in Google ?
+
+## Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on this Wiki / CRCON's Discord / Google.
 
 ### When you're requesting support, it's important to provide relevant details
 
