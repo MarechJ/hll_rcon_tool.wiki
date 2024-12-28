@@ -14,7 +14,7 @@ When enabled, votemap will superseed any defined [map rotation](https://github.c
 ## In-Game Texts
 
 These are the messages content your players will receive ingame.  
-Remember these message pop in the top-right corner of the screen :  
+Remember these messages pop in the top-right corner of the screen :  
 most players won't read them when engaged in an intense fight,  
 so keept them as short as possible.
 
