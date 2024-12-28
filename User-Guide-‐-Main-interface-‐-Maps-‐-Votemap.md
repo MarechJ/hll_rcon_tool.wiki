@@ -88,7 +88,7 @@ Here you'll define the way this selection is made, amongst other things.
 **Allow default map to be a skirmish**  
 `Recommended : enabled`
 
-****  
+**Reminder frequency minutes:**  
 ```
 Min : 0 (will only be displayed at match's end)
 Max : a warfare match can last 90 minutes, offensive can last 150 minutes
