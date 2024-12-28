@@ -108,7 +108,8 @@ Default :
 Enable/disable the ingame message that will be sent to all the players who enters the server, telling them the seed rules to apply.
 
 ## "announcement_message"
-An ingame message will be sent to all the players who enters the server, telling them seed rules apply.
+An ingame message that will be sent to all the players who enters the server, telling them what seed rules to apply.  
+`{disallowed_roles}` and `{disallowed_weapons}` variables will autopopulate according to your settings (see below)
 ```
 Server is seeding !
 
