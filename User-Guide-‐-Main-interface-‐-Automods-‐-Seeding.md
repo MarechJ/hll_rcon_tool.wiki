@@ -394,15 +394,15 @@ Recommended : `0`
 The number of capture points a team will be allowed to attack.  
 
 > [!NOTE]  
-> As the game server doesn't give any player positional coordinates on the RCON line, calculating a player position is tricky.  
+> As the game server doesn't give any player"s positional coordinates on the RCON line, calculating a player position is tricky.  
 >  
-> We only can know a player is trespassing the actual "max_cap" point using its offense score :  
-> he gains 20 offense points for every minute he has beens in red zone (attacking).  
-> -> if its team already capped the "max_cap" point, he shouldn't be here.  
+> We only can know a player is trespassing the actual "max_cap" point using its offense score,  
+> as he gains 20 offense points for every minute he has been in red zone (attacking).  
+> -> if its team already owns the "max_cap" point, he's not allowed to go beyond and gain offense points.  
 >  
 > There's a limitation, though : the offense score is only updated once a minute.  
-> So, depending on the time elapsed since the last score update, a player can enter and do things (even capping the 4th point if he's in the "four squares" around it) for a WHOLE minute before being punished.  
-> -> "Clever" players can team up to capture the 4th point : a second/third one can enter the cap zone at the moment the previous cappers have been punished.
+> So, depending on the time elapsed since the last score update, a player can enter and do things (even capping the 4th point if he's in the "four squares" around it) for a WHOLE minute before being seen/punished.  
+> -> "Clever" players can team up to capture the 4th point : a second/third one can enter the cap zone at the moment the previous capper(s) have been punished, continuçing the cap process until the point fall.
 
 Recommended : `3` (not beyond the middle point)  
 ```json
