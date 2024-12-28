@@ -300,13 +300,15 @@ Recommended : 0
 ### "roles#
 A list of "Disallowed roles"  
 
-Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`
+Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`.  
+Note : never use `rifleman`, as it is the default role all the players get when entering the game.  
+Note : never use `officer`, as it will forbid any infantry squad to be created.  
 ```json
     "roles": {
-      "sniper": "Reconnaissance sniper",
-      "crewman": "Tank crew",
       "spotter": "Reconnaissance spotter",
-      "tankcommander": "Tank officer"
+      "sniper": "Reconnaissance sniper",
+      "tankcommander": "Tank officer",
+      "crewman": "Tank crew"
     },
 ```
 
