@@ -279,20 +279,20 @@ Default :
 
 ### "min_players"
 The minimum number of players that have to be connected for the "Disallowed roles" rule to apply.  
-(ie : if set on `50`, the rule will be disabled until the 51st player has entered the game)
-Disabled : 0
-Max : 100
-Recommended : 0
+(ie : if set on `50`, the rule will be disabled until the 51st player has entered the game)  
+Disabled : 0  
+Max : 100  
+Recommended : 0  
 ```json
   "min_players": 0,
 ```
 
 ### "max_players"
 The maximum number of players that have to be connected for the "Disallowed roles" rule to apply.  
-(ie : if set on `50`, the rule will be disabled after the 51st player has entered the game)
-Disabled : 0
-Max : 100
-Recommended : 0
+(ie : if set on `50`, the rule will be disabled after the 51st player has entered the game)  
+Disabled : 0  
+Max : 100  
+Recommended : 0  
 ```json
   "max_players": 0,
 ```
