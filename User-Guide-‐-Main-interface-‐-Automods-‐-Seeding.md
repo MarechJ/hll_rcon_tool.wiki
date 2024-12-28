@@ -300,7 +300,7 @@ Recommended : `0`
 ### "roles"
 A list of "Disallowed roles"  
 
-Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`.  
+Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`.
 
 > [!Note]  
 > never use `rifleman`, as it is the default role all the players get when entering the game.  
@@ -346,6 +346,21 @@ Recommended : `0`
 ```
 
 ### "weapons"
+A list of "Disallowed weapons"  
+
+Available weapons list is far too large to be covered here.  
+You'll find them all [here](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands#available-weapons)  
+(This list may/will be outdated with future game versions releases).  
+```json
+    "weapons": {
+      "Unknown": "bombing",
+      "BOMBING RUN": "bombing",
+      "155MM HOWITZER [M114]": "artillery",
+      "150MM HOWITZER [sFH 18]": "artillery",
+      "122MM HOWITZER [M1938 (M-30)]": "artillery",
+      "QF 25-POUNDER [QF 25-Pounder]": "artillery"
+    }
+```
 
 ### "violation_message"
 The `{weapon}` variable will be autopopulated with the weapons you have defined above.
