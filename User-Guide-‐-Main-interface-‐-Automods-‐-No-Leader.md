@@ -111,7 +111,7 @@ Default :
 ## Warnings
 
 ## "number_of_warnings"
-Send a direct warning message to the players that violate level thresholds rules.
+Send a direct warning message to the officer-less squad members.
 
 Default (disabled) :
 ```json
@@ -153,7 +153,7 @@ Default :
 If you have set `number_of_warnings` to `-1` it will never reach that step.
 
 ## "number_of_punishments"
-Start punishing if the player still violates a level thresholds rule after `number_of_warnings` * `warning_interval_seconds`
+Start punishing if the squad is still officer-less after `number_of_warnings` * `warning_interval_seconds`
 
 Default (disabled) :
 ```json
