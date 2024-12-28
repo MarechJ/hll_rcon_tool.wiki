@@ -38,3 +38,30 @@ Default : all values on `0` (no expiration - permanently blacklisted)
     "years": 0
   },
 ```
+
+## Excluded Weapons
+Teamkills using these weapons won't be counted.
+
+Available weapons list is far too large to be covered here.  
+You'll find them all [here](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands#available-weapons)  
+(This list may/will be outdated with future game versions releases).  
+
+```json
+  "excluded_weapons": [
+    "M2 AP MINE",
+    "S-MINE",
+    "POMZ AP MINE",
+    "A.P. Shrapnel Mine Mk II",
+    "M1A1 AT MINE",
+    "TELLERMINE 43",
+    "TM-35 AT MINE",
+    "A.T. Mine G.S. Mk V",
+    "STRAFING RUN",
+    "BOMBING RUN",
+    "Unknown",
+    "155MM HOWITZER [M114]",
+    "150MM HOWITZER [sFH 18]",
+    "122MM HOWITZER [M1938 (M-30)]",
+    "QF 25-POUNDER [QF 25-Pounder]"
+  }
+```
