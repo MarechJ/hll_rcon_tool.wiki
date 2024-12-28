@@ -19,6 +19,232 @@ This automod has 4 steps :
 > Notes, warnings, punishes and kicks are tracked per player, not at the squad level.  
 > So if a player joins a squad that already received 3 punishes and will be kicked next, the new player will start at the first punish (so he won't be kicked).
 
-(TODO)
+# Parameters
 
-Use https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level as an example
+## "enabled"
+Enables or disables the whole automod.
+
+Default (disabled) : 
+```json
+  "enabled": false,
+```
+To enable :
+```json
+  "enabled": true,
+```
+
+## "dry_run"
+If this is set to `true`, NO warning / punish / kick will be applied for real.
+It turns the code into a "simulation" mode and only reports to the Discord audit log webhook.
+
+Default (enabled) : 
+```json
+  "dry_run": true,
+```
+To disable :
+```json
+  "dry_run": false,
+```
+
+## "discord_webhook_url"
+Discord webhook URL where audit logs should be sent.  
+See : [how to create a webhook](https://github.com/MarechJ/hll_rcon_tool/wiki/Discord-Integration#create-a-webhook).
+
+Default : null
+```json
+  "discord_webhook_url": null,
+```
+With a webhook :
+```json
+  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+```
+
+## "whitelist_flags"
+This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.
+To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
+
+Default :
+```json
+  "whitelist_flags": [
+    "🚨"
+  ],
+```
+
+No whitelist flag : 
+```json
+  "whitelist_flags": [],
+```
+
+Multiple whitelist flags : 
+```json
+  "whitelist_flags": [
+    "🚨",
+    "❤️"
+  ],
+```
+
+## "immune_roles"
+
+## "immune_player_level"
+
+## "dont_do_anything_below_this_number_of_players"
+If the `enabled` parameter above is set to `true`, the automod won't do anythying below this number of players on the server.
+Set to `0` if you want the automod to be always active, regardless the number of players.
+
+Default :
+```json
+  "dont_do_anything_below_this_number_of_players": 0,
+```
+
+## Warnings
+
+## "number_of_warnings"
+Send a direct warning message to the players that violate level thresholds rules.
+
+Default (disabled) :
+```json
+  "number_of_warnings": 0,
+```
+Enabled (2 warnings) :
+```json
+  "number_of_warnings": 2,
+```
+Enabled (infinite warnings) :
+```json
+  "number_of_warnings": -1,
+```
+
+## "warning_interval_seconds"
+This is the number of seconds until moving to the next warning (or to the punish step if 'number_of_warnings' is reached).
+
+Default :
+```json
+  "warning_interval_seconds": 60,
+```
+
+## "warning_message"
+The following variables are available :
+- `{player_name}` ;
+- `{squad_name}` ;
+- `{received_warnings}` ;
+- `{max_warnings}` ;
+- `{next_check_seconds}`.
+
+Default :
+```json
+  "warning_message": "Warning, {player_name}! You violate level thresholds rules on this server: {violation}\nYou will be punished after {max_warnings} warnings (you already received {received_warnings}), then kicked.\nNext check will happen automatically in {next_check_seconds}s.",
+```
+
+## Punish
+
+>Note  
+If you have set `number_of_warnings` to `-1` it will never reach that step.
+
+## "number_of_punishments"
+Start punishing if the player still violates a level thresholds rule after `number_of_warnings` * `warning_interval_seconds`
+
+Default (disabled) :
+```json
+  "number_of_punishments": 0,
+```
+Advice : set `number_of_warnings` to `-1` if you set this to `0`.
+Enabled (2 punishes) :
+```json
+  "number_of_punishments": 2,
+```
+Enabled (infinite warnings) :
+```json
+  "number_of_punishments": -1,
+```
+
+## "min_squad_players_for_punish"
+Disable the punishes until the squad has at least this number of players.  
+ie : if you set `3`, a squad of 2 will be immune to punishes (and kicks if enabled).
+
+Default :
+```json
+  "min_squad_players_for_punish": 0,
+```
+
+## "min_server_players_for_punish"
+This option is the same as above, but for the entire server.  
+If the server has less players than the number you set below, no punishes / kicks will be applied.
+
+Default :
+```json
+  "min_server_players_for_punish": 0,
+```
+
+## "punish_interval_seconds"
+This is the number of seconds to wait between punishes.
+
+Default :
+```json
+  "punish_interval_seconds": 60,
+```
+
+## "punish_message"
+The following variables are available :
+- `{player_name}` ;
+- `{received_punishes}` ;
+- `{max_punishes}` ;
+- `{next_check_seconds}` ;
+- `{violation}`.
+
+Default :
+```json
+  "punish_message": "You violated level thresholds rules on this server: {violation}.\nYou're being punished by a bot ({received_punishes}/{max_punishes}).\nNext check in {next_check_seconds} seconds",
+```
+
+## Kick
+
+> Note  
+If you have set `number_of_punishments` to `-1` or `0`, it will never reach that step.  
+
+## "kick_after_max_punish"
+Set to `false` if you don't want to kick players after they reached `number_of_punishments`.  
+Advice : set `number_of_punishments` to `-1` if you set this to `false`.
+
+Default :
+```json
+  "kick_after_max_punish": true,
+```
+
+## "min_squad_players_for_kick"
+Same behavior as for the punishes :  
+if the squad has less players than this, automod won't kick.  
+ie : if you set `3`, a squad of 2 will be immune to kicks.
+
+Default :
+```json
+  "min_squad_players_for_kick": 0,
+```
+
+## "min_server_players_for_kick"
+This option is the same as above, but for the entire server.  
+If the server has less players than the number you set below, no kicks will be applied.
+
+Default :
+```json
+  "min_server_players_for_kick": 0,
+```
+
+## "kick_grace_period_seconds"
+Number of seconds to wait before kicking after `number_of_punishments` has been reached.
+
+Default :
+```json
+  "kick_grace_period_seconds": 60,
+```
+
+## "kick_message"
+The following variables are available :
+- `{player_name}` ;
+- `{squad_name}` ;
+- `{kick_grace_period}` ;
+- `{violation}`.
+
+Default :
+```json
+  "kick_message": "You violated level thresholds rules on this server: {violation}.\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
+```
