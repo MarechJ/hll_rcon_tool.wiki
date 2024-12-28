@@ -58,5 +58,12 @@ Hide vote calls: !vm never
 Reenable vote calls: !vm allow
 ```
 
+## Other settings
+
+> [!TIP]
+> Don't forget to click on the "SAVE CHANGES" button when done.
+
 ## Defining a whitelist
 
+> [!TIP]
+> Don't forget to click on the "SAVE WHITELIST" button when done.
