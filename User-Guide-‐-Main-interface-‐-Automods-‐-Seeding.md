@@ -400,7 +400,8 @@ The number of capture points a team will be allowed to attack.
 > as he gains 20 offense points for every minute he has been in red zone (attacking).  
 > -> if its team already owns the "max_cap" point, he's not allowed to go beyond and gain offense points.  
 >  
-> There's a limitation, though : the offense score is only updated once a minute.  
+> There's a limitation, though : the offense score is updated only once a minute.  
+> We can't do nothing about that : this is a server-side hardcoded timer.  
 > So, depending on the time elapsed since the last score update, a player can enter and do things (even capping the 4th point if he's in the "four squares" around it) for a WHOLE minute before being seen/punished.  
 > -> "Clever" players can team up to capture the 4th point : a second/third one can enter the cap zone at the moment the previous capper(s) have been punished, continuçing the cap process until the point fall.
 
