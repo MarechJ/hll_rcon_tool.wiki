@@ -3,5 +3,5 @@
 
 ![image](https://github.com/user-attachments/assets/34da5884-2a30-45ad-945c-fee2d8833bb6)
 
-> [!INFO]
+> [!WARNING]
 > The selected map will be loaded as soon as you click on the "Confirm" button, ending the current game.
