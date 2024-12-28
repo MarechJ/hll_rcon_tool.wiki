@@ -274,3 +274,22 @@ Default :
 ```json
   "kick_message": " Your squad don't have an officer anymore.\nOne of you must become officer.\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
 ```
+
+## "Disallowed roles"
+### "min_players"
+### "max_players"
+### "roles#
+### "violation_message"
+
+## "Disallowed_weapons"
+### "min_players"
+### "max_players"
+### "weapons"
+### "violation_message"
+
+## "Enforce_cap_fight"
+### "min_players"
+### "max_players"
+### "max_caps"
+### "skip_warning"
+### "violation_message"
