@@ -18,6 +18,9 @@ Remember these messages pop in the top-right corner of the screen :
 most players won't read them when engaged in an intense fight,  
 so try to keep them as short as possible.
 
+> [!TIP]
+> Don't forget to click on the "SAVE CHANGES" button when done.
+
 ### Reminder text sent to player to vote
 
 Make sure you add the `{map_selection}` variable in it
