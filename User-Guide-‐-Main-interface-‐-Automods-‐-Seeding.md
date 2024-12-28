@@ -346,7 +346,12 @@ Recommended : `0`
 ```
 
 ### "weapons"
+
 ### "violation_message"
+The `{weapon}` variable will be autopopulated with the weapons you have defined above.
+```json
+    "violation_message": "You can't play\n{weapon}\n",
+```
 
 ## "Enforce_cap_fight"
 
@@ -376,7 +381,6 @@ Recommended : `0`
 
 ### "violation_message"
 This is a part of the message that will be sent to the player.  
-The `{role}` variable will be autopopulated with the roles you have defined above.
 ```json
-    "violation_message": "You can't use\n{role}\n",
+    "violation_message": "You can't enter red zone beyond the middle point\n",
 ```
