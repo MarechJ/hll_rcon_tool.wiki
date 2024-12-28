@@ -68,7 +68,7 @@
 * Stats
   * [Live Sessions](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Sessions) (TODO)
   * [Live Game](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Game) (TODO)
-  * [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games) (TODO)
+  * [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games)
 
 ### Admin panel
 
