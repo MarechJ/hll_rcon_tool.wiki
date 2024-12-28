@@ -108,6 +108,28 @@ Default :
   "dont_do_anything_below_this_number_of_players": 0,
 ```
 
+## Notes
+
+Notes are the internal delay (in seconds) the automod will observe before doing anything.  
+It allows to give some time to the players who are trespassing a rule to stop doing it.  
+In this case : a player can take the officer role as soon as the previous officer leaves ("Let's change roles" situation).  
+
+## "number_of_notes"
+Min : `0` (disabled)  
+Recommended : `1` (no need for more, as you can adjust the time it lasts below)  
+```json
+  "number_of_notes": 1,
+```
+
+## "notes_interval_seconds"
+The delay (in seconds) that is observed between each "note".  
+As you don't need to have more than one "note" (see above), this is the time the (only) note will last before allowing the automod to send warning / punishes / kicks.  
+Min : `0` (dumb : the note will cease to exist the moment it is created)  
+Recommended : `20` (give some time to the players to switch roles)
+```json
+  "notes_interval_seconds": 20,
+```
+
 ## Warnings
 
 ## "number_of_warnings"
