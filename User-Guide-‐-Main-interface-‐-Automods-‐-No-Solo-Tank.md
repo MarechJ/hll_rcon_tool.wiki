@@ -85,7 +85,7 @@ Set to `0` to disable.
 ```
 
 ## "dont_do_anything_below_this_number_of_players"
-If the `enabled` parameter above is set to `true`, the automod won't do anythying below this number of players on the server.
+The automod won't do anything below this number of players on the server.  
 Set to `0` if you want the automod to be always active, regardless the number of players.
 
 Default :
