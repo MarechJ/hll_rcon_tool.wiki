@@ -85,19 +85,19 @@ Default : `5`
 
 ## Whitelist Players
 
-## "has_flag"
+### "has_flag"
 ```json
     "has_flag": [
       "🚨"
     ],
 ```
 
-## "is_vip"
+### "is_vip"
 ```json
     "is_vip": false,
 ```
 
-## "has_at_least_n_sessions"
+### "has_at_least_n_sessions"
 ```json
     "has_at_least_n_sessions": 5000
 ```
