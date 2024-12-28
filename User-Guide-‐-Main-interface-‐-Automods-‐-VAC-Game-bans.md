@@ -9,7 +9,7 @@ For this feature to work, you have to enter a Steam API key in the [Steam API](h
 CRCON can't receive any info from Steam if this API key isn't set.
 
 ## Vac History Days
-Block the player's entrance if the last VAC ban he received has been put in less than this number of days.  
+Block the player's entrance if the last VAC ban he received is not older than this number of days.  
 ie : If you set `730` (2 years) and he got banned 3 monthes ago (90 days), he won't be allowed to enter the server.  
 Default : `0` (disabled)
 ```json
