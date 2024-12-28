@@ -84,6 +84,13 @@ Multiple whitelist flags :
 ```
 
 ## "immune_roles"
+This is either an empty list `[]`, or a list of roles who will be exempt from this automod features.  
+Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`
+```json
+  "immune_roles": [
+    "medic"
+  ],
+```
 
 ## "immune_player_level"
 
