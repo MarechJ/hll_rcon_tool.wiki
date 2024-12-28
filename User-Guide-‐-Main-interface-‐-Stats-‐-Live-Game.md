@@ -3,4 +3,8 @@
 
 ![image](https://github.com/user-attachments/assets/01d37501-a1d7-4bc3-9e48-ff64750ccbca)
 
-(TODO)
+Here you'll find the scores and data of the current game.
+- details about the game
+- Votemap status
+- #top 10 stats (kills, combat, support, offense, defense and kills streak)
+- each player's stats
