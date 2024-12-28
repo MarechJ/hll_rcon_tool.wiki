@@ -116,7 +116,7 @@ Recommended : `20` (give some time to the mates to enter)
 ## Warnings
 
 ## "number_of_warnings"
-Send a direct warning message to the officer-less squad members.
+Send a direct warning message to the solo tankers.
 
 Default (disabled) :
 ```json
@@ -149,7 +149,7 @@ The following variables are available :
 
 Default :
 ```json
-  "warning_message": "Warning, {player_name}! Your squad don't have an officer anymore.\nOne of you must become officer.\nYou will be punished after {max_warnings} warnings (you already received {received_warnings}), then kicked.\nNext check will happen automatically in {next_check_seconds}s.",
+  "warning_message": "Warning, {player_name} !\nYou can't play solo in an armor squad !\nYou will be punished after {max_warnings} warnings (you already received {received_warnings}), then kicked.\nNext check will happen automatically in {next_check_seconds}s.",
 ```
 
 ## Punish
@@ -158,7 +158,7 @@ Default :
 If you have set `number_of_warnings` to `-1` it will never reach that step.
 
 ## "number_of_punishments"
-Start punishing if the squad is still officer-less after `number_of_warnings` * `warning_interval_seconds`
+Start punishing if there's still only one player in the squad after `number_of_warnings` * `warning_interval_seconds`
 
 Default (disabled) :
 ```json
@@ -172,15 +172,6 @@ Enabled (2 punishes) :
 Enabled (infinite warnings) :
 ```json
   "number_of_punishments": -1,
-```
-
-## "min_squad_players_for_punish"
-Disable the punishes until the squad has at least this number of players.  
-ie : if you set `3`, a squad of 2 will be immune to punishes (and kicks if enabled).
-
-Default :
-```json
-  "min_squad_players_for_punish": 0,
 ```
 
 ## "min_server_players_for_punish"
@@ -210,7 +201,7 @@ The following variables are available :
 
 Default :
 ```json
-  "punish_message": " Your squad don't have an officer anymore.\nOne of you must become officer.\nYou're being punished by a bot ({received_punishes}/{max_punishes}).\nNext check in {next_check_seconds} seconds",
+  "punish_message": "You can't play solo in an armor squad !\nYou're being punished by a bot ({received_punishes}/{max_punishes}).\nNext check in {next_check_seconds} seconds",
 ```
 
 ## Kick
@@ -263,5 +254,5 @@ The following variables are available :
 
 Default :
 ```json
-  "kick_message": " Your squad don't have an officer anymore.\nOne of you must become officer.\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
+  "kick_message": "You can't play solo in an armor squad !\nYour grace period of {kick_grace_period}s has passed.\nYou failed to comply with the previous warnings.",
 ```
