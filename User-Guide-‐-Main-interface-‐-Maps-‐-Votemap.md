@@ -64,13 +64,13 @@ Players will be able to choose the next map from a selection of maps that are on
 
 Here you'll define the way this selection is made, amongst other things.
 
-*Allow user to opt-out of vote map reminders by typing !votemap never*
+*Allow user to opt-out of vote map reminders by typing !votemap never*  
 Recommended : enabled
 
-*Consider offensive maps as being the same when excluding:*
+*Consider offensive maps as being the same when excluding:*  
 Recommended : enabled
 
-*Consider skirmish maps as being the same when excluding:*
+*Consider skirmish maps as being the same when excluding:*  
 Recommended : enabled
 
 > [!TIP]
