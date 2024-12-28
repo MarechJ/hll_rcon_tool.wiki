@@ -317,16 +317,66 @@ Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `supp
 ```
 
 ### "violation_message"
+This is a part of the message that will be sent to the player.  
+The `{role}` variable will be autopopulated with the roles you have defined above.
+```json
+    "violation_message": "You can't play\n{role}\n",
+```
 
 ## "Disallowed_weapons"
+
 ### "min_players"
+The minimum number of players that have to be connected for the "Disallowed_weapons" rule to apply.  
+(ie : if set on `50`, the rule will be disabled until the 51st player has entered the game)  
+Disabled : `0`  
+Max : `100`  
+Recommended : `0`  
+```json
+  "min_players": 0,
+```
+
 ### "max_players"
+The maximum number of players that have to be connected for the "Disallowed_weapons" rule to apply.  
+(ie : if set on `50`, the rule will be disabled after the 51st player has entered the game)  
+Disabled : `0`  
+Max : `100`  
+Recommended : `0`  
+```json
+  "max_players": 0,
+```
+
 ### "weapons"
 ### "violation_message"
 
 ## "Enforce_cap_fight"
+
 ### "min_players"
+The minimum number of players that have to be connected for the "Enforce_cap_fight" rule to apply.  
+(ie : if set on `50`, the rule will be disabled until the 51st player has entered the game)  
+Disabled : `0`  
+Max : `100`  
+Recommended : `0`  
+```json
+  "min_players": 0,
+```
+
 ### "max_players"
+The maximum number of players that have to be connected for the "Enforce_cap_fight" rule to apply.  
+(ie : if set on `50`, the rule will be disabled after the 51st player has entered the game)  
+Disabled : `0`  
+Max : `100`  
+Recommended : `0`  
+```json
+  "max_players": 0,
+```
+
 ### "max_caps"
+
 ### "skip_warning"
+
 ### "violation_message"
+This is a part of the message that will be sent to the player.  
+The `{role}` variable will be autopopulated with the roles you have defined above.
+```json
+    "violation_message": "You can't use\n{role}\n",
+```
