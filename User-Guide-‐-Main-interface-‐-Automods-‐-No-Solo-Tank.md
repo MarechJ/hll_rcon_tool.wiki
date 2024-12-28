@@ -75,15 +75,6 @@ Multiple whitelist flags :
   ],
 ```
 
-## "immune_roles"
-This is either an empty list (`[]`), or a list of roles who will be exempt from this automod features.  
-Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`
-```json
-  "immune_roles": [
-    "medic"
-  ],
-```
-
 ## "immune_player_level"
 Any player having a level equal or greater than this number will be exempt from this automod features.  
 Set to `0` to disable.
@@ -98,6 +89,17 @@ Set to `0` if you want the automod to be always active, regardless the number of
 Default :
 ```json
   "dont_do_anything_below_this_number_of_players": 0,
+```
+
+## Notes
+
+Notes are the internal delay the automod will observe before doing anything.  
+It allows to give some time to the players who are trespassing a rule to stop doing it.  
+In this case : a first player can create an armor squad and waiting for his mate(s) to enter it before being warned by the automod for being "solo".
+
+## "number_of_notes"
+```json
+  "number_of_notes": 0,
 ```
 
 ## Warnings
