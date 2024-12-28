@@ -60,6 +60,19 @@ Reenable vote calls: !vm allow
 
 ## Other settings
 
+Players will be able to choose the next map from a selection of maps that are on a defined whitelist (see below).
+
+Here you'll define the way this selection is made, amongst other things.
+
+*Allow user to opt-out of vote map reminders by typing !votemap never*
+Recommended : enabled
+
+*Consider offensive maps as being the same when excluding:*
+Recommended : enabled
+
+*Consider skirmish maps as being the same when excluding:*
+Recommended : enabled
+
 > [!TIP]
 > Don't forget to click on the "SAVE CHANGES" button when done.
 
