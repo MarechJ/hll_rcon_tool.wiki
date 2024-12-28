@@ -2,13 +2,13 @@
 ***
 
 ## Please respect peoples time and energy and at least attempt to solve your problem by searching Google / Discord / this Wiki first
-- Did you have a look at [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions) ?
 
 > [!WARNING]
 > Please refrain to contact people in private messages :  
 > - this person may not be available
 > - getting an answer to your question on a public channel may help other users in the future
 
+- Did you have a look at [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions) ?
 - A ***lot*** of usual CRCON related questions have already found an answer on the CRCON's Discord.
 - Most commands/error messages can be Googled.
 - Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google / Discord / this Wiki.
