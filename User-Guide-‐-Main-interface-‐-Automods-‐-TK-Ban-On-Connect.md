@@ -73,44 +73,46 @@ Default : `5`
   "max_time_after_connect_minutes": 5,
 ```
 
-
+## Ignore TK After N Kills
 ```json
   "ignore_tk_after_n_kills": 10,
 ```
 
-
+## Ignore TK After N Deaths
 ```json
   "ignore_tk_after_n_deaths": 10,
 ```
 
+## Whitelist Players
 
+## "has_flag"
 ```json
     "has_flag": [
       "🚨"
     ],
 ```
 
-
+## "is_vip"
 ```json
     "is_vip": false,
 ```
 
-
+## "has_at_least_n_sessions"
 ```json
     "has_at_least_n_sessions": 5000
 ```
 
-
+## TeamKill Tolerance Count
 ```json
   "teamkill_tolerance_count": 2,
 ```
 
-
+## Discord Webhook Url
 ```json
   "discord_webhook_url": "https://discord.com/api/webhooks/...",
 ```
 
-
+## Discord Webhook Message
 ```json
   "discord_webhook_message": "`{player}` banni pour avoir fait 3 teamkills à son entrée en jeu."
 ```
