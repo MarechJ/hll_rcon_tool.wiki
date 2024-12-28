@@ -65,28 +65,28 @@ Players will be able to choose the next map from a selection of maps that are on
 Here you'll define the way this selection is made, amongst other things.
 
 **Allow user to opt-out of vote map reminders by typing !votemap never**  
-Recommended : enabled
+`Recommended : enabled`
 
 **Consider offensive maps as being the same when excluding:**  
-Recommended : enabled
+`Recommended : enabled`
 
 **Consider skirmish maps as being the same when excluding:**  
-Recommended : enabled
+`Recommended : enabled`
 
-**Allow consecutive offensive map**
-Recommended : disabled
+**Allow consecutive offensive map**  
+`Recommended : disabled`
 
 **Allow consecutive offensive where a team would play defense twice in a row. E.g off_ger followed by off_us**  
-Recommended : disabled
+`Recommended : disabled`
 
-**Allow consecutive skirmish map**
-Recommended : enabled
+**Allow consecutive skirmish map**  
+`Recommended : enabled`
 
-**Allow default map to be an offensive**
-Recommended : disabled
+**Allow default map to be an offensive**  
+`Recommended : disabled`
 
-**Allow default map to be a skirmish**
-Recommended : enabled
+**Allow default map to be a skirmish**  
+`Recommended : enabled`
 
 > [!TIP]
 > Don't forget to click on the "SAVE CHANGES" button when done.
