@@ -11,9 +11,9 @@ This automod has 2 features :
   - punish (Z times) ;
   - kick.
 
-> Note  
-The state cycle for a given player only resets once the rule-violation is fixed.  
-So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
+> [!Note]  
+> The state cycle for a given player only resets once the rule-violation is fixed.  
+> So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
 
 # Parameters
 
