@@ -88,6 +88,14 @@ Here you'll define the way this selection is made, amongst other things.
 **Allow default map to be a skirmish**  
 `Recommended : enabled`
 
+****  
+```
+Min : 0 (will only be displayed at match's end)
+Max : a warfare match can last 90 minutes, offensive can last 150 minutes
+Recommended : 0, as ingame messages are intrusive and players tend no to read them
+Reasonable : 45 (mid warfare match, so it's displayed only 2 times)
+```
+
 > [!TIP]
 > Don't forget to click on the "SAVE CHANGES" button when done.
 
