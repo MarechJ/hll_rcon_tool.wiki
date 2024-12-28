@@ -12,7 +12,7 @@ CRCON can't receive any info from Steam if this API key isn't set.
 Block the player's entrance if the last VAC ban he received has been put in less than this number of days.  
 ie : If you set `730` (2 years) and he got banned 3 monthes ago (`180`), he won't be allowed to enter the server.  
 Default : `0` (disabled)
-```
+```json
   "vac_history_days": 0,
 ```
 
@@ -20,8 +20,8 @@ Default : `0` (disabled)
 Block the player's entrance if he has received this or more number of Game bans.  
 ie : If you set `2` and he got game banned 2 times, he won't be allowed to enter the server.  
 Default : `0` (disabled)
-```
-  "game_ban_threshhold": 0,
+```json
+  "game_ban_threshold": 0,
 ```
 
 ## Blacklist Id
