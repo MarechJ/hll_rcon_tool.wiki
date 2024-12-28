@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [Getting Started](https://github.com/MarechJ/hll_rcon_tool/wiki#getting-started) / [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features)
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Getting Started / [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features)
 ***
 
 # Manage your games and players in realtime
