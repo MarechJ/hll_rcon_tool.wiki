@@ -6,8 +6,8 @@
 
 > [!WARNING]
 > Please refrain to contact people in private messages :  
->  - this person may not be available
->  - getting an answer to your question on a public channel may help other users in the future
+> - this person may not be available
+> - getting an answer to your question on a public channel may help other users in the future
 
 - A ***lot*** of usual CRCON related questions have already found an answer on the CRCON's Discord.
 - Most commands/error messages can be Googled.
