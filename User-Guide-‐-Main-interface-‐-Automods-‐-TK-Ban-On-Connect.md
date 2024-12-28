@@ -132,23 +132,20 @@ The number of "tolerated" teamkills.
 
 ## Discord Webhook Url
 Discord webhook URL where audit logs should be sent.  
-```json
-  "discord_webhook_url": "https://discord.com/api/webhooks/...",
-```
 
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 Default : `null`
 ```json
-  "discord_webhook_url": null,
+  "has_flag": null,
 ```
 With a webhook :
 ```json
-  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+  "has_flag": "https://discord.com/api/webhooks/...",
 ```
 
 ## Discord Webhook Message
 ```json
-  "discord_webhook_message": "`{player}` banni pour avoir fait 3 teamkills à son entrée en jeu."
+  "discord_webhook_message": "Teamkiller : `{player}` has been blacklisted."
 ```
