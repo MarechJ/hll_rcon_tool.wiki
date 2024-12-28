@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Automods / [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding)
 ***
 
-This automod enforces different seedin rules :
+This automod enforces different seeding rules :
 - forbids defined roles
 - forbids defined weapons
 - forbids the capture of the 4th point, forcing the fight to stay on middle point
