@@ -1,6 +1,10 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Main interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#main-interface) / Automods / [No Leader](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-No-Leader)
 ***
 
+This automod enforces the presence of an officer in every squad.
+
+If the officer leaves, the remnants squad members will be forced to take its role.
+
 This automod has 4 steps :
   1. internal notice (no message/action) (X times) ;
   2. warning via direct message (Y times) ;
