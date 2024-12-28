@@ -2,6 +2,7 @@
 ***
 
 ## Please respect peoples time and energy and at least attempt to solve your problem by searching Google / Discord / this Wiki first
+- Did you have a look at [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions) ?
 - A ***lot*** of usual CRCON related questions have already found an answer on the CRCON's Discord.
 - Most commands/error messages can be Googled.
 - Please refrain to contact people in private messages :  
