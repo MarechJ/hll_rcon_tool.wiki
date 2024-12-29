@@ -115,6 +115,7 @@ Multiple whitelist flags :
 ```
 
 ### "is_vip"
+An entering player having an active VIP on this server won't be observed.  
 ```json
     "is_vip": false,
 ```
