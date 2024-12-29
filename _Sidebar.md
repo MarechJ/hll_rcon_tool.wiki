@@ -96,11 +96,13 @@
 ## Developer Guides
 
 * [Building your own Docker images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images)
+* [Development environment](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Development-environment)
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API)
 * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs)
+* [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Remotely-connect-to-the-PostgreSQL-database)
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous) (needs update)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands) (needs update)
-* [Remotely connect to the PostgreSQL database](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Remotely-connect-to-the-PostgreSQL-database)
+### Legacy
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-v9.x-to-v10.0.0-API-Changes)
 * [Draft v10 Release Notes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Draft-v10-Release-Notes)
 
