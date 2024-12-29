@@ -9,6 +9,11 @@
 > If so, you'll have to adapt the commands below accordingly.
 
 ***
+
+[I can't get into admin panel, CRCON returns a "CSRF" error](#i-cant-get-into-admin-panel-crcon-returns-a-csrf-error)  
+[I can't get into the CRCON interface at all](https://github.com/MarechJ/hll_rcon_tool/wiki/#i-cant-get-into-the-crcon-interface-at-all)
+
+***
 ### *I can't get into admin panel, CRCON returns a "CSRF" error*
 
 You missed the [step #7 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#7-csrf-setup-required)  
