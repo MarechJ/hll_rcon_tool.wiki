@@ -4,6 +4,7 @@
 This allows to automatically blacklist the players that only do teamkills when entering a game.
 
 ## Enabled
+(no description)
 
 ## Message
 The message the player will get when kicked/banned by the blacklist.
