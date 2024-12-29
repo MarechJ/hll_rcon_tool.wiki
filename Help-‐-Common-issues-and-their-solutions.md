@@ -12,7 +12,6 @@ Answer :
   docker compose ps
   ```  
   All should be up and running : 
-  ![image](https://github.com/user-attachments/assets/e149d29e-2eb7-4bbf-826b-b477b351a7a6)
-
+  ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
 
 ***
