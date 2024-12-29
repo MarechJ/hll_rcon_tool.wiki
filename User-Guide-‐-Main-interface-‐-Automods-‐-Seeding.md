@@ -166,7 +166,7 @@ Default :
 ## Punish
 
 > [!Note]  
-> If you have set `number_of_warnings` to `-1` it will never reach that step.
+> If you have set `number_of_warnings` to `-1`, it will never reach that step.
 
 ## "number_of_punishments"
 Start punishing if the player still violates seeding rules after `number_of_warnings` * `warning_interval_seconds`
@@ -227,7 +227,7 @@ Default :
 ## Kick
 
 > [!Note]  
-> If you have set `number_of_punishments` to `-1` or `0`, it will never reach that step.  
+> If you have set `number_of_punishments` to `-1`, it will never reach that step.
 
 ## "kick_after_max_punish"
 Set to `false` if you don't want to kick players after they reached `number_of_punishments`.  
