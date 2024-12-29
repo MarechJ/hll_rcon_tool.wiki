@@ -13,8 +13,7 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/marechj/hll_rcon_tool)
 ![Docker Cloud Automated build](https://img.shields.io/docker/automated/cericmathey/hll_rcon_tool)
 ![Docker Cloud Build Status](https://img.shields.io/docker/image-size/cericmathey/hll_rcon_tool)
-![Docker Pulls](https://img.shields.io/docker/pulls/cericmathey/hll_rcon_tool)  
-[![README zh](https://shields.io/badge/中文文档-8A2BE2)](README.zh.md)  
+![Docker Pulls](https://img.shields.io/docker/pulls/cericmathey/hll_rcon_tool)
 
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
