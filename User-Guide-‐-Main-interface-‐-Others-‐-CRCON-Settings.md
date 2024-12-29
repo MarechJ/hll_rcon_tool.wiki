@@ -10,9 +10,17 @@ ie : if your first (or only) server's name is "The mighty battlefield", you may 
 ```
 
 ## Server Url
-This **MUST** be the URL that links to your CRCON's private UI
+You must configure this to match the URL you're hosting CRCON on,  
+or you will be unable to access the admin site due to CSRF errors.  
+You need to match scheme (http/https) hostname (ip, or URL) and port (8010, etc).  
+If you are hosting using a domain name (example.com) you most likely do not need to include the port.  
+For example, if you are hosting using HTTPS on example.com you would set :  
 ```json
-  "server_url": "http://123.123.123.123:8010/",
+  "server_url": "https://example.com",
+```
+For example, if you are hosting using HTTP on 127.0.0.1 on port 8010, you would set :  
+```json
+  "server_url": "http://127.0.0.1:8010",
 ```
 
 ## Discord Invite Url
