@@ -2,21 +2,21 @@
 ***
 
 ## Short Name
-This is the name CRCON will use to help you identify your game server in different places (mainly : logs).
+This is the name CRCON will use to help you identify your game server in different places (mainly : logs).  
 Prefer a short, simple string, with no space or special characters in it.  
 ie : if your first (or only) server's name is "The mighty battlefield", you may use something like "tmb_1".
 ```json
   "short_name": "server_1",
 ```
 
-## Short Name
+## Server Url
 This **MUST** be the url that links to your CRCON's private UI
 ```json
   "server_url": "http://123.123.123.123:8010/",
 ```
 
-## Server Url
-You can enter any URL leading to you clan's web/Discord/anything server
+## Discord Invite Url
+You can enter any URL leading to your clan's web/Discord/anything server
 ```json
   "discord_invite_url": "https://discord.gg/myclan",
 ```
