@@ -58,5 +58,6 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
         ```
         If you don't see/understand any obvious error message,  
         ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
-        Don't forget to say you've alreadybeen through these diagnosis steps.
+        Don't forget to say you've already been through these diagnosis steps.  
+        You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
 ***
