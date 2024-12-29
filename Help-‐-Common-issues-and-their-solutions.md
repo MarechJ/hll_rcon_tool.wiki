@@ -29,6 +29,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   CRCCON is working the way it should.
     - check you're using the right url to access your CRCON.  
       By default, it's located in `http://(your VPS IP):8010` (first -or only- server)
+    - If you're using a domain name, try accessing it using the IP.
     - On your PC : check for any firewall or proxy that could block your VPS IP and/or 8010 port.
     - On your VPS : check for any firewall or proxy that could block your PC IP.
   
