@@ -14,6 +14,8 @@
 
 #### Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on this Wiki / CRCON's Discord / Google.
 
+#### Try to explain what is the issue, giving details about the way to reproduce it.
+
 #### When you're requesting support, it's important to provide relevant details
 
 > [!TIP]  
@@ -34,5 +36,3 @@
   - either all containers logs : `docker compose logs -n 200`
   - either a single container log : `docker logs hllrcon-frontend_1-1 -n 200`
 - Any relevant log files (in `logs/`)
-
-#### Try to explain what is the issue, giving details about the way to reproduce it.
