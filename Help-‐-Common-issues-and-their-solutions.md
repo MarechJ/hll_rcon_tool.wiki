@@ -30,7 +30,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
     - On your PC : check for any firewall or proxy that could block your VPS IP and/or 8010 port.
     - On your VPS : check for any firewall or proxy that could block your PC IP.
   
-  If one or more container(s) aren't up : 
+  If one containers isn't up : 
     - try to relaunch CRCON : 
     ```shell
     cd /root/hll_rcon_tool
