@@ -13,6 +13,7 @@
 
 [I can't get into admin panel, CRCON returns a "CSRF" error](#i-cant-get-into-admin-panel-crcon-returns-a-csrf-error)  
 [I can't get into the CRCON interface at all](#i-cant-get-into-the-crcon-interface-at-all)
+CRCON doesn't start, or its interface is returning weird/blank pages
 
 ***
 ### *I can't get into admin panel, CRCON returns a "CSRF" error*
@@ -66,4 +67,6 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
         ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
         Don't forget to say you've already been through these diagnosis steps.  
         You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
+
 ***
+### CRCON doesn't start, or its interface is returning weird/blank pages
