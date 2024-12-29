@@ -65,7 +65,6 @@ Context parameters are things like `player_name` or `player_id` of the player is
           "player_name": "{player_name}",
           "reason": "Fast redeploy",
           "by": "CRCON chat command"
-
         }
 
       },
