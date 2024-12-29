@@ -87,13 +87,15 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
 - If it still doesn't start, you may have a configuration error.
 
   - `compose.yaml`  
-    - If you only manage one game server in CRCON, make sure you're using the right `compose.yaml` file version :
+    - If you only manage one game server in CRCON,  
+      make sure you're using the right `compose.yaml` file version :
     ```shell
     cd /root/hll_rcon_tool
     docker compose down
     cp /root/hll_rcon_tool/docker-templates/one-server.yaml /root/hll_rcon_tool/compose.yaml
     ```  
-    - If you manage more than one game server in CRCON, you'll have to edit the "10 servers version" to fit your needs.  
+    - If you manage more than one game server in CRCON,  
+      you'll have to edit the "10 servers version" to fit your needs.  
     ```shell
     cd /root/hll_rcon_tool
     docker compose down
