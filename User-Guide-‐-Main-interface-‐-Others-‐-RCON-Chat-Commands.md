@@ -19,6 +19,11 @@ It must start either with a `!` or a `@` sign.
 ```
 
 ### "description"
+A short description of what the command does.  
+It will be displayed in a message when the `describe_words` commands are entered.
+```json
+    "description": "Switch yourself in side"
+```
 
 ### "commands"
 Can hold a list of commands that should be executed (in an undefined order).  
@@ -29,8 +34,26 @@ See the API documentation (/api/get_api_documentation) for "autosettings capable
 Parameter values can have context parameters replace.  
 Context parameters are things like `player_name` or `player_id` of the player issuing the command.
 
+#### Example : `switch` and its `player_name` parameter
 ```json
+        "commands": {
+          "switch_player_now": {
+            "player_name": "{player_name}"
+          }
 ```
+
+#### Example : `punish` and its `by`, `reason` and `player_name` parameters
+```json
+      "commands": {
+        "punish": {
+          "by": "CRCON chat command",
+          "reason": "Fast redeploy",
+          "player_name": "{player_name}"
+        }
+      },
+```
+
+### 
 
 ## Examples
 
