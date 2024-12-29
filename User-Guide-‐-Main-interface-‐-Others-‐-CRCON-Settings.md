@@ -1,4 +1,32 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [CRCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-CRCON-Settings)
 ***
 
-(TODO)
+## Short Name
+This is the name CRCON will use to help you identify your game server in different places (mainly : logs).
+Prefer a short, simple string, with no space or special characters in it.  
+ie : if your first (or only) server's name is "The mighty battlefield", you may use something like "tmb_1".
+```json
+  "short_name": "server_1",
+```
+
+## Short Name
+This **MUST** be the url that links to your CRCON's private UI
+```json
+  "server_url": "http://123.123.123.123:8010/",
+```
+
+## Server Url
+You can enter any URL leading to you clan's web/Discord/anything server
+```json
+  "discord_invite_url": "https://discord.gg/myclan",
+```
+
+## Lock Stats API
+Enabling this will forbid any access to the CRCON's public UI (stats page).  
+Note it will break the tools that use it. Scorebot is one of these.  
+Default : `false`
+```json
+  "lock_stats_api": false,
+```
+
+## Broadcast Unbans
