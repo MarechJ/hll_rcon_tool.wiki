@@ -151,77 +151,59 @@ Note : all lines add up. So setting `"minutes": 10` and `"hours": 1` means "70 m
 
 ### "seeding_in_progress_message"
 ```json
+    "seeding_in_progress_message": "Server has reached {player_count} players",
 ```
 
 ### "seeding_complete_message"
 ```json
+    "seeding_complete_message": "Server is live !",
 ```
 
 ### "player_count_message"
 ```json
+    "player_count_message": "{num_allied_players} - {num_axis_players}",
 ```
 
 ### "reward_player_message"
+The message sent to connected players when they are granted a VIP.
 ```json
+    "reward_player_message": "Thank you for helping us seed !\nYou've been granted {vip_reward} of VIP."
 ```
 
 ### "reward_player_message_no_vip"
+The message sent to a connected player when they did not earn a VIP.
 ```json
+    "reward_player_message_no_vip": "Thank you for helping us seed !\nThe server is now live and the regular rules apply."
 ```
 
 ## Reward
 
 ### "forward"
+Whether to send the VIP command to the other connected game servers hosted in the same CRCON.
 ```json
+    "forward": false,
 ```
 
 ### "player_name_format_not_current_vip"
+The description when adding VIP to a player who does not have VIP.
 ```json
+    "player_name_format_not_current_vip": "{player_name} - CRCON Seed VIP",
 ```
 
 ### "cumulative"
+When `true`, it will add their VIP reward if they have VIP, `false` will overwrite.
 ```json
+    "cumulative": true,
 ```
 
 ### "timeframe"
+The VIP time to give to the player.  
+Note : all lines add up. So setting `"minutes": 10` and `"hours": 1` means "70 minutes". 
 ```json
-```
-
-(TODO)
-
-
-```
-    "player_messages": {
-      /* The format of the discord webhook messages */
-      "seeding_in_progress_message": "Server has reached {player_count} players",
-      "seeding_complete_message": "Server is live!",
-      "player_count_message": "{num_allied_players} - {num_axis_players}",
-      
-      /* The message sent to a connected player when they are granted VIP */
-      "reward_player_message": "Thank you for helping us seed.
-
-You've been granted {vip_reward} of VIP
-
-Your VIP currently expires: {vip_expiration}",
-      /* The message sent to a connected player when they did not earn VIP */
-      "reward_player_message_no_vip": "Thank you for helping us seed.
-
-The server is now live and the regular rules apply."
-    },
-    "reward": {
-      /* Whether to send the VIP command to the other connected game servers hosted in the same CRCON */
-      "forward": false,
-      /* The description when adding VIP to a player who does not have VIP */
-      "player_name_format_not_current_vip": "{player_name} - CRCON Seed VIP",
-      /* When true, it will add their VIP reward if they have VIP, false will overwrite */
-      "cumulative": true,
-      /* The VIP time to give to the player, it is the sum of all of the fields */
-      "timeframe": {
-        "minutes": 0,
-        "hours": 0,
-        "days": 1,
-        "weeks": 0
-      }
+    "timeframe": {
+      "minutes": 0,
+      "hours": 0,
+      "days": 1,
+      "weeks": 0
     }
-  }
 ```
