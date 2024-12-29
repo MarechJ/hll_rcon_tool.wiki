@@ -6,7 +6,12 @@ You can run arbitrary RCON commands on chat messages
 These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's ID (Steam/GamePass).
 
 ## Parameters
-Each command has 3 main parameters :
+Each command entry has 5 main parameters :  
+- the `words` that will trigger the command  
+- the command's `description`  
+- the API `commands` and their arguments  
+- the `enabled` status
+- the `conditions` that have to be met for the command to work
 
 ### "words"
 The word(s) the player has to enter in the chat to trigger the command.  
