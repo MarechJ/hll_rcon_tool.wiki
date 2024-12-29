@@ -24,7 +24,7 @@ Gives this result : `\b(nazi|fucker)\b`
 If you intend to write and test your own, you can use testing tools like https://regex101.com/
 
 ## Regular Expressions
-This is a list of regular expressions. If any of these is triggered in the entering player's pseudo, server's entry will be denied.
+This is a list of regular expressions. If any of these is triggered by the entering player's pseudo, server's entry will be denied.
 ```json
   "regular_expressions": [
     "^[^a-zA-Z]+$",
