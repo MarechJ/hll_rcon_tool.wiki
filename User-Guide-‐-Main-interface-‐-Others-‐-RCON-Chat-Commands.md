@@ -15,7 +15,7 @@ Each command entry has 5 main parameters :
 
 ### "words"
 The word(s) the player has to enter in the chat to trigger the command.  
-It must start either with a `!` or a `@` sign.  
+They must start either with a `!` or a `@` sign.  
 ```json
       "words": [
         "!switch",
@@ -34,7 +34,7 @@ It will be displayed in a message when the `describe_words` commands are entered
 Can hold a list of commands that should be executed (in an undefined order).  
 
 The syntax is the same as in autoSettings commands.  
-See the API documentation (/api/get_api_documentation) for "auto_settings_capable" commands and available parameters.  
+See the API documentation (/api/get_api_documentation) for "auto_settings_capable" commands and their available parameters.  
 
 Parameter values can have context parameters replace.  
 Context parameters are things like `player_name` or `player_id` of the player issuing the command.
@@ -58,7 +58,39 @@ Context parameters are things like `player_name` or `player_id` of the player is
       },
 ```
 
-### 
+### "enabled"
+Either `true`or `false`
+```json
+      "enabled": true,
+```
+
+### "conditions"
+The command(s) won't be executed if these aren't met.  
+You can have multiple conditions (each one must be met for the command to be executed).  
+Available conditions : `player_count`, `online_mods`, `ingame_mods`, `current_map`, `time_of_day`, `player_flags`, `player_id`.  
+```json
+      "conditions": {
+
+        "player_flag": {
+          "flags": [
+            "👍"
+          ]
+        },
+
+        "player_count": {
+          "max": 49,
+          "min": 0
+        },
+
+        "player_id": {
+          "player_ids": [
+            "765611...",
+            "765612..."
+          ]
+        }
+
+      },
+```
 
 ## Examples
 
