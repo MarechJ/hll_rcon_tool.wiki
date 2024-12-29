@@ -73,7 +73,9 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
 
 - First check you have pulled the correct Docker containers images and restart :  
   You'll find the current version numbers on the [Releases](https://github.com/MarechJ/hll_rcon_tool/releases) page : 
+  
   ![image](https://github.com/user-attachments/assets/2dedbda8-cbda-4664-bdc2-afc3a064e37b)  
+  
   ```shell
   cd /root/hll_rcon_tool
   git fetch --tags
