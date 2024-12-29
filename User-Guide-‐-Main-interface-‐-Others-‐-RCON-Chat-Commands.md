@@ -114,7 +114,7 @@ Entering these in chat will send a message describing all the available and enab
   ]
 ```
 
-## Full examples
+## Full example
 
 ```json
 {
