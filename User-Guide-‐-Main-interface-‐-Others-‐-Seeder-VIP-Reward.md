@@ -109,6 +109,35 @@ Default : `true`
 ## Requirements
 
 ### "buffer"
+How long, after the server has seeded, to check.  
+This prevents message/VIP spamming if you hover near your seed limit.  
+Note : all lines add up. So setting `"minutes": 10` and `"hours": 1` means "70 minutes".  
+```json
+  "buffer": {
+    "seconds": 0,
+    "minutes": 10,
+    "hours": 0
+  },
+```
+
+### "min_allies", "min_axis", "max_allies" and "max_axis"
+The minimum/maximum players numbers that triggers a seed time.
+```json
+    "min_allies": 0,
+    "min_axis": 0,
+    "max_allies": 20,
+    "max_axis": 20,
+```
+
+### Online When Seeded
+`true` : only the actual connected players will get a VIP. Those who've been there before and left won't.  
+`false` : gives a VIP to any player that has been playing long enough (as set below) while the server was seeding.
+```json
+    "online_when_seeded": true,
+```
+
+```json
+```
 
 ```json
 ```
