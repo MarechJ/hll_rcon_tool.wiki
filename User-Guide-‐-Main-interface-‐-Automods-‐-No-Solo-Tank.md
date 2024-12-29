@@ -159,7 +159,7 @@ Default :
 ## Punish
 
 > [!Note]  
-> If you have set `number_of_warnings` to `-1` it will never reach that step.
+> If you have set `number_of_warnings` to `-1`, it will never reach that step.
 
 ## "number_of_punishments"
 Start punishing if there's still only one player in the squad after `number_of_warnings` * `warning_interval_seconds`
