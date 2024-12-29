@@ -37,27 +37,70 @@ When it's off, unbanning a player will only apply on the server where the comman
 ```
 
 ## Live Stats Refresh Seconds
+The delay, in seconds, between each game stats refresh
+```json
+  "live_stats_refresh_seconds": 15,
+```
 
 ## Live Stats Refresh Current Game Seconds
+The delay, in seconds, between each live game stats refresh
+```json
+  "live_stats_refresh_current_game_seconds": 5,
+```
 
 ## Windows Store Players
+Allow or deny server entry to GamePass (Windows Store) users.
 
 ### "enabled"
+```json
+    "enabled": false,
+```
 
 ### "action"
+```json
+    "action": "KICK",
+```
 
 ### "player_message"
+The message that will be displayed on the kick screen.
+```json
+    "player_message": "GamePass players aren't allowed to enter this server.",
+```
 
 ### "audit_message"
+The message that will be sent in logs.
+```json
+    "audit_message": "GamePass player `{name} ({steam_id_64})` tried to enter the server. Action = {action}",
+```
 
 ### "audit_message_author"
+The kick author's name.
+```json
+    "audit_message_author": "CRCON",
+```
 
 ### "temp_ban_length_hours"
+The time the player will be banned.
+```json
+    "temp_ban_length_hours": 1
+```
 
 ## Message Enhancements
+Adds a header and a footer text to any ingame message that is sent to the players.
 
 ### "enabled"
+```json
+    "enabled": true,
+```
 
 ### "message_header"
+Disabled : `""`
+```json
+    "message_header": "",
+```
 
 ### "message_footer"
+Disabled : `""`
+```json
+    "message_footer": "Les Vieux Loups : discord.gg/teamlvl"
+```
