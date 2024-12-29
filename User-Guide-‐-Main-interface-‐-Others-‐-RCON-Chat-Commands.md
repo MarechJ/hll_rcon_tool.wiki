@@ -28,8 +28,8 @@ It will be displayed in a message when the `describe_words` commands are entered
 ### "commands"
 Can hold a list of commands that should be executed (in an undefined order).  
 
-The syntax is the same as in AutoSettings commands.  
-See the API documentation (/api/get_api_documentation) for "autosettings capable" commands and possible parameters.  
+The syntax is the same as in autoSettings commands.  
+See the API documentation (/api/get_api_documentation) for "auto_settings_capable" commands and available parameters.  
 
 Parameter values can have context parameters replace.  
 Context parameters are things like `player_name` or `player_id` of the player issuing the command.
