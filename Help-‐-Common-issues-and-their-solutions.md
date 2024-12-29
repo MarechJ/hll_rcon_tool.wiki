@@ -7,9 +7,9 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
 ### *I can't get to the CRCON interface at all*  
 Answer :
 - Check for your CRCON Docker containers statuses : 
-```shell
-cd /root/hll_ronc_tool
-docker compose ps
-```
+  ```shell
+  cd /root/hll_ronc_tool
+  docker compose ps
+  ```
 
 ***
