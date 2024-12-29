@@ -63,7 +63,7 @@ With a webhook :
   ],
 ```
 
-## Player Announce Thresholds
+## Players Announce Thresholds
 Having these number of players on the server will trigger a message in Discord.
 ![image](https://github.com/user-attachments/assets/e60d7f8e-8221-4582-960f-5cb38d8025d9)
 
@@ -76,8 +76,39 @@ You can disable them using a blank list `[]`
   ],
 ```
 
+## Poll Time Seeding
+How frequently to check (in seconds) when the server is below the seeding cut off.  
+Default : `60`
 ```json
+  "poll_time_seeding": 60,
 ```
+
+## Poll Time Seeded
+How frequently to check (in seconds) when the server is above the seeding cut off.  
+Default : `300`
+```json
+  "poll_time_seeded": 300,
+```
+
+## Nice Time Delta
+Uses human style dates/times when enabled (*"in X days, hours"*, etc style messages).  
+Can either be `false` (disabled) or `true` (enabled).  
+Default : `true`
+```json
+  "nice_time_delta": true,
+```
+
+## Nice Expiration Date
+Uses human style dates/times when enabled (*"in X days, hours"*, etc style messages).  
+Can either be `false` (disabled) or `true` (enabled).  
+Default : `true`
+```json
+  "nice_expiration_date": true,
+```
+
+## Requirements
+
+### "buffer"
 
 ```json
 ```
