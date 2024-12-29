@@ -10,3 +10,13 @@ Parameters :
 - refresh_since_mins The number of minutes of logs to request from the game service each loop
 
 See [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs) for a detailed description.
+
+```json
+{
+  "enabled": false,
+  "stream_size": 1000,
+  "startup_since_mins": 2,
+  "refresh_frequency_sec": 1,
+  "refresh_since_mins": 2
+}
+```
