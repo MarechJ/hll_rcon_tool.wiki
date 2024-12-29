@@ -21,7 +21,8 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   cd /root/hll_rcon_tool
   docker compose ps
   ```
-  All should be up and running : 
+  All should be up and running :  
+  
   ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
   
   If all containers are up : 
@@ -47,5 +48,6 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
         docker compose logs redis --tail 200
         docker compose logs supervisor_1 --tail 200
         ```
-  
+        If you don't see/understand any obvious error message,  
+        ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).
 ***
