@@ -14,7 +14,7 @@
 You missed the [step #7 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#7-csrf-setup-required) (or you moved CRCON to a new VPS and forgot to redo that step)
 
 ***
-### *I can't get to the CRCON interface at all*  
+### *I can't get into the CRCON interface at all*  
 
 - Check for your CRCON Docker containers statuses : 
   ```shell
