@@ -37,7 +37,15 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
     docker compose up -d --remove-orphans
     ```  
     Wait for one minute or two, then recheck for the containers statuses.
-    - If one of them is still down or restarting in loop (check its uptime) : 
-      There's something preventing it from starting.
+    - If one of them is still down or restarting in loop (check its uptime) :  
+      Ask for this container's logs (choose the relevant command line) : 
+      ```shell
+      docker compose logs backend_1 --tail 200
+      docker compose logs frontend_1 --tail 200
+      docker compose logs maintenance --tail 200
+      docker compose logs postgres --tail 200
+      docker compose logs redis --tail 200
+      docker compose logs supervisor_1 --tail 200
+      ```
   
 ***
