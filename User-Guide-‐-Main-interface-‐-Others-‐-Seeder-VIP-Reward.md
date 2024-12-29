@@ -50,13 +50,17 @@ Discord webhook URL(s) where audit logs should be sent.
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
-Default : `null`
+Default : `[]` (no hook)
 ```json
-  "discord_webhook_url": null,
+  "hooks": [],
 ```
 With a webhook :
 ```json
-  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+  "hooks": [
+    {
+      "url": "https://discord.com/api/webhooks/..."
+    }
+  ],
 ```
 
 ```json
