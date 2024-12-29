@@ -42,19 +42,23 @@ Context parameters are things like `player_name` or `player_id` of the player is
 #### Example : `switch` and its `player_name` parameter
 ```json
         "commands": {
+
           "switch_player_now": {
             "player_name": "{player_name}"
+
           }
 ```
 
 #### Example : `punish` and its `by`, `reason` and `player_name` parameters
 ```json
       "commands": {
+
         "punish": {
           "by": "CRCON chat command",
           "reason": "Fast redeploy",
           "player_name": "{player_name}"
         }
+
       },
 ```
 
