@@ -130,13 +130,21 @@ The minimum/maximum players numbers that triggers a seed time.
 ```
 
 ### Online When Seeded
-`true` : only the actual connected players will get a VIP. Those who've been there before and left won't.  
+`true` : only the players connected when the seeding time ends will get a VIP. Those who've been there before and left won't.  
 `false` : gives a VIP to any player that has been playing long enough (as set below) while the server was seeding.
 ```json
     "online_when_seeded": true,
 ```
 
+### Minimum Play Time
+The minimum amount of time a player has to be connected during seeding to be rewarded.  
+Note : all lines add up. So setting `"minutes": 10` and `"hours": 1` means "70 minutes".  
 ```json
+  "minimum_play_time": {
+    "seconds": 0,
+    "minutes": 10,
+    "hours": 0
+  },
 ```
 
 ```json
@@ -186,7 +194,7 @@ const SeedVipNotes = `
       "max_axis": 25,
       /* Whether a player needs to still be connected when the server seeds to get VIP */
       "online_when_seeded": true,
-      /* The minimum amount of time a player has to be connected during seeding to be rewarded, it is the sum of all of the fields */
+      /* The minimum amount of time a player has to be connected during seeding to be rewarded., it is the sum of all of the fields */
       "minimum_play_time": {
         "seconds": 0,
         "minutes": 5,
