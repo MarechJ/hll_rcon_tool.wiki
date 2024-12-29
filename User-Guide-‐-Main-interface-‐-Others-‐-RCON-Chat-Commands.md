@@ -169,11 +169,11 @@ Entering these in chat will send a message describing all the available and enab
       "words": [
         "!r"
       ],
-      "description": "Reçois une punition admin pour redéployer en 10s au lieu de 20s.",
+      "description": "Receive an admin punish so you can redeploy in 10s.",
       "commands": {
         "punish": {
           "by": "CRCON chat command",
-          "reason": "\n\nRedéploiement rapide\n\nFast redeploy\n",
+          "reason": "Fast redeploy",
           "player_name": "{player_name}"
         }
       },
