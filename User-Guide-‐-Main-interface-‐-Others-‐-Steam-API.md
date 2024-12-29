@@ -6,5 +6,7 @@ It is used for the VAC/game ban feature (if configured).
 Get a key from: https://steamcommunity.com/dev/apikey
 
 ```json
-  "api_key": "8E123456B65ABE16123456E7A8EDBEDC"
+{
+  "api_key": "8E5DD6D5B65A123456799EE7A8EDBEDC"
+}
 ```
