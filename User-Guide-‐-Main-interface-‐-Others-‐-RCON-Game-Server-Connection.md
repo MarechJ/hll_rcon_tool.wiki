@@ -9,8 +9,8 @@ Unless you're having issues that would be fixed by a reduced pool size (for inst
 
 10-20 is a good range, but if you reduce it below ~4, you should not use [Team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team) view, automods, etc, as it will be very delayed.
 
-> Note  
-The higher the number, the longer it will take for the CRCON backend to start.
+> [!Note]  
+> The higher the number, the longer it will take for the CRCON backend to start.
 
 This must be an integer 1 <= x <= 100
 
