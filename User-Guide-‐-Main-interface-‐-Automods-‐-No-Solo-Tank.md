@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Automods / [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-No-Solo-Tank)
 ***
 
+This automod enforces the presence of at least 2 players in all armor squads.
+
 This automod has 4 steps :
   1. internally noting (X times) ;
   2. warning via direct message (Y times) ;
