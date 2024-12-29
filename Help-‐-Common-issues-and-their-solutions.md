@@ -7,7 +7,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
 
 - Check for your CRCON Docker containers statuses : 
   ```shell
-  cd /root/hll_ronc_tool
+  cd /root/hll_rcon_tool
   docker compose ps
   ```
   All should be up and running : 
@@ -22,7 +22,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   If one or more container(s) aren't up : 
     - try to relaunch CRCON : 
     ```shell
-    cd /root/hll_ronc_tool
+    cd /root/hll_rcon_tool
     docker compose up -d --remove-orphans
     ```
   
