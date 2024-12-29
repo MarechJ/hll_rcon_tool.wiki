@@ -10,7 +10,7 @@ ie : if your first (or only) server's name is "The mighty battlefield", you may 
 ```
 
 ## Server Url
-This **MUST** be the url that links to your CRCON's private UI
+This **MUST** be the URL that links to your CRCON's private UI
 ```json
   "server_url": "http://123.123.123.123:8010/",
 ```
