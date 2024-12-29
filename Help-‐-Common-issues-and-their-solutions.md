@@ -10,6 +10,9 @@ Answer :
   ```shell
   cd /root/hll_ronc_tool
   docker compose ps
-  ```
+  ```  
+  All should be up and running : 
+  ![image](https://github.com/user-attachments/assets/e149d29e-2eb7-4bbf-826b-b477b351a7a6)
+
 
 ***
