@@ -12,9 +12,9 @@ Unless you're having issues that would be fixed by a reduced pool size (for inst
 > [!Note]  
 > The higher the number, the longer it will take for the CRCON backend to start.
 
-This must be an integer 1 <= x <= 100
+This must be an integer 1 <= x <= 100  
+Default : `20`
 
-# Examples
 ```json
 {
   "thread_pool_size": 20,
