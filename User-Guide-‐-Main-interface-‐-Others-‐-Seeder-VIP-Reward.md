@@ -1,6 +1,38 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [Seeder VIP Reward](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Seeder-VIP-Reward)
 ***
 
+This allows to reward the people who plays during server's seed time with VIP.
+
+# Parameters
+
+## "enabled"
+Enables or disables the whole automod.
+
+Default (disabled) : 
+```json
+  "enabled": false,
+```
+To enable :
+```json
+  "enabled": true,
+```
+
+## "dry_run"
+If this is set to `true`, it turns the code into a "simulation" mode and only reports to the Discord log webhook.
+
+Default (enabled) : 
+```json
+  "dry_run": true,
+```
+To disable :
+```json
+  "dry_run": false,
+```
+
+
+```json
+```
+
 (TODO)
 
 const SeedVipNotes = `
