@@ -38,7 +38,7 @@ When it's off, unbanning a player will only apply on the server where the comman
 
 ## Live Stats Refresh Seconds
 
-## Live Stats REfresh Current Game Seconds
+## Live Stats Refresh Current Game Seconds
 
 ## Windows Store Players
 
