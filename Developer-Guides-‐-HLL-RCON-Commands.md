@@ -3,7 +3,10 @@
 
 > [!WARNING]  
 > This page has not been updated since major CRCON and game server releases.  
-> Some of the informations mentioned here are probably no longer valid.
+> Some of the informations mentioned here are probably no longer valid.  
+> 
+> The page where these infos came from *may* be more up-to-date :  
+> https://gist.github.com/timraay/5634d85eab552b5dfafb9fd61273dc52
 
 # Table of Contents
 - [Table of Contents](#table-of-contents)
