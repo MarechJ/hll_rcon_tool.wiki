@@ -106,7 +106,7 @@ Available conditions : `player_count`, `online_mods`, `ingame_mods`, `current_ma
 ```
 
 ## Describe Words
-Entering these in chat will send a message describing all the available and enabled RCON Chat command.
+Entering one of these in chat will send a message describing all the available and enabled RCON Chat commands.
 ```json
   "describe_words": [
     "!commands"
