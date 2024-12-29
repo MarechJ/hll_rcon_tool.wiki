@@ -90,17 +90,17 @@ Adds a header and a footer text to any ingame message that is sent to the player
 
 ### "enabled"
 ```json
-    "enabled": true,
+    "enabled": false,
 ```
 
 ### "message_header"
 Disabled : `""`
 ```json
-    "message_header": "",
+    "message_header": "A message header",
 ```
 
 ### "message_footer"
 Disabled : `""`
 ```json
-    "message_footer": "Les Vieux Loups : discord.gg/teamlvl"
+    "message_footer": "A message footer"
 ```
