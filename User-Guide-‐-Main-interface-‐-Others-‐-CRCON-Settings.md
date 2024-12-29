@@ -49,7 +49,7 @@ The delay, in seconds, between each live game stats refresh
 ```
 
 ## Windows Store Players
-Allow or deny server entry to GamePass (Windows Store) users.
+This allows you to automatically action Windows Store (GamePass) players when they connect if your GSP is not updated to allow you to edit your `server.ini` file
 
 ### "enabled"
 ```json
@@ -68,7 +68,7 @@ The message that will be displayed on the kick screen.
 ```
 
 ### "audit_message"
-The message that will be sent in logs.
+The message sent to the discord audit log, `{name}`, `{player_id}` and `{action}` are valid message variables.
 ```json
     "audit_message": "GamePass player `{name} ({steam_id_64})` tried to enter the server. Action = {action}",
 ```
@@ -80,7 +80,7 @@ The kick author's name.
 ```
 
 ### "temp_ban_length_hours"
-The time the player will be banned.
+The length in hours if a player is temporarily banned.
 ```json
     "temp_ban_length_hours": 1
 ```
