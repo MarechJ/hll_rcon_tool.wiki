@@ -37,13 +37,16 @@ When it's off, unbanning a player will only apply on the server where the comman
 ```
 
 ## Live Stats Refresh Seconds
-The delay, in seconds, between each game stats refresh
+A stats refresh is quite intensive on CPU, disk I/O and bandwidth,  
+smaller machines should choose at the very least 30 seconds, if not 60 to 120.  
+The below is to compute live stats based on session (from the last connection) accross all games
 ```json
   "live_stats_refresh_seconds": 15,
 ```
 
 ## Live Stats Refresh Current Game Seconds
-The delay, in seconds, between each live game stats refresh
+The below is to compute live stats for the current game and starts at the begining of the game,  
+even if the player disconnect and reconnected multiple times, all his/her stats are counted.
 ```json
   "live_stats_refresh_current_game_seconds": 5,
 ```
