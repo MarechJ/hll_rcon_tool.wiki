@@ -6,6 +6,9 @@ You can run arbitrary RCON commands on chat messages
 These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's ID (Steam/GamePass).
 
 ## Parameters
+
+### Commands parameters
+
 Each command entry has 5 main parameters :  
 - the `words` that will trigger the command  
 - the command's `description`  
@@ -13,7 +16,7 @@ Each command entry has 5 main parameters :
 - the `enabled` status
 - the `conditions` that have to be met for the command to work
 
-### "words"
+#### "words"
 The word(s) the player has to enter in the chat to trigger the command.  
 They must start either with a `!` or a `@` sign.  
 ```json
@@ -23,14 +26,14 @@ They must start either with a `!` or a `@` sign.
       ],
 ```
 
-### "description"
+#### "description"
 A short description of what the command does.  
 It will be displayed in a message when the `describe_words` commands are entered.
 ```json
     "description": "Switch yourself in side",
 ```
 
-### "commands"
+#### "commands"
 Can hold a list of commands that should be executed (in an undefined order).  
 
 The syntax is the same as in autoSettings commands.  
@@ -39,7 +42,7 @@ See the API documentation (/api/get_api_documentation) for "auto_settings_capabl
 Parameter values can have context parameters replace.  
 Context parameters are things like `player_name` or `player_id` of the player issuing the command.
 
-#### Example : `switch` and its `player_name` parameter
+##### Example : `switch_player_now` API command and its `player_name` parameter
 ```json
         "commands": {
 
@@ -49,26 +52,27 @@ Context parameters are things like `player_name` or `player_id` of the player is
           },
 ```
 
-#### Example : `punish` and its `by`, `reason` and `player_name` parameters
+##### Example : `punish` API command and its `player_name`, `reason` and `by` parameters
 ```json
       "commands": {
 
         "punish": {
-          "by": "CRCON chat command",
+          "player_name": "{player_name}",
           "reason": "Fast redeploy",
-          "player_name": "{player_name}"
+          "by": "CRCON chat command"
+
         }
 
       },
 ```
 
-### "enabled"
+#### "enabled"
 Either `true`or `false`
 ```json
       "enabled": true,
 ```
 
-### "conditions"
+#### "conditions"
 The command(s) won't be executed if these aren't met.  
 You can have multiple conditions (each one must be met for the command to be executed).  
 Available conditions : `player_count`, `online_mods`, `ingame_mods`, `current_map`, `time_of_day`, `player_flags`, `player_id`.  
@@ -96,7 +100,7 @@ Available conditions : `player_count`, `online_mods`, `ingame_mods`, `current_ma
       },
 ```
 
-## Examples
+### Full examples
 
 ### Switch
 ```json
@@ -107,7 +111,6 @@ Available conditions : `player_count`, `online_mods`, `ingame_mods`, `current_ma
       "description": "Switch yourself in side",
       "commands": {
         "switch_player_now": {
-          "player_id": "{player_id}",
           "player_name": "{player_name}"
         }
       },
