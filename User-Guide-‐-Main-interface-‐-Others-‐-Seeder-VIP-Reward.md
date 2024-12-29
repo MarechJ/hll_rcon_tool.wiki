@@ -66,6 +66,7 @@ With a webhook :
 ## Player Announce Thresholds
 Having these number of players on the server will trigger a message in Discord.
 ![image](https://github.com/user-attachments/assets/e60d7f8e-8221-4582-960f-5cb38d8025d9)
+
 You can disable them using a blank list `[]`
 ```json
   "player_announce_thresholds": [
