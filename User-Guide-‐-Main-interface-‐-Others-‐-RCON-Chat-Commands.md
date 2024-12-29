@@ -113,7 +113,7 @@ Entering these in chat will send a message describing all the available and enab
   ]
 ```
 
-## Full example
+## Full example (3 RCON Chat Commands)
 
 ```json
 {
