@@ -13,5 +13,7 @@ Answer :
   ```  
   All should be up and running : 
   ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
-
+  
+  If all containers are up, check you're using the right url to access your CRCON.  
+  By default, it's located in `http://(your VPS IP):8010`
 ***
