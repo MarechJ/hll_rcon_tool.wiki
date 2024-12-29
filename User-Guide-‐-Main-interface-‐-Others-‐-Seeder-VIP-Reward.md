@@ -32,7 +32,7 @@ To disable :
 ## Language
 Entering a language identifier will allow to have the dates and times displayed in your locale format.  
 - Any one of these language codes should work : 'ar_JO', 'ar_DZ', 'de_DE', 'ru_RU', 'sv_SE', 'uk_UA', 'ar_EG', 'ar_MA', 'ja_JP', 'sk_SK', 'ar_BH', 'fr_FR', 'iw_IL', 'sl_SI', 'bn_BD', 'eu_ES', 'ar_AE', 'id_ID', 'ar_KW', 'ca_ES', 'ar_LY', 'it_IT', 'ar_SD', 'ar_SY', 'es_ES', 'ar_SA', 'pt_PT', 'zh_HK', 'da_DK', 'tlh_QS', 'ar_IQ', 'ko_KR', 'pl_PL', 'vi_VN', 'nl_NL', 'ar_OM', 'fa_IR', 'ar_TN', 'ar_LB', 'tr_TR', 'fi_FI', 'ar_QA', 'hu_HU', 'ar_YE', 'in_ID', 'nb_NO', 'zh_CN', 'el_GR', 'he_IL', 'pt_BR'  
-- Note there is no 'us_US' : you should define a `null` value if you want to select english (and derivatives) language.
+- Note there is no 'us_US', nor 'en_US' or 'en_EN' : you should define a `null` value if you want to select english (and derivatives) language.
 
 Default : `null` (english)
 ```json
