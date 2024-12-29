@@ -1,4 +1,58 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [RCON Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Chat-Commands)
 ***
 
-(TODO)
+Run arbitrary RCon commands on chat messages (@FlorianSW)
+You can now configure "RCon chat commands" which trigger specific RCon commands when a chat message is used
+These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's steam/MS Game Pass ID)
+Example commands are available in the respective configuragtion page of the Community RCon tool
+
+const RconChatCommandsNotes = `
+  {
+    "enabled": false,
+  
+    /* A list of commands, their trigger words, the rcon commands to execute and a description */
+    "command_words": [
+      {
+        /* Only ! or @ are valid command prefixes */
+        "words": [
+          "!switch",
+          "@switch"
+        ],
+        /* Can hold a list of commands that should be executed (in an undefined order). The syntax is the same as in AutoSettings commands. */
+        "commands": {
+          "switch_player_now": {
+            /* Parameters of the command to execute, see the API documentation (/api/get_api_documentation) for possible parameters */
+            /* Parameter values can have context parameters replace. Context parameters are things like player_name or player_id of the player issuing the command. */
+            "player_name": "{player_name}"
+          }
+        },
+        /* Whether the command is enabled or not (true == enabled) */
+        "enabled": false,
+        /* A short description of what the command does for the 'describe_words' commands */
+        "description": "Switch yourself in side"
+      },
+      {
+        "words": [
+          "!admin"
+        ],
+        "message": null,
+        "command": {
+          "add_admin": {
+            "role": "junior",
+            "player_id": "{player_id}",
+            "description": "{player_name}"
+          }
+        },
+        "enabled": false,
+        "description": "Add yourself to admin cam list"
+      }
+    ],
+    /* A list of commands that will send a description of all commands to the player */
+    "describe_words": [
+      "!help",
+      "@help"
+    ]
+  }
+  `
+
+(wip)
