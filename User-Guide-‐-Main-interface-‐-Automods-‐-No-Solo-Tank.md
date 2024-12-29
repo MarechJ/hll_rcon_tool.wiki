@@ -99,7 +99,7 @@ Default :
 
 Notes are the internal delay (in seconds) the automod will observe before doing anything.  
 It allows to give some time to the players who are trespassing a rule to stop doing it.  
-In this case : a player can create an armor squad and waiting for his mate(s) to enter it before being warned by the automod for being "solo".  
+In this case : a player can create an armor squad and wait for his mate(s) to enter it before being warned by the automod for being "solo".  
 
 ## "number_of_notes"
 Min : `0` (disabled)  
