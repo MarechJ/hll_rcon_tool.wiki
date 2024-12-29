@@ -32,10 +32,10 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   
   If one containers isn't up : 
     - try to relaunch CRCON : 
-    ```shell
-    cd /root/hll_rcon_tool
-    docker compose up -d --remove-orphans
-    ```  
+      ```shell
+      cd /root/hll_rcon_tool
+      docker compose up -d --remove-orphans
+      ```  
     Wait for one minute or two, then recheck for the containers statuses.
     - If one of them is still down or restarting in loop (check its uptime) :  
       Ask for this container's logs (choose the relevant command line) : 
