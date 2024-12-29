@@ -27,7 +27,7 @@ They must start either with a `!` or a `@` sign.
 A short description of what the command does.  
 It will be displayed in a message when the `describe_words` commands are entered.
 ```json
-    "description": "Switch yourself in side"
+    "description": "Switch yourself in side",
 ```
 
 ### "commands"
@@ -46,7 +46,7 @@ Context parameters are things like `player_name` or `player_id` of the player is
           "switch_player_now": {
             "player_name": "{player_name}"
 
-          }
+          },
 ```
 
 #### Example : `punish` and its `by`, `reason` and `player_name` parameters
