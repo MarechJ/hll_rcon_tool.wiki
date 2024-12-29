@@ -69,7 +69,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
         You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
 
 ***
-### CRCON doesn't start
+### *CRCON doesn't start*
 
 - First check you have pulled the correct Docker containers images and restart :  
   You'll find the current version numbers on the [Releases](https://github.com/MarechJ/hll_rcon_tool/releases) page : 
@@ -81,5 +81,16 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   git fetch --tags
   git checkout v11.1.0
   docker compose pull
-  docker compose up -d
+  docker compose up -d --remove-orphans
   ```
+
+- If it still doesn't start, you may have a configuration error.
+
+  - `compose.yaml`
+    If you only manage one game server in CRCON, make sure you're using the right `compose.yaml` file version :
+    ```shell
+    cd /root/hll_rcon_tool
+    docker compose down
+    cp /root/hll_rcon_tool/docker-templates/one-server.yaml /root/hll_rcon_tool
+    docker compose up -d --remove-orphans
+    ```
