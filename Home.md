@@ -35,5 +35,5 @@ You're an SQL wizard ? Dreaming in Python ? Eating frontends at breakfast ?
 - Any code contribution to the main branch (or external tools) will be greatly appreciated !
 
 No coding skills ?
-- You can help to enhance the [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) or produce video tutorials !  
+- You can help to enhance this [Wiki](https://github.com/MarechJ/hll_rcon_tool/wiki/) or produce video tutorials !  
 - Translations are also very welcome : there are many people with no or limited English who use CRCON.
