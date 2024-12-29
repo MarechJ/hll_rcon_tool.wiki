@@ -101,5 +101,5 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
     docker compose down
     cp /root/hll_rcon_tool/docker-templates/ten-servers.yaml /root/hll_rcon_tool/compose.yaml
     ```  
-    - Edit `/root/hll_rcon_tool/compose.yaml`, following the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-if-you-want-to-manage-2-or-more-game-servers).  
+      - Edit `/root/hll_rcon_tool/compose.yaml`, following the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-if-you-want-to-manage-2-or-more-game-servers).  
   - `.env`  
