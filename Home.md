@@ -9,12 +9,12 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 ![Website](https://img.shields.io/website?down_color=red&up_color=orange&up_message=hllrcon.app&url=https%3A%2F%2Fhllrcon.app)
 ![Discord](https://img.shields.io/discord/685692524442026020?color=%237289da&label=discord)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
-![Contributors](https://img.shields.io/github/contributors/marechj/hll_rcon_tool)
-[![README zh](https://shields.io/badge/中文文档-8A2BE2)](README.zh.md)  
+![Contributors](https://img.shields.io/github/contributors/marechj/hll_rcon_tool)  
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/marechj/hll_rcon_tool)
 ![Docker Cloud Automated build](https://img.shields.io/docker/automated/cericmathey/hll_rcon_tool)
 ![Docker Cloud Build Status](https://img.shields.io/docker/image-size/cericmathey/hll_rcon_tool)
-![Docker Pulls](https://img.shields.io/docker/pulls/cericmathey/hll_rcon_tool)
+![Docker Pulls](https://img.shields.io/docker/pulls/cericmathey/hll_rcon_tool)  
+[![README zh](https://shields.io/badge/中文文档-8A2BE2)](README.zh.md)  
 
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
