@@ -42,4 +42,22 @@ When it's off, unbanning a player will only apply on the server where the comman
 
 ## Windows Store Players
 
+### "enabled"
+
+### "action"
+
+### "player_message"
+
+### "audit_message"
+
+### "audit_message_author"
+
+### "temp_ban_length_hours"
+
 ## Message Enhancements
+
+### "enabled"
+
+### "message_header"
+
+### "message_footer"
