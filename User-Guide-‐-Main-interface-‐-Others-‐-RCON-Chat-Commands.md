@@ -1,10 +1,67 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [RCON Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Chat-Commands)
 ***
 
-Run arbitrary RCon commands on chat messages (@FlorianSW)
-You can now configure "RCon chat commands" which trigger specific RCon commands when a chat message is used
-These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's steam/MS Game Pass ID)
-Example commands are available in the respective configuragtion page of the Community RCon tool
+You can run arbitrary RCON commands on chat messages
+
+These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's ID (Steam/GamePass).
+
+## Parameters
+Each command has 3 main parameters :
+
+### "words"
+The word(s) the player has to enter in the chat to trigger the command.  
+It must start either with a `!` or a `@` sign.  
+```json
+      "words": [
+        "!switch",
+        "@switch"
+      ],
+```
+
+### "description"
+
+### "commands"
+Can hold a list of commands that should be executed (in an undefined order).  
+
+The syntax is the same as in AutoSettings commands.  
+See the API documentation (/api/get_api_documentation) for "autosettings capable" commands and possible parameters.  
+
+Parameter values can have context parameters replace.  
+Context parameters are things like `player_name` or `player_id` of the player issuing the command.
+
+```json
+```
+
+## Examples
+
+### Switch
+```json
+    {
+      "words": [
+        "!switch"
+      ],
+      "description": "Switch yourself in side",
+      "commands": {
+        "switch_player_now": {
+          "player_id": "{player_id}",
+          "player_name": "{player_name}"
+        }
+      },
+      "enabled": false,
+      "conditions": {
+        "player_flag": {
+          "flags": [
+            "👍"
+          ]
+        },
+        "player_count": {
+          "max": 49,
+          "min": 0
+        }
+      }
+    }
+```
+
 
 const RconChatCommandsNotes = `
   {
