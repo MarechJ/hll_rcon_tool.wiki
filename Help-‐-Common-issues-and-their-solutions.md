@@ -9,6 +9,7 @@
 > If so, you'll have to adapt the commands below accordingly.
 
 ***
+# Summary
 
 [I can't get into admin panel, CRCON returns a "CSRF" error](#i-cant-get-into-admin-panel-crcon-returns-a-csrf-error)  
 [I can't get into the CRCON interface at all](#i-cant-get-into-the-crcon-interface-at-all)
