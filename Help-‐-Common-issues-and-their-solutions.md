@@ -103,7 +103,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
       cp /root/hll_rcon_tool/docker-templates/ten-servers.yaml /root/hll_rcon_tool/compose.yaml
       ```  
       Edit `/root/hll_rcon_tool/compose.yaml`, following the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-if-you-want-to-manage-2-or-more-game-servers).  
-      Basically, it's just deleting the unused servers parts.  
+      Basically, it's just about deleting the unused servers parts.  
       You don't have to enter any information.  
   
   - `.env`  
@@ -122,3 +122,9 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   docker compose down
   docker compose up -d --remove-orphans
   ```
+
+  If it still doesn't start,  
+  ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
+  Don't forget to say you've already been through these diagnosis steps.
+
+***
