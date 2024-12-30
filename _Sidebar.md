@@ -74,17 +74,22 @@
 
 ## Additional Setup
 
+### Installation
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration)
 * [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Update-or-downgrade)
 * [Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup)
+* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Automated-backup)
+* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
+* [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools)
+
+### Moving/changing servers
 * [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Replace-the-game-server-managed-in-CRCON)
 * [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON)
-* [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Automated-backup)
+
+### Login issues
 * [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Password-change)
 * [Database ‐ Get Superuser status](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Get-Superuser-status)
-* [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
-* [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools)
 
 ## Specific server providers setups
 
