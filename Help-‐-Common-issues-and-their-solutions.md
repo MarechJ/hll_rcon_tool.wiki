@@ -104,7 +104,8 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
       ```  
       Edit `/root/hll_rcon_tool/compose.yaml`, following the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-if-you-want-to-manage-2-or-more-game-servers).  
       Basically, it's just deleting the unused servers parts.  
-      You don't have to enter any information.
+      You don't have to enter any information.  
+  
   - `.env`  
     This is the main configuration file where CRCON finds the Game server's RCON IP and credentials.  
     Check the paramters values you've entered are correct, as described in the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env).  
