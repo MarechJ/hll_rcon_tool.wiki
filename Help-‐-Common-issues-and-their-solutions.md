@@ -207,5 +207,5 @@ These commands will allow to create a new "superuser"
     ```
     python rconweb/manage.p createsuperuser
     ```  
-    You'll get some prompts asking for a username, an e-mail address (can be left blank) and a password (2 times).
+    You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
 ***
