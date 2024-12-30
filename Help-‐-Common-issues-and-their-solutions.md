@@ -183,6 +183,7 @@ this user will then be able to administrate other users in the [Admin panel](htt
 
 (Change `yourusername` to an existing `username` account in the following command)
 ```
+cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
 ```
 
