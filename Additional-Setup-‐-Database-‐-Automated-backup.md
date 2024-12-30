@@ -4,11 +4,11 @@
 This relies on [prodrigestivill's Github repository](https://github.com/prodrigestivill/docker-postgres-backup-local).
 
 ## PostgreSQL Backup via pgbackup Docker Container
-The following example uses a docker container to dump the CRCON PostgreSQL database to a folder, which can then be backed up manually or via a server backup or snapshot from your server provider.
+The following example uses a Docker container to dump the CRCON PostgreSQL database to a folder, which can then be backed up manually or via a server backup or snapshot from your server provider.
 
-### Important Notes
-* You can create a new docker container for this function or you can add it to your CRCON `compose.yaml`
-* Ensure this service definition includes the `common` network, so it can connect to the `postgres` Docker container.
+### Important notes
+* You can create a new Docker container for this function or you can add it to your CRCON `compose.yaml`
+* Ensure this service definition includes the `common` network, so it can connect to the CRCON `postgres` Docker container.
 
 ### Add this to your `compose.yaml`
 ```
