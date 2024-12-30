@@ -48,10 +48,10 @@ You also can download the [latest zip release](https://github.com/MarechJ/hll_rc
 - on Github's Releases Tags page <https://github.com/MarechJ/hll_rcon_tool/tags>
 
 ### 2. Edit your `.env` file and change `TAGGED_VERSION` from `latest` to a specific tagged release  
-(it **must** match the release tag on Docker hub):
+(it **must** match the release tag you've find either on Docker hub or Github):
 
 ```Dotenv
-TAGGED_VERSION=10.3.0
+TAGGED_VERSION=v10.3.0
 ```
 
 ### 3. Restart
