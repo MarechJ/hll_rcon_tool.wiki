@@ -106,3 +106,11 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
       Basically, it's just deleting the unused servers parts.  
       You don't have to enter any information.
   - `.env`  
+    This is the main configuration file where CRCON finds the Game server's RCON IP and credentials.  
+    Check the paramters values you've entered are correct, as described in the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env).  
+    - If you've set a `HLL_DB_PASSWORD=` value : do NOT change it !
+    - If you've set a `RCONWEB_API_SECRET=` value : do NOT change it !
+    - Double check the IP in `HLL_HOST=`
+    - Double check the port in `HLL_PORT=`
+    - Double check the password in `HLL_PASSWORD=`
+    - ... repeat process for server #2, #3, etc if you manage more than one game server.
