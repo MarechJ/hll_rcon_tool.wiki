@@ -114,3 +114,9 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
     - Double check the port in `HLL_PORT=`
     - Double check the password in `HLL_PASSWORD=`
     - ... repeat process for server #2, #3, etc if you manage more than one game server.
+
+  Now you're sure about these two files, try to restart CRCON :
+  ```shell
+  docker compose down
+  docker compose up -d --remove-orphans
+  ```
