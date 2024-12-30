@@ -129,3 +129,6 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   Don't forget to say you've already been through these diagnosis steps.
 
 ***
+I can't update CRCON : I get an error when I enter the `git checkout` command
+
+***
