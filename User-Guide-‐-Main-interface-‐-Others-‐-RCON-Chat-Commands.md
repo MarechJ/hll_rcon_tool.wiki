@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [RCON Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Chat-Commands)
 ***
 
-You can run any arbitrary "auto_settings_capable" RCON commands on chat messages.  
+You can run any arbitrary "auto_settings_capable" RCON command on chat messages.  
 These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's ID (Steam/GamePass).
 
 See the API documentation (/api/get_api_documentation) for "auto_settings_capable" commands and their available parameters.  
