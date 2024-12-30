@@ -108,11 +108,11 @@ docker compose up -d
 
 ### 9. Change the `server_url` parameter in CRCON's settings
 
-Enter your new VPS IP in CRCON's settings, as described in the [installation]([CSR](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#7-csrf-setup-required) guide.
+Enter your new VPS IP in CRCON's settings, as described in the [installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#7-csrf-setup-required) guide.
 
 ### 10 (optional). Change urls in Scorebot config
 
-Enter your new VPS IP in [Scorebot's settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Scorebot) :
+Enter your new VPS IP in [Scorebot's settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot) :
 - `base_api_url`
 - `base_scoreboard_url`
 
