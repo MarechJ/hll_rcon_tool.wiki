@@ -21,7 +21,7 @@
 - [I've updated CRCON following the official procedure, but its version remains the same](#ive-updated-crcon-following-the-official-procedure-but-its-version-remains-the-same)
 
 #### Managing users
-- I lost/don't have access to the admin panel
+- [I lost/don't have access to the admin panel](#i-lostdont-have-access-to-the-admin-panel)
 
 ***
 ### *I can't get into admin panel, CRCON returns a "CSRF" error*
