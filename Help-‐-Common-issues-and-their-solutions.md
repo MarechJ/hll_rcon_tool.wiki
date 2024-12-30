@@ -218,7 +218,7 @@ These commands will allow to create a new "superuser"
 You changed the PostgreSQL database password in `.env` while the database has already been used ?  
 Now your CRCON can't access it anymore, as the database container still expects the "old" password.
 
-This command can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
+This commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
 
 :warning: Prohibited characters for `HLL_DB_PASSWORD=`: any space or `%`
 
@@ -231,3 +231,16 @@ docker compose up -d --remove-orphans
 
 ***
 ### *I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore*
+
+The `RCONWEB_API_SECRET=` parameter value is used to scramble the users passwords before storing them in the database.
+
+Changing it after having the users accounts created will invalidate existing passwords.
+
+You have two choices to get out of this situation :  
+- put the previous (working) `RCONWEB_API_SECRET=` value back
+- recreate users accounts
+
+Recreating users accounts will require you to log into the CRCON admin panel.  
+As you don't have any valid "superuser" account anymore, you'll have to create a new one using [this procedure](#create-a-new-superuser-account).
+
+***
