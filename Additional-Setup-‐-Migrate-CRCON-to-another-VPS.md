@@ -36,7 +36,7 @@ Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rco
 Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
 ```
 cd /root/hll_rcon_tool
-docker compose stop
+docker compose down
 ```
 Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
