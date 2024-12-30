@@ -118,7 +118,7 @@ docker compose down
 docker compose up -d --remove-orphans
 ```
 
-Follow the [README steps #6 and #7](https://github.com/MarechJ/hll_rcon_tool/#6-prepare-to-configure-users) to configure the `server_url` parameter for the second server.
+Follow [this installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#7-csrf-setup-required) to configure the `server_url` parameter for the second server.
 
 You may also have to configure Scorebot's settings for the 2nd server if you intend to use it.
 
