@@ -3,7 +3,7 @@
 
 Pull requests are always welcome ! It can be a bit tricky setting up a local environment and it is hard to contribute without having a HLL game server to connect to (and it's impossible to host one yourself, as T17 won't release the server files).
 
-### Overview / Project Structure
+# Overview / Project Structure
 
 The project is split up into several main components :
 
@@ -23,7 +23,7 @@ The project is split up into several main components :
 It is intended to be run using Docker and `docker compose`.  
 Each CRCON install can manage multiple game servers, and each game server (server 1, server 2, etc.) has its own set of images (backend_1, frontend_1, supervisor_1, etc.).
 
-#### `rcon` package
+## `rcon` package
 
 The `rcon` package relies on several core classes.
 
@@ -39,13 +39,13 @@ The `rcon` package relies on several core classes.
 
 The `rcon` package also contains the implementation of most of CRCNs features, if you're not sure how something works, identify which API endpoint is doing the action, look in the URL routing in `rconweb` and you can see what parts of `rcon` are imported.
 
-#### `rconweb`
+## `rconweb`
 
 The `rconweb` package is a Django web app that actually exposes all of the URL endpoints and imports from `rcon` as needed when interacting with the game server versus the local CRCON backend (`redis`, `postgres`, etc.).
 
 Some endpoints are explicitly exposed, but some (`Rcon` methods) are implicitly exposed (`rconweb.api.views.expose_api_endpoint`).
 
-#### `supervisord`
+## `supervisord`
 
 Due to the fact that Python is notoriously [single threaded](https://stackoverflow.com/questions/1294382/what-is-the-global-interpreter-lock-gil-in-cpython), some core parts of CRCON have been broken out into services that run in their own Python interpreter, so they can take advantage of multiple cores/threads on the system.  
 This also enables faster network access since each individual network request (to the game server, steam API, Discord, etc.) blocks until completion.
@@ -54,7 +54,7 @@ Other portions are optional services and have been split so users have more cont
 
 The services are managed by [supervisord](http://supervisord.org/) and run inside of their own (`supervisor`) container.
 
-#### `redis`
+## `redis`
 
 [Redis](https://redis.io/) is used for two reasons in CRCON, caching and interprocess communication.
 
@@ -66,11 +66,11 @@ This also condenses requests that occur almost simultaneously to be reduced to a
 
 Many portions of CRCON run in their own separate Python interpreter instances with their own section of memory, but by caching results with redis, we can communicate back and forth between interpreter instances. This is used both explicitly with `rq` to run tasks (such as recording game stats to the database, or bulk VIP uploads) and implicitly when something caches function results in redis and is accessed elsewhere.
 
-#### `postgres`
+## `postgres`
 
 CRCON uses postgres 12 with a default configuration.
 
-### Running a local/development instance
+# Running a local/development instance
 
 To run a local instance of CRCON without using the Docker images requires you to do some manual set up.
 
@@ -87,7 +87,7 @@ pip install -r requirements.txt
 pip install -r requirements-dev.txt
 ```
 
-#### Set environment variables
+## Set environment variables
 
 You can use `dev.env` as a template for what variables need to be set, and after filling in the missing portions, from your shell:
 
@@ -116,7 +116,7 @@ export HLL_DB_HOST_PORT=5432
 export HLL_DB_URL=postgresql://${HLL_DB_USER}:${HLL_DB_PASSWORD}@${HLL_DB_HOST}:${HLL_DB_HOST_PORT}/${HLL_DB_NAME}
 ```
 
-#### Running the development backend
+## Running the development backend
 
 Make sure you set all of the environment variables from the previous section(s).
 
@@ -190,7 +190,7 @@ You can now open your browser (or use any other tool like [Postman](https://www.
 
 Any changes to the files in `rcon/` or `rconweb/` will cause the backend webserver to reload with the changes.
 
-#### Running the development frontend
+## Running the development frontend
 
 Once you have the development backend running, from another shell you can run the development frontend web server:
 
@@ -212,7 +212,7 @@ VITE v4.3.9  ready in 320 ms
 
 You can now open your browser (<http://localhost:3000/>) to use the frontend, any modifications to the frontend (javascript files) in `rcongui` will cause it to recompile/update.
 
-#### Running services
+## Running services
 
 Running the Django development web server **only** starts the backend web server which accepts HTTP requests, it won't start any of the services that would be started in a production environment.
 
@@ -231,7 +231,7 @@ PYTHONPATH=. ./manage.py log_recorder
 
 Those service are run by supervisor in the production setup, so if you want more info check `config/supervisor.conf`
 
-#### Running Tests
+## Running Tests
 
 Unfortunately at this moment in time the database needs to be running for the tests to run. The tables don't actually need to exist.
 
@@ -245,7 +245,7 @@ If you don't set `PYTHONPATH` you'll see errors similar to `ModuleNotFoundError:
 
 If you don't set `DEBUG` to a truthy value, you'll see errors about not being able to connect to redis.
 
-#### To test if your changes will work with the production setup, start the whole stack
+## To test if your changes will work with the production setup, start the whole stack
 
 This should be done from a **separate** shell without the environment variables set, or they'll override what is set in your `.env` file because of how Docker determines precedence and you won't be able to connect to `redis` or `postgres` properly.
 
@@ -258,6 +258,6 @@ docker compose up -d
 
 Now test on <http://localhost:8010>
 
-#### General notes
+## General notes
 
 If you have problems with dependancies or versions of python or nodejs, please refer to the respective Dockerfile that can act as a guide on how to setup a development environment.
