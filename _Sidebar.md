@@ -87,9 +87,6 @@
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Replace-the-game-server-managed-in-CRCON)
 * [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON)
 
-### Login issues
-* [Database ‐ Password change](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Password-change)
-
 ## Specific server providers setups
 
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
