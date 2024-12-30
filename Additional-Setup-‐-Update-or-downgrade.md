@@ -23,8 +23,10 @@ If you are updating from an older version, you should review the announcements i
   git checkout v11.1.0
   ```
 > [!NOTE]
-> If you get `git` error messages, you have to resolve these before you can upgrade.
+> If you get `git` error messages, you have to resolve them to be allowed to upgrade.
 > (Unless you have been changing files, this should never happen).  
+> 
+> See this [Common issues question](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command).  
 >  ie, to restore the `rcon/hooks.py` file to its original version, use these commands :
 >  ```git restore rcon/hooks.py```
 
