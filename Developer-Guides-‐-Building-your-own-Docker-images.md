@@ -5,7 +5,7 @@ Docker images are hosted on [Docker Hub](https://hub.docker.com/r/cericmathey/hl
 
 ### Set environment variables
 
-If you don't already have a `.env` file created use `default.env` to make a template, otherwise the build will fail due to unset environment variables:
+If you don't already have a `.env` file created, use `default.env` to make a template, otherwise the build will fail due to unset environment variables:
 
 ```shell
 cp default.env .env
@@ -21,7 +21,7 @@ TAGGED_VERSION=
 
 ### Create a Docker Compose file
 
-Refer to the installation guide if you do not already have a `compose.yaml` file created.
+Refer to the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#4-create-a-docker-compose-file) if you do not already have a `compose.yaml` file created.
 
 ### Build the images
 
@@ -33,7 +33,7 @@ docker compose build
 
 ### Run it
 
-Once the images are built (which can take a considerable amount of time depending on your hardware specs), and once it's configured properly (see the installation part of this README), then simply enter this command to create the containers :
+Once the images are built (which can take a considerable amount of time depending on your hardware specs), and once it's configured properly (see the [installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env)), then simply enter this command to create the containers :
 
 ```shell
 docker compose up -d --remove-orphans
