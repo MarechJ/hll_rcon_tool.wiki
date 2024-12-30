@@ -51,7 +51,7 @@ You also can download the [latest zip release](https://github.com/MarechJ/hll_rc
 (it **must** match the release tag you've find either on Docker hub or Github):
 
 ```Dotenv
-TAGGED_VERSION=v10.3.0
+TAGGED_VERSION=v11.1.0
 ```
 
 ### 3. Restart
