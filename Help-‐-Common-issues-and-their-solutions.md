@@ -124,7 +124,7 @@
   docker compose up -d --remove-orphans
   ```
 
-  If it still doesn't start,  
+  If CRCON still doesn't start,  
   ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
   Don't forget to say you've already been through these diagnosis steps.
 
