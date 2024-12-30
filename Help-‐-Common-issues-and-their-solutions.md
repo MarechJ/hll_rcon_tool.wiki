@@ -144,6 +144,8 @@ cp rcon/hooks.py rcon/hooks.py.old
 git restore rcon/hooks.py
 ```
 
-Now you can retry the `git checkout` command and, as long as you've restored all the modified files to their original version, it should not complain anymore.
+Now you can retry the `git checkout` command and, as long as you've restored all the modified files to their original versions, it should not complain anymore.
+
+You may now redo the modifications you previoulsy made in the files.
 
 ***
