@@ -9,7 +9,7 @@ https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
 
 1. Enable Developer Mode in Discord User Settings.
 2. Right-click on username and copy the ID.
-3. Right-click on role and copy the ID.
+3. Click on username, then right-click on any role and copy the ID.
 
 https://github.com/user-attachments/assets/bb285bb0-2780-4177-bc7e-0c217d058c39
 
