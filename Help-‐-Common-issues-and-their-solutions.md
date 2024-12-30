@@ -47,6 +47,7 @@
     - try to relaunch CRCON : 
       ```shell
       cd /root/hll_rcon_tool
+      docker compose down
       docker compose up -d --remove-orphans
       ```  
       Wait for one minute or two, then recheck for the containers statuses.
@@ -82,6 +83,7 @@
   git fetch --tags
   git checkout v11.1.0
   docker compose pull
+  docker compose down
   docker compose up -d --remove-orphans
   ```
 
