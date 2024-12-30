@@ -10,7 +10,7 @@ Making a copy of a running CRCON's folder **WILL** lead to data loss.
 You could even get a backup containing a corrupted database.
 
 > [!NOTE]
-> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#installing-crcon).  
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
 Adapt the commands given below if necessary.
 
 ## 1. Enter an SSH session on your VPS
