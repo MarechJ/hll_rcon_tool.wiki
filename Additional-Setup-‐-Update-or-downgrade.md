@@ -19,7 +19,7 @@ If you are updating from an older version, you should review the announcements i
 
   You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page  
   ```shell
-  git checkout v10.4.0
+  git checkout v11.1.0
   ```
 > [!NOTE]
 > If you get `git` error messages, you have to resolve these before you can upgrade.
