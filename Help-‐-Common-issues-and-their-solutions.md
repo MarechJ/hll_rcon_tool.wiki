@@ -111,9 +111,9 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
     Check the parameters values you've entered are correct, as described in the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env).  
     - If you've set a `HLL_DB_PASSWORD=` value : do NOT change it !
     - If you've set a `RCONWEB_API_SECRET=` value : do NOT change it !
-    - Double check the IP in `HLL_HOST=`
-    - Double check the port in `HLL_PORT=`
-    - Double check the password in `HLL_PASSWORD=`
+    - Double check the RCON IP in `HLL_HOST=`
+    - Double check the RCON port in `HLL_PORT=`
+    - Double check the RCON password in `HLL_PASSWORD=`
     - ... repeat process for server #2, #3, etc if you manage more than one game server.
 
   Now you're sure about these two files, try to restart CRCON :
