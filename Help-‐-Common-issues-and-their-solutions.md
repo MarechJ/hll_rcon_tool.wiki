@@ -19,7 +19,7 @@
 #### Updating
 - [I can't update CRCON : I get an error when I enter the `git checkout` command](#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command)
 - [I've updated CRCON following the official procedure, but its version remains the same](#ive-updated-crcon-following-the-official-procedure-but-its-version-remains-the-same)
-- [I've changed the `HLL_DB_PASSWORD=` in the `.env`, now CRCON doesn't start](#ive-changed-the-hll_db_password-in-the-env-now-crcon-doesnt-start)
+- [I've changed the `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start](#ive-changed-the-hll_db_password-in-the-env-file-now-crcon-doesnt-start)
 
 #### Managing users
 - [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
@@ -211,4 +211,4 @@ These commands will allow to create a new "superuser"
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
 
 ***
-### *I've changed the `HLL_DB_PASSWORD=` in the `.env`, now CRCON doesn't start*
+### *I've changed the `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start*
