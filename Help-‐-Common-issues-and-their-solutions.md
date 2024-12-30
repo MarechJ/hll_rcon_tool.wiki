@@ -74,7 +74,7 @@
 ### *CRCON doesn't start*
 
 - First check you have pulled the correct Docker containers images and restart :  
-  You'll find the current version numbers on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page : 
+  You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page : 
   
   ![image](https://github.com/user-attachments/assets/f753398a-6e23-4339-97b2-a3a5f3058224)
   
