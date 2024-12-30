@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Specific server providers setups / [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
 ***
 
-Public IPs vs Elastic IPs
+# Public IPs vs Elastic IPs
 
 When deploying an AWS instance, by default you will be provided a public IP address from a pool of available IPs.  
 If you stop your instance, this public IP address will be released and a new IP will be provided the next time you'll start it.  
