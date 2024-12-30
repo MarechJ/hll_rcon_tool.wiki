@@ -154,4 +154,10 @@ You may now redo the modifications you previoulsy made in the files.
 ***
 ### *I've updated CRCON following the official procedure, but its version remains the same*
 
+Check your `.env`file for the `TAGGED_VERSION=` parameter value.  
+It should read `TAGGED_VERSION=latest`.  
+If you have any other string than `latest` after the `=` sign, change it to `latest`.
+
+Then redo the official update procedure.
+
 ***
