@@ -21,7 +21,7 @@
 - [I've updated CRCON following the official procedure, but its version remains the same](#ive-updated-crcon-following-the-official-procedure-but-its-version-remains-the-same)
 
 #### Managing users
-- [I lost/don't have access to the admin panel](#i-lostdont-have-access-to-the-admin-panel)
+- [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
 
 ***
 ### *I can't get into admin panel, CRCON returns a "CSRF" error*
@@ -170,7 +170,7 @@ If you have any other string than `latest` after the `=` sign, change it to `lat
 Then redo the official update procedure.
 
 ***
-### *I lost/don't have access to the admin panel*
+### *I have lost/don't have access to the admin panel*
 
 You lost your only "superuser" account's password ?  
 The only "superuser" is missing ?
