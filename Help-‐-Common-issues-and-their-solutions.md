@@ -14,7 +14,7 @@
 - [I can't get into admin panel, CRCON returns a "CSRF" error](#i-cant-get-into-admin-panel-crcon-returns-a-csrf-error)  
 - [I can't get into the CRCON interface at all](#i-cant-get-into-the-crcon-interface-at-all)
 - [CRCON doesn't start](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start)
-- I can't update CRCON : I get an error when I enter the `git checkout` command
+- [I can't update CRCON : I get an error when I enter the `git checkout` command](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command)
 
 ***
 ### *I can't get into admin panel, CRCON returns a "CSRF" error*
