@@ -14,7 +14,7 @@ You could even get a backup containing a corrupted database.
 Adapt the commands given below if necessary.
 
 ## 1. Enter an SSH session on your VPS
-[See Installation step #1](https://github.com/MarechJ/hll_rcon_tool/wiki/Installation#1-login-to-your-vps-server-via-ssh)
+[See Installation step #1](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#1-login-to-your-vps-server-via-ssh)
 
 ## 2. Stop the CRCON Docker containers
 ```shell
