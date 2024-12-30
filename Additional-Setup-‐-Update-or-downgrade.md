@@ -17,7 +17,7 @@ If you are updating from an older version, you should review the announcements i
 
 - Check out a tagged release
 
-  You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags)  
+  You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page  
   ```shell
   git checkout v10.4.0
   ```
