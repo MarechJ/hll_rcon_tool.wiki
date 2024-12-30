@@ -241,6 +241,6 @@ You have two choices to get out of this situation :
 - recreate users accounts
 
 Recreating users accounts will require you to log into the CRCON admin panel.  
-As you don't have any valid "superuser" account anymore, you won't be able to log in until you create a new "superuser" using [this procedure](#create-a-new-superuser-account).
+As you can't use any existing "superuser" account anymore, you won't be able to log in until you create a new "superuser" using [this procedure](#create-a-new-superuser-account).
 
 ***
