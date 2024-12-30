@@ -42,7 +42,7 @@ docker compose up -d --remove-orphans
 CRCON's files aren't very large, but its database could grow to several GBs as it has been running for weeks/monthes/years.  
 So you may want to compress the backup folder, either to minimize the storage space it occupies, or to send a copy of it to another server or your personal computer.
 
--> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating#3-create-an-archive-of-crcon-folder) steps.  
+-> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS) steps.  
 > [!WARNING]
 > Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup_XXXX-XX-XX`).
 
