@@ -222,5 +222,7 @@ This command can change the database password to match the one you've set for `H
 
 ```shell
 cd /root/hll_rcon_tool
+docker compose down
 docker compose exec -it postgres psql -U rcon -c "ALTER USER rcon WITH PASSWORD 'YourNewPassword';"
+docker compose up -d --remove-orphans
 ```
