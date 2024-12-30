@@ -131,7 +131,7 @@
 ***
 ### *I can't update CRCON : I get an error when I enter the `git checkout` command*
 
-You may have modified a file that needs to be updated.  
+You may have modified one or more files that need to be updated.  
 As it doesn't want you to loose your modified files, Git refuses to replace them with the newer official versions.  
 
 If you have modified these files for a reason, you'll have to make a backup of them (so you'll keep your modifications handy if you want to redo them in the new file).
