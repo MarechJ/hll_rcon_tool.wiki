@@ -2,7 +2,7 @@
 ***
 
 # Setting up Traefik
-This needs to be written up but here's quick guide.
+This needs to be written up but here's a quick guide.
 
 ## 1. Create Traefik Docker Instance
 Create a directory called traefik and create a file called `compose.yaml`
