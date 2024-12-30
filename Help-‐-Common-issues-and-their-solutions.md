@@ -72,7 +72,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
 ### *CRCON doesn't start*
 
 - First check you have pulled the correct Docker containers images and restart :  
-  You'll find the current version numbers on the Releases [Tags](![image](https://github.com/user-attachments/assets/8fc35239-fc83-4cd7-834b-528106fe8eb6)) page : 
+  You'll find the current version numbers on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page : 
   
   ![image](https://github.com/user-attachments/assets/f753398a-6e23-4339-97b2-a3a5f3058224)
   
