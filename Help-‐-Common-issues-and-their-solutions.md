@@ -20,6 +20,9 @@
 - [I can't update CRCON : I get an error when I enter the `git checkout` command](#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command)
 - [I've updated CRCON following the official procedure, but its version remains the same](#ive-updated-crcon-following-the-official-procedure-but-its-version-remains-the-same)
 
+#### Managing users
+- I lost/don't have access to the admin panel
+
 ***
 ### *I can't get into admin panel, CRCON returns a "CSRF" error*
 
@@ -165,5 +168,41 @@ TAGGED_VERSION=latest
 If you have any other string than `latest` after the `=` sign, change it to `latest`.
 
 Then redo the official update procedure.
+
+***
+### *I lost/don't have access to the admin panel*
+
+You lost your only "superuser" account's password ?  
+The only "superuser" is missing ?
+
+-> You can get "superuser" status or create a new "superuser" account.
+
+#### Get "superuser" status
+This command will enable "Superuser" status on any existing "normal" CRCON account,  
+this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
+
+(Change `yourusername` to an existing `username` account in the following command)
+```
+docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
+```
+
+#### Create a new "superuser" account
+These commands will allow to create a new "superuser"
+
+1. Get the backend container instance name  
+  ```shell
+  cd /root/hll_rcon_tool
+  docker ps
+  ```  
+  -> you'll usually find this : `hll_rcon_tool-backend_1-1`
+2. Enter backend container bash
+  (adapt the command if your container has another name)  
+  ```shell
+  docker exec -it hll_rcon_tool-backend_1-1 bash
+  ```
+3. Create a new "superuser"
+  ```
+  python rconweb/manage.p createsuperuser
+  ```
 
 ***
