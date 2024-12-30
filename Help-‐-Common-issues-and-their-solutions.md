@@ -196,12 +196,12 @@ These commands will allow to create a new "superuser"
   docker ps
   ```  
   -> you'll usually find this : `hll_rcon_tool-backend_1-1`  
-2. Enter backend container bash
+2. Enter backend container bash  
   (adapt the command if your container has another name)  
   ```shell
   docker exec -it hll_rcon_tool-backend_1-1 bash
   ```  
-3. Create a new "superuser"
+3. Create a new "superuser"  
   ```
   python rconweb/manage.p createsuperuser
   ```
