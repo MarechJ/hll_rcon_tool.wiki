@@ -191,21 +191,21 @@ docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superu
 These commands will allow to create a new "superuser"
 
 1. Get the backend container instance name  
-  ```shell
-  cd /root/hll_rcon_tool
-  docker ps
-  ```  
-  -> you'll usually find this : `hll_rcon_tool-backend_1-1`  
+    ```shell
+    cd /root/hll_rcon_tool
+    docker ps
+    ```  
+    -> you'll usually find this : `hll_rcon_tool-backend_1-1`  
 
 2. Enter backend container bash  
-  (adapt the command if your container has another name)  
-  ```shell
-  docker exec -it hll_rcon_tool-backend_1-1 bash
-  ```  
+    (adapt the command if your container has another name)  
+    ```shell
+    docker exec -it hll_rcon_tool-backend_1-1 bash
+    ```  
 
 3. Create a new "superuser"  
-  ```
-  python rconweb/manage.p createsuperuser
-  ```
+    ```
+    python rconweb/manage.p createsuperuser
+    ```
 
 ***
