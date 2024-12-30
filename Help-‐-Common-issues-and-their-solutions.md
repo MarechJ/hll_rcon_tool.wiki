@@ -84,7 +84,8 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
   docker compose up -d --remove-orphans
   ```
 
-- If it still doesn't start, you may have a configuration error.
+- If it still doesn't start, you may have a configuration error.  
+  We'll have to check two files.
 
   - `compose.yaml`  
     - If you only manage one game server in CRCON,  
