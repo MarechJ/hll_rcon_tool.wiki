@@ -118,6 +118,7 @@ You missed the [step #7 of the installation procedure](https://github.com/Marech
 
   Now you're sure about these two files, try to restart CRCON :
   ```shell
+  cd /root/hll_rcon_tool
   docker compose down
   docker compose up -d --remove-orphans
   ```
