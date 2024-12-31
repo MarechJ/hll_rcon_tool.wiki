@@ -28,7 +28,7 @@
 Autosettings contains a set of parameters and commands that will be automatically applied when defined conditions are met.
 
 You can control almost every feature of CRCON through autosettings.  
-If you use the `api/get_api_documentation` endpoint the `auto_settings_capable` field will show you if you can use it or not.
+Any `auto_settings_capable` settings on the `api/get_api_documentation` endpoint can be used.
 
 This lets you do awesome things like enabling or disabling something such as the seeding automod based off of time of day.
 
