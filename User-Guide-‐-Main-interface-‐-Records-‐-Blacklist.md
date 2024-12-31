@@ -33,7 +33,7 @@ Setting the blacklist on `Kick Only` allows him to get the message each time he 
 As a drawback, the player will occupy a queue slot on each try.
 
 > [!WARNING]  
-> Any method besides `ban immediately` will allow a player to connect and play if your CRCON is not running, so if this is a concern to you, you should choose `ban immediately`.
+> Any method besides `Ban Immediately` will allow a player to connect and play if your CRCON is not running, so if this is a concern to you, you should choose `Ban Immediately`.
 
 #### Kick Only
 
