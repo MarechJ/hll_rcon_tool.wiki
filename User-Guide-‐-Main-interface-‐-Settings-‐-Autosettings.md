@@ -27,15 +27,18 @@
 
 Autosettings contains a set of parameters and commands that will be automatically applied when defined conditions are met.
 
-They're able to change almost any setting in CRCON.  
-(You can see the "auto_settings_capable" endpoints on the `/api/get_api_documentation` endpoint).
+You can control almost every feature of CRCON through autosettings.  
+If you use the `api/get_api_documentation` endpoint the `auto_settings_capable` field will show you if you can use it or not.
 
-If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#manage-services), autosettings will always have the precedence over whatever you've manually set in the main [Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings) page.
+This lets you do awesome things like enabling or disabling something such as the seeding automod based off of time of day.
 
-They're stored as a unique text string that must obey the JSON syntax.  
-As the text could be quite large, we advise you use a JSON syntax verifier when editing it.  
-For example : [https://jsonlint.com/](https://jsonlint.com/).  
-The CRCON interface won't let you save your autosettings if they contain any syntax error.
+If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services), autosettings will always have the precedence over whatever you've manually set in the different settings pages.
+
+> [!NOTE]  
+> They're stored as a unique text string that must obey the JSON syntax.  
+> As the text could be quite large, we advise you use a JSON syntax verifier when editing it.  
+> For example : [https://jsonlint.com/](https://jsonlint.com/).  
+> The CRCON interface won't let you save your autosettings if they contain any syntax error.
 
 ## Main structure
 
@@ -65,7 +68,7 @@ Note : if the same command is present in different met conditions, the last occu
 
 Here you can define the default parameters settings that will be applied on your game server.
 
-We usually find here the main [server parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/Settings-%E2%80%90-Settings#server-parameters) values that should be applied at all time :
+We usually find here the main [General settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) parameters values that should be applied at all time :
 - Max queue length ;
 - Auto balance enabled ;
 - Autobalance threshold ;
