@@ -1,4 +1,4 @@
-## HLL Community RCON Wiki
+# HLL Community RCON Wiki
 
 * [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
 
