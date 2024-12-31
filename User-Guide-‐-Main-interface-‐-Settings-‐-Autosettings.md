@@ -30,9 +30,10 @@ Autosettings contains a set of parameters and commands that will be automaticall
 You can control almost every feature of CRCON through autosettings.  
 Any `auto_settings_capable` command on the `api/get_api_documentation` endpoint can be used.
 
-This lets you do awesome things like enabling or disabling something such as the seeding automod based off of time of day.
+This lets you do awesome things like enabling or disabling something (such as the seeding automod) during defined hours.
 
-If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services), autosettings will always have the precedence over whatever you've manually set in the different settings pages.
+> [!WARNING]  
+> If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services), autosettings will always have the precedence over whatever you've manually set in the different settings pages.
 
 > [!NOTE]  
 > Autosettings are stored as a unique text string that must obey the JSON syntax.  
