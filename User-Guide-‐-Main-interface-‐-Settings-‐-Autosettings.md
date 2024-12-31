@@ -39,7 +39,7 @@ This lets you do awesome things like enabling or disabling something (such as th
 > Autosettings are stored as a unique text string that must obey the JSON syntax.  
 > The CRCON interface won't let you save your autosettings if they contain any syntax error.  
 > 
-> If you want to manually edit them, we advise you use a JSON syntax verifier when editing it.  
+> If you want to manually edit them, we advise you use a JSON syntax verifier.  
 > For example : [https://jsonlint.com/](https://jsonlint.com/).
 
 ## Main structure
