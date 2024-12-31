@@ -35,7 +35,7 @@ This lets you do awesome things like enabling or disabling something such as the
 If enabled in [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services), autosettings will always have the precedence over whatever you've manually set in the different settings pages.
 
 > [!NOTE]  
-> They're stored as a unique text string that must obey the JSON syntax.  
+> Autosettings are stored as a unique text string that must obey the JSON syntax.  
 > As the text could be quite large, we advise you use a JSON syntax verifier when editing it.  
 > For example : [https://jsonlint.com/](https://jsonlint.com/).  
 > The CRCON interface won't let you save your autosettings if they contain any syntax error.
