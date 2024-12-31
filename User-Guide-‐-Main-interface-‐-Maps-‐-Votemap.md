@@ -5,7 +5,7 @@
 
 > [!NOTE]
 > The **ingame** votemap feature is only available on PC, as it relies on keyboard inputs in chat.  
-> Console servers owners can use [a third-party tool](https://discord.com/channels/685692524442026020/1323662598532497428) to enable votemap on Discord.
+> Console servers owners can still use [a third-party tool](https://discord.com/channels/685692524442026020/1323662598532497428) to enable votemap on Discord.
 
 Enabling votemap will allow your players to choose the next map to be played.
 
