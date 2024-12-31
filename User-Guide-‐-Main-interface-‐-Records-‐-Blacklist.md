@@ -3,9 +3,11 @@
 
 ![image](https://github.com/user-attachments/assets/e10a7c7a-fe98-4086-bf8d-8212d47573c2)
 
-Here you can create and manage your different blacklists and the plyers that have been sent into them.
+Here you can create and manage your different blacklists and the players that have been sent into them.
 
 ## Managing blacklists
+
+A blacklist contains a collection of bans (temporary and/or permanent), a list of servers to which they apply and a sync method.
 
 By default, CRCON comes with a unique `Default` blacklist.  
 
@@ -29,6 +31,9 @@ Available : `Kick Only`, `Ban On Connect`, `Ban Immediatly`
 It's always better to let the player know why he has been banned, so he *may* not come on Discord to ask.  
 Setting the blacklist on `Kick Only` allows him to get the message each time he tries to enter the server.  
 As a drawback, the player will occupy a queue slot on each try.
+
+> [!WARNING]  
+> Any method besides `ban immediately` will allow a player to connect and play if your CRCON is not running, so if this is a concern to you, you should choose `ban immediately`.
 
 #### Kick Only
 
