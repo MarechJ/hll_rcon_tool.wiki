@@ -179,7 +179,6 @@ Enabled (infinite warnings) :
 ```
 
 ## "min_server_players_for_punish"
-This option is the same as above, but for the entire server.  
 If the server has less players than the number you set below, no punishes / kicks will be applied.
 
 Default :
@@ -233,7 +232,6 @@ Default :
 ```
 
 ## "min_server_players_for_kick"
-This option is the same as above, but for the entire server.  
 If the server has less players than the number you set below, no kicks will be applied.
 
 Default :
