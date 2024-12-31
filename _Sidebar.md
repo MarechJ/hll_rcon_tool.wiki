@@ -107,7 +107,10 @@
 * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-v9.x-to-v10.0.0-API-Changes)
 * [Draft v10 Release Notes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Draft-v10-Release-Notes)
 
-## Help
+## Troubleshooting & Help
 
+### Please look at this one first
 * [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions)
+
+### Ask for help
 * [Report an issue](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Report-an-issue)
