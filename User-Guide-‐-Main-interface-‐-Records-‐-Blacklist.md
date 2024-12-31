@@ -36,21 +36,25 @@ As a drawback, the player will occupy a queue slot on each try.
 > Any method besides `Ban Immediately` will allow a player to connect and play if your CRCON is not running, so if this is a concern to you, you should choose `Ban Immediately`.
 
 #### Kick Only
-
+A player can join the queue and then will be kicked when they connect to the game server.  
+This provides full flexibility with ban reason formatting and is highly recommended if you commonly enable or disable the blacklist from specific servers.  
 | | Instant kick | Enter the queue next time | See reason message |
 | --- | --- | --- | --- |
 | Player on server | Yes | Yes | On each try |
 | Player offline | | Yes | On each try |
 
 #### Ban On Connect
-
+A player can join the queue and will then be banned (either temporary or permanent based on the type of ban you applied when you created it) when they connect to the game server.  
 | | Instant kick | Enter the queue next time | See reason message |
 | --- | --- | --- | --- |
 | Player on server | Yes | No | Only one time |
 | Player offline | | Yes | Only one time |
 
 #### Ban Immediatly
-
+The ban will immediately be propagated to the game server.   
+This makes it significantly less likely for players to slip through due to temporary connection hiccups, and they will not be able to queue.  
+However, they won't ever be able to see the ban reason, unless they were online at the time of being blacklisted.  
+This method is not recommended if you intend to commonly edit the blacklist or any of its bans.  
 | | Instant kick | Enter the queue next time | See reason message |
 | --- | --- | --- | --- |
 | Player on server | Yes | No | Only one time |
