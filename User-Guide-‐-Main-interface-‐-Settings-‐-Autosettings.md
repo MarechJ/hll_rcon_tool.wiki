@@ -594,5 +594,28 @@ You have to set them in "commands" parts, like this :
 ```
 You can have different whitelists according to different rules conditions, exactly as map rotations.
 
+### Modifying user settings
+**For the `user_config`** endpoints and **only** those settings (for example `set_auto_mod_seeding_config`), you can provide **partial** values, so only the provided values will change.  
+All other commands require you to pass every required parameter.
+
+For example : you can pass just the `enabled` parameter, so you don't have to duplicate all of your other settings :
+```json
+"rules": [
+    {
+      "commands": {
+        "set_auto_mod_seeding_config": {
+          "enabled": true
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 30,
+          "min": 0
+        }
+      }
+    }
+]
+```
+
 ## Flow chart
 ![autosettings_flow](https://github.com/user-attachments/assets/4e893368-b498-4361-a160-d21d1a7fefc9)
