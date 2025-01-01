@@ -456,7 +456,7 @@ You now can create as many users as you need, giving them specific roles and per
 > you can disable the "admin" user account by unchecking its `Active` status.  
 > BUT : first make sure there's at least one user having `Superuser` and `Staff` statuses enabled before disabling the "admin" user account.
 
-## 9. Basic configuration is over !
+## 7. Basic configuration is over !
 
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
