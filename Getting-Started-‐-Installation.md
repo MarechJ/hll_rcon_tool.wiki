@@ -63,9 +63,6 @@ Unless you have a really good reason not to do so, **you should use Linux**.
 This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
 If you *really* need to run it on Windows and have no other option, try using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
 
-> [!TIP]
-
-
 > [!NOTE]
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
 If you use a different operating system or architecture, you will need to [build your own images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images).
