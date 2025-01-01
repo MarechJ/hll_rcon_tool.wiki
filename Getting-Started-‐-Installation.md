@@ -286,7 +286,7 @@ Default login credentials :
 ### 2. Modify the `Server Url` parameter value
 
 Get into the "Others" menu, then open "CRCON Settings" submenu.  
-Enter your CRCON URL int the second parameter line ("Server Url").  
+Enter your CRCON URL in the second parameter line ("Server Url").  
 Don't forget the leading `http://` and ending `/`
 Example : `http://123.123.123.123:8010/`
 
