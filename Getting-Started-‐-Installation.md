@@ -91,8 +91,7 @@ To connect to the VPS, enter this command (replace `123.123.123.123` with your V
 ssh root@123.123.123.123
 ```
 You'll get a password prompt.
-Enter the 'root' user's password.  
-(it won't display for security reasons), then press the [Enter] key.
+Enter the 'root' user's password (it won't display for security reasons), then press the [Enter] key.
 
 ### 1. git
 
