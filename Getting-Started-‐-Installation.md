@@ -101,7 +101,7 @@ If you *really* need to run it on Windows and have no other option, try using [W
 
 > [!NOTE]
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
-If you use a different operating system or architecture, you will need to build your own images.
+If you use a different operating system or architecture, you will need to [build your own images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images).
 
 > [!NOTE]
 > The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
