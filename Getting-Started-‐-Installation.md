@@ -369,7 +369,7 @@ docker compose up -d --remove-orphans
 If everything went well, you will see output similar to (this is an example for a single game server and edited to fit) :  
 
 ```shell
-❯ docker compose up -d
+❯ docker compose up -d --remove-orphans
 [+] Running 8/8
  ✔ Network hll_rcon_tool_common            Created  0.1s
  ✔ Network hll_rcon_tool_server1           Created  0.1s
@@ -385,15 +385,15 @@ If any of the containers report an `Error` status, and/or if you see messages ab
 First thing to check :  
 
 - one game server :  
-  - double check all the values in `.env` ;
-  - ensure you created `compose.yaml` from `docker-templates/one-server.yaml` (not `docker-templates/ten-servers.yaml`).
+  - double check all the values in `.env`  
+  - ensure you created `compose.yaml` from `docker-templates/one-server.yaml` (not `docker-templates/ten-servers.yaml`).  
 - more than 1 game server :  
-  - double check all the values in `.env` ;
+  - double check all the values in `.env`  
   - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
 ## 5. Log into CRCON user interface
 
-The CRCON user interface can be reached from all over the world in any web browser.  
+The CRCON user interface can be reached from all over the world, in any web browser.  
 For example (replace `123.123.123.123` with your VPS IP) :  
 * Reach ***Server 1*** with: `http://123.123.123.123:8010/` 
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/` 
@@ -427,7 +427,7 @@ docker compose up -d --remove-orphans
 
 ## 8. Secure CRCON Admin Account
 
-The CRCON admin interface can be reached from all over the world in any web browser.  
+The CRCON admin interface can be reached from all over the world, in any web browser.  
 For example (replace `123.123.123.123` with your VPS IP) :  
 * Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
@@ -454,9 +454,9 @@ You **MUST** change the admin's default credentials, as they are insanely insecu
 
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
-Take your time to explore all the menus.
-
+Take your time to explore all the menus.  
 You'll find a lot of things to customize.  
+
 Most of the settings are described/explained on their own page and in this Wiki.  
 There is a lot of questions/answers about them on Discord, too.
 
