@@ -25,8 +25,7 @@ When you're requesting support, it's important to provide relevant details :
 - CRCON install method (either `git clone` or zip)
 - `.env` file  
   ⚠️ this one contains some private data, as passwords :  
-  only share it with a person you fully trust,  
-  or delete the passwords before sharing.
+  only share it with a person you fully trust, or delete the passwords before sharing.
 - `compose.yaml` file
 - `docker ps` command output
 - `git status` command output
