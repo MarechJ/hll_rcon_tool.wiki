@@ -400,7 +400,7 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     - Reach ***Server 1*** with: `http://123.123.123.123:8010/`  
     - Reach ***Server 2*** with: `http://123.123.123.123:8011/`  
     - Reach ***Server 3*** with: `http://123.123.123.123:8012/`  
-  Default login credentials :  
+Default login credentials :  
     - Username : `admin`  
     - Password : `admin`  
 2. Modify the `Server Url` line to enter your CRCON URL  
