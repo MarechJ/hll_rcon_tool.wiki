@@ -158,7 +158,7 @@ git restore rcon/hooks.py
 
 Now you can retry the `git checkout` command and, as long as you've restored all the modified files to their original versions, it should not complain anymore.
 
-You may now redo the modifications you previoulsy made in the files.
+You may then redo the modifications you previoulsy made in the files.
 
 ***
 ### *I've updated CRCON following the official procedure, but its version remains the same*
