@@ -1,6 +1,14 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Getting Started / [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation)
 ***
 
+## Menu
+
+[Installation requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installation-requirements)  
+- [Hardware](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#hardware-requirements)  
+- [Software](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#software-requirements)
+[Installing CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon)  
+- 
+
 # Installation requirements
 
 ## Minimum skills
@@ -70,6 +78,7 @@ If you use a different operating system or architecture, you will need to [build
 ### 0. Login to your VPS server via SSH
 
 An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.  
+All entered commands must be validated with by pressing the [Enter] key.
 
 > [!TIP]  
 > Windows users can use the `PowerShell` tool that's already available in their StartMenu.  
@@ -86,12 +95,12 @@ An SSH session is a text-only based terminal we'll use to enter commands on the 
 > You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
 > If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
 
-To connect to the VPS, enter this command, where `123.123.123.123` is the VPS IP.  
+To connect to the VPS, enter this command (replace `123.123.123.123` with your VPS IP).  
 ```
 ssh root@123.123.123.123
 ```
 You'll get a password prompt.
-Type the 'root' user's password.  
+Enter the 'root' user's password.  
 (it won't display for security reasons), then press the [Enter] key.
 
 ### 1. git
