@@ -6,8 +6,9 @@
 [Installation requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installation-requirements)  
 - [Hardware](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#hardware-requirements)  
 - [Software](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#software-requirements)  
+  - [git](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#1-git) - [Docker Engine](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-docker-engine) - [Compose plugin for Docker](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-compose-plugin-for-docker)
 - [Installing CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon)  
-- 
+  - [Download CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#1-download-crcon) - [Create `.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-create-configuration-file-env) - [Create a `compose.yaml` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-a-docker-compose-file) - [Run CRCON for the first time](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#4-run-crcon-for-the-first-time) - 
 
 # Installation requirements
 
@@ -390,52 +391,35 @@ First thing to check :
   - double check all the values in `.env` ;
   - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
-## 5. Login to the CRCON User and Admin
+## 5. Log into CRCON user interface
 
-### User Login
-
-The CRCON user interface can be reached from all over the world in any web browser. For example:
-
+The CRCON user interface can be reached from all over the world in any web browser.  
+For example (replace `123.123.123.123` with your VPS IP) :  
 * Reach ***Server 1*** with: `http://123.123.123.123:8010/` 
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/` 
 * Reach ***Server 3*** with: `http://123.123.123.123:8012/`
 
-Replace `123.123.123.123` with your server (VPS) IP address.
-
 Click on **LOGIN**, in the top menu, the default credentials are `admin`/`admin`
-
-### Admin Login
-Using the same URL as above, add `/admin` to the end of the URL. For example:
-
-* Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`
-* Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
-* Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
 ## 6. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
-1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
-
+1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server  
     * You'll see a large editable textarea.  
     * The strange code in it is a config text, formatted in JSON.  
-
 2. Modify the `server_url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
-
-    * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.
-
+    * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.  
     ```json
     "server_url": "http://123.123.123.123:8010/",
     ```
-
 3. Click on the **SAVE** link, below the textarea  
-    * A green confirmation flag should pop in top-right corner of the window)
+    * A green confirmation flag should pop in top-right corner of the window)  
     * If a yellow or red flag pops in, you have a syntax error : watch the example above to get it right.
 
 ## 7. Restart CRCON
 
 Yes. Restart it. This may sound strange, but it is mandatory :  
 to be taken in account, the `server_url` value you've just set has to be read during the CRCON Docker containers start.
-
 ```shell
 docker compose down
 docker compose up -d --remove-orphans
@@ -443,9 +427,11 @@ docker compose up -d --remove-orphans
 
 ## 8. Secure CRCON Admin Account
 
-### 1. Login to the CRCON admin interface
-
-Now you can get into the CRCON users management tool, located at : <http://123.123.123.123:8010/admin>
+The CRCON admin interface can be reached from all over the world in any web browser.  
+For example (replace `123.123.123.123` with your VPS IP) :  
+* Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`
+* Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
+* Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
@@ -455,24 +441,24 @@ Now you can get into the CRCON users management tool, located at : <http://123.1
 You **MUST** change the admin's default credentials, as they are insanely insecure.
 
 - click on the page title (`Django administration`) to get back to the main page.  
-*(This is the same as going to <http://123.123.123.123:8010/admin>)* ;
-- click on `Users`, then on `admin` ;
-- Change the admin's default password ;
+*(This is the same as going to <http://123.123.123.123:8010/admin>)* ;  
+- click on `Users`, then on `admin` ;  
+- Change the admin's default password ;  
 - Click on the `SAVE` button
 
 > [!TIP]
-> (you also can disable admin's account by unchecking the `Active` status.  
-> just make sure there's another user having `Superuser status` and `staff status` activated).
+> You also can disable admin's account by unchecking the `Active` status.  
+> First make sure there's another user having `Superuser status` and `staff status` activated.
 
 ## 9. Basic configuration is over !
 
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
-Take your time to explore all the menus and commands.
+Take your time to explore all the menus.
 
-You'll find a lot of things to customize in the menus.  
-(Most of the settings are described/explained on their own page and in this Wiki.  
-There is a lot of questions/answers about them on Discord, too).
+You'll find a lot of things to customize.  
+Most of the settings are described/explained on their own page and in this Wiki.  
+There is a lot of questions/answers about them on Discord, too.
 
 If you have any question (or just want to come and say hi), feel free to join us on Discord.
 
