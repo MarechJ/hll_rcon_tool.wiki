@@ -407,8 +407,8 @@ Default login credentials :
 - Username : `admin`  
 - Password : `admin`
   
-### 2. Modify the `Server Url` paramter value
-Enter your CRCON URL, as it is displayed in your browser's address bar.  
+### 2. Modify the `Server Url` parameter value
+Enter your CRCON URL, including `http://` `(IP)` `:` `(port)` `/`.  
 (example : `http://123.123.123.123:8010/`).  
 
 ### 3. Click on the "SUBMIT" button  
