@@ -12,6 +12,8 @@
 - Did you search for this issue in CRCON's Discord ?
 - Did you search for this issue in Google ?
 
+***
+
 If you didn't find any relevant information,  
 ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).
 
