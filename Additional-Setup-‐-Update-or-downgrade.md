@@ -13,34 +13,27 @@
 
 Here we'll use `git`. If you don't want to use it, you can download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually, but this is NOT recommended.
 
-- Pull the changes from github
-
-  ```shell
-  git fetch --tags
-  ```
-
-- Check out a tagged release
-
+1. Pull the changes from github
+    ```shell
+    git fetch --tags
+    ```
+2. Check out a tagged release
   You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page  
-  ```shell
-  git checkout v11.1.0
-  ```
-> [!NOTE]
-> If you get `git` error messages, you have to resolve issues to be allowed to upgrade.  
-> (Unless you have manually modifified files, this should never happen).  
-> See this [Common issues question](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command).
-
-- Get the newest Docker images
-
-  ```shell
-  docker compose pull
-  ```
-
-- Restart your containers
-
-  ```shell
-  docker compose up -d --remove-orphans
-  ```
+    ```shell
+    git checkout v11.1.0
+    ```
+  > [!NOTE]
+  > If you get `git` error messages, you have to resolve issues to be allowed to upgrade.  
+  > (Unless you have manually modifified files, this should never happen).  
+  > See this [Common issues question](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command).
+3. Pull Docker images
+    ```shell
+    docker compose pull
+    ```
+4. Restart
+    ```shell
+    docker compose up -d --remove-orphans
+    ```
 
 ## Downgrade (in case of issue) to a previous version
 
@@ -52,7 +45,7 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
     ```Dotenv
     TAGGED_VERSION=v11.1.0
     ```  
-3. Pull images
+3. Pull Docker images
     ```shell
     docker compose pull
     ```  
