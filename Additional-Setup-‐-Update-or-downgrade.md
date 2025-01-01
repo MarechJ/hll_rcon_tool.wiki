@@ -17,7 +17,7 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
     ```shell
     git fetch --tags
     ```
-2. Check out a tagged release
+2. Check out a tagged release  
   You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page  
     ```shell
     git checkout v11.1.0
