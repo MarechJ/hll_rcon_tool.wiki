@@ -45,8 +45,8 @@ This lets you do awesome things like enabling or disabling something (such as th
 ## Main structure
 
 The set has two main branches :
-- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#defaults) parameters ;
-- [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-:-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
+- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters ;
+- [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
 
 Here is a blank autosettings set, with the empty main branches :  
 ```json
