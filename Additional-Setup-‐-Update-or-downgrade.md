@@ -4,7 +4,7 @@
 ## Update
 
 > [!CAUTION]
-> Sometimes, update instructions vary from standard.  
+> Sometimes, update and downgrade instructions vary from standard.  
 > Join the CRCON Discord and follow the [announcements](https://discord.com/channels/685692524442026020/693632529025990676) channel.  
 >  
 > If you are updating from an legacy (older) version, you should review the announcements in order and make any non-standard changes in order.
@@ -35,7 +35,7 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
     docker compose up -d --remove-orphans
     ```
 
-## Downgrade (in case of issue) to a previous version
+## Downgrade to a previous version
 
 1. Check the available versions numbers :  
     - on Docker hub : <https://hub.docker.com/r/cericmathey/hll_rcon_tool/tags>  
