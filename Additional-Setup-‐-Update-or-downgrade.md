@@ -49,14 +49,14 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
   - on Github's Releases Tags page <https://github.com/MarechJ/hll_rcon_tool/tags>
 2. Edit your `.env` file and change `TAGGED_VERSION` parameter value from `latest` to a specific tagged release  
   (it **must** match the release tag you've find either on Docker hub or Github):
-  ```Dotenv
-  TAGGED_VERSION=v11.1.0
-  ```  
+    ```Dotenv
+    TAGGED_VERSION=v11.1.0
+    ```  
 3. Pull images
-  ```shell
-  docker compose pull
-  ```  
+    ```shell
+    docker compose pull
+    ```  
 4. Restart
-  ```shell
-  docker compose up -d --remove-orphans
-  ```  
+    ```shell
+    docker compose up -d --remove-orphans
+    ```  
