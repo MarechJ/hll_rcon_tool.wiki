@@ -414,12 +414,13 @@ Enter your CRCON URL, as it is displayed in your browser's address bar.
 ### 3. Click on the "SUBMIT" button  
 
 ### 4. Restart CRCON  
-  Yes. Restart it. This may sound strange, but it is mandatory :  
-  to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
-    ```shell
-    docker compose down
-    docker compose up -d --remove-orphans
-    ```
+
+Yes. Restart it. This may sound strange, but it is mandatory :  
+to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
+```shell
+docker compose down
+docker compose up -d --remove-orphans
+```
 
 ## 6. Secure CRCON Admin Account
 
