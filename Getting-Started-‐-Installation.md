@@ -404,10 +404,12 @@ For example (replace `123.123.123.123` with your VPS IP) :
 
 Click on **LOGIN**, in the top menu, the default credentials are `admin`/`admin`
 
-1. Modify the `Server Url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
-2. Click on the "SUBMIT" link below
+### 2. Modify the `Server Url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
 
-3. Restart CRCON  
+### 3. Click on the "SUBMIT" link below
+
+### 4. Restart CRCON  
+
 Yes. Restart it. This may sound strange, but it is mandatory :  
 to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
 ```shell
