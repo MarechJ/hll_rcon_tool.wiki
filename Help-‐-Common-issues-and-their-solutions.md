@@ -121,7 +121,7 @@
   
   - `.env`  
     This is the main configuration file where CRCON finds the Game server's RCON IP and credentials.  
-    Check the parameters values you've entered are correct, as described in the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env).  
+    Check the parameters values you've entered are correct, as described in the [installation procedure instructions](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-create-configuration-file-env).  
     - If you've set a `HLL_DB_PASSWORD=` value : do NOT change it !
     - If you've set a `RCONWEB_API_SECRET=` value : do NOT change it !
     - Double check the RCON IP in `HLL_HOST=`
