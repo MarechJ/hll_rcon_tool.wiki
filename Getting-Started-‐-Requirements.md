@@ -3,7 +3,7 @@
 
 ## Menu
 - [Minimum skills](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#minimum-skills)
-- Install it on a VPS, not on your home PC
+- [Install it on a VPS, not on your home PC](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#install-it-on-a-vps-not-on-your-home-pc)
 - [Hardware](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#hardware-requirements)  
 - [Software](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#software-requirements)  
   - [git](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#1-git)  
