@@ -390,9 +390,10 @@ First thing to check :
   - double check all the values in `.env`  
   - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
-## 5. CSRF Setup (Required)
+## 5. CSRF Setup
 
-Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
+Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool.  
+Failing to do so will result in `CSRF` errors when accessing it.
 
 ### 1. Log into CRCON user interface  
 
