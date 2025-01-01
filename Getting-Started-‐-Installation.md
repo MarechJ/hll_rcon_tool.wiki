@@ -436,6 +436,8 @@ Enter your CRCON URL int the second parameter line ("Server Url").
 Don't forget leading `http://` and ending `/` :  
 Example : `http://123.123.123.123:8010/`.  
 
+![image](https://github.com/user-attachments/assets/56b2a91e-17e6-4629-a654-f752bb065135)
+
 ### 3. Click on the "SUBMIT" button  
 
 ### 4. Restart CRCON  
