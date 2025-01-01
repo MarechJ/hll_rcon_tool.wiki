@@ -11,7 +11,7 @@
 
 ### Normal (most) updates
 
-Here we'll use `git`. You also can download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually, but this is NOT recommended.
+Here we'll use `git`. If you don't want to use it, you can download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually, but this is NOT recommended.
 
 - Pull the changes from github
 
