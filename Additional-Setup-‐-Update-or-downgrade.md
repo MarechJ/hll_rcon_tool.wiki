@@ -22,10 +22,10 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
     ```shell
     git checkout v11.1.0
     ```
-    > [!NOTE]
-    > If you get `git` error messages, you have to resolve issues to be allowed to upgrade.  
-    > (Unless you have manually modifified files, this should never happen).  
-    > See this [Common issues question](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command).
+> [!NOTE]
+> If you get `git` error messages, you have to resolve issues to be allowed to upgrade.  
+> (Unless you have manually modifified files, this should never happen).  
+> See this [Common issues question](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command).
 3. Pull Docker images
     ```shell
     docker compose pull
