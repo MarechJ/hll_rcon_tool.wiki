@@ -202,22 +202,22 @@ Here we'll use "nano", a simple text editor that runs in text mode.
 > We recommend [Visual Studio Code](https://code.visualstudio.com/)
 
 1. Install `nano`
-  ```shell
-  apt-get update && apt-get install nano
-  ```
+    ```shell
+    apt-get update && apt-get install nano
+    ```
 
 2. Copy the environnement config file template `default.env` to `.env`
-  ```shell
-  cp default.env .env
-  ```
+    ```shell
+    cp default.env .env
+    ```
 > [!WARNING]
 > Do not edit `default.env`  
 > The file you're about to create must be named `.env` or Docker will not detect it.
 
 3. Launch nano to edit the `.env` file
-  ```shell
-  nano .env
-  ```
+    ```shell
+    nano .env
+    ```
 > [!TIP]
 > In nano, you can move the cursor with the arrow keys.
 
