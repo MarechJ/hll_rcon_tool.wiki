@@ -93,7 +93,7 @@ Unless you have a really good reason not to do so, **you should use Linux**.
 This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
 
 > [!TIP]
-> If you're unfamiliar with Linux, you are advised to pick a VPS plan using a popular distribution, like [Ubuntu server](https://ubuntu.com/server) or [Debian](https://www.debian.org/).  
+> If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Ubuntu server](https://ubuntu.com/server) or [Debian](https://www.debian.org/).  
 > Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
 > Search/ask for it !
 
