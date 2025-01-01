@@ -394,7 +394,7 @@ First thing to check :
 
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
-### 1. Log into CRCON user interface
+1. Log into CRCON user interface
 
 The CRCON user interface can be reached from all over the world, in any web browser.  
 For example (replace `123.123.123.123` with your VPS IP) :  
@@ -402,20 +402,20 @@ For example (replace `123.123.123.123` with your VPS IP) :
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/` 
 * Reach ***Server 3*** with: `http://123.123.123.123:8012/`
 
-Click on **LOGIN**, in the top menu, the default credentials are `admin`/`admin`
+Default login credentials :  
+- Username : `admin`  
+- Password : `admin`
 
-### 2. Modify the `Server Url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
-
-### 3. Click on the "SUBMIT" link below
-
-### 4. Restart CRCON  
-
-Yes. Restart it. This may sound strange, but it is mandatory :  
-to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
-```shell
-docker compose down
-docker compose up -d --remove-orphans
-```
+2. Modify the `Server Url` line to enter your CRCON URL  
+(example : `http://123.123.123.123:8010/`).  
+3. Click on the "SUBMIT" link below  
+4. Restart CRCON  
+  Yes. Restart it. This may sound strange, but it is mandatory :  
+  to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
+    ```shell
+    docker compose down
+    docker compose up -d --remove-orphans
+    ```
 
 ## 6. Secure CRCON Admin Account
 
