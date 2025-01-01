@@ -3,10 +3,11 @@
 
 ## Update
 
-Sometimes, update instructions vary from standard.  
-Join the CRCON Discord and follow the [announcements](https://discord.com/channels/685692524442026020/693632529025990676) channel.  
-
-If you are updating from an older version, you should review the announcements in order and make any non-standard changes in order.
+> [!TIP]
+> Sometimes, update instructions vary from standard.  
+> Join the CRCON Discord and follow the [announcements](https://discord.com/channels/685692524442026020/693632529025990676) channel.  
+>  
+> If you are updating from an legacy (older) version, you should review the announcements in order and make any non-standard changes in order.
 
 ### Normal (most) updates
 
