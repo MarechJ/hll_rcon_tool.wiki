@@ -468,7 +468,7 @@ docker compose up -d --remove-orphans
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
 
-### 2. click on `Users`, then on `admin`  
+### 2. Click on `Users`, then on `admin`  
 
 ### 3. Change the admin's default password  
 
