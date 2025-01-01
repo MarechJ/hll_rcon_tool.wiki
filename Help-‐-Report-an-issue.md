@@ -18,13 +18,7 @@ If you didn't find any relevant information, ask for help on the [tech-support c
 
 ### Try to explain what is the issue, giving details about the way to reproduce it.
 
-#### When you're requesting support, it's important to provide relevant details
-
-> [!TIP]  
-> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to gather all these technical infos
-
-> [!NOTE]  
-> You can share files and logs using a paste bin such as https://privatebin.net/
+When you're requesting support, it's important to provide relevant details :
 
 - Your machine specs (CPU, RAM, storage)
 - Your operating system (Windows, Linux, etc) details
@@ -45,3 +39,9 @@ If you didn't find any relevant information, ask for help on the [tech-support c
     `docker compose logs redis --tail 200`  
     `docker compose logs supervisor_1 --tail 200`  
 - Any relevant log files (in `logs/`)
+
+> [!NOTE]  
+> You can share files and logs using a paste bin such as https://privatebin.net/
+
+> [!TIP]  
+> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to gather all these technical infos
