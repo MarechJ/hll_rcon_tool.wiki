@@ -33,7 +33,8 @@
 - `docker ps` command output
 - `git status` command output
 - Docker logs :
-  - either all containers logs : `docker compose logs -n 200`
+  - either all containers logs :  
+    `docker compose logs -n 200`  
   - either a single container log :  
     `docker compose logs backend_1 --tail 200`  
     `docker compose logs frontend_1 --tail 200`  
