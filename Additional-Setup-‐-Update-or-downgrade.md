@@ -38,8 +38,8 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
 ## Downgrade (in case of issue) to a previous version
 
 1. Check the available versions numbers :  
-  - on Docker hub : <https://hub.docker.com/r/cericmathey/hll_rcon_tool/tags>  
-  - on Github's Releases Tags page <https://github.com/MarechJ/hll_rcon_tool/tags>
+    - on Docker hub : <https://hub.docker.com/r/cericmathey/hll_rcon_tool/tags>  
+    - on Github's Releases Tags page <https://github.com/MarechJ/hll_rcon_tool/tags>
 2. Edit your `.env` file and change `TAGGED_VERSION` parameter value from `latest` to a specific tagged release  
   (it **must** match the release tag you've find either on Docker hub or Github):
     ```Dotenv
