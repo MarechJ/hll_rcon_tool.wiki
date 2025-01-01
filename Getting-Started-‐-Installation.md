@@ -54,8 +54,7 @@ Relax :
 
 ## Install it on a VPS, not on your home PC
 
-CRCON is designed to run permanently (24/7) as a website,  
-being accessible on the Internet for your players (to access public stats) and game server admins (to manage the games).
+CRCON is designed to run permanently (24/7) as a website, being accessible on the Internet for your players (to access public stats) and game server admins (to manage the games).
 
 Why is it designed this way :
 
