@@ -330,7 +330,7 @@ There are two places that need to be updated for the `compose.yaml` to work prop
 The networks section (at the top) must contain a definition for each server.
 Add a network for each server you are using (look at docker-templates/ten-servers.yaml for examples)
 
-ie : for 3 game servers :
+Example (3 game servers) :
 ```
 networks:
   common:
@@ -430,8 +430,8 @@ Default login credentials :
 
 Get into the "Others" menu, then open "CRCON Settings" submenu.  
 Enter your CRCON URL int the second parameter line ("Server Url").  
-Don't forget leading `http://` and ending `/` :  
-Example : `http://123.123.123.123:8010/`.  
+Don't forget the leading `http://` and ending `/`
+Example : `http://123.123.123.123:8010/`
 
 ![image](https://github.com/user-attachments/assets/56b2a91e-17e6-4629-a654-f752bb065135)
 
