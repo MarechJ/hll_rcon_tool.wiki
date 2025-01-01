@@ -45,4 +45,4 @@ When you're requesting support, it's important to provide relevant details :
 > You can share files and logs using a paste bin such as https://privatebin.net/
 
 > [!TIP]  
-> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to automatically gather all these technical infos
+> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to automatically gather all these technical infos.
