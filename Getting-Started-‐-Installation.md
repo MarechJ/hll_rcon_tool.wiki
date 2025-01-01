@@ -225,53 +225,51 @@ nano .env
 
 You do not have to change all the values. Only these 5 are mandatory :
 
-#### 1. CRCON Database Passwrd (HLL_DB_PASSWORD)
+#### 1. CRCON Database Password (HLL_DB_PASSWORD)
+
+Check the comments in the `.env` file for forbidden characters, such as `%`.  
+You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
 ```
 HLL_DB_PASSWORD=anythingwithoutanyspace
 ```
 
-* (No need to remember/note it : you'll never have to enter it anywhere)
-* Check the comments in the `.env` for restriction characters such as `%`.
-
 > [!WARNING] 
-> Do not change this password after CRCON has been started at least one time : your database would not be accessible.
+> Do not change this password if CRCON has been started at least one time :  
+> your database would not be accessible anymore.
 
 #### 2. CRCON API Secret (RCONWEB_API_SECRET)
+
+Enter a long string that will be used to scramble users passwords.  
+You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
 ```
 RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 ```
 
-* Enter a long string that will be used to scramble users passwords.
-* You may want to back this up separately : if you lose it, all of your admin accounts will be invalidated and need their passwords reset.
-
 > [!WARNING]
-> Do NOT change this password after CRCON has been started at least one time : existing passwords would be invalidated.
+> Do NOT change this password if CRCON has been started at least one time :  
+> all users passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
 
+The RCON IP will be provided by your game server provider.  
 ```
 HLL_HOST=123.123.123.123
 ```
 
-* The Hell Let Loose RCON IP will be provided by your game server provider.
-* This *may* be NOT the same as the game server's IP
-
 #### 4. Hell Let Loose Server RCON Port (HLL_PORT)
 
+The RCON port will be provided by your game server provider.  
+It is NOT the same as the game server port.
 ```
 HLL_PORT=12345
 ```
 
-* The Hell Let Loose RCON port will be provided by your game server provider.
-* This is NOT the same as the game server port.
-
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
 
+The RCON password will be provided by your game server provider.
 ```
 HLL_PASSWORD=yourrconpassword
 ```
-
-* The Hell Let Loose RCON password will be provided by your game server provider.
 
 ### Save File
 
