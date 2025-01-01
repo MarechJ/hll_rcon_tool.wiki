@@ -47,7 +47,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 - **Recommended : 4 CPU cores and 8GB of RAM.**
 - Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year. As it's not easy to shrink it, you are advised to select an hosting plan with >50 GB of storage.
 
-> [!TIP]
+> [!TIP]  
 > - Some VPS providers rent this kind of services for ~$5-10/month.  
 > - If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Debian](https://www.debian.org/) or [Ubuntu server](https://ubuntu.com/server).  
 > - Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
