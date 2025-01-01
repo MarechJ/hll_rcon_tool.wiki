@@ -52,14 +52,6 @@ Relax :
 - A ***lot*** of usual CRCON related questions have already found an answer on the CRCON's Discord.
 - Most commands/error messages can be Googled.
 
-> [!TIP]
-> Please respect peoples time and energy and at least attempt to solve your problem by using Google/other resources first.
-
-- Please refrain to contact people in private messages :  
-  - this person may not be available
-  - asking your question on a public channel may help other users in the future
-- Only ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) if you didn't find any relevant information on Google/Discord/this Wiki.
-
 ## Install it on a VPS, not on your home PC
 
 CRCON is designed to run permanently (24/7) as a website,  
