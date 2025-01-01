@@ -14,6 +14,7 @@ As you can guess, the `1` digit (in two different places) in the line asks for g
 If you're managing more than one game server in your CRCON, you'll have to repeat the command using `2`, `3`, etc.
 
 ```shell
+cd /root/hll_rcon_tool
 docker compose exec -it backend_1 python -m rcon.cli get_user_settings 1 /config/backup_settings_1.json
 ```
 
@@ -23,5 +24,15 @@ This command is the reverse of the above one.
 If you're managing more than one game server in your CRCON, you'll have to repeat the command using `2`, `3`, etc.
 
 ```shell
+cd /root/hll_rcon_tool
 docker compose exec -it backend_1 python -m rcon.cli set_user_settings 1 /config/backup_settings_1.json
+```
+
+Remember some settings have to be present when CRCON Docker containers start.  
+So you'll be advised to restart CRCON after having them restored.
+
+```shell
+cd /root/hll_rcon_tool
+docker compose down
+docker compose up -d --remove-orphans
 ```
