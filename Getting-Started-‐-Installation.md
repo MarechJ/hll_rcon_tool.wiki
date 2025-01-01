@@ -394,18 +394,16 @@ First thing to check :
 
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
-1. Log into CRCON user interface
-
-The CRCON user interface can be reached from all over the world, in any web browser.  
-For example (replace `123.123.123.123` with your VPS IP) :  
-* Reach ***Server 1*** with: `http://123.123.123.123:8010/` 
-* Reach ***Server 2*** with: `http://123.123.123.123:8011/` 
-* Reach ***Server 3*** with: `http://123.123.123.123:8012/`
-
-Default login credentials :  
-- Username : `admin`  
-- Password : `admin`
-
+1. Log into CRCON user interface  
+  The CRCON user interface can be reached from all over the world, in any web browser.  
+  For example (replace `123.123.123.123` with your VPS IP) :  
+  * Reach ***Server 1*** with: `http://123.123.123.123:8010/` 
+  * Reach ***Server 2*** with: `http://123.123.123.123:8011/` 
+  * Reach ***Server 3*** with: `http://123.123.123.123:8012/`
+  
+  Default login credentials :  
+  - Username : `admin`  
+  - Password : `admin`  
 2. Modify the `Server Url` line to enter your CRCON URL  
 (example : `http://123.123.123.123:8010/`).  
 3. Click on the "SUBMIT" link below  
