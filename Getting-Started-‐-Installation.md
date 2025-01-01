@@ -83,7 +83,7 @@ An SSH session is a text-only based terminal we'll use to enter commands on the 
 ### Entering an SSH session
 
 > [!NOTE]  
-> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.
+> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
 > If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
 
 To connect to the VPS, enter this command, where `123.123.123.123` is the VPS IP.  
