@@ -18,6 +18,8 @@
   - [CSRF Setup](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
   - [Secure CRCON Admin Account](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#6-secure-crcon-admin-account)
 
+***
+
 # Installation requirements
 
 ## Minimum skills
