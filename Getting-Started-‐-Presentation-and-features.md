@@ -19,7 +19,7 @@
   - `flag` players (helps to find some users quickly in the player history  
   or activate options used by moderation bots)
 - Recording of you [games history](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games), you see which map were played, players scores and stats, etc
-- Maintain individual (by CRCON account) or [shared message templates](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates) for punishments, etc.
+- Maintain individual (by CRCON account) or shared [messages templates](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Templates) for punishments, etc.
 
 - A [Live](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) view that shows you all currently connected players and all of the game server logs, as well as filter them by `action` or `player`:
   - Player connections/disconnections
