@@ -454,7 +454,7 @@ You now can create as many users as you need, giving them specific roles and per
 > [!TIP]
 > If you want to defeat brute force login attempts,  
 > you can disable the "admin" user account by unchecking its `Active` status.  
-> BUT : first make sure there's at least one user having `Superuser` and `Staff` statuses enabled before disabling "admin" account.
+> BUT : first make sure there's at least one user having `Superuser` and `Staff` statuses enabled before disabling the "admin" user account.
 
 ## 9. Basic configuration is over !
 
