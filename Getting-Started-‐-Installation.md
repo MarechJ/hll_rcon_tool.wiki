@@ -356,10 +356,7 @@ For example, if you used `one-server.yaml` as your starting template for `compos
 CRCON is now ready to start and connect to your HLL game server(s).
 
 > [!WARNING]
-> Do not think it's over yet, as we now have to configure CRCON's users and secure the default admin account.
-
-> [!NOTE] 
-> Launch process will display a *lot* of scrolling text. Don't panic, as you do not have to read/do anything.
+> Do not think it's over yet, as we MUST secure the default "admin" user account.
 
 Enter these commands :
 
@@ -392,7 +389,11 @@ docker compose up -d --remove-orphans
 </tr>
 </table>
 
-If everything went well, you will see output similar to (this is an example for a single game server and edited to fit) :  
+> [!NOTE] 
+> Launch process will display a *lot* of scrolling text.  
+> Don't panic, as you do not have to read/do anything.
+
+If everything went well, you'll see an output similar to (this is an example for a single game server and edited to fit) :  
 
 ```shell
 ❯ docker compose up -d --remove-orphans
@@ -407,13 +408,13 @@ If everything went well, you will see output similar to (this is an example for 
  ✔ Container hll_rcon_tool-frontend_1-1    Started  0.1s
 ```
 
-If any of the containers report an `Error` status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
+If any of the containers report an "Error" status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
 First thing to check :  
 
-- one game server :  
+- Only one game server configured :  
   - double check all the values in `.env`  
   - ensure you created `compose.yaml` from `docker-templates/one-server.yaml` (not `docker-templates/ten-servers.yaml`).  
-- more than 1 game server :  
+- More than one game server configured :  
   - double check all the values in `.env`  
   - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
