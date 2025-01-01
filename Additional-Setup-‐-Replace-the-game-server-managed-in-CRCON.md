@@ -3,7 +3,7 @@
 
 ### 1. Enter a SSH session on your VPS
 
-Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#1-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
+Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
 
 ### 2. Edit your `.env` file
 
