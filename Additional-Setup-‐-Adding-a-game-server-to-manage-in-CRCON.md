@@ -134,7 +134,7 @@ Don't forget to fill your game servers RCON credentials.
 > DO NOT change `HLL_DB_PASSWORD` if you have a previously set it : that would block database access.  
 > DO NOT change `RCONWEB_API_SECRET` if you have a previously set it : that would invalidate all the users passwords.
 
-```env
+```DotEnv
 #########################################################################################
 ###                                   GENERAL SETTINGS                                ###
 #########################################################################################
