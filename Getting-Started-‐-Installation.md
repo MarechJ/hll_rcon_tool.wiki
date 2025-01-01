@@ -195,13 +195,10 @@ apt install docker-compose-plugin
 
 ## 2. Create Configuration file (`.env`)
 
-Now, you're going to create and edit an .env file, in which you'll tell CRCON how to connect to your HLL game server(s).  
+Now, you're going to create and edit an `.env` file, in which you'll tell CRCON how to connect to your HLL game server(s).  
 Here we'll use "nano", a simple text editor that runs in text mode.  
-> [!TIP]
-> You can use any other distant files management tool you're used to.  
-> We recommend [Visual Studio Code](https://code.visualstudio.com/)
 
-1. Install `nano`
+1. Install "nano"
     ```shell
     apt-get update && apt-get install nano
     ```
