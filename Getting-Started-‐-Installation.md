@@ -5,8 +5,8 @@
 
 [Installation requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installation-requirements)  
 - [Hardware](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#hardware-requirements)  
-- [Software](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#software-requirements)
-[Installing CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon)  
+- [Software](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#software-requirements)  
+- [Installing CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon)  
 - 
 
 # Installation requirements
@@ -59,21 +59,16 @@ You can install CRCON on any operating system/architecture that is able to run [
 
 Unless you have a really good reason not to do so, **you should use Linux**.  
 This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
+If you *really* need to run it on Windows and have no other option, try using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
 
 > [!TIP]
 > If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Debian](https://www.debian.org/) or [Ubuntu server](https://ubuntu.com/server).  
 > Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
 > Search/ask for it !
 
-If you *really* need to run it on Windows and have no other option, try using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
-
 > [!NOTE]
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
 If you use a different operating system or architecture, you will need to [build your own images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images).
-
-> [!NOTE]
-> The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
-> All commands must be validated with by pressing the [Enter] key.
 
 ### 0. Login to your VPS server via SSH
 
