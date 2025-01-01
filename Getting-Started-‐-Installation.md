@@ -409,14 +409,7 @@ If everything went well, you'll see an output similar to (this is an example for
 ```
 
 If any of the containers report an "Error" status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
-First thing to check :  
-
-- Only one game server configured :  
-  - double check all the values in `.env`  
-  - ensure you created `compose.yaml` from `docker-templates/one-server.yaml` (not `docker-templates/ten-servers.yaml`).  
-- More than one game server configured :  
-  - double check all the values in `.env`  
-  - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
+Have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
 
 ## 5. CSRF Setup
 
