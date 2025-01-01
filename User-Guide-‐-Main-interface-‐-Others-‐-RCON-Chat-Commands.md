@@ -4,7 +4,7 @@
 You can run any arbitrary "auto_settings_capable" RCON command on chat messages.  
 These commands can use parameters (either user-provided ones, or ones provided by the context, such as the player's ID (Steam/GamePass).
 
-See the API documentation (/api/get_api_documentation) for "auto_settings_capable" commands and their available parameters.  
+See the API documentation (`/api/get_api_documentation`) for "auto_settings_capable" commands and their available parameters.  
 
 ## Enabled
 Enables the whole set of RCON Chat Commands.  
