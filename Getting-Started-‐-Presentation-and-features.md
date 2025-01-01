@@ -47,7 +47,6 @@
   - Punishments (kicks, bans, etc.)
 - Filter by player name, player ID (steam/windows store IDs), etc.
 - Apply actions to players (temporary or definitive blacklist), even if they are not online anymore
-
 - Ban ([blacklist](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Blacklist)) people, even if those who have never played on your server.
 - [Permanent logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Game-Logs) : search through the entire history of the game logs of your server, export logs as CSV.
 - Bans, blacklist and [VIPs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Vips) backup/restore
