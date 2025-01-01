@@ -226,7 +226,7 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 Check the comments in the `.env` file for forbidden characters, such as `%`.  
 You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
-```
+```Dotenv
 HLL_DB_PASSWORD=anythingwithoutanyspace
 ```
 
@@ -238,7 +238,7 @@ HLL_DB_PASSWORD=anythingwithoutanyspace
 
 Enter a long string that will be used to scramble users passwords.  
 You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
-```
+```Dotenv
 RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 ```
 
@@ -249,7 +249,7 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 #### 3. Hell Let Loose Server RCON IP (HLL_HOST)
 
 The RCON IP will be provided by your game server provider.  
-```
+```Dotenv
 HLL_HOST=123.123.123.123
 ```
 
@@ -257,14 +257,14 @@ HLL_HOST=123.123.123.123
 
 The RCON port will be provided by your game server provider.  
 It is NOT the same as the game server port.
-```
+```Dotenv
 HLL_PORT=12345
 ```
 
 #### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
 
 The RCON password will be provided by your game server provider.
-```
+```Dotenv
 HLL_PASSWORD=yourrconpassword
 ```
 
