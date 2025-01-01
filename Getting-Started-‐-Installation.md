@@ -1,46 +1,6 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Getting Started / [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation)
 ***
 
-# Table of Contents
-
-- [Table of Contents](#table-of-contents)
-- [Installation requirements](#installation-requirements)
-  - [Minimum skills](#minimum-skills)
-  - [Install it on a VPS, not on your home PC](#install-it-on-a-vps-not-on-your-home-pc)
-  - [Hardware requirements](#hardware-requirements)
-  - [Software requirements](#software-requirements)
-    - [git](#1-git)
-    - [Docker Engine](#2-docker-engine)
-    - [Compose plugin for Docker](#3-compose-plugin-for-docker)
-    - [Any text editor that supports syntax highlighting](#4-any-text-editor-that-supports-syntax-highlighting)
-- [Installing CRCON](#installing-crcon)
-  - [Notes Before Proceeding](#notes-before-proceeding)
-  - [1. Login to your VPS server via SSH](#1-login-to-your-vps-server-via-ssh)
-    - [Root Access](#root-access)
-    - [Entering an SSH session](#entering-an-ssh-session)
-  - [2. Download CRCON](#2-download-crcon)
-  - [3. Create Configuration file (.env)](#3-create-configuration-file-env)
-    - [1. CRCON Database Password (HLL\_DB\_PASSWORD)](#1-crcon-database-passwrd-hll_db_password)
-    - [2. CRCON API Secret (RCONWEB\_API\_SECRET)](#2-crcon-api-secret-rconweb_api_secret)
-    - [3. Hell Let Loose Server RCON IP (HLL\_HOST)](#3-hell-let-loose-server-rcon-ip-hll_host)
-    - [4. Hell Let Loose Server RCON Port (HLL\_PORT)](#4-hell-let-loose-server-rcon-port-hll_port)
-    - [5. Hell Let Loose Server RCON Password (HLL\_PASSWORD)](#5-hell-let-loose-server-rcon-password-hll_password)
-    - [6. Save File](#6-save-file)
-    - [Multiserver Configuration (Optional)](#multiserver-configuration-optional)
-  - [4. Create a Docker compose file](#4-create-a-docker-compose-file)
-  - [5. Run CRCON for the first time !](#5-run-crcon-for-the-first-time)
-    - [Linux](#linux)
-    - [Windows](#windows)
-  - [6. Login to the CRCON User and Admin](#6-login-to-the-crcon-user-and-admin)
-    - [User Login](#user-login)
-    - [Admin Login](#admin-login)
-  - [7. CSRF Setup (Required)](#7-csrf-setup-required)
-  - [8. Restart CRCON](#8-restart-crcon)
-  - [9. Secure CRCON Admin Account](#9-secure-crcon-admin-account)
-    - [1. Login to the CRCON admin interface](#1-login-to-the-crcon-admin-interface)
-    - [2. Change default admin's password](#2-change-default-admins-password)
-  - [10. Basic configuration is over !](#10-basic-configuration-is-over-)
-
 # Installation requirements
 
 ## Minimum skills
@@ -106,6 +66,37 @@ If you use a different operating system or architecture, you will need to [build
 > [!NOTE]
 > The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
 > All commands must be validated with by pressing the [Enter] key.
+
+## Login to your VPS server via SSH
+
+An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.  
+
+> [!NOTE]  
+> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.
+
+> [!TIP]  
+> Windows users can use the `PowerShell` tool that's already available in their StartMenu.  
+> To launch it, open the StartMenu, search for `PowerShell` and click on its icon.  
+>  
+> You also can use an SSH client :  
+> * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
+> * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
+> * "Terminal" or "iTerm2" available for macOS
+
+### Root access
+You will need "root" access to install CRCON.  
+> [!TIP] 
+> If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
+
+### Entering an SSH session
+
+To connect to the VPS, enter this command, where `123.123.123.123` is the VPS IP.  
+```
+ssh root@123.123.123.123
+```
+You'll get a password prompt.
+Type the 'root' user's password, as given by the VPS provider  
+(it won't display for security reasons), then press the [Enter] key.
 
 ### 1. git
 
@@ -179,36 +170,7 @@ You should try [Visual Studio Code](https://code.visualstudio.com/), which is a 
 
 # Installing CRCON
 
-## 1. Login to your VPS server via SSH
-An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.
-
-You will get SSH connection IP and port, and "root" user credentials from your VPS provider.
-
-### Root access
-
-You will need "root" access to install CRCON.  
-> [!TIP] 
-> If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
-
-### Entering an SSH session
-
-Windows users can use the `PowerShell` tool that's already available in their StartMenu.
-To launch it, open the StartMenu, search for `PowerShell` and click on its icon.
-Then, to connect to the VPS, just enter this command, where `123.123.123.123` is the VPS IP.
-```
-ssh root@123.123.123.123
-```
-You'll get a password prompt.
-Type the 'root' user's password, as given by the VPS provider  
-(it won't display for security reasons), then press the [Enter] key.
-
-> [!TIP] 
-> You also can use an SSH client :  
-> * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
-> * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
-> * "Terminal" or "iTerm2" available for macOS
-
-## 2. Download CRCON
+## 1. Download CRCON
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
 
@@ -222,7 +184,7 @@ git clone https://github.com/MarechJ/hll_rcon_tool.git
 cd hll_rcon_tool
 ```
 
-## 3. Create Configuration file (`.env`)
+## 2. Create Configuration file (`.env`)
 
 Now, you're going to create and edit an .env file, in which you'll tell CRCON how to connect to your HLL game server(s).  
 Here we'll use "nano", a simple text editor that runs in text mode.  
@@ -321,7 +283,7 @@ You can configure up to 10 game servers with CRCON, you will see repeats of the 
 
 Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd/... server as necessary)
 
-## 4. Create a Docker compose file
+## 3. Create a Docker compose file
 
 `docker compose` commands need a special file to know what to do.
 This file will be created from a template.
@@ -382,7 +344,7 @@ The services section defines what containers Docker will actually start when you
 
 For example, if you used `one-server.yaml` as your starting template for `compose.yaml` and you wanted to add a 2nd server, you would copy the 2nd server section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
 
-## 5. Run CRCON for the first time
+## 4. Run CRCON for the first time
 
 CRCON is now ready to start and connect to your HLL game server(s).
 
@@ -433,7 +395,7 @@ First thing to check :
   - double check all the values in `.env` ;
   - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
-## 6. Login to the CRCON User and Admin
+## 5. Login to the CRCON User and Admin
 
 ### User Login
 
@@ -454,7 +416,7 @@ Using the same URL as above, add `/admin` to the end of the URL. For example:
 * Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
 * Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
-## 7. CSRF Setup (Required)
+## 6. CSRF Setup (Required)
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
 
 1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server
@@ -474,7 +436,7 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure" to 
     * A green confirmation flag should pop in top-right corner of the window)
     * If a yellow or red flag pops in, you have a syntax error : watch the example above to get it right.
 
-## 8. Restart CRCON
+## 7. Restart CRCON
 
 Yes. Restart it. This may sound strange, but it is mandatory :  
 to be taken in account, the `server_url` value you've just set has to be read during the CRCON Docker containers start.
@@ -484,7 +446,7 @@ docker compose down
 docker compose up -d --remove-orphans
 ```
 
-## 9. Secure CRCON Admin Account
+## 8. Secure CRCON Admin Account
 
 ### 1. Login to the CRCON admin interface
 
@@ -507,7 +469,7 @@ You **MUST** change the admin's default credentials, as they are insanely insecu
 > (you also can disable admin's account by unchecking the `Active` status.  
 > just make sure there's another user having `Superuser status` and `staff status` activated).
 
-## 10. Basic configuration is over !
+## 9. Basic configuration is over !
 
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
