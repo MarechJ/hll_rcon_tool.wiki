@@ -3,16 +3,16 @@
 
 ## Please respect peoples time and energy and at least attempt to solve your problem by searching this Wiki / CRCON's Discord / Google first
 
-> [!WARNING]
-> Please refrain to contact people in private messages :  
-> - this person may not be available
-> - getting an answer to your question on a public channel may help other users in the future
-
 - Did you have a look at [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions) ?
 - Did you search for this issue in CRCON's Discord ?
 - Did you search for this issue in Google ?
 
 ***
+
+> [!WARNING]
+> Please refrain to contact people in private messages :  
+> - this person may not be available
+> - getting an answer to your question on a public channel may help other users in the future
 
 If you didn't find any relevant information, ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).
 
