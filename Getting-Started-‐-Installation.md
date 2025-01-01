@@ -24,6 +24,20 @@ All commands must be validated with by pressing the [Enter] key when entered.
 > * (Windows) [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
 > * (MacOS) "Terminal" (built in), [Terminus](https://terminusapp.com/) (Great mobile and snippets features), [iTerm2](https://iterm2.com/).
 
+#### Entering an SSH session
+
+> [!NOTE]  
+> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
+> If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
+
+This example is using Windows's Powershell :  
+To connect to the VPS, enter this command (replace `123.123.123.123` with your VPS IP).  
+```
+ssh root@123.123.123.123
+```
+You'll get a password prompt.  
+Enter the 'root' user's password (it won't display for security reasons), then press the [Enter] key.
+
 ## 1. Download CRCON
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
