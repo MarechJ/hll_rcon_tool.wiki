@@ -106,7 +106,7 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 
 ### 1. git
 
-*(optional but highly recommended)*  
+(optional but highly recommended)  
 Website : <https://git-scm.com/>
 
 > [!WARNING]  
@@ -153,7 +153,7 @@ Source : <https://docs.docker.com/compose/>
 > [!CAUTION]
 > This is not the same as the standalone tool named `docker-compose`.  
 > `docker-compose` has been deprecated in july 2023.  
-> **errors WILL occur** if you try to use it.
+> **Errors WILL occur** if you try to use it.
   
 You can check if Docker `Compose` plugin is installed by entering this command :  
 
@@ -171,11 +171,14 @@ apt install docker-compose-plugin
 
 ### 4. Any text editor that supports syntax highlighting
 
-*(Optional but **highly** recommended)*
+(optional but highly recommended)
 
-The instructions below use `nano`, which is a tiny shell based editor that can be difficult to work with.
-
-You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
+> [!TIP]
+> The instructions given below use `nano`, which is a tiny shell based editor that can be difficult to work with.  
+> 
+> You should try [Visual Studio Code](https://code.visualstudio.com/),  
+> which is a free and fully featured text editor  
+> that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
 
 # Installing CRCON
 
