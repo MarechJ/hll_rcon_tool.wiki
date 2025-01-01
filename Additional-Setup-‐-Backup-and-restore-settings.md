@@ -7,7 +7,7 @@ Maybe you want to reinstall CRCON, but want to start a new database ?
 As the user settings are stored in the database, if you want to keep them the same on your new CRCON, you'll have to copy/paste ALL of them from the "old" to the "new" CRCON UI.  
 That could be very time-consuming.
 
-This command will export them to a unique JSON file that will be located in CRCON's `config/` folder.  
+This command will export them all into a unique JSON file that will be located in CRCON's `config/` folder.  
 You'll then be able to import this file in you new CRCON as easily.
 
 As you can guess, the `1` digit (in two different places) in the line asks for game server #1 user settings.  
