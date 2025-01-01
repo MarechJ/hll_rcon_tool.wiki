@@ -445,13 +445,15 @@ docker compose up -d --remove-orphans
 
 ### 4. Click on the "SAVE" button
 
-> [!TIP]
-> You also can disable admin's account by unchecking the `Active` status.  
-> First make sure there's another user having `Superuser status` and `staff status` activated.
+### 5. Create you own users
 
-You can create as many users as you need, giving them specific roles and permissions.  
+You now can create as many users as you need, giving them specific roles and permissions.  
 - "Superusers" are the only ones who can manage users  
 - "Staff" have ALL the usual permissions
+
+> [!TIP]
+> If you want to defeat brute force login attempts, you can disable admin's account by unchecking its `Active` status.  
+> First make sure there's another user having `Superuser status` and `staff status` activated.
 
 ## 9. Basic configuration is over !
 
