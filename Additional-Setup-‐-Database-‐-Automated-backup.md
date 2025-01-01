@@ -11,7 +11,7 @@ The following example uses a Docker container to dump the CRCON PostgreSQL datab
 * Ensure this service definition includes the `common` network, so it can connect to the CRCON `postgres` Docker container.
 
 ### Add this to your `compose.yaml`
-```
+```yaml
 pgbackups:
     image: prodrigestivill/postgres-backup-local
     restart: always
