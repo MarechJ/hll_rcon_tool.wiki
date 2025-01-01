@@ -69,17 +69,17 @@ If you use a different operating system or architecture, you will need to [build
 
 ### 0. Login to your VPS server via SSH
 
-You'll have to enter commands on the distant VPS using an Secure SHell (SSH) terminal.  
-All entered commands must be validated with by pressing the [Enter] key.
+You'll have to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
+All commands must be validated with by pressing the [Enter] key when entered.
 
 > [!TIP]  
 > To enter SSH, Windows users can use the built-in `PowerShell` tool.  
 > To launch it, open the Start menu, search for `PowerShell`.  
 >  
 > You also can use an SSH client :  
-> * [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)
-> * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
-> * "Terminal" or "iTerm2" available for macOS
+> * (Windows) [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
+> * (MacOS) [Terminus](https://terminusapp.com/) (Great mobile and snippets features)  
+> * "Terminal" (built in) or [iTerm2](https://iterm2.com/)
 
 #### Entering an SSH session
 
