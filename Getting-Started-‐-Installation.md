@@ -67,7 +67,7 @@ If you use a different operating system or architecture, you will need to [build
 > The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
 > All commands must be validated with by pressing the [Enter] key.
 
-## Login to your VPS server via SSH
+### 0. Login to your VPS server via SSH
 
 An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.  
 
@@ -80,7 +80,7 @@ An SSH session is a text-only based terminal we'll use to enter commands on the 
 > * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 > * "Terminal" or "iTerm2" available for macOS
 
-### Entering an SSH session
+#### Entering an SSH session
 
 > [!NOTE]  
 > You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
