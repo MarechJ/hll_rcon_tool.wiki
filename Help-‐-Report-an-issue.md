@@ -36,9 +36,9 @@
   - either all containers logs : `docker compose logs -n 200`
   - either a single container log :  
     `docker compose logs backend_1 --tail 200`  
-    `docker compose logs frontend_1 --tail 200`
-    `docker compose logs maintenance --tail 200`
-    `docker compose logs postgres --tail 200`
-    `docker compose logs redis --tail 200`
-    `docker compose logs supervisor_1 --tail 200`
+    `docker compose logs frontend_1 --tail 200`  
+    `docker compose logs maintenance --tail 200`  
+    `docker compose logs postgres --tail 200`  
+    `docker compose logs redis --tail 200`  
+    `docker compose logs supervisor_1 --tail 200`  
 - Any relevant log files (in `logs/`)
