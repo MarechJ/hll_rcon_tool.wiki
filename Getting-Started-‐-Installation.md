@@ -279,7 +279,7 @@ If you're using `nano` :
 ### Multiserver Configuration (optional)
 You can configure up to 10 game servers with CRCON, you will see repeats of the following in the `.env` file:
 
-```
+```Dotenv
 #########################################################################################
 ###                                     SERVER 2                                      ###
 #########################################################################################
