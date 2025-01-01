@@ -80,9 +80,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 - Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year. As it's not easy to shrink it, you are advised to select an hosting plan with >50 GB of storage.
 
 > [!TIP]
-> Some VPS providers rent this type of services for ~$5-10/month.  
-> Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
-> Search/ask for it !
+> Some VPS providers rent this type of services for ~$5-10/month.
 
 > [!NOTE]
 > You *can* run CRCON on as little as 3.x GB of RAM, but as it's not easy to increase the amount of RAM your VPS has, it's better to pad it a little bit. The more game servers you manage within a CRCON install, the more RAM/CPU/storage you'll need.
@@ -90,9 +88,14 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 ## Software requirements
 
 You can install CRCON on any operating system/architecture that is able to run [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/) plugin.  
-- Unless you have a really good reason not to do so, you should use Linux.  
-  This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
-- If you're unfamiliar with Linux, you are advised to pick a VPS plan using a popular distribution, like [Ubuntu server](https://ubuntu.com/server) or [Debian](https://www.debian.org/).
+
+Unless you have a really good reason not to do so, **you should use Linux**.  
+This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
+
+> [!TIP]
+> If you're unfamiliar with Linux, you are advised to pick a VPS plan using a popular distribution, like [Ubuntu server](https://ubuntu.com/server) or [Debian](https://www.debian.org/).  
+> Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
+> Search/ask for it !
 
 If you *really* need to run it on Windows and have no other option, try using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
 
