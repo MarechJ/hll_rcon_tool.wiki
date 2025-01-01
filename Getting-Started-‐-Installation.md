@@ -71,9 +71,6 @@ If you use a different operating system or architecture, you will need to [build
 
 An SSH session is a text-only based terminal we'll use to enter commands on the distant VPS.  
 
-> [!NOTE]  
-> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.
-
 > [!TIP]  
 > Windows users can use the `PowerShell` tool that's already available in their StartMenu.  
 > To launch it, open the StartMenu, search for `PowerShell` and click on its icon.  
@@ -83,19 +80,18 @@ An SSH session is a text-only based terminal we'll use to enter commands on the 
 > * [Terminus](https://terminusapp.com/) (Great mobile and snippets features)
 > * "Terminal" or "iTerm2" available for macOS
 
-### Root access
-You will need "root" access to install CRCON.  
-> [!TIP] 
-> If you don't have root access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
-
 ### Entering an SSH session
+
+> [!NOTE]  
+> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.
+> If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
 
 To connect to the VPS, enter this command, where `123.123.123.123` is the VPS IP.  
 ```
 ssh root@123.123.123.123
 ```
 You'll get a password prompt.
-Type the 'root' user's password, as given by the VPS provider  
+Type the 'root' user's password.  
 (it won't display for security reasons), then press the [Enter] key.
 
 ### 1. git
