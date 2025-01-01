@@ -390,7 +390,11 @@ First thing to check :
   - double check all the values in `.env`  
   - you may have extra servers in `compose.yaml` that aren't configured in `.env`.
 
-## 5. Log into CRCON user interface
+## 5. CSRF Setup (Required)
+
+Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
+
+### 1. Log into CRCON user interface
 
 The CRCON user interface can be reached from all over the world, in any web browser.  
 For example (replace `123.123.123.123` with your VPS IP) :  
@@ -400,31 +404,22 @@ For example (replace `123.123.123.123` with your VPS IP) :
 
 Click on **LOGIN**, in the top menu, the default credentials are `admin`/`admin`
 
-## 6. CSRF Setup (Required)
-Due to inner security checks, we need to declare the VPS IP/port as "secure" to be able to enter the users management tool or you will see `CSRF` errors.
+1. Modify the `Server Url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
+2. Click on the "SUBMIT" link below
 
-1. In the `SETTINGS` menu, click on `CRCON settings` submenu or directly get to http://123.123.123.123:8010/#/settings/rcon-server  
-    * You'll see a large editable textarea.  
-    * The strange code in it is a config text, formatted in JSON.  
-2. Modify the `server_url` line to enter your CRCON URL (ie : `http://123.123.123.123:8010/`).  
-    * You must have quotation marks `"` around the url, and a comma `,` as the final character on the line.  
-    ```json
-    "server_url": "http://123.123.123.123:8010/",
-    ```
-3. Click on the **SAVE** link, below the textarea  
-    * A green confirmation flag should pop in top-right corner of the window)  
-    * If a yellow or red flag pops in, you have a syntax error : watch the example above to get it right.
-
-## 7. Restart CRCON
-
+3. Restart CRCON  
 Yes. Restart it. This may sound strange, but it is mandatory :  
-to be taken in account, the `server_url` value you've just set has to be read during the CRCON Docker containers start.
+to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
 ```shell
 docker compose down
 docker compose up -d --remove-orphans
 ```
 
-## 8. Secure CRCON Admin Account
+## 6. Secure CRCON Admin Account
+
+You **MUST** change the admin's default credentials, as they are insanely insecure.
+
+### 1. Log into CRCON admin interface
 
 The CRCON admin interface can be reached from all over the world, in any web browser.  
 For example (replace `123.123.123.123` with your VPS IP) :  
@@ -435,15 +430,9 @@ For example (replace `123.123.123.123` with your VPS IP) :
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
 
-### 2. Change default admin's password
-
-You **MUST** change the admin's default credentials, as they are insanely insecure.
-
-- click on the page title (`Django administration`) to get back to the main page.  
-*(This is the same as going to <http://123.123.123.123:8010/admin>)* ;  
-- click on `Users`, then on `admin` ;  
-- Change the admin's default password ;  
-- Click on the `SAVE` button
+1. click on `Users`, then on `admin`  
+2. Change the admin's default password  
+3. Click on the "SAVE" button
 
 > [!TIP]
 > You also can disable admin's account by unchecking the `Active` status.  
