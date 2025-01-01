@@ -11,8 +11,6 @@
 
 ***
 
-# Installing CRCON
-
 ## 0. Login to your VPS server via SSH
 
 You'll have to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
