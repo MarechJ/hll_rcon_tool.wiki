@@ -14,6 +14,19 @@
 
 # Installing CRCON
 
+## 0. Login to your VPS server via SSH
+
+You'll have to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
+All commands must be validated with by pressing the [Enter] key when entered.
+
+> [!TIP]  
+> To enter SSH, Windows users can use the built-in `PowerShell` tool.  
+> To launch it, open the Start menu, search for `PowerShell`.  
+>  
+> You also can use an SSH client :  
+> * (Windows) [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
+> * (MacOS) "Terminal" (built in), [Terminus](https://terminusapp.com/) (Great mobile and snippets features), [iTerm2](https://iterm2.com/).
+
 ## 1. Download CRCON
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
