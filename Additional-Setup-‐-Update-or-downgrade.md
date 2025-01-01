@@ -11,6 +11,8 @@
 
 ### Normal (most) updates
 
+Here we'll use `git`. You also can download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually, but this is NOT recommended.
+
 - Pull the changes from github
 
   ```shell
@@ -39,8 +41,6 @@
   ```shell
   docker compose up -d --remove-orphans
   ```
-
-You also can download the [latest zip release](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install it manually (NOT recommended)
 
 ## Downgrade (in case of issue) to a previous version
 
