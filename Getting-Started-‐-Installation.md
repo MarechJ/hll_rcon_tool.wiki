@@ -113,7 +113,7 @@ If you use a different operating system or architecture, you will need to [build
 
 > [!WARNING]  
 > If you don't want to use `git` :  
-> - Download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.    
+> - Download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.  
 > - You won't be able to update CRCON as easily as with `git`.
 
 You can check if git is installed by entering this command in your terminal :  
