@@ -105,7 +105,7 @@ If you use a different operating system or architecture, you will need to [build
 
 > [!NOTE]
 > The command lines given in this guide are meant to be entered in a Linux terminal using a shell such as "bash".  
-> All commands must be validated with an [Enter] key press.
+> All commands must be validated with by pressing the [Enter] key.
 
 ### 1. git
 
@@ -116,7 +116,7 @@ If you use a different operating system or architecture, you will need to [build
 > - Download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.  
 > - You won't be able to update CRCON as easily as with `git`.
 
-You can check if git is installed by entering this command in your terminal :  
+You can check if `git` is installed by entering this command :  
 
 ```shell
 git version
@@ -392,7 +392,7 @@ CRCON is now ready to start and connect to your HLL game server(s).
 > [!NOTE] 
 > Launch process will display a *lot* of scrolling text. Don't panic, as you do not have to read/do anything.
 
-Enter these commands in the terminal (*press [Enter] to validate*) :
+Enter these commands :
 
 ### Linux
 
