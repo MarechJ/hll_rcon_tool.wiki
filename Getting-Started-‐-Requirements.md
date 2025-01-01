@@ -14,7 +14,7 @@
 
 ## Minimum skills
 
-"I don't know anything about VPS, Linux, console commands, coding and such..."
+*"I don't know anything about VPS, Linux, console commands, coding and such..."*
 
 Relax :
 - You'll only need *very limited* shell skills. Every step is explained in detail, with examples.
