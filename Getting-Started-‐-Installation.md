@@ -111,10 +111,9 @@ If you use a different operating system or architecture, you will need to [build
 
 *(optional but highly recommended)* : <https://git-scm.com/downloads>  
 
-If you don't use `git`,  
-you'll have to manually download and install the CRCON releases in .zip format,  
-so you won't be able to update your CRCON as easily as with `git`.
-  
+> [!WARNING]  
+> If you don't use `git`, you'll have to manually download and install the CRCON releases in .zip format, then you won't be able to update your CRCON as easily as with `git`.
+
 You can check if git is installed by entering this command in your terminal :  
 
 ```shell
