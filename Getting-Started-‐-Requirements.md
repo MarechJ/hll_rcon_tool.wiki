@@ -10,8 +10,6 @@
 
 ***
 
-# Installation requirements
-
 ## Minimum skills
 
 "I don't know anything about VPS, Linux, console commands, coding and such..."
