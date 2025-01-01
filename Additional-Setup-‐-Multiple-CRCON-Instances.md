@@ -40,7 +40,7 @@ Only you will know for sure which ports are available on the machine you are hos
 The default values are likely to work for the first instance, but for **each** server on the second (or third, etc) instance, you'll have to deconflict your ports :
 
 `instance_1` with default values :  
-```
+```DotEnv
 # -----------------------------
 # RCON Web Settings
 # -----------------------------
@@ -51,7 +51,7 @@ PUBLIC_STATS_PORT_HTTPS=7011
 ```
 
 `instance_2` with **example** (You must pick unused ports on your machine) changed ports :
-```
+```DotEnv
 # -----------------------------
 # RCON Web Setttings
 # -----------------------------
