@@ -13,7 +13,7 @@
 - Did you search for this issue in Google ?
 
 If you didn't find any relevant information,  
-ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469) 
+ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).
 
 #### Try to explain what is the issue, giving details about the way to reproduce it.
 
