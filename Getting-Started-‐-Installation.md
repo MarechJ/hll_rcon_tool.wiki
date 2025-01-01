@@ -450,6 +450,10 @@ You **MUST** change the admin's default credentials, as they are insanely insecu
 > You also can disable admin's account by unchecking the `Active` status.  
 > First make sure there's another user having `Superuser status` and `staff status` activated.
 
+You can create as many users as you need, giving them specific roles and permissions.  
+- "Superusers" are the only ones who can manage users  
+- "Staff" have ALL the usual permissions
+
 ## 9. Basic configuration is over !
 
 Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
