@@ -421,9 +421,9 @@ Failing to do so will result in `CSRF` errors when accessing it.
 > [!NOTE]  
 > The CRCON user interface can be reached from all over the world, in any web browser.  
 > For example (replace `123.123.123.123` with your VPS IP) :  
-> - Reach ***Server 1*** with: `http://123.123.123.123:8010/`  
-> - Reach ***Server 2*** with: `http://123.123.123.123:8011/`  
-> - Reach ***Server 3*** with: `http://123.123.123.123:8012/`
+> - ***Server 1*** : `http://123.123.123.123:8010/`  
+> - ***Server 2*** : `http://123.123.123.123:8011/`  
+> - ***Server 3*** : `http://123.123.123.123:8012/`
 
 Default login credentials :  
 - Username : `admin`  
@@ -453,9 +453,9 @@ docker compose up -d --remove-orphans
 > [!NOTE]  
 > The CRCON admin interface can be reached from all over the world, in any web browser.  
 > For example (replace `123.123.123.123` with your VPS IP) :  
-> - Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`  
-> - Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`  
-> - Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
+> - ***Server 1*** : `http://123.123.123.123:8010/admin`  
+> - ***Server 2*** : `http://123.123.123.123:8011/admin`  
+> - ***Server 3*** : `http://123.123.123.123:8012/admin`
 
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
@@ -475,7 +475,7 @@ You now can create as many users as you need, giving them specific roles and per
 > [!TIP]
 > If you want to defeat brute force login attempts,  
 > you can disable the "admin" user account by unchecking its `Active` status.  
-> BUT : first make sure there's at least one user having `Superuser` and `Staff` statuses enabled before disabling the "admin" user account.
+> BUT : first make sure there's at least one user having `Superuser` and `Staff` statuses checked before disabling the "admin" user account.
 
 ## 7. Basic configuration is over !
 
