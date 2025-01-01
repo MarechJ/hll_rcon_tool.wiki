@@ -78,7 +78,7 @@ All commands must be validated with by pressing the [Enter] key when entered.
 >  
 > You also can use an SSH client :  
 > * (Windows) [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
-> * (MacOS) [Terminus](https://terminusapp.com/) (Great mobile and snippets features), [iTerm2](https://iterm2.com/), or "Terminal" (built in).
+> * (MacOS) "Terminal" (built in), [Terminus](https://terminusapp.com/) (Great mobile and snippets features), [iTerm2](https://iterm2.com/).
 
 #### Entering an SSH session
 
