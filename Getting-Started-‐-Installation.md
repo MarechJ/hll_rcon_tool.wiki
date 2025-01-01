@@ -365,18 +365,34 @@ CRCON is now ready to start and connect to your HLL game server(s).
 
 Enter these commands :
 
-| Linux | Windows |
-| --- | --- |
-| ```shell
-docker compose up -d --remove-orphans
-``` | x |
+<table>
+<tr>
+<th>
+Linux
+</th>
+<th>
+Windows
+</th>
+</tr>
+<tr>
+<td>
 
-Windows  
+```shell
+docker compose up -d --remove-orphans
+```
+
+</td>
+<td>
+
 ```shell
 docker volume create redis_data  
 docker volume create postgres_data  
 docker compose up -d --remove-orphans
 ```
+
+</td>
+</tr>
+</table>
 
 If everything went well, you will see output similar to (this is an example for a single game server and edited to fit) :  
 
