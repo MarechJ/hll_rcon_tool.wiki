@@ -10,7 +10,7 @@ That could be very time-consuming.
 This command will export them to a unique JSON file that will be located in CRCON's `config/` folder.  
 You'll then be able to import this file in you new CRCON as easily.
 
-As you can guess, the `1` number in the line asks for game server #1 user settings.  
+As you can guess, the `1` digit (in two different places) in the line asks for game server #1 user settings.  
 If you're managing more than one game server in your CRCON, you'll have to repeat the command using `2`, `3`, etc.
 
 ```shell
