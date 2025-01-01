@@ -273,7 +273,7 @@ HLL_PASSWORD=yourrconpassword
 
 * The Hell Let Loose RCON password will be provided by your game server provider.
 
-#### 6. Save File
+### Save File
 
 Triple-check there is no space before/after the `=` signs, nor in the values you've set.
 
@@ -281,7 +281,7 @@ If you're using `nano`:
 - save the changes with `Ctrl`+`o` (press the `[Enter]`key to validate)  
 - exit nano with `Ctrl`+`x`
 
-#### Multiserver Configuration (optional)
+### Multiserver Configuration (optional)
 You can configure up to 10 game servers with CRCON, you will see repeats of the following in the `.env` file:
 
 ```
