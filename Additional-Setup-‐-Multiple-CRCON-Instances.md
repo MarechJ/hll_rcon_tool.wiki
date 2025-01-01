@@ -18,7 +18,7 @@ One key difference is how you clone the Git repository.
 You'll need to clone it in a different place for each CRCON you wan to install.
 
 Importantly, the **name of the repository directory matters** because `docker compose` uses this when naming containers and
-networks, so follow the instructions here instead of the instructions in the [Download CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-download-crcon) section:
+networks, so follow the instructions here instead of the instructions in the [Download CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#1-download-crcon) section:
 
 These instructions assume you're starting in whichever directory you want to store your CRCON instances in.  
 You can substitute whatever name(s) you want for `instance_1` and `instance_2` in the exmaples given below.
