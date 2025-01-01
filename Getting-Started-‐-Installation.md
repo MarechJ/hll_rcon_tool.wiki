@@ -153,7 +153,7 @@ If not : install `Docker` following the instructions on :
 Source : <https://docs.docker.com/compose/>  
   
 > [!CAUTION]
-> `docker-compose` has been deprecated in july 2023, errors **will** occur if you try to use it.
+> `docker-compose` has been deprecated in july 2023, **errors WILL occur** if you try to use it.
   
 You can check if Docker `Compose` plugin is installed by entering this command :  
 
