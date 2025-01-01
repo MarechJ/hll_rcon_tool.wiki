@@ -424,7 +424,8 @@ docker compose up -d --remove-orphans
 
 ## 6. Secure CRCON Admin Account
 
-You **MUST** change the admin's default credentials, as they are insanely insecure.
+> [!CAUTION]  
+> You **MUST** change the "admin" user's default password, as it is insanely insecure.
 
 ### 1. Log into CRCON admin interface
 
