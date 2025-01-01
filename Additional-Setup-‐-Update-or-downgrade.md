@@ -3,7 +3,7 @@
 
 ## Update
 
-> [!TIP]
+> [!CAUTION]
 > Sometimes, update instructions vary from standard.  
 > Join the CRCON Discord and follow the [announcements](https://discord.com/channels/685692524442026020/693632529025990676) channel.  
 >  
