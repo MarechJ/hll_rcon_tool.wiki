@@ -83,7 +83,7 @@ Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rco
 
 You must have Docker and the Docker `compose` plugin installed.
 
-Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#software-requirements) instructions on the installation manual.
+Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#software-requirements) instructions on the installation manual.
 
 ### 7. Extract archive
 
