@@ -408,8 +408,7 @@ Default login credentials :
 - Password : `admin`
   
 ### 2. Modify the `Server Url` parameter value
-Enter your CRCON URL, including `http://` `(IP)` `:` `(port)` `/`.  
-(example : `http://123.123.123.123:8010/`).  
+Enter your CRCON URL. Example : `http://123.123.123.123:8010/`.  
 
 ### 3. Click on the "SUBMIT" button  
 
@@ -428,18 +427,21 @@ You **MUST** change the admin's default credentials, as they are insanely insecu
 
 ### 1. Log into CRCON admin interface
 
-The CRCON admin interface can be reached from all over the world, in any web browser.  
-For example (replace `123.123.123.123` with your VPS IP) :  
-* Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`
-* Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`
-* Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
+> [!NOTE]  
+> The CRCON admin interface can be reached from all over the world, in any web browser.  
+> For example (replace `123.123.123.123` with your VPS IP) :  
+> - Reach ***Server 1*** with: `http://123.123.123.123:8010/admin`  
+> - Reach ***Server 2*** with: `http://123.123.123.123:8011/admin`  
+> - Reach ***Server 3*** with: `http://123.123.123.123:8012/admin`
 
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
 
-1. click on `Users`, then on `admin`  
-2. Change the admin's default password  
-3. Click on the "SAVE" button
+### 2. click on `Users`, then on `admin`  
+
+### 3. Change the admin's default password  
+
+### 4. Click on the "SAVE" button
 
 > [!TIP]
 > You also can disable admin's account by unchecking the `Active` status.  
