@@ -184,10 +184,9 @@ apt install docker-compose-plugin
 ## 1. Download CRCON
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
-
-```shell
-git clone https://github.com/MarechJ/hll_rcon_tool.git
-```
+  ```shell
+  git clone https://github.com/MarechJ/hll_rcon_tool.git
+  ```
 
 2. Enter the CRCON folder
 
