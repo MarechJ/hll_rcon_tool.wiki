@@ -152,7 +152,7 @@ If not : install `Docker` following the instructions on :
 Source : <https://docs.docker.com/compose/>  
   
 > [!CAUTION]
-> This is not the same as the standalone tool called `docker-compose`.  
+> This is not the same as the standalone tool named `docker-compose`.  
 > `docker-compose` has been deprecated in july 2023.  
 > **errors WILL occur** if you try to use it.
   
