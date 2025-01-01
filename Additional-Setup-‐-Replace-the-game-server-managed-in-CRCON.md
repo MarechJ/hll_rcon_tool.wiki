@@ -23,7 +23,7 @@ validate by pressing the `[enter]` key
 
 Navigate through the file with the "arrow" keys.
 You're searching for this part :
-```
+```DotEnv
 ########################################
 ###           SERVER 1               ###
 ########################################
