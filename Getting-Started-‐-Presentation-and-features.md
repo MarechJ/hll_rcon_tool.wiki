@@ -55,10 +55,9 @@
 
 Settings that can be applied based on different conditions (time of day, number of connected players, current map, number of connected admins, etc.)
 Change most (but not all) game server/CRCON settings, including but not limited to :  
-
-- `[broadcast](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Broadcast-message)` and `[welcome](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Welcome-message)` messages ;
+- [broadcast](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Broadcast-message) and [welcome](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Welcome-message) messages ;
 - [game server settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) (`teamswitch cooldown`, `autobalance threshold`, `idle autokick`, `maximum ping`, `max queue length`, `VIP slots`, `vote kicks`, `profanities` in chat) ;
-- `[vote for next map](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap)` ;
+- [vote for next map](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap) ;
 - [Map rotations](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Rotation) (late night or seeding rotations, etc.) ;
 - Enable/disable map shuffle ;
 - Choose the [objectives](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Objectives) (capture points) to be played on a map
