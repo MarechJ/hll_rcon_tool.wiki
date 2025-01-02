@@ -9,7 +9,7 @@
   - (optional) [git](#1-git)  
   - [Docker Engine](#2-docker-engine)  
   - [Compose plugin for Docker](#3-compose-plugin-for-docker)
-  - (optional) [Any text editor that supports syntax highlighting]()
+  - (optional) [Any text editor that supports syntax highlighting](#4-any-text-editor-that-supports-syntax-highlighting)
 
 ***
 
