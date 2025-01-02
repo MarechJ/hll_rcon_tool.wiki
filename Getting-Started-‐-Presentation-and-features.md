@@ -2,16 +2,16 @@
 ***
 
 ## Menu
-- [Manage your games and players in realtime](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#manage-your-games-and-players-in-realtime)
-- [Admin Accounts / Audit Trail](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#admin-accounts--audit-trail)
-- [Manage your players database](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#manage-your-players-database)
-- [Automatic server settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#automatic-server-settings)
-- [Automatic Moderation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#automatic-moderation)
-- [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#chat-commands)
-- [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#discord-integration)
-- [Public stats webpage](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#public-stats-webpage)
-- [Power users features](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#power-users-features)
-- [Features to come (maybe)](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features#features-to-come-maybe)
+- [Manage your games and players in realtime](#manage-your-games-and-players-in-realtime)
+- [Admin Accounts / Audit Trail](#admin-accounts--audit-trail)
+- [Manage your players database](#manage-your-players-database)
+- [Automatic server settings](#automatic-server-settings)
+- [Automatic Moderation](#automatic-moderation)
+- [Chat Commands](#chat-commands)
+- [Discord Integration](#discord-integration)
+- [Public stats webpage](#public-stats-webpage)
+- [Power users features](#power-users-features)
+- [Features to come (maybe)](#features-to-come-maybe)
 
 
 ***
