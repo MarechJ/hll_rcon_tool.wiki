@@ -38,8 +38,8 @@ You can use variables to retrieve infos from the server :
 {winning_maps_short}
 {winning_maps_all}
 {scrolling_votemap}
-{online_mods} # (names of the moderators that are logged in CRCON)
-{ingame_mods} # (names of the moderators that are playing)
+{online_mods} # (names of the moderators that are currently logged in CRCON)
+{ingame_mods} # (names of the moderators that are currently playing)
 ```
 Please keep in mind every change made in this text will trigger another display of it ingame.
 That includes the changes triggered when using {variables}. This IS quite annoying for the players, as the displayed text hides the left side of their screen.
