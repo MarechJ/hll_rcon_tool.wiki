@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/a0dd1f30-46f8-4a29-b9bb-299a65e01595)
 
-# Table of Contents
+# Menu
 
 - [Table of Contents](#table-of-contents)
 - [User Guide : Autosettings](#user-guide--autosettings)
