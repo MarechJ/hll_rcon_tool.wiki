@@ -2,15 +2,15 @@
 
 * [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
 
-## Getting Started
+## 📦 Getting Started
 
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features)
 * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements)
 * [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#menu)
 
-## User Guide
+## 📖 User Guide
 
-### Main interface
+### 🕵️ Main interface
 
 * [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Home)
 * Views
@@ -68,35 +68,35 @@
   * [Live Game](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Game)
   * [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games)
 
-### Admin panel
+### 🧑‍🔬 Admin panel
 
 * [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) (needs update)
 
 ## Additional Setup
 
-### Installation
+### 🛠️ Installation
 * [Discord Integration](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration)
 * [Multiple CRCON Installs](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Multiple-CRCON-Instances)
 * [Update or downgrade](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Update-or-downgrade)
 * [CRCON Community Tools](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools)
 
-### Backup
+### 💾 Backup
 * [Complete - Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup)
 * [User settings - Manual backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Backup-and-restore-settings)
 * [Database - Automated backup](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Database-%E2%80%90-Automated-backup)
 
-### Moving/changing servers
+### 🚚 Moving/changing servers
 * [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS)
 * [Replace the game server managed in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Replace-the-game-server-managed-in-CRCON)
 * [Adding a game server to manage in CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON)
 
-### Specific server providers setups
+### 👽 Specific server providers setups
 * [AWS](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-AWS)
 * [Cloudflare](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Cloudflare)
 * [Digital Ocean](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Digital-Ocean)
 * [Traefik](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Traefik)
 
-## Developer Guides
+## ⚗️ Developer Guides
 
 * [Building your own Docker images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images)
 * [Development environment](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Development-environment)
