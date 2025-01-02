@@ -11,6 +11,16 @@ Enabling votemap will allow your players to choose the next map to be played.
 
 When enabled, votemap will superseed any defined [map rotation](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Rotation).
 
+***
+
+## Menu
+
+- [In-Game Texts](#in-game-texts)
+- [Other settings](#other-settings)
+- [Defining a whitelist](#defining-a-whitelist)
+
+***
+
 ## In-Game Texts
 
 These are the messages content your players will receive ingame.  
