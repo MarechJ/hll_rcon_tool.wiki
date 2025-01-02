@@ -20,7 +20,7 @@ Enter @admin in chat to call a moderator.     Enter @admin in chat to call a mod
 ```
 
 You can use variables to retrieve infos from the server :
-```
+```yaml
 {servername}
 {nextmap}
 {maprotation}
@@ -37,6 +37,6 @@ You can use variables to retrieve infos from the server :
 {winning_maps_short}
 {winning_maps_all}
 {scrolling_votemap}
-{online_mods} (names of the moderators that are logged in CRCON)
-{ingame_mods} (names of the moderators that are playing)
+{online_mods} # (names of the moderators that are currently logged in CRCON)
+{ingame_mods} # (names of the moderators that are currently playing)
 ```
