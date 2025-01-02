@@ -2,6 +2,7 @@
 ***
 
 ## Menu
+
 - [Manage your games and players in realtime](#manage-your-games-and-players-in-realtime)
 - [Admin Accounts / Audit Trail](#admin-accounts--audit-trail)
 - [Manage your players database](#manage-your-players-database)
@@ -12,7 +13,6 @@
 - [Public stats webpage](#public-stats-webpage)
 - [Power users features](#power-users-features)
 - [Features to come (maybe)](#features-to-come-maybe)
-
 
 ***
 
