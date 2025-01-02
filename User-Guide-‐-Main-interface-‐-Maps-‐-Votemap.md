@@ -1,6 +1,14 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Maps / [Votemap](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap)
 ***
 
+## Menu
+
+- [In-Game Texts](#in-game-texts)
+- [Other settings](#other-settings)
+- [Defining a whitelist](#defining-a-whitelist)
+
+***
+
 ![image](https://github.com/user-attachments/assets/34da5884-2a30-45ad-945c-fee2d8833bb6)
 
 > [!NOTE]
@@ -10,16 +18,6 @@
 Enabling votemap will allow your players to choose the next map to be played.
 
 When enabled, votemap will superseed any defined [map rotation](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Rotation).
-
-***
-
-## Menu
-
-- [In-Game Texts](#in-game-texts)
-- [Other settings](#other-settings)
-- [Defining a whitelist](#defining-a-whitelist)
-
-***
 
 ## In-Game Texts
 
