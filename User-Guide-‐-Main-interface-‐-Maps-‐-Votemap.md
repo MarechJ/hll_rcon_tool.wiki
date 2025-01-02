@@ -75,7 +75,7 @@ Here you'll define the way this selection is made, amongst other things.
 ### Player preferences
 
 **Allow user to opt-out of vote map reminders by typing !votemap never**  
-```json
+```yaml
 Recommended : enabled
 ```
 
