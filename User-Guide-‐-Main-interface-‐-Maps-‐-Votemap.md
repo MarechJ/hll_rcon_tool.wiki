@@ -75,6 +75,8 @@ Here you'll define the way this selection is made, amongst other things.
 **Allow user to opt-out of vote map reminders by typing !votemap never**  
 Recommended : `enabled`
 
+### Excluding
+
 **Consider offensive maps as being the same when excluding:**  
 Recommended : `enabled`
 
@@ -90,11 +92,15 @@ Recommended : `disabled`
 **Allow consecutive skirmish map**  
 Recommended : `enabled`
 
+### Default (no one voted)
+
 **Allow default map to be an offensive**  
 Recommended : `disabled`
 
 **Allow default map to be a skirmish**  
 Recommended : `enabled`
+
+### Displaying the message
 
 **Reminder frequency minutes:**  
 Min : `0` (will only be displayed at match's end)  
