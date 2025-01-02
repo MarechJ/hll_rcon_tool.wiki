@@ -8,8 +8,8 @@
 ## Known Issues and Limitations
 * After a sometime without being used, the API will lose the connection to the game server. When you open the GUI the first time you may see an error stating it `can't fetch the list of players`. However this will recover on its own just refresh or wait until the next auto refresh.
 * The game server in rare case fails to return the SteamID of a player. 
-* When logs are completely empty the game server will fail to respond to the request causing an error to show in the API/GUI.
-* The RCON API server truncates the name of players to a maximum of 20 characters even though, up to 32 characters are displayed in game. Bottom line you don't always see the full name.
+* When logs are completely empty, the game server will fail to respond to the request, causing an error to show in the API/GUI.
+* (Not true anymore as in v16 of the game server) ~~The RCON API server truncates the name of players to a maximum of 20 characters even though, up to 32 characters are displayed in game. Bottom line you don't always see the full name.~~
 
 ## USAGE of the CLI with docker
 
