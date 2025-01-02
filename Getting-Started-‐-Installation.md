@@ -188,7 +188,7 @@ The networks section (at the top) must contain a definition for each server.
 Add a network for each server you are using (look at docker-templates/ten-servers.yaml for examples)
 
 Example (3 game servers) :
-```
+```yaml
 networks:
   common:
   server1:
