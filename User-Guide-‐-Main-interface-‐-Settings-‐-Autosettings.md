@@ -1,9 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Settings / [Autosettings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings)
 ***
 
-![image](https://github.com/user-attachments/assets/a0dd1f30-46f8-4a29-b9bb-299a65e01595)
-
-# Menu
+## Menu
 
 - [Table of Contents](#table-of-contents)
 - [User Guide : Autosettings](#user-guide--autosettings)
@@ -21,7 +19,9 @@
         - [Votemap whitelist](#votemap-whitelist)
     - [Flow chart](#flow-chart)
 
-# User Guide : Autosettings
+***
+
+![image](https://github.com/user-attachments/assets/a0dd1f30-46f8-4a29-b9bb-299a65e01595)
 
 ## What it is and what it is for
 
