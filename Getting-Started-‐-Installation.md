@@ -2,12 +2,12 @@
 ***
 
 ## Menu
-- [Download CRCON](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#1-download-crcon)  
-- [Create an .env file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-create-configuration-file-env)  
-- [Create a compose.yaml file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-a-docker-compose-file)  
-- [Run CRCON for the first time](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#4-run-crcon-for-the-first-time)  
-- [CSRF Setup](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
-- [Secure CRCON Admin Account](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#6-secure-crcon-admin-account)
+- [Download CRCON](#1-download-crcon)  
+- [Create an .env file](#2-create-configuration-file-env)  
+- [Create a compose.yaml file](#3-create-a-docker-compose-file)  
+- [Run CRCON for the first time](#4-run-crcon-for-the-first-time)  
+- [CSRF Setup](#5-csrf-setup)  
+- [Secure CRCON Admin Account](#6-secure-crcon-admin-account)
 
 ***
 
