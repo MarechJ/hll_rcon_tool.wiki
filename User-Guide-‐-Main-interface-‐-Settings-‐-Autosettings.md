@@ -565,19 +565,9 @@ So, that would give something like :
 ```
 
 ### Votemap whitelist
-CRCON allows the players to choose the next map to be played.  
 
-Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
-
-A game server can either run a maps rotation, or offer the players to choose the next map they'll be playing on.  
-You CAN'T mix map rotation and votemap : enabling votemap will erase your defined rotations.
-
-You first have to enable and tune the [Votemap feature in the Map manager](https://github.com/MarechJ/hll_rcon_tool/wiki/Map-manager#votemap).  
-Then you'll have to decide what will be the available maps in a "whitelist".
-
-Starting from CRCON version >= 10.4.0, you can define whitelists from the UI.
-
-If you're using a CRCON version < 10.4.0, whitelists can only be defined via autosettings.
+> [!NOTE]  
+> Make sure the [Votemap feature](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap) feature is enabled and configured.  
 
 Defining a whitelists in autosettings is similar as map rotation lists :  
 You have to set them in "commands" parts, like this :
@@ -593,6 +583,7 @@ You have to set them in "commands" parts, like this :
 You can have different whitelists according to different rules conditions, exactly as map rotations.
 
 ### Modifying user settings
+
 **For the `user_config`** endpoints and **only** those settings (for example `set_auto_mod_seeding_config`), you can provide **partial** values, so only the provided values will change.  
 All other commands require you to pass every required parameter.
 
