@@ -107,7 +107,7 @@
 * [Miscellaneous](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Miscellaneous) (needs update)
 * [HLL RCON Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands) (needs update)
 
-## Troubleshooting & Help
+## 🆘 Troubleshooting & Help
 
 - Please look at this one first
   - [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions)
