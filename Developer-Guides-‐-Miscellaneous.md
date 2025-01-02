@@ -49,6 +49,10 @@
 
 ## Development environment
 
+> [!CAUTION]
+> This is legacy and not applicable anymore.  
+> Use the new [Development environment](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Development-environment) procedure.
+
 First a quick overview of how the software is structured:
 
 ![Components overview](https://github.com/MarechJ/hll_rcon_tool/blob/master/images/overview.png)
