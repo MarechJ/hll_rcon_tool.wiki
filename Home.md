@@ -15,7 +15,6 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 ![Docker Cloud Build Status](https://img.shields.io/docker/image-size/cericmathey/hll_rcon_tool)
 ![Docker Pulls](https://img.shields.io/docker/pulls/cericmathey/hll_rcon_tool)
 
-
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
 
 ## Join us on Discord
