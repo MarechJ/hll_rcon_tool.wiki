@@ -3,7 +3,8 @@
 
 ![image](https://github.com/user-attachments/assets/f580ea65-0806-47ab-9a3a-fd6edbfeef5d)
 
-These are the words that will be redacted in game's chat (ie : `badword` will be displayed as `*******`).
+These are the words that will be redacted in game's chat (ie : `badword` will be displayed as `*******`).  
+You'll still be able to see what was the entered word in CRCON's logs.
 
 > [!CAUTION]
 > There is a bug in game server's code :  
