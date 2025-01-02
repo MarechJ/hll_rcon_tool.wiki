@@ -50,7 +50,7 @@ Create new User with permissions you wish for the API key to have.
 # Accessing CRCON API
 You can access them through the various endpoints available at ```http://(your VPS IP):8010/api/``` most of which require authentication.
 
-You must generate an API token through the [CRCON Admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/Admin-Interface).
+You must generate an API token through the [CRCON Admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
 
 ## Curl Examples
 ### Get Current Map Rotation
