@@ -75,63 +75,87 @@ Here you'll define the way this selection is made, amongst other things.
 ### Player preferences
 
 **Allow user to opt-out of vote map reminders by typing !votemap never**  
-```yaml
+```
 Recommended : enabled
 ```
 
 ### Excluding
 
 **Consider offensive maps as being the same when excluding:**  
-> Recommended : `enabled`
+```
+Recommended : enabled
+```
 
 **Consider skirmish maps as being the same when excluding:**  
-> Recommended : `enabled`
+```
+Recommended : enabled
+```
 
 **Allow consecutive offensive map**  
-> Recommended : `disabled`
+```
+Recommended : disabled
+```
 
 **Allow consecutive offensive where a team would play defense twice in a row. E.g off_ger followed by off_us**  
-> Recommended : `disabled`
+```
+Recommended : disabled
+```
 
 **Allow consecutive skirmish map**  
-> Recommended : `enabled`
+```
+Recommended : enabled
+```
 
 ### Default (no one voted)
 
 **Allow default map to be an offensive**  
-> Recommended : `disabled`
+```
+Recommended : disabled
+```
 
 **Allow default map to be a skirmish**  
-> Recommended : `enabled`
+```
+Recommended : enabled
+```
 
 ### Displaying the message
 
 **Reminder frequency minutes:**  
-> Min : `0` (will only be displayed at match's end)  
-> Max : a warfare match can last 90 minutes, offensive can last 150 minutes  
-> Recommended : `0`, as ingame messages are intrusive and players tend no to read them  
-> Reasonable : `45` (mid warfare match, so it's displayed only 2 times)
+```
+Min : `0` (will only be displayed at match's end)  
+Max : a warfare match can last 90 minutes, offensive can last 150 minutes  
+Recommended : `0`, as ingame messages are intrusive and players tend no to read them  
+Reasonable : `45` (mid warfare match, so it's displayed only 2 times)  
+```
 
 **Warfare**  
 The number of warfare maps you want to be in your selection  
-> Min : `0`  
-> Max : as much as you have warfare maps in your whitelist
+```
+Min : `0`  
+Max : as much as you have warfare maps in your whitelist
+```
 
 **Offensive**  
 The number of offensive maps you want to be in your selection  
-> Min : `0`  
-> Max : as much as you have offensive maps in your whitelist
+```
+Min : `0`  
+Max : as much as you have offensive maps in your whitelist
+```
 
 **Control skirmish**  
 The number of skirmish maps you want to be in your selection  
-> Min : `0`  
-> Max : as much as you have skirmish maps in your whitelist
+```
+Min : `0`  
+Max : as much as you have skirmish maps in your whitelist
+```
 
 **Number of recently played maps excluded**  
 That number adds up to the current map, which is always excluded  
-> Min : `0`  
-> Max : as much as the number of maps in your whitelist minus two  
-> Recommended : `1`
+```
+Min : `0`  
+Max : as much as the number of maps in your whitelist minus two  
+Recommended : `1`
+```
 
 > [!TIP]
 > Don't forget to click on the "SAVE CHANGES" button when done.
