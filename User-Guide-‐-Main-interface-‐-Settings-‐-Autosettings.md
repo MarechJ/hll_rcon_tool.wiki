@@ -3,21 +3,19 @@
 
 ## Menu
 
-- [Table of Contents](#table-of-contents)
-- [User Guide : Autosettings](#user-guide--autosettings)
-    - [What it is and what it is for](#what-it-is-and-what-it-is-for)
-    - [Main structure](#main-structure)
-        - [Defaults](#defaults)
-        - [Rules (commands and conditions)](#rules-commands-and-conditions)
-            - [Conditions](#conditions)
-            - [Using the 'not' parameter](#using-the-not-parameter)
-            - [Syntax](#syntax)
-    - [Uses cases](#uses-cases)
-        - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
-        - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
-        - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
-        - [Votemap whitelist](#votemap-whitelist)
-    - [Flow chart](#flow-chart)
+- [What it is and what it is for](#what-it-is-and-what-it-is-for)
+  - [Main structure](#main-structure)
+    - [Defaults](#defaults)
+    - [Rules (commands and conditions)](#rules-commands-and-conditions)
+      - [Conditions](#conditions)
+      - [Using the 'not' parameter](#using-the-not-parameter)
+        - [Syntax](#syntax)
+- [Uses cases](#uses-cases)
+  - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
+  - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
+  - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
+  - [Votemap whitelist](#votemap-whitelist)
+  - [Flow chart](#flow-chart)
 
 ***
 
