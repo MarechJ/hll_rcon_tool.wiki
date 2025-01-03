@@ -70,6 +70,7 @@ Most API endpoints require user authentication through an API token.
 You can generate an API token in the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) located here : `http://(your VPS IP):8010/admin`
 
 Each token you'll create will get the permissions of the user it belongs.  
+We advise you to create dedicated users for each API token you'll use, so you'll be able to give them specific permissions.
 
 ### Create User
 
