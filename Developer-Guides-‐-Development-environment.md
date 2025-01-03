@@ -5,7 +5,7 @@
 
 Pull requests are always welcome ! It can be a bit tricky setting up a local environment and it is hard to contribute without having a HLL game server to connect to (and it's impossible to host one yourself, as T17 won't release the server files).
 
-## Manual setup
+## Prerequisites
 
 To run a local instance of CRCON without using the Docker images requires you to do some manual set up.
 
