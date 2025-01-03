@@ -74,8 +74,6 @@ Each token you'll create will get the permissions of the user it belongs.
 
 Create new user with permissions you wish for the API key to have.
 
-If you want your API token to have full permissions, create a dedicated user and give him "superuser" status, then create a token from his account.
-
 1. Login to the Admin interface at `http://(your VPS IP):8010/admin`
 2. Click the '+Add' link, next to users
 3. Enter username and password and click `Save and continue editing`
@@ -83,6 +81,8 @@ If you want your API token to have full permissions, create a dedicated user and
 4. Ensure that the account has the `Active` checkbox checked.
 5. Provide permission to user
   * You can give specific permissions to each user via the Permissions section or Groups.
+  * If you want your API token to have full permissions, give "superuser" status to the user.
+6. Save your new user account.
 
 ### Create an API Key
 
@@ -95,11 +95,11 @@ If you want your API token to have full permissions, create a dedicated user and
 > The API key will be provided in next step, make sure you copy this down and save it. You will not see it again.
 
 3. Fill out API details and click `Save`
-  * Select the user for the API Key.
+  * Select the user that will own the API Key.
   * Add notes (great for tracking API keys)
   > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="500">
 
-## Examples
+## Using API examples
 
 ### Curl Examples
 
