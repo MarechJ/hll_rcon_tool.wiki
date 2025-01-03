@@ -102,7 +102,7 @@ foo = requests.post("http://(your VPS IP):8010/api/do_message_player", data=json
 
 ## API Browser Tools
 
-* [Postman](https://www.postman.com/)
+You can use [Postman](https://www.postman.com/) to send API requests to your CRCON.
 
 Example config in Postman :
 
