@@ -99,8 +99,8 @@
 ## ⚗️ Developer Guides
 
 * [Overview Project Structure](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Overview---Project-Structure)
-* [Building your own Docker images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images)
 * [Development environment](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Development-environment)
+* [Building your own Docker images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images)
 * [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API)
   * [v9 to v10 API Changes](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-v9.x-to-v10.0.0-API-Changes)
 * [Streaming Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Streaming-Logs)
