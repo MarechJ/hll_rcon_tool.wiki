@@ -30,7 +30,7 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
     "base_scoreboard_url": "http://123.123.123.123:7010/",
     ```
 
-4. `webhook_urls` : 
+4. `webhook_urls` :  
   One (or several) Discord webhook(s) that will display the game stats.  
   It should look like this :  
     ```json
