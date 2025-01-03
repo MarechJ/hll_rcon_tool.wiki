@@ -23,7 +23,7 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
     "base_api_url": "http://123.123.123.123:8010/",
     ```
 
-3. `base_scoreboard_url` :
+3. `base_scoreboard_url` :  
   Same as the previous one, but using the public port.  
   If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
     ```json
