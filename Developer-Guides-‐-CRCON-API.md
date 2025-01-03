@@ -109,12 +109,3 @@ Example config in Postman :
 ![image](https://github.com/user-attachments/assets/08073dd8-1ea3-4ab4-babc-2b19792e4bb2)
 
 ![image](https://github.com/user-attachments/assets/21d21cc1-11cf-43bc-85c4-286efb34f934)
-
-## CRCON API FAQ
-
-### Why do some endpoints require POST versus GET (ie : `/api/get_map_rotation`) ?
-
-From emathey on Discord :  
-```
-I believe it is currently coded to only accept POST requests because historically that's what it's accepted, on an unreleased branch it accepts both
-```
