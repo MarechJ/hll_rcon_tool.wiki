@@ -5,6 +5,7 @@
 
 - [CRCON API](#crcon-api)
   * [CRCON API Endpoint Documentation](#crcon-api-endpoint-documentation)
+- Generate an API token
 - [Accessing CRCON API](#accessing-crcon-api)
   * [Curl Example](#curl-example)
   * [Python Example](#python-example)
@@ -18,7 +19,7 @@ There is an API for CRCON available at ```http://(your VPS IP):8010/api/```
 ### CRCON API Endpoint Documentation
 You'll find a list of endpoints and related documentation at ```http://(your VPS IP):8010/api/get_api_documentation```
 
-## Generate an API Token
+## Generate an API token
 You can generate an API token through the Admin interface at Login to the Admin interface at `http://(your VPS IP):8010/admin`
 
 > [!NOTE]  
