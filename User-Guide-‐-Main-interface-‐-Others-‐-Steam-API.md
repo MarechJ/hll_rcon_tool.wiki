@@ -5,7 +5,8 @@ The steam API is used to retrieve Steam players profile infos :
 - country flags that will be displayed on [Live view](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) and [player's datasheets](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Players).  
 - VAC and game bans that will be used by [a feature that kicks or bans players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-VAC-Game-bans).
 
-You can get your own key from: <https://steamcommunity.com/dev/apikey>
+> [!INFO]
+> You can get your own key from: <https://steamcommunity.com/dev/apikey>
 
 It should look like this :
 
