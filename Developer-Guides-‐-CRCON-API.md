@@ -1,14 +1,16 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [CRCON API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API)
 ***
 
-# Table of Contents
-- [Table of Contents](#table-of-contents)
+## Menu
+
 - [CRCON API](#crcon-api)
   * [CRCON API Endpoint Documentation](#crcon-api-endpoint-documentation)
 - [Accessing CRCON API](#accessing-crcon-api)
   * [Curl Example](#curl-example)
   * [Python Example](#python-example)
 - [API Browser Tools](#api-browser-tools)
+
+***
 
 # CRCON API
 There is an API for CRCON available at ```http://(your VPS IP):8010/api/```
