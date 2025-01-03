@@ -5,10 +5,11 @@
 
 - [CRCON API](#crcon-api)
   * [CRCON API Endpoint Documentation](#crcon-api-endpoint-documentation)
-- [Generate an API token](#generate-an-api-token)
 - [Accessing CRCON API](#accessing-crcon-api)
-  * [Curl Example](#curl-example)
-  * [Python Example](#python-example)
+  - [Generate an API token](#generate-an-api-token)
+- Examples
+  - [Curl Example](#curl-example)
+  - [Python Example](#python-example)
 - [API Browser Tools](#api-browser-tools)
 
 ***
@@ -65,16 +66,17 @@ ie, for `add_map_to_rotation`
 
 Most API endpoints require user authentication through an API token.
 
-## Generate an API token
+### Generate an API token
 
 You can generate an API token in the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) located here : `http://(your VPS IP):8010/admin`
 
 Each token you'll create will get the permissions of the user it belongs.  
-If you want your API token to have full permissions, create a dedicated user and give him "superuser" status, then create a token from his account.
 
-### Create User
+#### Create User
 
 Create new user with permissions you wish for the API key to have.
+
+If you want your API token to have full permissions, create a dedicated user and give him "superuser" status, then create a token from his account.
 
 1. Login to the Admin interface at `http://(your VPS IP):8010/admin`
 2. Click the '+Add' link, next to users
@@ -84,7 +86,7 @@ Create new user with permissions you wish for the API key to have.
 5. Provide permission to user
   * You can give specific permissions to each user via the Permissions section or Groups.
 
-### Create an API Key
+#### Create an API Key
 
 1. Login to the Admin interface at `http://(your VPS IP):8010/admin`
 2. Click the `+Add` link, next to `Django API Keys`
@@ -99,28 +101,30 @@ Create new user with permissions you wish for the API key to have.
   * Add notes (great for tracking API keys)
   > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="500">
 
-## Curl Examples
+## Examples
 
-### Get Current Map rotation
+### Curl Examples
+
+#### Get Current Map rotation
 
 ```shell
 curl https://(your VPS IP):8010/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"
 ```
 
-### Get Historical Logs
+#### Get Historical Logs
 
 ```shell
 curl -X POST https://(your VPS IP):8010/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", 
 "limit":9999}'
 ```
 
-### Get Gamestate (hll_seed_vip)
+#### Get Gamestate (hll_seed_vip)
 
 ```
 curl -X POST https://(your VPS IP):8010/api/get_gamestate -H "Authorization: Bearer <django-api-token>"
 ```
 
-## Python Example
+### Python Example
 
 ```
 import requests
