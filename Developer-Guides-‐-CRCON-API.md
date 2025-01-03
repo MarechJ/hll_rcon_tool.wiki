@@ -24,7 +24,7 @@ There is an API for CRCON available at :
 
 As of CRCON v11.1.0, there is 278 endpoints available.
 
-You'll find the complete list of endpoints available here : `http://(your VPS IP):8010/api/get_api_documentation`
+You'll find the complete list of available endpoints here : `http://(your VPS IP):8010/api/get_api_documentation`
 
 For each entry, you'll get : 
 - endpoint name
