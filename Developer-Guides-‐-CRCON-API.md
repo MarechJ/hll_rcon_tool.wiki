@@ -22,7 +22,44 @@ There is an API for CRCON available at :
 
 ### CRCON API Endpoint Documentation
 
-You'll find a list of endpoints and related documentation at ```http://(your VPS IP):8010/api/get_api_documentation```
+As of CRCON v11.1.0, there is 278 endpoints available.
+
+You'll find the complete list of endpoints available here : `http://(your VPS IP):8010/api/get_api_documentation`
+
+For each entry, you'll get : 
+- endpoint name
+- required arguments and types
+- API command return type
+- description
+- `auto_settings_capable` indicator
+- allowed HTTP request method (either POST or GET)
+
+ie, for `add_map_to_rotation`
+```json
+    {
+      "endpoint": "add_map_to_rotation",
+      "arguments": {
+        "map_name": {
+          "default": null,
+          "annotation": "<class 'str'>"
+        },
+        "after_map_name": {
+          "default": "None",
+          "annotation": "str | None"
+        },
+        "after_map_name_number": {
+          "default": "None",
+          "annotation": "int | None"
+        }
+      },
+      "return_type": "<class 'str'>",
+      "doc_string": null,
+      "auto_settings_capable": true,
+      "allowed_http_methods": [
+        "POST"
+      ]
+    },
+```
 
 ## Generate an API token
 
