@@ -10,25 +10,29 @@ Scorebot is a CRCON's plugin that displays game stats in a dedicated Discord cha
 
 If you want to enable it, there are 4 mandatory settings you have to configure :
 
-1. `author_name_text` : that will be the title displayed on the Discord embed.
+1. `author_name_text` :  
+  The title displayed on the Discord embed.
     ```json
     "author_name_text": "Our server's current game stats",
     ```
 
-2. `base_api_url` : that is the url you use to connect to CRCON's user interface.  
-If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
+2. `base_api_url` :  
+  The URL you use to connect to CRCON's user interface.  
+  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
     ```json
     "base_api_url": "http://123.123.123.123:8010/",
     ```
 
-3. `base_scoreboard_url` : same as the previous one, but the port is the one that is used for public access.  
-If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
+3. `base_scoreboard_url` :
+  Same as the previous one, but using the public port.  
+  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
     ```json
     "base_scoreboard_url": "http://123.123.123.123:7010/",
     ```
 
-4. `webhook_urls` : either one or several Discord webhooks that will display the game stats.  
-It should look like this :  
+4. `webhook_urls` : 
+  One (or several) Discord webhook(s) that will display the game stats.  
+  It should look like this :  
     ```json
       "webhook_urls": [
         "https://discord.com/api/webhooks/..."
