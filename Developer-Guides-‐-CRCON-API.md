@@ -15,7 +15,7 @@
 
 ## CRCON API
 
-There is an API for CRCON available at ```http://(your VPS IP):8010/api/```
+There is an API for CRCON available at `http://(your VPS IP):8010/api/` (first -or only- game server managed in CRCON)
 
 ### CRCON API Endpoint Documentation
 
