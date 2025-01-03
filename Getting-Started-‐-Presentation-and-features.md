@@ -16,7 +16,7 @@
 
 ***
 
-# Manage your games and players in realtime
+## Manage your games and players in realtime
 
 - See all the players currently in game ([live view](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) with game logs or [team](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Team) view showing players ordered by squad/team):
   - Unique player IDs (Steam 64 ID or Windows Store ID)
@@ -44,7 +44,7 @@
   - Automatic game server actions (idle kick, high ping kick, etc.)
   - Admin actions (kick, temp bans, etc.)
 
-# Admin Accounts / Audit Trail
+## Admin Accounts / Audit Trail
 
 - Individual accounts per admin so you never need to share your game server RCON password
 - Fine grained permissions that allow you to restrict exactly what an admin can do
@@ -53,7 +53,7 @@
 - [Audit logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Audit-Logs) showing which accounts performed which actions for accountability
 - Optional [Discord integration](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Audit) to send audit actions to a webhook
 
-# Manage your players database
+## Manage your players database
 
 - [History of all players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Players) who have connected
   - All names they've played with
@@ -66,7 +66,7 @@
 - [Permanent logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Game-Logs) : search through the entire history of the game logs of your server, export logs as CSV.
 - Bans, blacklist and [VIPs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Vips) backup/restore
 
-# Automatic server settings
+## Automatic server settings
 
 Settings that can be applied based on different conditions (time of day, number of connected players, current map, number of connected admins, etc.)
 Change most (but not all) game server/CRCON settings, including but not limited to :  
@@ -77,9 +77,9 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - Enable/disable map shuffle ;
 - Choose the [objectives](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Objectives) (capture points) to be played on a map
 
-# Automatic Moderation
+## Automatic Moderation
 
-## Auto Mods
+### Auto Mods
 
 - Automatic enforcement of various rules (within RCON limitations) with the ability to `warn` (message the player), `punish` and/or `kick` in a progressive fashion based on number of warnings/time between warnings
 - [Level](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level) Enforcement
@@ -94,7 +94,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-No-Solo-Tank) Enforcement
   - Forbid players from being in a tank squad without other players (can't determine if the squad is locked due to RCON limitations)
 
-## Miscellaneous automatic enforcement of rules
+### Miscellaneous automatic enforcement of rules
 
 - Set [regular expressions](https://regex101.com/) to remove players having [incorrect pseudos](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Name-kicks), for example:
   - Remove players with only numbers in their name
@@ -108,7 +108,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - [permaban players who only teamkill](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-TK-Ban-On-Connect) after connecting
 - [permaban steam players with X number of Steam VAC and/or game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-VAC-Game-bans) within Y days (with a Steam API key configured)
 
-# Chat Commands
+## Chat Commands
 
 - Ability to create your own [custom chat commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Chat-Commands) that players can trigger with chat messages.
 - A limited (but growing) number of variables can be used in the message.
@@ -116,7 +116,7 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - `!Discord` to display your Discord clan url,  
   - `!killer` to display the name of your last killer
 
-# Discord Integration
+## Discord Integration
 
 - Create [Discord webhooks](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) to send information from CRCON to your Discord server
   - [Kills/Team kills](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Kill-TK)
@@ -128,13 +128,13 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - [Admin pings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping) that will notify (ping) user or roles when certain words are used (`!admin`, etc.)
   - [Any log action](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Log-Line) (map start, admin kick, etc.) with optional user/role notifications
 
-# Public stats webpage
+## Public stats webpage
 
 - [Live Sessions](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Sessions)
 - [Live game](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Live-Game)
 - [Historical games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games) (bookmarkable)
 
-# Power users features
+## Power users features
 
 - Supports multiple game servers within a single CRCON install
   - CRCON admin accounts/permissions are shared (and can't be limited by game server)
@@ -145,6 +145,6 @@ Change most (but not all) game server/CRCON settings, including but not limited 
 - An ever growing number of [API endpoints](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API) to allow you to write tools without having to fully implement the RCON protocol yourself
   - Ability to generate/authenticate with API keys for easier tool access
 
-# Features to come (maybe)
+## Features to come (maybe)
 
 - Leaderboard and all time stats
