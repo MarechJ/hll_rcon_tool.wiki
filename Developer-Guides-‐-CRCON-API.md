@@ -78,7 +78,7 @@ Create new user with permissions you wish for the API key to have.
 1. Login to the Admin interface at `http://(your VPS IP):8010/admin`
 2. Click the '+Add' link, next to users
 3. Enter username and password and click `Save and continue editing`
-  * The password can be random and forgotten, Steam ID ins't required.
+  * The password can be random and forgotten, Steam ID isn't required.
 4. Ensure that the account has the `Active` checkbox checked.
 5. Provide permission to user
   * You can give specific permissions to each user via the Permissions section or Groups.
