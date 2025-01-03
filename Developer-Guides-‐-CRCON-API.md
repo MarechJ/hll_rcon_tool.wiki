@@ -61,6 +61,10 @@ ie, for `add_map_to_rotation`
     },
 ```
 
+## Accessing CRCON API
+
+Most API endpoints require user authentication through an API token.
+
 ## Generate an API token
 
 You can generate an API token in the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) located here : `http://(your VPS IP):8010/admin`
@@ -94,10 +98,6 @@ Create new user with permissions you wish for the API key to have.
   * Select the user for the API Key.
   * Add notes (great for tracking API keys)
   > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="500">
-
-## Accessing CRCON API
-
-You can access them through the various endpoints available at `http://(your VPS IP):8010/api/`, most of which require authentication.
 
 ## Curl Examples
 
