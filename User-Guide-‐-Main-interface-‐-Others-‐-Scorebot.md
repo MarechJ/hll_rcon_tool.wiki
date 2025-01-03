@@ -3,9 +3,10 @@
 
 Scorebot is a CRCON's plugin that displays game stats in a dedicated Discord channel.
 
-![image](https://github.com/user-attachments/assets/0c0c1cc2-4c89-4250-9f24-cb14d2a6a428)
+> [!NOTE]
+> CRCON doesn't need Scorebot to work.
 
-CRCON doesn't need Scorebot to work.
+![image](https://github.com/user-attachments/assets/0c0c1cc2-4c89-4250-9f24-cb14d2a6a428)
 
 If you want to enable it, there are 4 mandatory settings you have to configure :
 
