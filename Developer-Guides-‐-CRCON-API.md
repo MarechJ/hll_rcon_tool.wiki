@@ -6,8 +6,9 @@
 - [CRCON API](#crcon-api)
   * [CRCON API Endpoint Documentation](#crcon-api-endpoint-documentation)
 - [Accessing CRCON API](#accessing-crcon-api)
-  - [Generate an API token](#generate-an-api-token)
-- Examples
+  - [Create User](#create-user)
+  - [Create an API Key](#create-an-api-key)
+- [Using API examples](#using-api-examples)
   - [Curl Example](#curl-example)
   - [Python Example](#python-example)
 - [API Browser Tools](#api-browser-tools)
