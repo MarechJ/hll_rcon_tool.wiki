@@ -176,7 +176,7 @@ Then redo the official update procedure.
 ### *I have lost/don't have access to the admin panel*
 
 You lost your only "superuser" account's password ?  
-The only "superuser" is missing ?
+The only person who has "superuser" status is missing ?
 
 -> You can get "superuser" status or create a new "superuser" account.
 
