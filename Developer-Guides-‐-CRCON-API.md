@@ -5,7 +5,7 @@
 
 - [CRCON API](#crcon-api)
   * [CRCON API Endpoint Documentation](#crcon-api-endpoint-documentation)
-- [Accessing CRCON API](#accessing-crcon-api)
+- [Create API tokens](#create-api-tokens)
   - [Create User](#create-user)
   - [Create an API Key](#create-an-api-key)
 - [Using API examples](#using-api-examples)
@@ -63,7 +63,7 @@ ie, for `add_map_to_rotation` :
     },
 ```
 
-## Accessing CRCON API
+## Create API tokens
 
 Most API endpoints require user authentication through an API token.
 
