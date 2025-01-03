@@ -66,13 +66,11 @@ ie, for `add_map_to_rotation` :
 
 Most API endpoints require user authentication through an API token.
 
-### Generate an API token
-
 You can generate an API token in the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) located here : `http://(your VPS IP):8010/admin`
 
 Each token you'll create will get the permissions of the user it belongs.  
 
-#### Create User
+### Create User
 
 Create new user with permissions you wish for the API key to have.
 
@@ -86,7 +84,7 @@ If you want your API token to have full permissions, create a dedicated user and
 5. Provide permission to user
   * You can give specific permissions to each user via the Permissions section or Groups.
 
-#### Create an API Key
+### Create an API Key
 
 1. Login to the Admin interface at `http://(your VPS IP):8010/admin`
 2. Click the `+Add` link, next to `Django API Keys`
