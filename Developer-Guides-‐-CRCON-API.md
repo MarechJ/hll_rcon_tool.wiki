@@ -35,7 +35,7 @@ For each entry, you'll get :
 - `auto_settings_capable` indicator
 - allowed HTTP request method (either POST or GET)
 
-ie, for `add_map_to_rotation`
+ie, for `add_map_to_rotation` :
 ```json
     {
       "endpoint": "add_map_to_rotation",
