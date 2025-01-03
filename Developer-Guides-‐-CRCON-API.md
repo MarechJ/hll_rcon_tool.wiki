@@ -82,6 +82,10 @@ foo = requests.post("http://(your VPS IP):8010/api/do_message_player", data=json
 # API Browser Tools
 * [Postman](https://www.postman.com/)
 
+Example config in Postman :
+![image](https://github.com/user-attachments/assets/08073dd8-1ea3-4ab4-babc-2b19792e4bb2)
+![image](https://github.com/user-attachments/assets/21d21cc1-11cf-43bc-85c4-286efb34f934)
+
 # CRCON API FAQ
 ## Why do some endpoints require POST versus GET (eg. /api/get_map_rotation)?
 
