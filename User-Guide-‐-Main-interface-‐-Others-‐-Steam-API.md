@@ -7,7 +7,7 @@ The steam API is used to retrieve Steam players profile infos :
 
 You can get your own key from: <https://steamcommunity.com/dev/apikey>
 
-It should look like this
+It should look like this  
 (in VISUAL view)
 ```
 8E5DD6D5B65A123456799EE7A8EDBEDC
