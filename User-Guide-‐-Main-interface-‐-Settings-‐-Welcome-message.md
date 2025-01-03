@@ -17,7 +17,7 @@ Join us on discord.gg/myclan
 Rules:
 No teamkilling, No insults, ...
 ```
-Be advised you can't choose the text formatting.
+Be advised you can't choose the text formatting.  
 It will be displayed left-aligned in game, and centered in the deployment screen.
 
 You can use variables to retrieve infos from the server :
