@@ -12,19 +12,19 @@
 
 ***
 
-# CRCON API
+## CRCON API
 There is an API for CRCON available at ```http://(your VPS IP):8010/api/```
 
-## CRCON API Endpoint Documentation
+### CRCON API Endpoint Documentation
 You'll find a list of endpoints and related documentation at ```http://(your VPS IP):8010/api/get_api_documentation```
 
-# Generation API Token
+## Generate an API Token
 You can generate an API token through the Admin interface at Login to the Admin interface at `http://(your VPS IP):8010/admin`
 
 > [!NOTE]  
 > You don't have to create a user, you can use the admin account. However, if you wish to control an API key's permissions, you need to create a user and apply those permissions to the user and then generate an API key for the user.
 
-## Create User
+### Create User
 
 Create new User with permissions you wish for the API key to have.
 
@@ -36,7 +36,7 @@ Create new User with permissions you wish for the API key to have.
 5. Provide Permission to User via Permissions
   * You can give specific permissions to each user via the Permissions Section or Groups.
 
-## Create API Key
+### Create API Key
 
 1. Login to the Admin interface at ```http://(your VPS IP):8010/admin```
 2. Click `+Add` next to `Django API Keys`
@@ -49,20 +49,35 @@ Create new User with permissions you wish for the API key to have.
   * Add Notes (great for tracking API keys)
   > <img src="https://github.com/MarechJ/hll_rcon_tool/assets/345869/70a76404-c235-4c60-9e96-fe51c01e0014" width="500">
 
-# Accessing CRCON API
+## Accessing CRCON API
+
 You can access them through the various endpoints available at ```http://(your VPS IP):8010/api/``` most of which require authentication.
 
 You must generate an API token through the [CRCON Admin interface](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
 
 ## Curl Examples
+
 ### Get Current Map Rotation
-```curl https://(your VPS IP):8010/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"```
+
+```shell
+curl https://(your VPS IP):8010/api/get_map_rotation -H "Authorization: Bearer <django-api-token>"
+```
+
 ### Get Historical Logs
-```curl -X POST https://(your VPS IP):8010/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", "limit":9999}'```
+
+```shell
+curl -X POST https://(your VPS IP):8010/api/get_historical_logs -H "Authorization: Bearer <django-api-token>" -d '{"log_type":"KILL", 
+"limit":9999}'
+```
+
 ### Get Game State (hll_seed_vip)
-```curl -X POST https://(your VPS IP):8010/api/get_gamestate -H "Authorization: Bearer <django-api-token>"```
+
+```
+curl -X POST https://(your VPS IP):8010/api/get_gamestate -H "Authorization: Bearer <django-api-token>"
+```
 
 ## Python Example
+
 ```
 import requests
 
@@ -81,17 +96,21 @@ data_request={
 foo = requests.post("http://(your VPS IP):8010/api/do_message_player", data=json.dumps(data_request), headers=headers)
 ```
 
-# API Browser Tools
+## API Browser Tools
+
 * [Postman](https://www.postman.com/)
 
 Example config in Postman :
+
 ![image](https://github.com/user-attachments/assets/08073dd8-1ea3-4ab4-babc-2b19792e4bb2)
+
 ![image](https://github.com/user-attachments/assets/21d21cc1-11cf-43bc-85c4-286efb34f934)
 
-# CRCON API FAQ
-## Why do some endpoints require POST versus GET (eg. /api/get_map_rotation)?
+## CRCON API FAQ
 
-From emathey on Discord
+### Why do some endpoints require POST versus GET (ie : `/api/get_map_rotation`) ?
+
+From emathey on Discord :  
 ```
 I believe it is currently coded to only accept POST requests because historically that's what it's accepted, on an unreleased branch it accepts both
 ```
