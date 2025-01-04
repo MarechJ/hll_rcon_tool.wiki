@@ -128,14 +128,6 @@ The RCON password will be provided by your game server provider.
 HLL_PASSWORD=yourrconpassword
 ```
 
-### Save File
-
-Triple-check there is no space before/after the `=` signs, nor in the values you've set.
-
-If you're using `nano` :  
-- save the changes with `Ctrl`+`o` (press the `[Enter]`key to validate)  
-- exit nano with `Ctrl`+`x`
-
 ### Multiserver Configuration (optional)
 You can configure up to 10 game servers with CRCON, you will see repeats of the following in the `.env` file:
 
@@ -146,6 +138,14 @@ You can configure up to 10 game servers with CRCON, you will see repeats of the 
 ```
 
 Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd/... server as necessary)
+
+### Save File
+
+Triple-check there is no space before/after the `=` signs, nor in the values you've set.
+
+If you're using `nano` :  
+- save the changes with `Ctrl`+`o` (press the `[Enter]`key to validate)  
+- exit nano with `Ctrl`+`x`
 
 ## 3. Create a Docker compose file
 
