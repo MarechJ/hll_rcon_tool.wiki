@@ -153,7 +153,7 @@ If you're using `nano` :
 This file will be created from a template.
 If you intend to manage more than one HLL game server, you'll have to modify it to fit your needs.
 
-The docker-templates/ folder contains two example templates :
+The `docker-templates/` folder contains two example templates :
 - `one-server.yaml` for a single game server ;
 - `ten-servers.yaml` for up to 10 game servers.
 
