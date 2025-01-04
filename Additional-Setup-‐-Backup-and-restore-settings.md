@@ -29,7 +29,7 @@ docker compose exec -it backend_1 python -m rcon.cli set_user_settings 1 /config
 ```
 
 Remember some settings have to be present when CRCON Docker containers start.  
-So you'll be advised to restart CRCON after having them restored.
+So you'll be advised to restart CRCON after having them imported/restored.
 
 ```shell
 cd /root/hll_rcon_tool
