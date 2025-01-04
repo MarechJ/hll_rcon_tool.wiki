@@ -220,7 +220,7 @@ Now your CRCON can't access it anymore, as the database container still expects 
 
 This commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
 
-:warning: Prohibited characters for `HLL_DB_PASSWORD=`: any space or `%`
+:warning: Check the comments in the `.env` file for forbidden characters, such as `%`, `$`, `@` or `!`.
 
 ```shell
 cd /root/hll_rcon_tool
