@@ -1,4 +1,4 @@
-🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Specific server providers setups / [Cloudflare](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Cloudflare)
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / Specific server providers setups / [Cloudflare](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Cloudflare)
 ***
 
 # Setting up Cloudflare's cloudflared
