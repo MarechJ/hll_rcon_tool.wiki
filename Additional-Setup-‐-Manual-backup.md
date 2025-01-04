@@ -9,20 +9,20 @@ The CRCON's folder contains the database files, which are accessed multiple time
 Making a copy of a running CRCON's folder **WILL** lead to data loss.  
 You could even get a backup containing a corrupted database.
 
+## 0. Enter an SSH session on your VPS
+[See Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh)
+
 > [!NOTE]
 > We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
 Adapt the commands given below if necessary.
 
-## 1. Enter an SSH session on your VPS
-[See Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh)
-
-## 2. Stop the CRCON Docker containers
+## 1. Stop the CRCON Docker containers
 ```shell
 cd /root/hll_rcon_tool
 docker compose down
 ```
 
-## 3. Create a backup of the CRCON's folder
+## 2. Create a backup of the CRCON's folder
 ```shell
 cp -r /root/hll_rcon_tool "/root/hll_rcon_tool_backup_$(date '+%Y-%m-%d')"
 ```
@@ -30,7 +30,7 @@ Note : this may take some time, especially on CRCON(s) that have been managing o
 
 You now have a full copy of your CRCON installation on your VPS, in the `/root/hll_rcon_tool_backup_XXXX-XX-XX` folder.
 
-## 4. Restart the CRCON Docker containers
+## 3. Restart the CRCON Docker containers
 ```shell
 docker compose up -d --remove-orphans
 ```
