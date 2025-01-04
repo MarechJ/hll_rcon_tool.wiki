@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Specific server providers setups / [Kubernetes](https://github.com/MarechJ/hll_rcon_tool/wiki/Specific-server-providers-setups-%E2%80%90-Kubernetes)
 ***
 
-Frontend template (the containers themselves communicate through dockers network, you just need those requests coming in from the internet)
+Frontend template, using the default ports (the containers themselves communicate through dockers network, you just need those requests coming in from the internet)
 
 ```yaml
 apiVersion: v1
