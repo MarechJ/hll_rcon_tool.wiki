@@ -84,7 +84,7 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 1. CRCON Database Password (HLL_DB_PASSWORD)
 
-Check the comments in the `.env` file for forbidden characters, such as `%`.  
+Check the comments in the `.env` file for forbidden characters, such as `%`, `$`, `@` or `!`.  
 You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
 ```Dotenv
 HLL_DB_PASSWORD=anythingwithoutanyspace
