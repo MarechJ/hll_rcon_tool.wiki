@@ -4,7 +4,7 @@
 ## Backup settings
 
 Maybe you want to reinstall CRCON, but want to start a new database ?  
-As the user settings are stored in the database, if you want to keep them the same on your new CRCON, you'll have to copy/paste ALL of them from the "old" to the "new" CRCON UI.  
+As the user settings are stored in the database, if you want to keep them the same on your new CRCON, you'll have to manually copy/paste ALL of them from the "old" to the "new" CRCON UI.  
 That could be very time-consuming.
 
 This command will export them all into a unique JSON file that will be located in CRCON's `config/` folder.  
