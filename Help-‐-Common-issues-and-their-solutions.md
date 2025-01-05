@@ -220,7 +220,9 @@ Now your CRCON can't access it anymore, as the database container still expects 
 
 This commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
 
-:warning: Check the comments in the `.env` file for forbidden characters, such as `%`, `$`, `@`, `:`, `/` or `!`.
+:warning: Check the comments in the `.env` file for forbidden characters, such as `?`, `%`, `$`, `@`, `:`, `/` or `!`.  
+Keep it "simple", as the postgres Docker container will never be exposed out of the Docker environment :  
+You'd better only use alphanumeric characters (a-z, 0-9)
 
 ```shell
 cd /root/hll_rcon_tool
