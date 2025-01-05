@@ -2,15 +2,10 @@
 > The shell commands given below assume your CRCON is installed in `/root/hll_rcon_tool`.  
 > You may have installed your CRCON in a different folder.  
 > If so, you'll have to adapt the commands below accordingly.
->   
-> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
-> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
->  
-> As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
-> Example : `sudo <command> <options> <arguments>`  
-> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
->  
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.  
+
+#### Login to your VPS server via SSH
+
+Refer to [this procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#0-login-to-your-vps-server-via-ssh) in Requirements.  
 
 ***
 ### Summary
