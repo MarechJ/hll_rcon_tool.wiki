@@ -21,7 +21,7 @@ TAGGED_VERSION=
 
 ### Create a Docker Compose file
 
-Refer to the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#4-create-a-docker-compose-file) if you do not already have a `compose.yaml` file created.
+Refer to the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-a-docker-compose-file) if you do not already have a `compose.yaml` file created.
 
 ### Build the images
 
