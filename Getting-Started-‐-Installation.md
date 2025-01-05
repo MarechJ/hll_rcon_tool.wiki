@@ -3,8 +3,8 @@
 
 ## Menu
 - [Download CRCON](#1-download-crcon)  
-- [Create an .env file](#2-create-configuration-file-env)  
-- [Create a compose.yaml file](#3-create-a-docker-compose-file)  
+- [Create an `.env` file](#2-create-configuration-file-env)  
+- [Create a `compose.yaml` file](#3-create-a-docker-compose-file)  
 - [Run CRCON for the first time](#4-run-crcon-for-the-first-time)  
 - [CSRF Setup](#5-csrf-setup)  
 - [Secure CRCON Admin Account](#6-secure-crcon-admin-account)
