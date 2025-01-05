@@ -41,6 +41,14 @@ ssh root@123.123.123.123
 You'll get a password prompt.  
 Enter the 'root' user's password (it won't display for security reasons), then press the [Enter] key.
 
+> [!NOTE]
+> Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
+> In these, your default user is `ubuntu`.  
+> Adapt the command above to : `ssh ubuntu@123.123.123.123`  
+> As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
+> Example : `sudo <command> <options> <arguments>`
+> (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`
+
 ## 1. Download CRCON
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
@@ -53,6 +61,10 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 > That's where `git` will download you CRCON installation, under `/root/hll_rcon_tool`.  
 > You can choose to install it anywhere you'd prefer, but as it is the default place, all the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
 > That's the reason why changing the default installation folder isn't recommended, as it will force you to adapt any further instruction.  
+>   
+> Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
+> In these, your default user is `ubuntu`, using the `/home/ubuntu` folder.  
+> You should then find your CRCON in `/home/ubuntu/hll_rcon_tool`.
 
 2. Enter the CRCON folder
     ```shell
