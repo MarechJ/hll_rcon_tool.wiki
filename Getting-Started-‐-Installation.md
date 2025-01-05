@@ -31,17 +31,8 @@ All commands must be validated with by pressing the [Enter] key when entered.
 
 > [!NOTE]  
 > You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
-> If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".
-
-This example is using Windows's Powershell :  
-To connect to the VPS, enter this command (replace `123.123.123.123` with your VPS IP).  
-```
-ssh root@123.123.123.123
-```
-You'll get a password prompt.  
-Enter the 'root' user's password (it won't display for security reasons), then press the [Enter] key.
-
-> [!NOTE]
+> If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".  
+>  
 > Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
 > In these, your default user is `ubuntu`, using `/home/ubuntu` as default folder.  
 >  
@@ -50,6 +41,14 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 > Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
 >  
 > See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.  
+
+This example is using Windows's Powershell :  
+To connect to the VPS, enter this command (replace `123.123.123.123` with your VPS IP).  
+```
+ssh root@123.123.123.123
+```
+You'll get a password prompt.  
+Enter the 'root' user's password (it won't display for security reasons), then press the [Enter] key.
 
 ## 1. Download CRCON
 
