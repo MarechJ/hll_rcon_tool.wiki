@@ -4,8 +4,12 @@
 > If so, you'll have to adapt the commands below accordingly.
 >   
 > Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
-> In these, your default user is `ubuntu`, using the `/home/ubuntu` folder.  
-> You should then find your CRCON in `/home/ubuntu/hll_rcon_tool`.  
+> See : <https://ubuntu.com/server/docs/user-management>  
+> In these, your default user is `ubuntu`.  
+> Adapt the command above to : `ssh ubuntu@123.123.123.123`  
+> As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
+> Example : `sudo <command> <options> <arguments>`  
+> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans` 
 
 ***
 ### Summary
