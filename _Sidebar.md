@@ -111,8 +111,13 @@
 
 ## 🆘 Troubleshooting & Help
 
+### Common procedures
+
 - [How to enter a SSH terminal](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-How-to-enter-a-SSH-terminal)
-- Please look at this one first
+
+### Need help ?
+
+- Please look at this first
   - [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions)
 - Ask for help
   - [Report an issue](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Report-an-issue)
