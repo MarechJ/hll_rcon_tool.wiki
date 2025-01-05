@@ -56,7 +56,7 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 
 2. Enter the CRCON folder
     ```shell
-    cd hll_rcon_tool
+    cd /root/hll_rcon_tool
     ```
 
 ## 2. Create Configuration file (`.env`)
