@@ -32,6 +32,10 @@ You'll then be able to connect to the PostgreSQL database using the CRCON databa
 As you have full access to the database, you can update or delete any table entry.  
 So don't forget to make complete backups before modifying anything.
 
+> [!NOTE]
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
+Adapt the commands given below if necessary.
+
 - stop the CRCON Docker containers :  
 ```shell
 cd /root/hll_rcon_tool && docker compose down
