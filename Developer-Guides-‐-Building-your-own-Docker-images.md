@@ -33,7 +33,7 @@ docker compose build
 
 ### Run it
 
-Once the images are built (which can take a considerable amount of time depending on your hardware specs), and once it's configured properly (see the [installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-create-configuration-file-env)), then simply enter this command to create the containers :
+Once the images are built (which can take a considerable amount of time depending on your hardware specs), and once it's configured properly (see the [installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#2-create-configuration-file-env)), then simply enter this command to create the containers :
 
 ```shell
 docker compose up -d --remove-orphans
