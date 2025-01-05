@@ -45,10 +45,10 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 
 ## Hardware requirements
 
-| | CPU threads | RAM | Storage |
+| Game servers | CPU threads | RAM | Storage |
 | --- | --- | --- | --- |
-| One game server | 2 | 8 | 50GB |
-| for each additional game server | +2 | +2 | +20 |
+| 1 | 2 | 8 | 50GB |
+| +1 | +2 | +2 | +20 |
 
 (for a single game server managed in CRCON)  
 - Minimum : 2 CPU cores and 6GB of RAM.
