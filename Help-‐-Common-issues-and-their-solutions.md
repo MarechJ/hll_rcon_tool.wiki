@@ -6,7 +6,7 @@
 > You may have installed your CRCON in a different folder.  
 > If so, you'll have to adapt the commands below accordingly.
 
-#### Login to your VPS server via SSH
+#### How to enter a SSH terminal
 
 Refer to [this procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#0-login-to-your-vps-server-via-ssh) in Requirements.  
 
