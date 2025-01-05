@@ -52,10 +52,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 | +1 | +2 | +2 | +20 |
 | 5 | 12 | 16 | 150 |
 
-(for a single game server managed in CRCON)  
-- Minimum : 2 CPU cores and 6GB of RAM.
-- **Recommended : 4 CPU cores and 8GB of RAM.**
-- Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year. As it's not easy to shrink it, you are advised to select an hosting plan with >50 GB of storage.
+Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
 
 > [!TIP]  
 > - Some VPS providers rent this kind of services for ~$5-10/month.  
@@ -76,8 +73,6 @@ If you *really* need to run it on Windows and have no other option, try using [W
 > [!NOTE]
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
 If you use a different operating system or architecture, you will need to [build your own images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images).
-
-***
 
 ### 0. Login to your VPS server via SSH
 
