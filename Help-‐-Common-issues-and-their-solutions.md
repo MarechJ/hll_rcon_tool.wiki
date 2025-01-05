@@ -3,8 +3,8 @@
 > You may have installed your CRCON in a different folder.  
 > If so, you'll have to adapt the commands below accordingly.
 >   
-> Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
-> In these, your default user is `ubuntu`, using `/home/ubuntu` as default folder.  
+> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
+> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >  
 > As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
 > Example : `sudo <command> <options> <arguments>`  
