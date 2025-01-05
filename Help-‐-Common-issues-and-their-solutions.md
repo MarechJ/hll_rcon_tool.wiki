@@ -4,12 +4,13 @@
 > If so, you'll have to adapt the commands below accordingly.
 >   
 > Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root".  
 > In these, your default user is `ubuntu`.  
 >  
 > As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
 > Example : `sudo <command> <options> <arguments>`  
-> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans` 
+> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
+>  
+> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root".  
 
 ***
 ### Summary
