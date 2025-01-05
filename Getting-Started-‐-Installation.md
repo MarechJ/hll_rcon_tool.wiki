@@ -46,8 +46,8 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 > In these, your default user is `ubuntu`.  
 > Adapt the command above to : `ssh ubuntu@123.123.123.123`  
 > As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
-> Example : `sudo <command> <options> <arguments>`
-> (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`
+> Example : `sudo <command> <options> <arguments>`  
+> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`
 
 ## 1. Download CRCON
 
