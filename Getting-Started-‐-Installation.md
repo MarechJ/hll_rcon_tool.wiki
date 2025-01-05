@@ -295,7 +295,7 @@ Example : `http://123.123.123.123:8010/`
 
 ![image](https://github.com/user-attachments/assets/56b2a91e-17e6-4629-a654-f752bb065135)
 
-### 3. Click on the "SUBMIT" button  
+### 3. Click on the "SUBMIT" button
 
 ### 4. Restart CRCON  
 
@@ -328,6 +328,8 @@ docker compose up -d --remove-orphans
 ### 3. Change the admin's default password  
 
 ### 4. Click on the "SAVE" button
+
+Now the "admin" user account has been secured.
 
 ### 5. Create you own users
 
