@@ -8,7 +8,7 @@
 
 #### How to enter a SSH terminal
 
-Refer to [this procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements#0-login-to-your-vps-server-via-ssh) in Requirements.  
+Refer to [this procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal).  
 
 ***
 ### Summary
