@@ -10,7 +10,7 @@
 > Example : `sudo <command> <options> <arguments>`  
 > Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
 >  
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root".  
+> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.  
 
 ***
 ### Summary
