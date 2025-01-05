@@ -1,6 +1,13 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Backup and restore settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Backup-and-restore-settings)
 ***
 
+## 0. Enter an SSH session on your VPS
+[See Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh)
+
+> [!NOTE]
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
+Adapt the commands given below if necessary.
+
 ## Backup settings
 
 Maybe you want to reinstall CRCON, but want to start a new database ?  
@@ -9,10 +16,6 @@ That could be very time-consuming.
 
 This command will export them all into a unique JSON file that will be located in CRCON's `config/` folder.  
 You'll then be able to import this file in you new CRCON as easily.
-
-> [!NOTE]
-> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
-Adapt the commands given below if necessary.
 
 ```shell
 cd /root/hll_rcon_tool
