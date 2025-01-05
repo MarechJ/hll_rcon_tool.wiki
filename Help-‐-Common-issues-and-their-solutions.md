@@ -6,9 +6,8 @@
 > You may have installed your CRCON in a different folder.  
 > If so, you'll have to adapt the commands below accordingly.
 
-#### How to enter a SSH terminal
-
-Refer to [this procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal).  
+> [!TIP]  
+> Refer to [this procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) if you do not know how to get a SSH terminal prompt
 
 ***
 ### Summary
