@@ -52,15 +52,12 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 | +1 | +2 | +2 | +20 |
 | 5 | 12 | 16 | 150 |
 
-Regarding drive space, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.
+Regarding storage, the CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.  
 
 > [!TIP]  
 > - Some VPS providers rent this kind of services for ~$5-10/month.  
 > - If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Debian](https://www.debian.org/) or [Ubuntu server](https://ubuntu.com/server).  
 > - Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
-
-> [!NOTE]
-> You *can* run CRCON on as little as 3.x GB of RAM, but as it's not easy to increase the amount of RAM your VPS has, it's better to pad it a little bit. The more game servers you manage within a CRCON install, the more RAM/CPU/storage you'll need.
 
 ## Software requirements
 
