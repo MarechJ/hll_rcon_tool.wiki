@@ -10,6 +10,10 @@ That could be very time-consuming.
 This command will export them all into a unique JSON file that will be located in CRCON's `config/` folder.  
 You'll then be able to import this file in you new CRCON as easily.
 
+> [!NOTE]
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
+Adapt the commands given below if necessary.
+
 ```shell
 cd /root/hll_rcon_tool
 docker compose exec -it backend_1 python -m rcon.cli get_user_settings 1 /config/backup_settings_1.json
