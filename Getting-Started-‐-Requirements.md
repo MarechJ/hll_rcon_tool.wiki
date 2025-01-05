@@ -69,6 +69,8 @@ If you *really* need to run it on Windows and have no other option, try using [W
 > We provide pre-built Docker images for `linux/amd64` and `linux/arm64`.  
 If you use a different operating system or architecture, you will need to [build your own images](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images).
 
+***
+
 ### 0. Login to your VPS server via SSH
 
 You'll have to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
@@ -103,6 +105,8 @@ ssh root@123.123.123.123
 ```
 You'll get a password prompt.  
 Enter the "root" user's password (it won't display for security reasons), then press the [Enter] key.
+
+***
 
 ### 1. git
 
