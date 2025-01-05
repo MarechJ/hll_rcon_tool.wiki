@@ -31,7 +31,6 @@ All commands must be validated with by pressing the [Enter] key when entered.
 
 > [!NOTE]  
 > You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
-> If you don't have "root" access, you can use `sudo` to run commands as "root" or run `sudo su -` to become "root".  
 >  
 > Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 > In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
