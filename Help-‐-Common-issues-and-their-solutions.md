@@ -4,7 +4,7 @@
 > If so, you'll have to adapt the commands below accordingly.
 >   
 > Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
-> See : <https://ubuntu.com/server/docs/user-management>  
+> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root".  
 > In these, your default user is `ubuntu`.  
 >  
 > As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
