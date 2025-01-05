@@ -81,40 +81,7 @@ If you use a different operating system or architecture, you will need to [build
 
 ### 0. Login to your VPS server via SSH
 
-You'll have to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
-All commands must be validated with by pressing the [Enter] key when entered.
-
-> [!TIP]  
-> To enter SSH, Windows users can use the built-in `PowerShell` tool.  
-> To launch it, open the Start menu, search for `PowerShell`.  
->  
-> You also can use an SSH client :  
-> * (Windows) [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
-> * (MacOS) "Terminal" (built in), [Terminus](https://terminusapp.com/) (Great mobile and snippets features), [iTerm2](https://iterm2.com/).
-
-#### Entering an SSH session
-
-> [!NOTE]  
-> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
->  
-> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
-> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
->  
-> As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
-> Example : `sudo <command> <options> <arguments>`  
-> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
->  
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.  
-
-This example is using Windows's Powershell :  
-To connect to the VPS, enter this command (replace `123.123.123.123` with your VPS IP).  
-```
-ssh root@123.123.123.123
-```
-You'll get a password prompt.  
-Enter the "root" user's password (it won't display for security reasons), then press the [Enter] key.
-
-***
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get a SSH terminal prompt.
 
 ### 1. git
 
