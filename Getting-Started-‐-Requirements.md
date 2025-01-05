@@ -76,7 +76,7 @@ If you use a different operating system or architecture, you will need to [build
 
 ### 0. Login to your VPS server via SSH
 
-See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get a SSH terminal prompt.
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get into a SSH terminal prompt.
 
 ### 1. git
 
