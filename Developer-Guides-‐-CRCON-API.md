@@ -67,7 +67,14 @@ ie, for `add_map_to_rotation` :
 
 Most API endpoints require user authentication through an API token.
 
-You can generate an API token in the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) located here : `http://(your VPS IP):8010/admin`
+You can generate an API token in the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
+
+> [!NOTE]  
+> The CRCON admin interface can be reached from all over the world, in any web browser.  
+> For example (replace `123.123.123.123` with your VPS IP) :  
+> - ***Server 1*** : `http://123.123.123.123:8010/admin`  
+> - ***Server 2*** : `http://123.123.123.123:8011/admin`  
+> - ***Server 3*** : `http://123.123.123.123:8012/admin`
 
 Each token you'll create will get the permissions of the user it belongs.  
 We advise you to create dedicated users for each API token you'll use, so you'll be able to give them specific permissions.
