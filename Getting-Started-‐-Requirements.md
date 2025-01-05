@@ -45,9 +45,9 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 
 ## Hardware requirements
 
-| Game servers | CPU threads | RAM (GB) | Storage |
+| Game servers | CPU threads | RAM (GB) | Storage (GB) |
 | --- | --- | --- | --- |
-| 1 | min: 2<br />best: 4 | min: 6<br />best: 8 | min: 50GB |
+| 1 | min: 2<br />reco: 4 | min: 6<br />reco: 8 | min: 50 |
 | +1 | +2 | +2 | +20 |
 
 (for a single game server managed in CRCON)  
