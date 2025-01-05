@@ -47,7 +47,7 @@ To connect to the VPS, enter this command (replace `123.123.123.123` with your V
 ssh root@123.123.123.123
 ```
 You'll get a password prompt.  
-Enter the 'root' user's password (it won't display for security reasons), then press the [Enter] key.
+Enter the "root" user's password (it won't display for security reasons), then press the [Enter] key.
 
 ## 1. Download CRCON
 
@@ -63,7 +63,7 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 > You can choose to install it anywhere you'd prefer, but as it is the default place, all the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
 > That's the reason why changing the default installation folder isn't recommended, as it will force you to adapt any further instruction.  
 >   
-> Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
+> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 > In these, your default user is `ubuntu`, using the `/home/ubuntu` folder.  
 > You should then find your CRCON in `/home/ubuntu/hll_rcon_tool`.
 
