@@ -56,8 +56,8 @@ Regarding storage, the CRCON database of a game server where 95+ players connect
 
 > [!TIP]  
 > - Some VPS providers rent this kind of services for ~$5-10/month.  
-> - If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Debian](https://www.debian.org/) or [Ubuntu server](https://ubuntu.com/server).  
-> - Some VPS providers even offer free installation of linux distributions in which Docker is already activated.  
+> - If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Debian](https://www.debian.org/) (prefered) or [Ubuntu server](https://ubuntu.com/server).  
+> - Some VPS providers offer free installation of linux distributions in which Docker is already activated.  
 
 ## Software requirements
 
