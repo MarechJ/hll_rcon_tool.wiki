@@ -29,7 +29,6 @@ Here's the procedure to migrate your CRCON instance to another server.
 
 ### 1. Login to SSH
 
-## 0. Enter an SSH session on your VPS
 [See Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh)
 
 > [!NOTE]
