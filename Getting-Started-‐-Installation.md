@@ -43,12 +43,13 @@ Enter the 'root' user's password (it won't display for security reasons), then p
 
 > [!NOTE]
 > Some Ubuntu Linux distributions disable the `root` user and `/root` folder by default.  
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root".  
-> In these, your default user is `ubuntu`.  
-> Adapt the command above to : `ssh ubuntu@123.123.123.123`  
+> In these, your default user is `ubuntu`, using `/home/ubuntu` as default folder.  
+>  
 > As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
 > Example : `sudo <command> <options> <arguments>`  
-> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`
+> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
+>  
+> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.  
 
 ## 1. Download CRCON
 
