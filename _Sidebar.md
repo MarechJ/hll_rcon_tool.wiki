@@ -113,7 +113,7 @@
 
 ### Common procedures
 
-- [How to enter a SSH terminal](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-How-to-enter-a-SSH-terminal)
+- [How to enter a SSH terminal](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal)
 
 ### Need help ?
 
