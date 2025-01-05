@@ -15,6 +15,7 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
 
 1. Pull the changes from github
     ```shell
+    cd /root/hll_rcon_tool
     git fetch --tags
     ```
 2. Check out a tagged release  
