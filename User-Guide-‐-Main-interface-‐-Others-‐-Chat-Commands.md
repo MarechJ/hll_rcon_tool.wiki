@@ -4,7 +4,7 @@
 Create your own custom chat commands from a (limited but will grow in the future) set of infos.
 
 > [!NOTE]  
-> Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass) users, as it requires keyboard inputs.
+> Unfortunately, as of v15.2 of the game, this feature is only available to PC (Steam / GamePass / Epic) users, as it requires keyboard inputs.
 
 - Command words must start with either a `!` or `@` character : `!word` or `@word`
 - `?word` is automatically available and will describe the command when triggered
