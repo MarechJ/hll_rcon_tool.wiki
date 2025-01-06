@@ -20,7 +20,7 @@
 Relax :
 - You'll only need *very limited* shell skills. Every step is explained in detail, with examples.
 - A ***lot*** of usual CRCON related questions have already found an answer on the CRCON's Discord.
-- Most commands/error messages can be Googled.
+- Most usual Linux commands/error messages can be Googled.
 
 ## Install it on a VPS, not on your home PC
 
