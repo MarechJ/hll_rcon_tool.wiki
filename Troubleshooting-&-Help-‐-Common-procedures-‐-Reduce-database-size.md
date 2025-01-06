@@ -46,7 +46,7 @@ cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines WHERE event_time < CURRENT_DATE-1;'
 ```
 
-Example 2 : delete ALL log line.  
+Example 2 : delete ALL log lines.  
 ```shell
 cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines;'
