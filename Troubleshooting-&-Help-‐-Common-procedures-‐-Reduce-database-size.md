@@ -10,6 +10,12 @@ A "normal" 100 slots game server that runs with 95+ players during ~12 hours a d
 These lines are "text only", thus they don't individually weight much, but as they are numerous,  
 your database size could have grown up to dozens of GBs.
 
+If you want to know how much space the database occupies on your host storage, you can enter this command :  
+```shell
+cd /root/hll_rcon_tool
+du -sh db_data/
+```
+
 As you want to regain some storage on your host, you may want to reduce your database size.  
 Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work,  
 and are the most storage hungry ones in database.
