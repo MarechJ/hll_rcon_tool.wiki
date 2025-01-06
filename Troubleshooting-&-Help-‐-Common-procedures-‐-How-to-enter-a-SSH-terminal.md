@@ -1,6 +1,32 @@
 Many procedures will require to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
 
-You'll need to use a SSH client.  
+## What do you need ?
+
+### Your VPS IP, SSH port
+
+You'll get these from your VPS provider.
+
+SSH default port is 22, but your provider may have changed it for security reasons.
+
+### Default user credentials
+
+You'll get these from your VPS provider.
+
+Credentials include a username and it's account password.  
+Default Linux user is "root", which has "superuser" (all) permissions.  
+Default user folder for "root" is `/root`.
+
+Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
+In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
+
+As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
+Example : `sudo <command> <options> <arguments>`  
+Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
+
+See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
+
+### a SSH client
+
 Here are some you can use :  
 
 | | Windows | macOS | Linux |
@@ -14,20 +40,8 @@ Here are some you can use :
 
 #### Entering an SSH session
 
-> [!NOTE]  
-> You will get SSH connection IP, port, and "root" user credentials from your VPS provider.  
->  
-> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
-> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
->  
-> As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
-> Example : `sudo <command> <options> <arguments>`  
-> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
->  
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.  
-
-This example is using Windows's Powershell :  
-To connect to the VPS, enter this command (replace `123.123.123.123` with your VPS IP).  
+To connect to the VPS, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
+Any command you'll type in a terminal will have to be "entered", by pressing the [Enter] key.
 ```
 ssh root@123.123.123.123
 ```
