@@ -63,5 +63,5 @@ If you have a different SSH port than 22 (for example : 1234) :
 ssh root@123.123.123.123 -p 1234
 ```
 
-You'll get a Linux command terminal prompt, ready to receive commands :
+You'll get a Linux command terminal prompt, ready to receive commands to execute on the VPS :
 ![image](https://github.com/user-attachments/assets/788c9cac-f159-42d4-82a2-20ddb5ac26c4)
