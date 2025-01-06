@@ -1,4 +1,5 @@
 Many procedures will require to enter commands on the distant VPS using a Secure SHell (SSH) terminal.  
+Here's how to get into it.
 
 ## What do you need ?
 
