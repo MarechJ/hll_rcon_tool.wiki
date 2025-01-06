@@ -38,15 +38,15 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
 Adapt the commands given below if necessary.
 
-## 1. Delete the log lines
+## 1. Delete log lines
 
-Every log line that is older than 24h.  
+Example 1 : delete every log line that is older than 24h.  
 ```shell
 cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines WHERE event_time < CURRENT_DATE-1;'
 ```
 
-Every log line.  
+Example 2 : delete ALL log line.  
 ```shell
 cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines;'
