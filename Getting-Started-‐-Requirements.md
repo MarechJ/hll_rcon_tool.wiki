@@ -147,8 +147,9 @@ apt install docker-compose-plugin
 
 (optional but highly recommended)
 
-> [!TIP]
-> The instructions given in the [Installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation) use `nano`, which is a tiny shell based editor that can be difficult to work with.  
-> 
-> You should try [Visual Studio Code](https://code.visualstudio.com/), which is a free and fully featured text editor  
-> that allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.
+The instructions given in the [Installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation) use `nano`, which is a tiny shell based editor that can be difficult to work with.
+
+You should try [Visual Studio Code](https://code.visualstudio.com/) :  
+- it's free.  
+- allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.  
+- has a builtin SSH terminal, in which you can enter any command to be executed on the VPS.
