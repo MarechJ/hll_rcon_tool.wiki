@@ -16,7 +16,7 @@ and are the most storage hungry ones in database.
 
 > [!TIP]
 > Managing a huge database doesn't really impact CRCON's performance.  
-> So : don't hope that will fix any eventual lagginess or slowdowns in CRCON's operations.
+> So : don't hope deleting log lines will fix any eventual lagginess or slowdowns in CRCON's operations.
 
 > [!WARNING]
 > CRCON doesn't need old loglines to work, so deleting them won't affect it in any way.  
