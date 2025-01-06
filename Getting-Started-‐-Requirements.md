@@ -56,7 +56,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 
 ### Regarding CPU :  
 
-CRCON mainly use Python, that is known for not being multithreaded.  
+CRCON mainly uses Python, that is known for not being multithreaded.  
 To circumvent this, we use several Python instances to parallelize some processes.  
 Some features (searches in logs, automoderation tools) are pretty CPU hungry and can degrade user experience if there's not enough CPU power to feed them.
 
