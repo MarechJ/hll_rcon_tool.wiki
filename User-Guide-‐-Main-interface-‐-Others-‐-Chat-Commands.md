@@ -11,7 +11,7 @@ Create your own custom chat commands from a (limited but will grow in the future
 
 Chat commmands are in the form below, the `message` is what will be sent to the player in game and the `description` will be used when the command is described with either `?` or one of the configured `describe_words`.
 
-**The message variables** must be enclosed in brackets like `{last_nemesis_weapon}` and you can only use those from the list below.
+**The message variables** must be enclosed in brackets like `{last_nemesis_weapon}` and you can only use those from [the list below](#available-variables).
 
 (a partially snipped example of a specific configured chat command word)
 ```json
