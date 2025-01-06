@@ -8,6 +8,10 @@ That could represent hundreds of thousands lines if you're using CRCON since som
 For example :  
 A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day.
 
+> [!TIP]
+> Managing a huge database doesn't really impact CRCON's performance.  
+> So : don't hope that will fix any eventual lagginess or slowdowns in CRCON's operations.
+
 As you want to regain some storage on your host, you may want to reduce your database size.  
 Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work.
 
