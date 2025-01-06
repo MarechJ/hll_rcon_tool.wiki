@@ -2,30 +2,31 @@ Many procedures will require to enter commands on the distant VPS using a Secure
 
 ## What do you need ?
 
-### Your VPS IP, SSH port
+### 1. Your VPS IP and SSH port
 
 You'll get these from your VPS provider.
 
 SSH default port is 22, but your provider may have changed it for security reasons.
 
-### Default user credentials
+### 2. Default user credentials
 
 You'll get these from your VPS provider.
 
 Credentials include a username and it's account password.  
+
 Default Linux user is "root", which has "superuser" (all) permissions.  
 Default user folder for "root" is `/root`.
 
 Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 
-As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo`command :  
+As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo` command before ALL commands that require "superuser" persmissions :  
 Example : `sudo <command> <options> <arguments>`  
 Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
 
 See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 
-### a SSH client
+### 3. An SSH client
 
 Here are some you can use :  
 
