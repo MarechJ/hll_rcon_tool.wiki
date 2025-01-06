@@ -8,7 +8,7 @@ That could represent hundreds of thousands lines if you're using CRCON since som
 A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day.
 
 These lines are "text only", thus they don't individually weight much, but as they are numerous,  
-your database size could have grown up to dozens of GBs after some monthes.
+your database size may have grown up to dozens of GBs after some monthes.
 
 If you want to know how much space the database occupies on your host storage, you can enter this command :  
 ```shell
