@@ -151,5 +151,6 @@ The instructions given in the [Installation guide](https://github.com/MarechJ/hl
 
 You should try [Visual Studio Code](https://code.visualstudio.com/) :  
 - it's free.  
+- available on Windows, macOS and Linux
 - allows you to [remotely edit files over SSH](https://code.visualstudio.com/docs/remote/ssh) which is very handy when editing files on your VPS.  
 - has a builtin SSH terminal, in which you can enter any command to be executed on the VPS.
