@@ -10,9 +10,22 @@ You may also have [built](https://github.com/MarechJ/hll_rcon_tool/wiki/Develope
 
 As time passes, Docker's data folder can get quite large, mostly being filled with replaced containers, images or build cache you'll never use again.
 
-Here's a command you can use to clean Docker's data folders.  
+Here's a procedure you can use to clean Docker's data folders.  
 
 > [!WARNING]
 > This maintenance procedure will DELETE unused and unlinked Docker datafiles.  
 > You can't really loose anything important, as this won't affect your CRCON database or config files.  
 > Still, you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
+
+### 1. Make sure CRCON is up and working
+
+This isn't mandatory, but will prevent the deletion of any container, image, volume or network CRCON is actually using.  
+If CRCON isn't up at the moment you're asking Docker to clean itself, you may loose files that will be recreated on the next CRCON start.
+
+Check if CRCON Docker containers are up and running :
+```shell
+cd /root/hll_rcon_tool
+docker compose ps
+```
+You should get something like this :
+![399178463-57413dd2-91f1-4bd3-bd18-864a1cb4fffe](https://github.com/user-attachments/assets/a90a8f99-e439-4b1e-9e0e-2e614cd0d865)
