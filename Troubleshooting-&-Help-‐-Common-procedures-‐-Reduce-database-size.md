@@ -4,11 +4,11 @@
 Every log line the game server has ever sent to CRCON is definitely stored in the database.
 
 That could represent hundreds of thousands lines if you're using CRCON since some time.  
+
+A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day.
+
 These lines are "text only", thus they don't individually weight much, but as they are numerous,  
 your database size could have grown up to dozens of GBs.
-
-For example :  
-A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day.
 
 > [!TIP]
 > Managing a huge database doesn't really impact CRCON's performance.  
