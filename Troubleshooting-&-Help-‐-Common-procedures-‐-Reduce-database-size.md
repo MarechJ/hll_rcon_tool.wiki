@@ -59,3 +59,5 @@ cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines;'
 docker compose exec -it postgres psql -U rcon -c 'VACUUM ANALYZE public.log_lines;'
 ```
+
+Now look at your database size again : it should have considerably dropped.
