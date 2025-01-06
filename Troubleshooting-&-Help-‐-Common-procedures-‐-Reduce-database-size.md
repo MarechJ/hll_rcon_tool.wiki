@@ -1,0 +1,2 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Troubleshooting & Help / Common procedures / [Reduce database size](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-Reduce-database-size)
+***
