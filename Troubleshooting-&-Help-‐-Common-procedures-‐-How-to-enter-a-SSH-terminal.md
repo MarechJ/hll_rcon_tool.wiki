@@ -17,14 +17,15 @@ Credentials include a username and it's account password.
 Default Linux user is "root", which has "superuser" (all) permissions.  
 Default user folder for "root" is `/root`.
 
-Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
-In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
-
-As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo` command before ALL commands that require "superuser" persmissions :  
-Example : `sudo <command> <options> <arguments>`  
-Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
-
-See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
+> [!NOTE]
+> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
+> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
+>  
+> As "ubuntu" isn't "root", you'll have to grant him "root"'s permissions using the `sudo` command before ALL commands that require "superuser" permissions :  
+> Example : `sudo <command> <options> <arguments>`  
+> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
+> 
+> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 
 ### 3. An SSH client
 
