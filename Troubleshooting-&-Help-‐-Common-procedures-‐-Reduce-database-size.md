@@ -19,7 +19,7 @@ and are the most storage hungry ones in database.
 > So : don't hope deleting log lines will fix any eventual lagginess or slowdowns in CRCON's operations.
 
 > [!WARNING]
-> CRCON doesn't need old loglines to work, so deleting them won't affect it in any way.  
+> CRCON doesn't need old log lines to work, so deleting them won't affect it in any way.  
 > Still, we'll never be sure something won't go wrong during the delete operation.  
 > So you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
 
