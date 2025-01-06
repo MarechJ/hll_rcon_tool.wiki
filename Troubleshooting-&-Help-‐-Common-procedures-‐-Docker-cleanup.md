@@ -15,4 +15,4 @@ Here's a command you can use to clean Docker's data folders.
 > [!WARNING]
 > This maintenance procedure will DELETE unused and unlinked Docker datafiles.  
 > You can't really loose anything important, as this won't affect your CRCON database or config files.  
-> Still, you'll be advised to always have a fresh [backup of a working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
+> Still, you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
