@@ -254,7 +254,7 @@ If everything went well, you'll see an output similar to (this is an example for
 ```
 
 If any of the containers report an "Error" status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
-Have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Help-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
+Have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
 
 ## 5. CSRF Setup
 
