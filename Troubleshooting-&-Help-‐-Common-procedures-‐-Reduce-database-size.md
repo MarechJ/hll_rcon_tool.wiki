@@ -13,7 +13,8 @@ A "normal" 100 slots game server that runs with 95+ players during ~12 hours a d
 > So : don't hope that will fix any eventual lagginess or slowdowns in CRCON's operations.
 
 As you want to regain some storage on your host, you may want to reduce your database size.  
-Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work.
+Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work,  
+and are the most storage hungry ones in database.
 
 > [!CAUTION]
 > This procedure will DELETE the log lines stored in CRCON's database.  
