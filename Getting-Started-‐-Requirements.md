@@ -85,7 +85,7 @@ Website : <https://git-scm.com/>
 
 > [!WARNING]  
 > If you don't want to use `git` :  
-> - Download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.  
+> - You'll have to download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.  
 > - You won't be able to update CRCON as easily as with `git`.
 
 You can check if `git` is installed by entering this command :  
