@@ -29,3 +29,10 @@ docker compose ps
 ```
 You should get something like this :
 ![399178463-57413dd2-91f1-4bd3-bd18-864a1cb4fffe](https://github.com/user-attachments/assets/a90a8f99-e439-4b1e-9e0e-2e614cd0d865)
+
+If CRCON or one of its containers isn't up, try to restart :
+```shell
+docker compose up -d --remove-orphans
+```
+
+If CRCON or one of its containers still isn't up, look for help in [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions).
