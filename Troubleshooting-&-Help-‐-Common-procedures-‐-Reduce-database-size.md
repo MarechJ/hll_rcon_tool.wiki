@@ -10,13 +10,18 @@ A "normal" 100 slots game server that runs with 95+ players during ~12 hours a d
 These lines are "text only", thus they don't individually weight much, but as they are numerous,  
 your database size could have grown up to dozens of GBs.
 
+As you want to regain some storage on your host, you may want to reduce your database size.  
+Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work,  
+and are the most storage hungry ones in database.
+
 > [!TIP]
 > Managing a huge database doesn't really impact CRCON's performance.  
 > So : don't hope that will fix any eventual lagginess or slowdowns in CRCON's operations.
 
-As you want to regain some storage on your host, you may want to reduce your database size.  
-Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work,  
-and are the most storage hungry ones in database.
+> [!WARNING]
+> CRCON doesn't need old loglines to work, so deleting them won't affect it in any way.  
+> Still, we'll never be sure something won't go wrong during the delete operation.  
+> So you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
 
 > [!CAUTION]
 > This procedure will DELETE the log lines stored in CRCON's database.  
@@ -24,8 +29,3 @@ and are the most storage hungry ones in database.
 > - If you're using them to retrace a player's timeline, all its history will be lost.
 > - You'll still be able to view his stats and sessions details in [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games),  
 > or any message or admin action he received on his profile, though.
-
-> [!WARNING]
-> CRCON doesn't need old loglines to work, so deleting them won't affect it in any way.  
-> Still, we'll never be sure something won't go wrong during the delete operation.  
-> So you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
