@@ -42,10 +42,12 @@ Adapt the commands given below if necessary.
 
 Every log line that is older than 24h.  
 ```shell
+cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines WHERE event_time < CURRENT_DATE-1;'
 ```
 
 Every log line.  
 ```shell
+cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c 'DELETE FROM public.log_lines;'
 ```
