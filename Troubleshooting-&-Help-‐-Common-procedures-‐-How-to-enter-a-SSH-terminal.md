@@ -23,7 +23,10 @@ Default user folder for "root" is `/root`.
 >  
 > As "ubuntu" doesn't have "superuser" permissions and "root" user isn't available,  
 > you'll have to use the `sudo` command before ALL commands that require "superuser" permissions :  
-> Example (restarting Docker containers) : `sudo docker compose up -d --remove-orphans`  
+> Example (restarting Docker containers) :  
+> ```shell  
+> sudo docker compose up -d --remove-orphans  
+> ```
 > 
 > See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 
