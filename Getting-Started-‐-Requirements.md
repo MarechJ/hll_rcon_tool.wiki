@@ -54,10 +54,16 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 | 5 | min : 10<br />**reco : 12** | min : 20<br />**reco : 24** | min : 170 |
 | +1 | +2 | +4 | +30 |
 
+### Regarding CPU :  
+
+CRCON mainly use Python, that is known for not being multithreaded.  
+To circumvent this, we use several Python instances to parallelize some processes.  
+Some features (searches in logs, automoderation tools) are pretty CPU hungry and can degrade user experience if there's not enough CPU power to feed them.
+
 ### Regarding RAM :  
 
 A CRCON that manages only one game server *can* run (with some features limitations) on a VPS having only 4GB RAM.  
-But as VPS plans aren't always upgradable, you'll be forced to migrate to another (beefier) one if you intend to manage another game server or to use third-party custom plugins.
+But as VPS plans aren't always upgradable, you'll be forced to migrate to another (beefier) one if you intend to manage another game server or to use third-party custom CRCON plugins.
 
 ### Regarding storage :  
 
