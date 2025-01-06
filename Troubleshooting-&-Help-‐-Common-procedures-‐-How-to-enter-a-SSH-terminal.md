@@ -2,13 +2,14 @@ Many procedures will require to enter commands on the distant VPS using a Secure
 
 Here's how to get a SSH terminal prompt.
 
-> [!TIP]  
-> To enter SSH, Windows users can use the built-in `PowerShell` tool.  
+| | Windows | macOS | Linux |
+| --- | --- | --- | --- |
+| built in | PowerShell | Terminal | Terminal |
+| third party | [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) | [Terminus](https://terminusapp.com/)<br />[iTerm2](https://iterm2.com/) | |
+
+> [!NOTE]  
+> The example below will show how to use the Windows built in `PowerShell` tool.  
 > To launch it, open the Start menu, search for `PowerShell`.  
->  
-> You also can use an SSH client :  
-> * (Windows) [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/)  
-> * (MacOS) "Terminal" (built in), [Terminus](https://terminusapp.com/) (Great mobile and snippets features), [iTerm2](https://iterm2.com/).
 
 #### Entering an SSH session
 
