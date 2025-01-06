@@ -46,7 +46,10 @@ Here are some you can use :
 ## Entering an SSH session
 
 To connect to the VPS, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
-Any command you'll type in a terminal will have to be "entered", by pressing the [Enter] key.
+
+> [!TIP]
+> Any command you'll type in a terminal will have to be "entered", by pressing the [Enter] key.
+
 ```
 ssh root@123.123.123.123
 ```
