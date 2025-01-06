@@ -60,7 +60,7 @@ There is a way to shrink it, but it implies losing some data (server logs).
 So aim for some large (150+ GB) storage, as this isn't the most costly option in VPS plans.
 
 > [!TIP]  
-> - Some VPS providers rent this kind of services for ~$5-10/month.  
+> - Some VPS providers rent plans that suit a one-game-server needs for ~$8-15/month.  
 > - If you're unfamiliar with Linux, pick a VPS plan using a popular distribution, like [Debian](https://www.debian.org/) (prefered) or [Ubuntu server](https://ubuntu.com/server).  
 > - Some VPS providers offer free installation of linux distributions in which Docker is already activated.  
 
