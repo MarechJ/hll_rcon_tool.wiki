@@ -17,6 +17,14 @@ Here's a procedure you can apply to clean Docker's data folders.
 > You can't really loose anything important, as this won't affect your CRCON database or config files.  
 > Still, you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
 
+## 0. Enter an SSH session on your VPS
+
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get into a SSH terminal prompt.
+
+> [!NOTE]
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
+Adapt the commands given below if necessary.
+
 ## 1. Make sure CRCON is up and running
 
 This isn't mandatory, but will prevent the deletion of any container, image, volume or network CRCON is actually using.  
