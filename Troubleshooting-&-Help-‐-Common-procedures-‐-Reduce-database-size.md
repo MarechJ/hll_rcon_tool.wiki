@@ -21,3 +21,8 @@ Thus, deleting the log lines is the most effective way to do so, as old log line
 > - If you're using them to retrace a player's timeline, all its history will be lost.
 > - You'll still be able to view his stats and sessions details in [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games),  
 > or any message or admin action he received on his profile, though.
+
+> [!WARNING]
+> CRCON doesn't need old loglines to work, so deleting them won't affect it in any way.  
+> Still, we'll never be sure something won't go wrong during the delete operation.  
+> So you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
