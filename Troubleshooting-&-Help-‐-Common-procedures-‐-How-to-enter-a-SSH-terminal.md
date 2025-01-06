@@ -62,3 +62,6 @@ If you have a different SSH port than 22 (for example : 1234) :
 ```
 ssh root@123.123.123.123 -p 1234
 ```
+
+You'll get a Linux command terminal prompt, ready to receive commands :
+![image](https://github.com/user-attachments/assets/e71ef96f-71a6-4d6b-a825-837ed2e62ea3)
