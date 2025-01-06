@@ -56,7 +56,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 
 ### Regarding RAM :  
 
-A CRCON that manages only one game server *can* run (with some features limitations) on a VPS only having 4GB RAM.  
+A CRCON that manages only one game server *can* run (with some features limitations) on a VPS having only 4GB RAM.  
 But as VPS plans aren't always upgradable, you'll be forced to migrate to another (beefier) one if you intend to manage another game server or to use third-party custom plugins.
 
 ### Regarding storage :  
