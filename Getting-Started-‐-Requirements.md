@@ -57,7 +57,7 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 Regarding storage :  
 The CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.  
 There is a way to shrink it, but it implies losing some data (server logs).  
-So aim for some large (150 GB+) storage, as this isn't the most costly option in VPS plans.
+So aim for some large (150+ GB) storage, as this isn't the most costly option in VPS plans.
 
 > [!TIP]  
 > - Some VPS providers rent this kind of services for ~$5-10/month.  
