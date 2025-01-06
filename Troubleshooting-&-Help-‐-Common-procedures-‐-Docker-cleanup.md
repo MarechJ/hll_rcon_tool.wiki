@@ -42,6 +42,9 @@ If CRCON or one of its containers still isn't up, look for help in [Common issue
 ```shell
 docker system prune -a -f --volumes
 ```
-You'll get some prompts asking you to confirm deletions.  
-At the end, you'll get a report telling you how many storage space has been fired.
+It will display volumes, images and build cache, etc names as they're deleted.  
+
+At the end, you'll get a report telling you how many storage space has been fred.
+
+If you're building your own CRCON images, the next building process will take some time, as all the cached data has been deleted.
 
