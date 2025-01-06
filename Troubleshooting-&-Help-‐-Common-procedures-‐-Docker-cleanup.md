@@ -10,7 +10,7 @@ You may also have [built](https://github.com/MarechJ/hll_rcon_tool/wiki/Develope
 
 As time passes, Docker's data folder can get quite large, mostly being filled with replaced containers, images or build cache you'll never use again.
 
-Here's a procedure you can use to clean Docker's data folders.  
+Here's a procedure you can apply to clean Docker's data folders.  
 
 > [!WARNING]
 > This maintenance procedure will DELETE unused and unlinked Docker datafiles.  
