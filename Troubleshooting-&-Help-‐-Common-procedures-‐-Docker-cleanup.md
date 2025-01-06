@@ -20,7 +20,7 @@ Here's a procedure you can apply to clean Docker's data folders.
 ## 1. Make sure CRCON is up and running
 
 This isn't mandatory, but will prevent the deletion of any container, image, volume or network CRCON is actually using.  
-If CRCON isn't up at the moment you're asking Docker to clean itself, you may loose files that will be recreated on the next CRCON start.
+If CRCON isn't up at the moment you're asking Docker to clean itself, you may loose files that will have to be recreated on the next CRCON start.
 
 Check if CRCON Docker containers are up and running :
 ```shell
