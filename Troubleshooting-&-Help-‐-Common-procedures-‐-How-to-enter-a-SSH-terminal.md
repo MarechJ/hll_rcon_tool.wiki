@@ -36,8 +36,8 @@ Here are some you can use :
 
 | | Windows | macOS | Linux |
 | --- | --- | --- | --- |
-| Built in | PowerShell | Terminal | Terminal |
-| Third-party | [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) | [Terminus](https://terminusapp.com/)<br />[iTerm2](https://iterm2.com/) | |
+| Built in | ● PowerShell | ● Terminal | ● Terminal |
+| Third-party | ● [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) | ● [Terminus](https://terminusapp.com/)<br />● [iTerm2](https://iterm2.com/) | |
 
 > [!NOTE]  
 > The example below will show how to use the Windows built in "PowerShell" tool.  
