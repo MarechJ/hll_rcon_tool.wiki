@@ -7,7 +7,15 @@
 >  
 > If you are updating from an legacy (older) version, you should review the announcements in order and make any non-standard changes in order.
 
-## Update
+## 0. Enter an SSH session on your VPS
+
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get into a SSH terminal prompt.
+
+> [!NOTE]
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
+Adapt the commands given below if necessary.
+
+## 1. Update
 
 ### Normal (most) updates
 
@@ -36,7 +44,7 @@ Here we'll use `git`. If you don't want to use it, you can download the [latest 
     docker compose up -d --remove-orphans
     ```
 
-## Downgrade to a previous version
+## 2. Downgrade to a previous version
 
 1. Check the available versions numbers :  
     - on Docker hub : <https://hub.docker.com/r/cericmathey/hll_rcon_tool/tags>  
