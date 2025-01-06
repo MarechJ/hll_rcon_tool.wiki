@@ -29,7 +29,7 @@ Here's the procedure to migrate your CRCON instance to another server.
 
 ### 1. Login to SSH
 
-[See Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh)
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get into a SSH terminal prompt.
 
 > [!NOTE]
 > We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
@@ -81,7 +81,11 @@ rm crcon.tar.gz
 
 ### 5. Login to SSH
 
-Follow the [Login to your VPS server via SSH](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#0-login-to-your-vps-server-via-ssh) instructions on the installation manual to enter an SSH session.
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get into a SSH terminal prompt.
+
+> [!NOTE]
+> We'll assume you have installed CRCON in its default `/root/hll_rcon_tool` folder, following the [installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon).  
+Adapt the commands given below if necessary.
 
 ### 6. Check software requirements
 
