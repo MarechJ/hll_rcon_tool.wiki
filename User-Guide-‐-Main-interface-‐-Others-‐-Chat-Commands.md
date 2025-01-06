@@ -31,6 +31,7 @@ Chat commmands are in the form below, the `message` is what will be sent to the 
 ```
 player_name 
 player_steam_id_64
+
 last_victim_name
 last_victim_steam_id_64
 last_victim_weapon
