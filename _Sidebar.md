@@ -114,6 +114,7 @@
 ### Common procedures
 
 - [How to enter a SSH terminal](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal)
+- [Docker cleanup](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-Docker-cleanup)
 
 ### Need help ?
 
