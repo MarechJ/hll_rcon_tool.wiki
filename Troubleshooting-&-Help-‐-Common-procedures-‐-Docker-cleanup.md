@@ -17,7 +17,7 @@ Here's a procedure you can use to clean Docker's data folders.
 > You can't really loose anything important, as this won't affect your CRCON database or config files.  
 > Still, you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
 
-### 1. Make sure CRCON is up and running
+## 1. Make sure CRCON is up and running
 
 This isn't mandatory, but will prevent the deletion of any container, image, volume or network CRCON is actually using.  
 If CRCON isn't up at the moment you're asking Docker to clean itself, you may loose files that will be recreated on the next CRCON start.
@@ -37,7 +37,7 @@ docker compose up -d --remove-orphans
 
 If CRCON or one of its containers still isn't up, look for help in [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions).
 
-### 2. Ask Docker to clean its data folders
+## 2. Ask Docker to clean its data folders
 
 Reference : <https://docs.docker.com/reference/cli/docker/system/prune/>
 
