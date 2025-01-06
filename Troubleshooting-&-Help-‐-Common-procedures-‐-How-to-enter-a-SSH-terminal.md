@@ -22,7 +22,7 @@ Default user folder for "root" is `/root`.
 > In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >  
 > As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
-> you'll have to use the `sudo` command before ALL commands that require "superuser" permissions.  
+> you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
 > Example (restarting Docker containers) :  
 > ```shell  
 > sudo docker compose up -d --remove-orphans  
