@@ -10,7 +10,7 @@ Here are some you can use :
 
 > [!NOTE]  
 > The example below will show how to use the Windows built in `PowerShell` tool.  
-> To launch it, open the Start menu, search for `PowerShell`.  
+> To launch it, open the Start menu, search for `Windows PowerShell`.  
 
 #### Entering an SSH session
 
