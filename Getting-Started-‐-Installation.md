@@ -175,7 +175,7 @@ There are two places that need to be updated for the `compose.yaml` to work prop
 
 #### 1. Networks
 
-The networks section (at the top) must contain a definition for each server.
+The networks section (at the top) must contain a definition for each server.  
 Add a network for each server you are using (look at docker-templates/ten-servers.yaml for examples)
 
 Example (3 game servers) :
