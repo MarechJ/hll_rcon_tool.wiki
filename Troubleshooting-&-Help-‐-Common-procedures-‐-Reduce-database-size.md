@@ -4,6 +4,7 @@
 Every log line the game server has ever sent to CRCON is definitely stored in the database.
 
 That could represent hundreds of thousands lines if you're using CRCON since some time.  
+
 For example :  
 A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day.
 
