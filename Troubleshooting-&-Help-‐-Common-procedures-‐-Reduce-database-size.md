@@ -12,8 +12,7 @@ your database size may have grown up to dozens of GBs after some monthes.
 
 If you want to know how much space the database occupies on your host storage, you can enter this command :  
 ```shell
-cd /root/hll_rcon_tool
-du -sh db_data/
+du -sh /root/hll_rcon_tool/db_data/
 ```
 
 As you want to regain some storage on your host, you may want to reduce your database size.  
