@@ -25,7 +25,7 @@ and are the most storage hungry ones in database.
 
 > [!CAUTION]
 > This procedure will DELETE the log lines stored in CRCON's database.  
-> - You won't be able to get them back (unless you restore a backup version).  
+> - You won't be able to get them back (unless you restore a backup version of the whole database).  
 > - If you're using [Game Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Game-Logs) to retrace a player's timeline, you won't find them anymore.  
 > - You'll still be able to view his stats and sessions details in [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games),  
 > or any message or admin action he received on his profile, though.
