@@ -21,7 +21,7 @@ Default user folder for "root" is `/root`.
 > Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 > In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >  
-> As "ubuntu" doesn't have "superuser" permissions and "root" user isn't available,  
+> As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
 > you'll have to use the `sudo` command before ALL commands that require "superuser" permissions :  
 > Example (restarting Docker containers) :  
 > ```shell  
