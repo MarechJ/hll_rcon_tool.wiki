@@ -11,7 +11,7 @@ This automod has 4 steps :
 
 > [!Note]  
 > The state cycle for a given player only resets once the rule-violation is fixed.  
-> So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore > to the players, even if they still alone in his armor squad.
+> So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still alone in their armor squad.
 
 # Parameters
 
