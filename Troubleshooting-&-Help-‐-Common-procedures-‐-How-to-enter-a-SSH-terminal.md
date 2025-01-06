@@ -39,7 +39,7 @@ Here are some you can use :
 > The example below will show how to use the Windows built in "PowerShell" tool.  
 > To launch it, open the Start menu, search for "Windows PowerShell".  
 
-#### Entering an SSH session
+## Entering an SSH session
 
 To connect to the VPS, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
 Any command you'll type in a terminal will have to be "entered", by pressing the [Enter] key.
