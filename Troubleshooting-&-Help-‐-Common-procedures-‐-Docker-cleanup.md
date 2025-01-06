@@ -36,3 +36,12 @@ docker compose up -d --remove-orphans
 ```
 
 If CRCON or one of its containers still isn't up, look for help in [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions).
+
+### 2. Ask Docker to clean its data folders
+
+```shell
+docker system prune -a -f --volumes
+```
+You'll get some prompts asking you to confirm deletions.  
+At the end, you'll get a report telling you how many storage space has been fired.
+
