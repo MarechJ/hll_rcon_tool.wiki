@@ -39,6 +39,8 @@ If CRCON or one of its containers still isn't up, look for help in [Common issue
 
 ### 2. Ask Docker to clean its data folders
 
+Reference : <https://docs.docker.com/reference/cli/docker/system/prune/>
+
 ```shell
 docker system prune -a -f --volumes
 ```
