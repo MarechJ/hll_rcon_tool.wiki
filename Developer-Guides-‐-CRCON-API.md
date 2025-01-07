@@ -127,7 +127,7 @@ curl -X POST https://(your VPS IP):8010/api/get_historical_logs -H "Authorizatio
 
 #### Get Gamestate (hll_seed_vip)
 
-```
+```shell
 curl -X POST https://(your VPS IP):8010/api/get_gamestate -H "Authorization: Bearer <django-api-token>"
 ```
 
