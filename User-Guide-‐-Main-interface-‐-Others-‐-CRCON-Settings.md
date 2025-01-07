@@ -18,9 +18,9 @@ For example, if you are hosting using HTTPS on example.com you would set :
 ```json
   "server_url": "https://example.com",
 ```
-For example, if you are hosting using HTTP on 127.0.0.1 on port 8010, you would set :  
+For example, if you are hosting using HTTP on 123.123.123.123 on port 8010, you would set :  
 ```json
-  "server_url": "http://127.0.0.1:8010",
+  "server_url": "http://123.123.123.123:8010",
 ```
 
 ## Discord Invite Url
