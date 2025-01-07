@@ -48,7 +48,8 @@ So you may want to compress the backup folder, either to minimize the storage sp
 
 -> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS) steps.  
 > [!WARNING]
-> Remember to replace the compressed folder's name in the commands (`hll_rcon_tool` -> `hll_rcon_tool_backup_XXXX-XX-XX`).
+> Remember to replace the compressed folder's name in the commands  
+> (`hll_rcon_tool` -> `hll_rcon_tool_backup_XXXX-XX-XX`).
 
 ### Revert to the backup version
 
