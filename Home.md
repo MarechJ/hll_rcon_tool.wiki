@@ -1,5 +1,5 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home)
-<p align=right">### Use the right-side menu to navigate through the documentation -></p>
+### Use the right-side menu to navigate through the documentation ->
 
 ***
 
