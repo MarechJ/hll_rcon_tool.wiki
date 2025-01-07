@@ -11,7 +11,7 @@ ie : if your first (or only) server's name is "The mighty battlefield", you may 
 
 ## Server Url
 You must configure this to match the URL you're hosting CRCON on,  
-or you will be unable to access the admin site due to CSRF errors.  
+or you will be unable to access the admin panel due to CSRF errors.  
 You need to match scheme (http/https) hostname (ip, or URL) and port (8010, etc).  
 If you are hosting using a domain name (example.com) you most likely do not need to include the port.  
 For example, if you are hosting using HTTPS on example.com you would set :  
