@@ -133,7 +133,7 @@ curl -X POST https://(your VPS IP):8010/api/get_gamestate -H "Authorization: Bea
 
 ### Python Example
 
-```
+```python
 import requests
 
 headers = {
