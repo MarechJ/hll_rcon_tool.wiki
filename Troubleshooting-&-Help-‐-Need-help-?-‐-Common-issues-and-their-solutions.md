@@ -28,14 +28,6 @@
 - [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
 
 ***
-### *I can't get into admin panel, CRCON returns a "CSRF" error*
-
-- First time you're trying to enter ?  
-  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
-- It was working before ?  
-  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
-
-***
 ### *I can't get into the CRCON interface at all*  
 
 - Check for your CRCON Docker containers statuses : 
@@ -82,6 +74,14 @@
         ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
         Don't forget to say you've already been through these diagnosis steps.  
         You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
+
+***
+### *I can't get into admin panel, CRCON returns a "CSRF" error*
+
+- First time you're trying to enter ?  
+  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
+- It was working before ?  
+  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
 
 ***
 ### *CRCON doesn't start*
