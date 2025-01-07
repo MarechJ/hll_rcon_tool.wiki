@@ -28,62 +28,6 @@
 - [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
 
 ***
-### *I can't get into the CRCON interface at all*  
-
-- Check for your CRCON Docker containers statuses : 
-  ```shell
-  cd /root/hll_rcon_tool
-  docker compose ps
-  ```
-  All should be up and running :  
-  
-  ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
-  
-  If all containers are up :  
-  CRCON is working the way it should.
-    - check you're using the right url to access your CRCON.  
-      By default, it's located in `http://(your VPS IP):8010` (first -or only- server)
-    - If you're using a domain name, try using the IP instead.
-    - If you're using `https://`, try using `http://` instead.
-    - On your PC : check for any firewall or proxy that could block your VPS IP and/or 8010 port.
-    - On your VPS : check for any firewall or proxy that could block your PC IP.
-  
-  If one containers isn't up : 
-    - try to relaunch CRCON : 
-      ```shell
-      cd /root/hll_rcon_tool
-      docker compose down
-      docker compose up -d --remove-orphans
-      ```  
-      Wait for one minute or two, then recheck for the containers statuses.
-      ```shell
-      cd /root/hll_rcon_tool
-      docker compose ps
-      ```
-      - If one of them is still down or restarting in loop (compare CREATED and STATUS times) :  
-        Ask for this container's logs (choose the relevant command line) : 
-        ```shell
-        docker compose logs backend_1 --tail 200
-        docker compose logs frontend_1 --tail 200
-        docker compose logs maintenance --tail 200
-        docker compose logs postgres --tail 200
-        docker compose logs redis --tail 200
-        docker compose logs supervisor_1 --tail 200
-        ```
-        If you don't see/understand any obvious error message,  
-        ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
-        Don't forget to say you've already been through these diagnosis steps.  
-        You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
-
-***
-### *I can't get into admin panel, CRCON returns a "CSRF" error*
-
-- First time you're trying to enter ?  
-  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
-- It was working before ?  
-  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
-
-***
 ### *CRCON doesn't start*
 
 - First check you have pulled the correct Docker containers images and restart :  
@@ -142,6 +86,62 @@
   If CRCON still doesn't start,  
   ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
   Don't forget to say you've already been through these diagnosis steps.
+
+***
+### *I can't get into the CRCON interface at all*  
+
+- Check for your CRCON Docker containers statuses : 
+  ```shell
+  cd /root/hll_rcon_tool
+  docker compose ps
+  ```
+  All should be up and running :  
+  
+  ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
+  
+  If all containers are up :  
+  CRCON is working the way it should.
+    - check you're using the right url to access your CRCON.  
+      By default, it's located in `http://(your VPS IP):8010` (first -or only- server)
+    - If you're using a domain name, try using the IP instead.
+    - If you're using `https://`, try using `http://` instead.
+    - On your PC : check for any firewall or proxy that could block your VPS IP and/or 8010 port.
+    - On your VPS : check for any firewall or proxy that could block your PC IP.
+  
+  If one containers isn't up : 
+    - try to relaunch CRCON : 
+      ```shell
+      cd /root/hll_rcon_tool
+      docker compose down
+      docker compose up -d --remove-orphans
+      ```  
+      Wait for one minute or two, then recheck for the containers statuses.
+      ```shell
+      cd /root/hll_rcon_tool
+      docker compose ps
+      ```
+      - If one of them is still down or restarting in loop (compare CREATED and STATUS times) :  
+        Ask for this container's logs (choose the relevant command line) : 
+        ```shell
+        docker compose logs backend_1 --tail 200
+        docker compose logs frontend_1 --tail 200
+        docker compose logs maintenance --tail 200
+        docker compose logs postgres --tail 200
+        docker compose logs redis --tail 200
+        docker compose logs supervisor_1 --tail 200
+        ```
+        If you don't see/understand any obvious error message,  
+        ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
+        Don't forget to say you've already been through these diagnosis steps.  
+        You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
+
+***
+### *I can't get into admin panel, CRCON returns a "CSRF" error*
+
+- First time you're trying to enter ?  
+  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
+- It was working before ?  
+  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
 
 ***
 ### *I can't update CRCON : I get an error when I enter the `git checkout` command*
