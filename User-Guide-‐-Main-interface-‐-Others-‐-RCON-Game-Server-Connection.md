@@ -15,9 +15,9 @@ Unless you're having issues that would be fixed by a reduced pool size (for inst
 > so setting this too high may result in a service degradation,  
 > as the server may refuse to answer, causing connection errors and delays in commands.
 
-Min : `1`
-Max : `100`
-Default : `20`
+Min : `1`  
+Max : `100`  
+Default : `20`  
 Recommended : `20`
 
 ```json
