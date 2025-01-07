@@ -139,6 +139,15 @@
 
 ***
 
+### *I can't get into admin panel, CRCON returns a "CSRF" error*
+
+- First time you're trying to enter ?  
+  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
+- It was working before ?  
+  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
+
+***
+
 ### *I can't update CRCON : I get an error when I enter the `git checkout` command*
 
 You may have modified one or more files that need to be updated.  
@@ -170,6 +179,41 @@ TAGGED_VERSION=latest
 If you have any other string than `latest` after the `=` sign, change it to `latest`.
 
 Then redo the official update procedure.
+
+***
+
+### *I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start*
+
+You changed the PostgreSQL database password in `.env` while the database has already been used ?  
+Now your CRCON can't access it anymore, as the database container still expects the "old" password.
+
+This commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
+
+:warning: Check the comments in the `.env` file for forbidden characters, such as `?`, `%`, `$`, `@`, `:`, `/` or `!`.  
+Keep it "simple", as the postgres Docker container will never be exposed out of the Docker environment :  
+You'd better only use alphanumeric characters (a-z, 0-9).
+
+```shell
+cd /root/hll_rcon_tool
+docker compose down
+docker compose exec -it postgres psql -U rcon -c "ALTER USER rcon WITH PASSWORD 'YourNewPassword';"
+docker compose up -d --remove-orphans
+```
+
+***
+
+### *I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore*
+
+The `RCONWEB_API_SECRET=` parameter value is used to scramble the users passwords before storing them in the database.
+
+Changing it after having the users accounts created will invalidate existing passwords.
+
+You have two choices to get out of this situation :  
+- put the previous (working) `RCONWEB_API_SECRET=` value back
+- recreate users accounts
+
+Recreating users accounts will require you to log into the CRCON admin panel.  
+As you can't use any existing "superuser" account anymore, you won't be able to log in until you create a new "superuser" using [this procedure](#create-a-new-superuser-account).
 
 ***
 
@@ -211,47 +255,3 @@ These commands will allow to create a new "superuser"
     python rconweb/manage.py createsuperuser
     ```  
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
-
-***
-
-### *I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start*
-
-You changed the PostgreSQL database password in `.env` while the database has already been used ?  
-Now your CRCON can't access it anymore, as the database container still expects the "old" password.
-
-This commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
-
-:warning: Check the comments in the `.env` file for forbidden characters, such as `?`, `%`, `$`, `@`, `:`, `/` or `!`.  
-Keep it "simple", as the postgres Docker container will never be exposed out of the Docker environment :  
-You'd better only use alphanumeric characters (a-z, 0-9).
-
-```shell
-cd /root/hll_rcon_tool
-docker compose down
-docker compose exec -it postgres psql -U rcon -c "ALTER USER rcon WITH PASSWORD 'YourNewPassword';"
-docker compose up -d --remove-orphans
-```
-
-***
-
-### *I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore*
-
-The `RCONWEB_API_SECRET=` parameter value is used to scramble the users passwords before storing them in the database.
-
-Changing it after having the users accounts created will invalidate existing passwords.
-
-You have two choices to get out of this situation :  
-- put the previous (working) `RCONWEB_API_SECRET=` value back
-- recreate users accounts
-
-Recreating users accounts will require you to log into the CRCON admin panel.  
-As you can't use any existing "superuser" account anymore, you won't be able to log in until you create a new "superuser" using [this procedure](#create-a-new-superuser-account).
-
-***
-
-### *I can't get into admin panel, CRCON returns a "CSRF" error*
-
-- First time you're trying to enter ?  
-  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
-- It was working before ?  
-  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
