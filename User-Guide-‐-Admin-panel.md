@@ -15,7 +15,15 @@
 # User Management
 
 ## Login to the CRCON admin interface
-Login to the CRCON admin interface at http://123.123.123.123:8010/admin the credentials should not be the default admin credentials, as they should have been changed during the installation process.
+
+> [!NOTE]  
+> The CRCON admin interface can be reached from all over the world, in any web browser.  
+> For example (replace `123.123.123.123` with your VPS IP) :  
+> - ***Server 1*** : `http://123.123.123.123:8010/admin`  
+> - ***Server 2*** : `http://123.123.123.123:8011/admin`  
+> - ***Server 3*** : `http://123.123.123.123:8012/admin`
+
+The credentials should not be the default (`admin`/`admin`), as they should have been changed during the installation process.
 
 ## Change default admin's password
 
