@@ -38,7 +38,7 @@ Adapt the commands given below if necessary.
 ### 2. Stop CRCON
 
 Stop the CRCON instance to ensure there is no data getting in/out the Postgres database.
-```
+```shell
 cd /root/hll_rcon_tool
 docker compose down
 ```
@@ -46,7 +46,7 @@ Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may b
 
 ### 3. Create an archive of CRCON folder
 
-```
+```shell
 tar -czvf crcon.tar.gz /root/hll_rcon_tool
 ```
 
@@ -55,7 +55,7 @@ tar -czvf crcon.tar.gz /root/hll_rcon_tool
 > You may face file permissions issues **if the files are stored on a Windows computer** while transiting.  
 > Some of them will loose the "execution" bit, leading to a non-working CRCON.  
 > To fix it, you'll have to execute `chmod` commands :
-> ```
+> ```shell
 > chmod +x /root/hll_rcon_tool/entrypoint.sh
 > chmod +x /root/hll_rcon_tool/manage.py
 > chmod +x /root/hll_rcon_tool/rcongui/entrypoint.sh
@@ -68,12 +68,14 @@ Transfer the `crcon.tar.gz` file using SCP to the new server.
 
 Replace `user` and `new_server_ip` with your "new" VPS root credentials.
 
-```
+```shell
 scp crcon.tar.gz user@new_server_ip:/root
 ```
+You'll get a password prompt.  
+Enter the "root" user's password (it won't display for security reasons), then press the [Enter] key.
 
 (Optional) delete the archive
-```
+```shell
 rm crcon.tar.gz
 ```
 
@@ -96,20 +98,20 @@ Follow the [Software requirements](https://github.com/MarechJ/hll_rcon_tool/wiki
 ### 7. Extract archive
 
 Enter the `/root` folder and extract the archive
-```
+```shell
 cd /root
 tar -xvf crcon.tar.gz
 ```
 
 (Optional) delete the extracted archive
-```
+```shell
 rm crcon.tar.gz
 ```
 
 ### 8. Start CRCON
 
 Enter the `hll_rcon_tool` folder and launch CRCON.
-```
+```shell
 cd hll_rcon_tool
 docker compose up -d
 ```
@@ -126,7 +128,7 @@ Enter your new VPS IP in [Scorebot's settings](https://github.com/MarechJ/hll_rc
 
 ### 11. Restart CRCON
 
-```
+```shell
 docker compose down
 docker compose up -d
 ```
