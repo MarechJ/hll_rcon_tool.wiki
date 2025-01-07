@@ -2,12 +2,12 @@
 ***
 
 ## Table of contents
-- [Edit you existing files](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#edit-you-existing-files)
-  - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env)
-  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml)
-- [Example templates for 2 servers](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers)
-  - [.env](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#env-template)
-  - [compose.yaml](https://github.com/MarechJ/hll_rcon_tool/wiki/Adding-a-game-server-to-manage-in-CRCON#composeyaml-template)
+- [Edit you existing files](#edit-you-existing-files)
+  - [.env](#env)
+  - [compose.yaml](#composeyaml)
+- [Example templates for 2 servers](#example-templates-for-2-servers)
+  - [.env](#env-template)
+  - [compose.yaml](#composeyaml-template)
 
 ## Edit you existing files
 
