@@ -28,6 +28,7 @@
 - [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
 
 ***
+
 ### *CRCON doesn't start*
 
 - First check you have pulled the correct Docker containers images and restart :  
@@ -88,6 +89,7 @@
   Don't forget to say you've already been through these diagnosis steps.
 
 ***
+
 ### *I can't get into the CRCON interface at all*  
 
 - Check for your CRCON Docker containers statuses : 
@@ -136,14 +138,7 @@
         You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
 
 ***
-### *I can't get into admin panel, CRCON returns a "CSRF" error*
 
-- First time you're trying to enter ?  
-  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
-- It was working before ?  
-  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
-
-***
 ### *I can't update CRCON : I get an error when I enter the `git checkout` command*
 
 You may have modified one or more files that need to be updated.  
@@ -164,6 +159,7 @@ Now you can retry the `git checkout` command and, as long as you've restored all
 You may then redo the modifications you previoulsy made in the files.
 
 ***
+
 ### *I've updated CRCON following the official procedure, but its version remains the same*
 
 Check your `.env`file for the `TAGGED_VERSION=` parameter value.  
@@ -176,6 +172,7 @@ If you have any other string than `latest` after the `=` sign, change it to `lat
 Then redo the official update procedure.
 
 ***
+
 ### *I have lost/don't have access to the admin panel*
 
 You lost your only "superuser" account's password ?  
@@ -216,6 +213,7 @@ These commands will allow to create a new "superuser"
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
 
 ***
+
 ### *I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start*
 
 You changed the PostgreSQL database password in `.env` while the database has already been used ?  
@@ -235,6 +233,7 @@ docker compose up -d --remove-orphans
 ```
 
 ***
+
 ### *I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore*
 
 The `RCONWEB_API_SECRET=` parameter value is used to scramble the users passwords before storing them in the database.
@@ -249,3 +248,10 @@ Recreating users accounts will require you to log into the CRCON admin panel.
 As you can't use any existing "superuser" account anymore, you won't be able to log in until you create a new "superuser" using [this procedure](#create-a-new-superuser-account).
 
 ***
+
+### *I can't get into admin panel, CRCON returns a "CSRF" error*
+
+- First time you're trying to enter ?  
+  -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
+- It was working before ?  
+  -> You may have moved CRCON to a new VPS (or your VPS IP has changed, or you changed the private UI port) and forgot to redo that mandatory step.
