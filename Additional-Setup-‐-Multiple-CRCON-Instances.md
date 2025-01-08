@@ -6,9 +6,8 @@
 - [Installation](#installation)
 - [Manage Directories](#manage-directories)
 - [Update Ports](#update-ports)
-- Managing Docker Images
-- Continue Installation
-- 
+- [Managing Docker Images](#managing-docker-images)
+- [Continue Installation](#continue-installation)
 
 ***
 
