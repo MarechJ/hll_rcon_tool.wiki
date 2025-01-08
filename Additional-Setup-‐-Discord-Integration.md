@@ -10,6 +10,8 @@
 
 ## General useguides for Discord webhooks
 
+(TODO) Remind there is a rate limiting rule that can be easily triggered when using all the CRCON Discord webhooks (particularly KILL, CHAT and automods)
+
 ## Create a webhook
 
 https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
