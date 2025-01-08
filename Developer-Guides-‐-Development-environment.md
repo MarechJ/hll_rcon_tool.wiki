@@ -3,7 +3,14 @@
 
 ## Menu
 
-(TODO)
+- [Prerequisites](#prerequisites)
+- [Set environment variables](#set-environment-variables)
+- [Running the development backend](#running-the-development-backend)
+- [Running the development frontend](#running-the-development-frontend)
+- [Running services](#running-services)
+- [Running Tests](#running-tests)
+- [To test if your changes will work with the production setup, start the whole stack](#to-test-if-your-changes-will-work-with-the-production-setup-start-the-whole-stack)
+- [General notes](#general-notes)
 
 ***
 
