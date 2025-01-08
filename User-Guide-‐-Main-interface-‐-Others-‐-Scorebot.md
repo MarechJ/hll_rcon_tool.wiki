@@ -48,7 +48,7 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
 You also can increase the refresh delay of the bot,  
 thus avoiding it to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
 
-Reduce the `refresh_time_secs` to something like `300` (5 minutes) :
+Increase the `refresh_time_secs` to something like `300` (5 minutes) :
 ```json
 "refresh_time_secs": 300,
 ```
