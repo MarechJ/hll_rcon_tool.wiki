@@ -4,7 +4,7 @@
 ## Menu
 
 - [General useguides for webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#general-useguides-for-webhooks)
-  - Security and privacy
+  - [Security and privacy](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#security-and-privacy)
   - Rate limits
 - [Create a webhook](#create-a-webhook)
 - [Find user/role IDs](#find-userrole-ids)
