@@ -43,9 +43,10 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
-## Increase refresh delay
+## Increase refresh delay (optional)
 
-You also can increase the refresh delay of the bot, thus avoiding it to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
+You also can increase the refresh delay of the bot,  
+thus avoiding it to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
 
 Reduce the `refresh_time_secs` to something like `300` (5 minutes) :
 ```json
