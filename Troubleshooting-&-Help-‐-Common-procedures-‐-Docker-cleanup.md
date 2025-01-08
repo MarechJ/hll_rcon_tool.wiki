@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Troubleshooting & Help / Common procedures / [Docker cleanup](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-Docker-cleanup)
 ***
 
-CRCON uses [Docker](https://docs.docker.com/get-started/docker-overview/) to bring you a complete working environment, so you don't have to worry about installing or maintaining anything it needs ([Python](https://www.python.org/), [PostgreSQL](https://www.postgresql.org/), [Redis](https://redis.io/), [Django](https://www.djangoproject.com/), [Nginx](http://nginx.org/), etc) to run it on your machine.
+CRCON uses [Docker](https://docs.docker.com/get-started/docker-overview/) to bring its own complete working environment, so you don't have to worry about installing or maintaining anything it needs ([Python](https://www.python.org/), [PostgreSQL](https://www.postgresql.org/), [Redis](https://redis.io/), [Django](https://www.djangoproject.com/), [Nginx](http://nginx.org/), etc) to run it on your machine.
 
 Distributing an application using Docker relies on "images" and "containers" files downloads.  
 For each new release of CRCON, we ask you to "pull" new versions of these on your machine.
