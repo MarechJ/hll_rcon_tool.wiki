@@ -366,6 +366,9 @@ player's level is below `min_level` AND server's players count is >= `min_player
   `support`, `sniper`, `spotter`, `rifleman`, `crewman`, `tankcommander`, `engineer`, `medic`.
 - Label's values are the roles translations in your language.
 
+> [!Note]  
+> You shouldn't use `rifleman`, as it is the default role all the players get when entering the game.  
+
 Default (disabled) :
 ```json
   "level_thresholds": {}
