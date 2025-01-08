@@ -1,11 +1,16 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Discord Integration]()
 ***
 
-# Create a webhook
+## Menu
+
+- Create a webhook
+- Find user/role IDs
+
+## Create a webhook
 
 https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
 
-# Find user/role IDs
+## Find user/role IDs
 
 1. Enable Developer Mode in Discord User Settings.
 2. Right-click on username and copy the ID.
