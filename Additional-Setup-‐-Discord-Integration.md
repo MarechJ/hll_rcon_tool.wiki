@@ -87,7 +87,7 @@ https://github.com/user-attachments/assets/bb285bb0-2780-4177-bc7e-0c217d058c39
 
 ## How to enter user/role IDs in the CODE settings
 
-Some CRCON webhook features allow to ping Discord users and/or roles.  
+Some CRCON webhook features allow to ping Discord users and/or roles while sending the message.  
 This is really useful if, for example, you want your admins to get a Discord notification when a player enters a trigger word (ie "@admin") in games's chat.
 
 The syntax to enter them in CRCON's settings pages is a bit tricky.
