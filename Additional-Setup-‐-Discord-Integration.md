@@ -4,7 +4,7 @@
 ## Menu
 
 - [Create a webhook](#create-a-webhook)
-- Find user/role IDs
+- [Find user/role IDs](#find-userrole-ids)
 
 ## Create a webhook
 
