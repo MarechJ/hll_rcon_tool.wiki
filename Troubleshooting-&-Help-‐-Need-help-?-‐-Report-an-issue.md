@@ -33,11 +33,17 @@ Have these informations handy :
 - Docker logs :
   - either all containers logs :  
     `docker compose logs -n 200` command output  
+    ⚠️ this one contains some private data, as passwords :  
+    only share it with a person you fully trust, or delete the passwords before sharing.
   - either a single container log :  
     `docker compose logs backend_1 --tail 200`  
     `docker compose logs frontend_1 --tail 200`  
     `docker compose logs maintenance --tail 200`  
+    ⚠️ this one contains some private data, as passwords :  
+    only share it with a person you fully trust, or delete the passwords before sharing.
     `docker compose logs postgres --tail 200`  
+    ⚠️ this one contains some private data, as passwords :  
+    only share it with a person you fully trust, or delete the passwords before sharing.
     `docker compose logs redis --tail 200`  
     `docker compose logs supervisor_1 --tail 200`  
 - Any relevant log files (in `logs/`)
