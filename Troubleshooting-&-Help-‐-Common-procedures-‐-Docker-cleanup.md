@@ -14,13 +14,11 @@ Here's a procedure you can apply to clean Docker's data folders.
 
 > [!WARNING]
 > This maintenance procedure will DELETE unused and unlinked Docker datafiles.  
-> If you're using Docker to run other things than CRCON,  
-> make sure to have a known-to-be-working backup for each of them.
-
-> [!WARNING]
-> This maintenance procedure will DELETE unused and unlinked Docker datafiles.  
 > You can't really loose anything important, as this won't affect your CRCON database or config files.  
 > Still, you'll be advised to always have a fresh [backup of a known-to-be-working CRCON install](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Manual-backup).
+>  
+> If you're using Docker to run other things than CRCON,  
+> make sure to have a known-to-be-working backup for each of them.
 
 ## 0. Enter an SSH session on your VPS
 
