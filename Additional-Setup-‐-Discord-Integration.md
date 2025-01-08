@@ -3,12 +3,12 @@
 
 ## Menu
 
-- [General useguides for webhooks](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#general-useguides-for-webhooks)
-  - [Security and privacy](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#security-and-privacy)
-  - Rate limits
+- [General useguides for webhooks](#general-useguides-for-webhooks)
+  - [Security and privacy](#security-and-privacy)
+  - [Rate limits](#rate-limits)
 - [Create a webhook](#create-a-webhook)
 - [Find user/role IDs](#find-userrole-ids)
-- [How to enter user/role IDs in the CODE settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-settings)
+- [How to enter user/role IDs in the CODE settings](#how-to-enter-userrole-ids-in-the-code-settings)
 
 ## General useguides for Discord webhooks
 
