@@ -8,6 +8,8 @@
 - [Find user/role IDs](#find-userrole-ids)
 - [How to enter user/role IDs in the CODE settings](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-settings)
 
+## General useguides for Discord webhooks
+
 ## Create a webhook
 
 https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
