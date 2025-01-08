@@ -19,7 +19,8 @@ The only way to find you're actually limited by Discord is to look into `log_eve
 ```
 429 Too Many Requests (error code: 0): You are being blocked from accessing our API temporarily
 due to exceeding our rate limits frequently.
-Please read our docs at https://discord.com/developers/docs/topics/rate-limits to prevent this moving forward.
+Please read our docs at https://discord.com/developers/docs/topics/rate-limits
+to prevent this moving forward.
 ```
 
 
