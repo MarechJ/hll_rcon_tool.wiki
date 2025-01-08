@@ -16,7 +16,7 @@ Webhooks are unique links having all permissions on a Discod channel.
 
 > [!CAUTION]
 > Never share a complete webhook on a public forum or with a person you do not fully trust,
-> as, having it, anybody can post in your Discord channel.
+> as, having it, anybody can post in your Discord channel.  
 > If you want to transmit settings containing a webhook, you should redact it before doing so.
 
 ### Rate limits
