@@ -17,7 +17,9 @@ We don't know the numbers for sure, but having all the CRCON webhook features en
 Your webhooks will stop functioning without any prior alert or notification.  
 The only way to find you're actually limited by Discord is to look into `log_even_loop_1.log`, where you'll see this error message :
 ```
-429 Too Many Requests (error code: 0): You are being blocked from accessing our API temporarily due to exceeding our rate limits frequently. Please read our docs at https://discord.com/developers/docs/topics/rate-limits to prevent this moving forward.
+429 Too Many Requests (error code: 0): You are being blocked from accessing our API temporarily
+due to exceeding our rate limits frequently.
+Please read our docs at https://discord.com/developers/docs/topics/rate-limits to prevent this moving forward.
 ```
 
 
