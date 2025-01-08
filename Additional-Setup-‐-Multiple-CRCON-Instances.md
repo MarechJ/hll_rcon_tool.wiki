@@ -3,8 +3,8 @@
 
 ## Menu
 
-- Installation
-- Manage Directories
+- [Installation](#installation)
+- [Manage Directories](#manage-directories)
 - Update Ports
 - Managing Docker Images
 - Continue Installation
