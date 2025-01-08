@@ -5,6 +5,7 @@
 
 - [Create a webhook](#create-a-webhook)
 - [Find user/role IDs](#find-userrole-ids)
+- How to enter user/role IDs in the CODE settings
 
 ## Create a webhook
 
