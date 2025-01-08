@@ -28,7 +28,8 @@ Webhooks are unique links having all permissions on a Discod channel.
 
 We don't know the numbers for sure, but having all the CRCON webhook features enabled on a crowded server can trigger Discord's rate limiting process.  
 Your webhooks will stop functioning without any prior alert or notification.  
-The only way to confirm you're actually limited by Discord is to look into `log_even_loop_1.log`, where you'll see this error message :
+The only way to confirm you're actually limited by Discord is to look into `log_even_loop_1.log`,  
+where you'll see this error message repeated for each webhook sending command :
 ```
 429 Too Many Requests (error code: 0): You are being blocked from accessing our API temporarily
 due to exceeding our rate limits frequently.
