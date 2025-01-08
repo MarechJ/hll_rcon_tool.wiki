@@ -7,6 +7,8 @@
 
 ***
 
+### General presentation
+
 The project is split up into several main components :
 
 - `backend`, split into two major components :
