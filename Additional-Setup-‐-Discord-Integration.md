@@ -10,6 +10,16 @@
 
 ## General useguides for Discord webhooks
 
+### Security and privacy
+
+Webhooks are unique links having all permissions on a Discod channel.
+
+> [!CAUTION]
+> Never share a complete webhook on a public forum or with a person you do not fully trust,
+> as, having it, anybody can post in your Discord channel.
+
+### Rate limits
+
 > [!WARNING]
 > Discord enforces some rules about the number or data volume the webhooks can use.  
 
