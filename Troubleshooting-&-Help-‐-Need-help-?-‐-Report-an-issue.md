@@ -4,7 +4,7 @@
 ## Please respect peoples time and energy and at least attempt to solve your problem by searching this Wiki / CRCON's Discord / Google first
 
 - Did you have a look at [Common issues and their solutions](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions) ?
-- Did you search for this issue in CRCON's Discord (the link is on the [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) page) ?
+- Did you search for this issue in CRCON's Discord (its link is on the [Home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) page) ?
 - Did you search for this issue in Google ?
 
 ***
