@@ -18,6 +18,39 @@ An extended RCON tool for [Hell Let Loose](https://www.hellletloose.com/), meant
 
 ![Live view](https://github.com/user-attachments/assets/7178e14e-2f0c-4f32-99fb-7a42568fba85)
 
+## Documentation
+
+<table>
+  <tbody>
+    <tr>
+      <th>Getting started</th>
+      <th>User guide</th>
+      <th>For the devs</th>
+      <th>Help</th>
+    </tr>
+    <tr>
+      <td valign="top" nowrap>
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features">Presentation and features</a><br />
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements">Requirements</a><br />
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#installing-crcon">Installation</a>
+      </td>
+      <td valign="top" nowrap>
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Home">Main interface</a><br />
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel">Admin panel</a>
+      </td>
+      <td valign="top" nowrap>
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Overview---Project-Structure">Overview Project Structure</a><br />
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Development-environment">Development environment</a><br />
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API">CRCON API</a>
+      </td>
+      <td valign="top" nowrap>
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions">Common issues</a><br />
+        ● <a href="https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Report-an-issue">Report an issue</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 ## Join us on Discord
 
 For feedback, troubleshooting and information about updates and general Hell Let Loose hosting info :  
