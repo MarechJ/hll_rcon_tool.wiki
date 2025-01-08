@@ -101,7 +101,7 @@ Have a close look at the characters around the IDs :
 {
   "hooks": [
     {
-      "url": "https://discord.com/api/webhooks/1115332921931354152/g-ASNyCeDZXLpy8Yr22HdkEMLwwwgip6A0GnbudDmPuXq2gdJHYgiwX1qATOxO9c37QW",
+      "url": "https://discord.com/api/webhooks/1115332123456354152/g-AS123456XLpy8Yr22HdkEMLwwwgip6A0GnbudDmPuXq2gdJHYgiwX1qATOxO9c37QW",
       "user_mentions": [
         "<@178752621234569456>",
         "<@178712345690123456>"
