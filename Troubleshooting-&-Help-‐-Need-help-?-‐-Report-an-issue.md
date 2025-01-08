@@ -30,7 +30,7 @@ Have these informations handy :
 - `compose.yaml` file
 - `docker ps` command output
 - `git status` command output
-- Docker logs :
+- Docker logs :  
   ⚠️ Some of these logs contains some private data, as passwords :  
   only share their content with a person you fully trust, or delete the passwords before sharing.
   - either all containers logs :  
