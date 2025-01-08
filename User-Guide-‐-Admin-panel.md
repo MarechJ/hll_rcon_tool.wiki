@@ -1,8 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / [User Guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Home#user-guide) / [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel)
 ***
 
-# Table of Contents
-- [Table of Contents](#table-of-contents)
+## Menu
 - [User Management](#user-management)
   - [Login to the CRCON admin interface](#login-to-the-crcon-admin-interface)
   - [Change default admin's password](#change-default-admins-password)
