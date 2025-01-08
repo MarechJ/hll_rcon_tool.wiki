@@ -20,10 +20,10 @@ Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-S
     {
       "url": "https://discord.com/api/webhooks/...",
       "user_mentions": [
-        "<@1234>"
+        "<@1234...>"
       ],
       "role_mentions": [
-        "<@&1234>"
+        "<@&1234...>"
       ]
     }
   ],
