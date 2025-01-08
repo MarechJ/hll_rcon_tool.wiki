@@ -10,7 +10,16 @@
 
 ## General useguides for Discord webhooks
 
-(TODO) Remind there is a rate limiting rule that can be easily triggered when using all the CRCON Discord webhooks (particularly KILL, CHAT and automods)
+> [!WARNING]
+> Discord enforces some rules about the number or data volume the webhooks can use.  
+
+We don't know the numbers for sure, but having all the CRCON webhook features enabled can trigger Discord's rate limiting process.  
+Your webhooks will stop functioning without any prior alert or notification.  
+The only way to find you're actually limited by Discord is to look into `log_even_loop_1.log`, where you'll see this error message :
+```
+429 Too Many Requests (error code: 0): You are being blocked from accessing our API temporarily due to exceeding our rate limits frequently. Please read our docs at https://discord.com/developers/docs/topics/rate-limits to prevent this moving forward.
+```
+
 
 ## Create a webhook
 
