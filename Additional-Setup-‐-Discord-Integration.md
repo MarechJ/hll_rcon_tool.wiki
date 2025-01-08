@@ -92,7 +92,7 @@ This is really useful if, for example, you want your admins to get a Discord not
 
 The syntax to enter them in CRCON's settings pages is a bit tricky.
 
-Here's an example for the Admin Ping Webhooks that could apply elsewhere.
+Here's an example for the [Admin Ping Webhook](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping) that could apply elsewhere.
 
 Have a close look at the characters around the IDs :
 - the users IDs are embraced by these `<@ ... >`  
