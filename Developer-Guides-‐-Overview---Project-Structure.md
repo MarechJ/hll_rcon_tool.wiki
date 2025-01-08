@@ -7,7 +7,7 @@
 
 ***
 
-### General presentation
+## General presentation
 
 The project is split up into several main components :
 
