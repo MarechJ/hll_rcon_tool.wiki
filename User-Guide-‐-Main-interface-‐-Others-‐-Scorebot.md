@@ -65,6 +65,6 @@ Increase the `refresh_time_secs` to something like `300` (5 minutes) :
 
 The new parameters should be enabled as soon as Scorebot rereads its configuration.
 
-That could take a minute or so. If you don't want to wait, just restart Scorebot's service in Settings/Services.
+That could take a minute or so. If you don't want to wait, just restart Scorebot's service in Settings / [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
 
 ![image](https://github.com/user-attachments/assets/88a8212a-201a-4de2-9ca5-9b41c8517367)
