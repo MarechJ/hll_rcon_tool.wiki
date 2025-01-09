@@ -60,3 +60,11 @@ Increase the `refresh_time_secs` to something like `300` (5 minutes) :
 ```json
 "refresh_time_secs": 300,
 ```
+
+## Restart Scorebot service
+
+The new parameters should be enabled as soon as Scorebot rereads its configuration.
+
+That could take a minute or so. If you don't want to wait, just restart Scorebot's service in Settings/Services.
+
+![image](https://github.com/user-attachments/assets/88a8212a-201a-4de2-9ca5-9b41c8517367)
