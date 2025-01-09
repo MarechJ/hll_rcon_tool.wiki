@@ -125,7 +125,6 @@ Entering one of these in chat will send a message describing all the available a
       "description": "Switch yourself in side",
       "commands": {
         "switch_player_now": {
-          "player_id": "{player_id}",
           "player_name": "{player_name}"
         }
       },
