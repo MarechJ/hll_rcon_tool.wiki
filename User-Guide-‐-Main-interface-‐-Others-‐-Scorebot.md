@@ -20,14 +20,14 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
 
 2. `base_api_url` :  
   The URL you use to connect to CRCON's user (private) interface.  
-  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
+  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should look like this :  
     ```json
     "base_api_url": "http://123.123.123.123:8010/",
     ```
 
 3. `base_scoreboard_url` :  
   Same as the previous one, but using the public port.  
-  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should be like this :  
+  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file), it should look like this :  
     ```json
     "base_scoreboard_url": "http://123.123.123.123:7010/",
     ```
