@@ -12,6 +12,12 @@ Scorebot is a CRCON's plugin that displays game stats in a dedicated Discord cha
 
 If you want to enable it, there are 4 mandatory settings you have to configure :
 
+### In VISUAL mode
+
+![image](https://github.com/user-attachments/assets/377d03da-078f-4b30-bde5-aeeb549df3b6)
+
+### In CODE mode
+
 1. `author_name_text` :  
   The title displayed on the Discord embed.
     ```json
