@@ -44,6 +44,7 @@ Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-S
 
 If you only want to get the messages in Discord without mentioning anyone, you can use empty lists as a parameter :  
 ```json
+{
   "hooks": [
     {
       "url": "https://discord.com/api/webhooks/...",
@@ -51,4 +52,9 @@ If you only want to get the messages in Discord without mentioning anyone, you c
       "role_mentions": []
     }
   ],
+  "trigger_words": [
+    "!admin",
+    "!modo"
+  ]
+}
 ```
