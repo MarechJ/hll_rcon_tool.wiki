@@ -41,3 +41,14 @@ Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-S
   ]
 }
 ```
+
+If you don't want to mention anyone, you can use empty lists as parameter :  
+```json
+  "hooks": [
+    {
+      "url": "https://discord.com/api/webhooks/...",
+      "user_mentions": [],
+      "role_mentions": []
+    }
+  ],
+```
