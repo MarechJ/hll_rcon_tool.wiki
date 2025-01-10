@@ -140,7 +140,8 @@ You can configure up to 10 game servers with CRCON, you will see repeats of the 
 #########################################################################################
 ```
 
-Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd/... server as necessary)
+Configure each game server you want to setup (server 1, server 2, etc. repeating the steps above for the 2nd/3rd/... server as necessary).  
+Leave the parameters values as blank in the servers parts you don't intend to use (you also can delete these unused parts).
 
 ### Save File
 
