@@ -142,42 +142,40 @@
 
 ### *I can enter the CRCON interface, but I can't see any data from my game server*
 
+A fully working and well-configured CRCON should display something like this :  
+(the red zones are the ones where you should see *your* game server's data)
+![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
+
+If any of these are blank or returning a "no data" status : CRCON can't retrieve them for some reason.
+
 1. Check for your CRCON Docker containers statuses : 
   ```shell
   cd /root/hll_rcon_tool
   docker compose ps
   ```
   All should be up and running :  
-  
   ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
-
   If one of these isn't up and running :  
   please follow [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
 
-  If they're all up and running :  
-  you should see informations about *your* game server as is :
+2. Check the game server is running
 
-  ![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
+Yep. That may sound a bit "easy", but...
 
-  If you don't see any of these : CRCON can't retrieve them for some reason.
-
-  1. Check the game server is running.
-
-  2. Double-check the game server's parameters values [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
-    - `HLL_HOST=`
-    - `HLL_PORT=`
-    - `HLL_PASSWORD=`
-
+3.Double-check the game server's parameters values [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
+  - `HLL_HOST=`
+  - `HLL_PORT=`
+  - `HLL_PASSWORD=`
   Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
 
-  Any change made to the `.env` file requires a CRCON restart to be taken in account.
-
-  Restarting CRCON Docker containers :
-  ```shell
-  cd /root/hll_rcon_tool
-  docker compose down
-  docker compose up -d --remove-orphans
-  ```
+> [!IMPORTANT]
+> Any change made to the `.env` file requires a CRCON restart to be taken in account.
+> Restarting CRCON Docker containers :
+>  ```shell
+>  cd /root/hll_rcon_tool
+>  docker compose down
+>  docker compose up -d --remove-orphans
+>  ```
 
 ***
 
