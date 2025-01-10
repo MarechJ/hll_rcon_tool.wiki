@@ -54,9 +54,9 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 ## 2. Create Configuration file (`.env`)
 
 Now, you're going to create and edit an `.env` file, in which you'll tell CRCON how to connect to your HLL game server(s).  
-Here we'll use "nano", a simple text editor that runs in text mode.  
+Here we'll use `nano`, a simple text editor that runs in text mode.  
 
-1. Install "nano"
+1. Install `nano`
     ```shell
     apt-get update && apt-get install nano
     ```
@@ -69,12 +69,12 @@ Here we'll use "nano", a simple text editor that runs in text mode.
 > Do not edit `default.env`  
 > The file you're about to create must be named `.env` or Docker will not detect it.
 
-3. Launch nano to edit the `.env` file
+3. Ask `nano` to edit the `.env` file
     ```shell
     nano .env
     ```
 > [!TIP]
-> In nano, you can move the cursor with the arrow keys.
+> In `nano`, you can move the cursor with the arrow keys.
 
 ### Edit Configuration Options
 
@@ -144,7 +144,7 @@ Triple-check there is no space before/after the `=` signs, nor in the values you
 
 If you're using `nano` :  
 - save the changes with `Ctrl`+`o` (press the `[Enter]`key to validate)  
-- exit nano with `Ctrl`+`x`
+- exit `nano` with `Ctrl`+`x`
 
 ## 3. Create a Docker compose file
 
