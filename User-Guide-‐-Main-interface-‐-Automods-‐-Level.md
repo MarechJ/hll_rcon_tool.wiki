@@ -30,7 +30,7 @@ To enable :
 ```
 
 ## "dry_run"
-If this is set to `true`, NO warning / punish / kick will be applied for real.
+If this is set to `true`, NO warning / punish / kick will be applied for real.  
 It turns the code into a "simulation" mode and only reports to the Discord audit log webhook.
 
 Default (enabled) : 
