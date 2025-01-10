@@ -164,13 +164,15 @@ If one of these isn't up and running : please follow [this guide](https://github
 
 #### Check the game server is running
 
-    Yep. That may sound a bit "easy", but...
+Yep. That may sound a bit "easy", but... ;)
 
 #### Double-check the game server's parameters values [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
-  - `HLL_HOST=`
-  - `HLL_PORT=`
-  - `HLL_PASSWORD=`
-  Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
+
+- `HLL_HOST=`
+- `HLL_PORT=`
+- `HLL_PASSWORD=`
+
+Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
 
 > [!IMPORTANT]
 > Any change made to the `.env` file requires a CRCON restart to be taken in account.
