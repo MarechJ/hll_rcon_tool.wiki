@@ -353,7 +353,7 @@ You now can create as many users as you need, giving them specific roles and per
 
 ## 7. Basic configuration is over !
 
-Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
+:tada: Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
 Take your time to explore all the menus.  
 You'll find a lot of things to customize.  
