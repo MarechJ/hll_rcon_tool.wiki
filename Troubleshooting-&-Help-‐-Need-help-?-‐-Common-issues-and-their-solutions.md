@@ -16,6 +16,7 @@
 #### Installing
 - [CRCON doesn't start](#crcon-doesnt-start)
 - [I can't get into the CRCON interface at all](#i-cant-get-into-the-crcon-interface-at-all)
+- I can enter the CRCON interface, but I can't see any data from my game server
 - [I can't get into admin panel, CRCON returns a "CSRF" error](#i-cant-get-into-admin-panel-crcon-returns-a-csrf-error)
 
 #### Updating
@@ -136,6 +137,25 @@
         ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
         Don't forget to say you've already been through these diagnosis steps.  
         You also should show the logs you've got (copy-paste them in https://privatebin.net/ and share the link)
+
+***
+
+### *I can enter the CRCON interface, but I can't see any data from my game server*
+
+If the CRCON interface displays, your CRCON must be running as expected.
+
+You should see informations about *your* game server :
+![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
+
+If you don't, CRCON can't retrieve them for some reason.
+
+1. Check the game server is running.
+2. Double-check the game server's parameters values [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
+  - `HLL_HOST=`
+  - `HLL_PORT=`
+  - `HLL_PASSWORD=`
+
+Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
 
 ***
 
