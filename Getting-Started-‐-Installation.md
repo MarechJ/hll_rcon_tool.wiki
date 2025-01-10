@@ -93,7 +93,7 @@ You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
 HLL_DB_PASSWORD=anythingwithoutanyspace
 ```
 
-> [!WARNING] 
+> [!CAUTION]  
 > Do not change this password if CRCON has been started at least one time :  
 > your database would not be accessible anymore.
 
@@ -105,7 +105,7 @@ You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
 RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 ```
 
-> [!WARNING]
+> [!CAUTION]  
 > Do NOT change this password if CRCON has been started at least one time :  
 > all users passwords would be invalidated.
 
