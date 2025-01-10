@@ -16,7 +16,7 @@
 #### Installing
 - [CRCON doesn't start](#crcon-doesnt-start)
 - [I can't get into the CRCON interface at all](#i-cant-get-into-the-crcon-interface-at-all)
-- I can enter the CRCON interface, but I can't see any data from my game server
+- [I can enter the CRCON interface, but I can't see any data from my game server](#i-can-enter-the-crcon-interface-but-i-cant-see-any-data-from-my-game-server)
 - [I can't get into admin panel, CRCON returns a "CSRF" error](#i-cant-get-into-admin-panel-crcon-returns-a-csrf-error)
 
 #### Updating
