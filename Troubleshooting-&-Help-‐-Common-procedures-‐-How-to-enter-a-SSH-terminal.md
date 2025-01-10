@@ -8,13 +8,13 @@ Here's how to get into it.
 
 ### 1. Your VPS IP and SSH port
 
-You'll get these from your VPS provider.
+--> You'll get these from your VPS provider. <--
 
 SSH default port is 22, but your provider may have changed it for security reasons.
 
 ### 2. Default user credentials
 
-You'll get these from your VPS provider.
+--> You'll get these from your VPS provider. <--
 
 Credentials include a username and it's account password.  
 
