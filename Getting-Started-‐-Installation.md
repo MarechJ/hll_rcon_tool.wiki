@@ -210,7 +210,7 @@ networks:
 
 #### 2. Services
 
-The services section defines what containers Docker will actually start when you run commands like `docker compose up -d`, so you need to add a service definition for each server you are willing to run (or delete the ones you don't use).
+The services section defines what containers Docker will actually start when you run commands like `docker compose up -d`, so you need to add a services definition for each server you are willing to run (or delete the ones you don't use).
 
 For example, if you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server, you would copy the 2nd server section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
 
