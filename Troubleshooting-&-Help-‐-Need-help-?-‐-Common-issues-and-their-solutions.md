@@ -142,20 +142,39 @@
 
 ### *I can enter the CRCON interface, but I can't see any data from my game server*
 
-If the CRCON interface displays, your CRCON must be running as expected.
+1. Check for your CRCON Docker containers statuses : 
+  ```shell
+  cd /root/hll_rcon_tool
+  docker compose ps
+  ```
+  All should be up and running :  
+  
+  ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
 
-You should see informations about *your* game server :
-![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
+  If they're all up and running, and if CRCON is configured the way it should,  
+  you should see informations about *your* game server as is :
 
-If you don't, CRCON can't retrieve them for some reason.
+  ![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
 
-1. Check the game server is running.
-2. Double-check the game server's parameters values [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
-  - `HLL_HOST=`
-  - `HLL_PORT=`
-  - `HLL_PASSWORD=`
+  If you don't see any of these : CRCON can't retrieve them for some reason.
 
-Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
+  1. Check the game server is running.
+
+  2. Double-check the game server's parameters values [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
+    - `HLL_HOST=`
+    - `HLL_PORT=`
+    - `HLL_PASSWORD=`
+
+  Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
+
+  Any change made to the `.env` file requires a CRCON restart to be taken in account.
+
+  Restarting CRCON Docker containers :
+  ```shell
+  cd /root/hll_rcon_tool
+  docker compose down
+  docker compose up -d --remove-orphans
+  ```
 
 ***
 
