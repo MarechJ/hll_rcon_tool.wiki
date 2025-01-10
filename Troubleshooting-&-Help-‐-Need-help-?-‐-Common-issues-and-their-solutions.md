@@ -143,8 +143,9 @@
 ### *I can enter the CRCON interface, but I can't see any data from my game server*
 
 A fully working and well-configured CRCON should display something like this :  
-(the red zones are the ones where you should see *your* game server's data)
+
 ![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
+(the red zones are the ones where you should see *your* game server's data)
 
 If any of these are blank or returning a "no data" status : CRCON can't retrieve them for some reason.
 
