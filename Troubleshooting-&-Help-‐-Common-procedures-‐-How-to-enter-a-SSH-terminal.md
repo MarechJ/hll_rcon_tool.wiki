@@ -18,7 +18,7 @@ SSH default port is 22, but your provider may have changed it for security reaso
 
 Credentials include a username and it's account password.  
 
-Default Linux user is "root", which has "superuser" (all) permissions.  
+Default Linux user is "root", which has "superuser" status (all permissions).  
 Default user folder for "root" is `/root`.
 
 > [!NOTE]
