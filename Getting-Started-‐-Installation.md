@@ -33,8 +33,16 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > That's the reason why changing the default installation folder isn't recommended, as it will force you to adapt any further instruction.  
 >   
 > Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
-> In these, your default user is `ubuntu`, using the `/home/ubuntu` folder.  
-> You should then find your CRCON in `/home/ubuntu/hll_rcon_tool`.
+> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
+>  
+> As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
+> you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
+> Example (restarting Docker containers) :  
+> ```shell  
+> sudo docker compose up -d --remove-orphans  
+> ```
+> 
+> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 
 2. Enter the CRCON folder
     ```shell
