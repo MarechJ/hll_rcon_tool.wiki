@@ -54,6 +54,8 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 | 5 | min : 10<br />**reco : 12** | min : 14<br />**reco : 16** | min : 170 |
 | +1 | +2 | +2 | +30 |
 
+These values are a bit on the high side : "Better safe than sorry" ;)
+
 ### Regarding CPU :  
 
 CRCON mainly uses Python, that is known for not being multithreaded.  
