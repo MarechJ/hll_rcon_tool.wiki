@@ -151,7 +151,10 @@
   
   ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
 
-  If they're all up and running, and if CRCON is configured the way it should,  
+  If one of these isn't up and running :  
+  please follow [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
+
+  If they're all up and running :  
   you should see informations about *your* game server as is :
 
   ![image](https://github.com/user-attachments/assets/4cf20184-a4f2-436c-836e-1d2e4eb6cff8)
