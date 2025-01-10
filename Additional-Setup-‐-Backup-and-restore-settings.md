@@ -22,8 +22,9 @@ cd /root/hll_rcon_tool
 docker compose exec -it backend_1 python -m rcon.cli get_user_settings 1 /config/backup_settings_1.json
 ```
 
-As you can guess, the `1` digit (in three different places) in the line above asks for game server #1 user settings.  
-If you're managing more than one game server in your CRCON, you'll have to repeat the command using `2`, `3`, etc.
+> [!TIP]
+> As you can guess, the `1` digit (in three different places) in the line above asks for game server #1 user settings.  
+> If you're managing more than one game server in your CRCON, you'll have to repeat the command using `2`, `3`, etc.
 
 ## Restore settings
 
