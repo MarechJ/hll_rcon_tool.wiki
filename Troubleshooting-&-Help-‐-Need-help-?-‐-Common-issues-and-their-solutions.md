@@ -175,8 +175,8 @@ Yep. That may sound a bit "easy", but... ;)
 Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
 
 > [!IMPORTANT]
-> Any change made to the `.env` file requires a CRCON restart to be taken in account.
-> Restarting CRCON Docker containers :
+> Any change made to the `.env` file requires a CRCON restart to be taken in account.  
+> Restarting CRCON Docker containers :  
 >  ```shell
 >  cd /root/hll_rcon_tool
 >  docker compose down
