@@ -221,7 +221,7 @@ CRCON is now ready to start and connect to your HLL game server(s).
 > [!WARNING]
 > Do not think it's over yet, as we MUST secure the default "admin" user account.
 
-Enter these commands :
+Enter these commands to start CRCON :
 
 <table>
 <tr>
