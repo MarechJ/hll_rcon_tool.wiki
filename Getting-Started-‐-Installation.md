@@ -84,7 +84,7 @@ Here we'll use `nano`, a simple text editor that runs in text mode.
 
 You do not have to change all the values. Only these 5 are mandatory :
 
-#### 1. CRCON Database Password (HLL_DB_PASSWORD)
+#### 1. CRCON Database Password (`HLL_DB_PASSWORD`)
 
 Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
 To be sure : only use alphanumerical characters (a-z, 0-9).  
@@ -97,7 +97,7 @@ HLL_DB_PASSWORD=anythingwithoutanyspace
 > Do not change this password if CRCON has been started at least one time :  
 > your database would not be accessible anymore.
 
-#### 2. CRCON API Secret (RCONWEB_API_SECRET)
+#### 2. CRCON API Secret (`RCONWEB_API_SECRET`)
 
 Enter a long string that will be used to scramble users passwords.  
 You may note it somewhere, but you won't have to enter it anywhere to use CRCON.
@@ -109,14 +109,14 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 > Do NOT change this password if CRCON has been started at least one time :  
 > all users passwords would be invalidated.
 
-#### 3. Hell Let Loose Server RCON IP (HLL_HOST)
+#### 3. Hell Let Loose Server RCON IP (`HLL_HOST`)
 
 The RCON IP will be provided by your game server provider.  
 ```Dotenv
 HLL_HOST=123.123.123.123
 ```
 
-#### 4. Hell Let Loose Server RCON Port (HLL_PORT)
+#### 4. Hell Let Loose Server RCON Port (`HLL_PORT`)
 
 The RCON port will be provided by your game server provider.  
 It is NOT the same as the game server port.
@@ -124,7 +124,7 @@ It is NOT the same as the game server port.
 HLL_PORT=12345
 ```
 
-#### 5. Hell Let Loose Server RCON Password (HLL_PASSWORD)
+#### 5. Hell Let Loose Server RCON Password (`HLL_PASSWORD`)
 
 The RCON password will be provided by your game server provider.
 ```Dotenv
