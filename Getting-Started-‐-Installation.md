@@ -119,7 +119,7 @@ HLL_HOST=123.123.123.123
 #### 4. Hell Let Loose Server RCON Port (`HLL_PORT`)
 
 The RCON port will be provided by your game server provider.  
-It is NOT the same as the game server port.
+It is NOT the same as the game server (query) or SFTP ports.
 ```Dotenv
 HLL_PORT=12345
 ```
