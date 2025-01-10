@@ -58,7 +58,7 @@ With a webhook :
 ```
 
 ## "whitelist_flags"
-This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.
+This is either an empty list `[]`, or a list of flags to exempt a player from this automod features.  
 To use, add a flag or multiple flags to the list, then flag the players you want to exempt in the CRCON UI.
 
 Default :
