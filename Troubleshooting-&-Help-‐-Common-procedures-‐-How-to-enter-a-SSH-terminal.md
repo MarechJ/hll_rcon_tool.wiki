@@ -71,3 +71,6 @@ ssh root@123.123.123.123 -p 1234
 
 You'll get a Linux command terminal prompt, ready to receive commands to execute on the VPS :
 ![image](https://github.com/user-attachments/assets/788c9cac-f159-42d4-82a2-20ddb5ac26c4)
+
+Most SSH enabled servers will close the connection if the user stays idle (don't enter any command) for some time.  
+If you've been kicked out the SSH session, you'll have to connect again.
