@@ -14,7 +14,7 @@
 
 ### Security and privacy
 
-Webhooks are unique links having all permissions on a Discod channel.
+Webhooks are unique links having all permissions on a Discord channel.
 
 > [!CAUTION]
 > Never share a complete webhook on a public forum or with a person you do not fully trust,  
