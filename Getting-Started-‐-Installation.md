@@ -32,6 +32,8 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > You can choose to install it anywhere you'd prefer, but as it is the default place, all the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
 > That's the reason why changing the default installation folder isn't recommended, as it will force you to adapt any further instruction.  
 >   
+> ---
+>  
 > Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 > In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >  
