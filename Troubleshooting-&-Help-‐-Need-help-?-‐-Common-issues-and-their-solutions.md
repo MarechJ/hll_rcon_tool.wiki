@@ -149,6 +149,10 @@ A fully working and well-configured CRCON should display something like this :
 
 If any of these are blank or returning a "no data" status : CRCON can't retrieve them for some reason.
 
+#### ● Check the game server is running
+
+Yep. That may sound a bit "easy", but... ;)
+
 #### ● Check for your CRCON Docker containers statuses : 
 
 ```shell
@@ -161,10 +165,6 @@ All should be up and running :
 ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
 
 If one of these isn't up and running : please follow [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
-
-#### ● Check the game server is running
-
-Yep. That may sound a bit "easy", but... ;)
 
 #### ● Double-check the game server's parameters values in [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
 
