@@ -66,8 +66,8 @@ Here we'll use `nano`, a simple text editor that runs in text mode.
     cp default.env .env
     ```
 
-3. Ask `nano` to edit the `.env` file
-    :warning: Do not edit `default.env`
+3. Ask `nano` to edit the `.env` file  
+    ⚠️ Do not edit `default.env`
     ```shell
     nano .env
     ```
