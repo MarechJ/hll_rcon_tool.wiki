@@ -359,7 +359,7 @@ This is optional, but heavily recommended.
 
 Create as many users as you need, giving them specific roles and/or individual permissions.  
 Remember :  
-- "Superusers" are the only ones who can manage users  
+- "Superusers" are the only ones who can manage users, so you MUST have at least one "active"  
 - "Staff" have ALL the usual permissions
 
 ## 7. Basic configuration is over !
