@@ -34,9 +34,9 @@ Why is it designed this way :
 - It provides a centralized database for game server data (logs, etc.) ;
 - It allows to keep a record/log of all admin actions.
 
-So, we strongly suggest you **rent a (cheap) VPS to host your CRCON** !  
-If you still decide to install it on a home computer, keep in mind you'll have to :
+So, we strongly suggest you **rent a (cheap) VPS to host your CRCON** !
 
+If you still decide to install it on a home computer, keep in mind you'll have to :  
 - run your computer 24/7  
 *Think about noisy fans, hardware maintenance and electricity bills.  
 Sum it up : renting a low-end VPS will be cheaper* ;
