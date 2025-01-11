@@ -190,7 +190,7 @@ There are two places that need to be updated for the `compose.yaml` to work prop
 #### 1. Networks
 
 The networks section (at the top) must contain a definition for each server.  
-Add a network for each server you are using (look at `docker-templates/ten-servers.yaml` for examples)
+Add a `serverx:` entry for each server you are using (look at `docker-templates/ten-servers.yaml` for examples)
 
 Example (3 game servers) :
 ```yaml
@@ -202,13 +202,15 @@ networks:
 ```
 
 > [!WARNING] 
-> Do not delete the `common:` network.
+> The `common:` network is mandatory : do not delete it.
 
 #### 2. Services
 
-The services section defines what containers Docker will actually start when you run commands like `docker compose up -d`, so you need to add a services definition for each server you are willing to run (or delete the ones you don't use).
+The services section defines what containers Docker will start when you enter commands like `docker compose up -d` :  
+- You need to add a services definition for each server you are willing to run.  
+- You can't have a services definition for a a server that is not configured in the `.env` file.
 
-For example, if you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server, you would copy the 2nd server section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
+For example, if you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server, you have to copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
 
 ## 4. Run CRCON for the first time
 
