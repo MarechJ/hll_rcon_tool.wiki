@@ -349,7 +349,7 @@ This is optional, but heavily recommended.
   Being set as default, this is the first user account that will be targeted by brute-force attacks.  
   We even recommend to disable it, unchecking the "Active" checkbox.  
   ⚠️ Just make sure you've created another user having "Superuser" and "Staff" statuses enabled first !  
-- Using personal accounts, you'll be able to keep track of your different moderators actions.  
+- Using personal accounts, you'll be able to [keep track of your different moderators actions](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Audit-Logs).  
   You'll also be able to finetune the permissions each moderator has.  
   ie :  
   - "Bob" can kick people, but not ban them  
