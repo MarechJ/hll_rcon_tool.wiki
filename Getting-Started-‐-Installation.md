@@ -335,7 +335,7 @@ docker compose up -d --remove-orphans
 
 ### 3. Change the admin's default password  
 
-[](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
+![Change admin password](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
 
 ### 4. Click on the "SAVE" button
 
