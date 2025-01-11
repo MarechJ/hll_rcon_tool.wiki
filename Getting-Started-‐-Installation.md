@@ -255,7 +255,8 @@ docker compose up -d --remove-orphans
 > Launch process will display a *lot* of scrolling text.  
 > Don't panic, as you do not have to read/do anything.
 
-If everything went well, you'll see an output similar to (this is an example for a single game server and edited to fit) :  
+At the end of launch process, if everything went well, you'll see an output similar to this :  
+(this is an example for a single game server. It has been edited to fit) :  
 
 ```shell
 ❯ docker compose up -d --remove-orphans
