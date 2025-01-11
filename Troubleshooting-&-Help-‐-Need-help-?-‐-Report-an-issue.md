@@ -25,13 +25,13 @@ Have these informations handy :
 - Your operating system (Windows, Linux, etc) details
 - CRCON install method (either `git clone` or zip)
 - `.env` file  
-  ⚠️ this one contains private data, as passwords :  
+  ⚠️ this one contains private data, such as passwords :  
   only share it with a person you fully trust, or delete the passwords before sharing.
 - `compose.yaml` file
 - `docker ps` command output
 - `git status` command output
 - Docker logs :  
-  ⚠️ Some of these logs contain private data, as passwords :  
+  ⚠️ Some of these logs contain private data, such as passwords :  
   only share their content with a person you fully trust, or delete the passwords before sharing.
   - either all containers logs :  
     `docker compose logs -n 200` command output  
