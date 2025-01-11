@@ -298,7 +298,7 @@ Default login credentials :
 ### 2. Modify the `Server Url` parameter value
 
 Get into the "Others" menu, then open "CRCON Settings" submenu.  
-Enter your CRCON URL in the second parameter line ("Server Url").  
+Enter your CRCON URL in the second parameter line (`Server Url`).  
 Don't forget the leading `http://` and ending `/` parts.  
 Example : `http://123.123.123.123:8010/`
 
@@ -308,8 +308,7 @@ Example : `http://123.123.123.123:8010/`
 
 ### 4. Restart CRCON  
 
-Yes. Restart it. This may sound strange, but it is mandatory :  
-to be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
+To be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
 ```shell
 docker compose down
 docker compose up -d --remove-orphans
