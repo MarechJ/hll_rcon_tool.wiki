@@ -65,8 +65,8 @@ networks:
   server2:
 ```
 
-Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end.  
-⚠️ Do not fill any info, just copy-paste it at the end of your `compose.yaml file` as it is.
+Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end of your `compose.yaml` file.  
+⚠️ Do not fill any info, just copy-paste it as it is.
 
 ```yaml
   ########### SERVER 2  #############
