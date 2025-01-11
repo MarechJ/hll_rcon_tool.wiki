@@ -11,10 +11,6 @@
 
 ***
 
-If you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server to manage in CRCON, you can either :  
-- copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and paste it at the end of your `compose.yaml`.  
-- copy the `docker-templates/ten-servers.yaml` as your new `compose.yaml` and delete the servers parts you won't use in it.
-
 ## Edit you existing files
 
 You have to edit two files to add a second server part in them :  
@@ -54,6 +50,12 @@ HLL_REDIS_DB_2=2
 ```
 
 ### `compose.yaml`
+
+If you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server to manage in CRCON, you can either :  
+- (easier) copy the `docker-templates/ten-servers.yaml` as your new `compose.yaml` and delete the servers parts you won't use in it.
+- copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and paste it at the end of your `compose.yaml`.  
+
+If you want to edit the existing `compose.yaml` file, here's what to do :
 
 Add a `server2` network line on top :
 ```yaml
