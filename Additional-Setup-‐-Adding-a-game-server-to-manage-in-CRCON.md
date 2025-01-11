@@ -120,12 +120,15 @@ Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml`
 
 ```
 
-Then restart CRCON :
+## Restart CRCON
+
 ```shell
 cd /root/hll_rcon_tool
 docker compose down
 docker compose up -d --remove-orphans
 ```
+
+## Give server #2 "server_url" a value
 
 Follow [this installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup) to configure the `server_url` parameter for the second server.
 
