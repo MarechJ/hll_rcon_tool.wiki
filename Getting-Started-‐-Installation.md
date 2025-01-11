@@ -67,12 +67,10 @@ Here we'll use `nano`, a simple text editor that runs in text mode.
     ```
 
 3. Ask `nano` to edit the `.env` file
+    :warning: Do not edit `default.env`
     ```shell
     nano .env
     ```
-
-> [!WARNING]
-> Do not edit `default.env`  
 
 ### Edit Configuration Options
 
@@ -116,7 +114,7 @@ HLL_HOST=123.123.123.123
 #### 4. Hell Let Loose Server RCON Port (`HLL_PORT`)
 
 The RCON port will be provided by your game server provider.  
-It is NOT the same as the game server (query) or SFTP ports.
+:warning: It is NOT the same as the game server (query) or SFTP ports.
 ```Dotenv
 HLL_PORT=12345
 ```
