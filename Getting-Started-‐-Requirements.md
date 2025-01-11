@@ -143,7 +143,7 @@ Source : <https://docs.docker.com/compose/>
 > [!CAUTION]
 > This is not the same as the standalone tool named `docker-compose`.  
 > `docker-compose` has been deprecated in july 2023.  
-> Errors ****WILL**** occur if you try to use it.
+> Errors **WILL** occur if you try to use it.
   
 You can check if Docker `Compose` plugin is installed by entering this command :  
 
