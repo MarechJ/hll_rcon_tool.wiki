@@ -258,6 +258,9 @@ At the end of launch process, if everything went well, you'll see an output simi
 
 ```shell
 ❯ docker compose up -d --remove-orphans
+...
+... A lot of scrolling text ...
+...
 [+] Running 8/8
  ✔ Network hll_rcon_tool_common            Created  0.1s
  ✔ Network hll_rcon_tool_server1           Created  0.1s
