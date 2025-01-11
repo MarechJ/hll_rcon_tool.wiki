@@ -156,7 +156,7 @@ This file will be created from a template.
 
 The `docker-templates/` folder contains two example templates :
 - `one-server.yaml` for a single game server ;
-- `ten-servers.yaml` for up to 10 game servers.
+- `ten-servers.yaml` for up to 10 game servers.  
   (If you intend to manage more than one HLL game server, we'll see how to modify it to fit your needs.)
 
 > [!WARNING] 
