@@ -207,7 +207,7 @@ networks:
 
 The services section defines the containers Docker will start on launch :  
 - You must have a services definition for each server you are willing to manage.  
-- You can't have a services definition for a a server that is not configured in the `.env` file.
+- You can't have a services definition for a server that is not configured in the `.env` file.
 
 For example, if you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server, you have to copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and add it at the end of your `compose.yaml`.  
 
