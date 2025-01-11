@@ -209,8 +209,7 @@ The services section defines the containers Docker will start on launch :
 - You must have a services definition for each server you are willing to manage.  
 - You can't have a services definition for a server that is not configured in the `.env` file.
 
-If you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server to manage in CRCON :  
-You can either :  
+If you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server to manage in CRCON, you can either :  
 - copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and paste it at the end of your `compose.yaml`.  
 - copy the `docker-templates/ten-servers.yaml` as your new `compose.yaml` and delete the servers parts you won't use in it.
 
