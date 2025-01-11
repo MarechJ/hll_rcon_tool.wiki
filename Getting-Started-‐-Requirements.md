@@ -100,7 +100,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 Website : <https://git-scm.com/>
 
 > [!WARNING]  
-> If you don't want to use `git` :  
+> If you don't use `git` :  
 > - You'll have to download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.  
 > - You won't be able to update CRCON as easily as with `git`.
 
