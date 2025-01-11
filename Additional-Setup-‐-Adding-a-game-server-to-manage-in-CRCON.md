@@ -12,7 +12,7 @@
 ## Edit you existing files
 
 You have to edit two files to add a second server part in them :  
-(Note : obviously, if you want to add a third, fourth, etc server, repeat the steps)
+(Note : obviously, if you want to add a third, fourth, etc server : repeat the steps)
 
 ### `.env`
 
