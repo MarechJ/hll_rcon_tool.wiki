@@ -210,7 +210,9 @@ The services section defines what containers Docker will start when you enter co
 - You need to add a services definition for each server you are willing to run.  
 - You can't have a services definition for a a server that is not configured in the `.env` file.
 
-For example, if you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server, you have to copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.
+For example, if you have used `one-server.yaml` as your starting template for `compose.yaml` and now want to add a 2nd server, you have to copy the `########### SERVER 2  #############` section from `docker-templates/ten-servers.yaml` and add it to your `compose.yaml`.  
+
+Have a look at [this page](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers) for complete `.env` and `compose.yaml` templates for 2 game servers.
 
 ## 4. Run CRCON for the first time
 
