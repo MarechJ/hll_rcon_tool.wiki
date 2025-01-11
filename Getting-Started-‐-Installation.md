@@ -127,7 +127,7 @@ HLL_PASSWORD=yourrconpassword
 ```
 
 ### Multiserver Configuration (optional)
-You can configure up to 10 game servers to be managed in CRCON using the provided template.  
+You can configure up to 10 game servers to be managed in CRCON using the provided `.env` template.  
 You will see repeats of the following in the `.env` file :
 
 ```Dotenv
