@@ -332,17 +332,11 @@ docker compose up -d --remove-orphans
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
 
-### 2. Click on `Users`, then on `admin`  
-
-### 3. Change the admin's default password  
+### 2. Change the admin's default password  
 
 ![Change admin password](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
 
-### 4. Click on the "SAVE" button
-
-Now the "admin" user account has been secured.
-
-### 5. Create you own users
+### 3. Create you own users
 
 This is optional, but heavily recommended.
 
