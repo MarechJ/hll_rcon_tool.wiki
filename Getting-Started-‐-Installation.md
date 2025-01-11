@@ -343,17 +343,19 @@ Now the "admin" user account has been secured.
 
 ### 5. Create you own users
 
-This is optional, but heavily recommended :  
-- The "admin" account should not be used by anyone on a daily basis.
+This is optional, but heavily recommended.
+
+- The "admin" account should not be used by anyone on a daily basis.  
   Being set as default, this is the first user account that will be targeted by brute-force attacks.  
-  We even recommend to disable it, unchecking the "Active" checkbox.
-  ⚠️ Just make sure you've created another user having "Superuser" and "Staff" statuses enabled first !
+  We even recommend to disable it, unchecking the "Active" checkbox.  
+  ⚠️ Just make sure you've created another user having "Superuser" and "Staff" statuses enabled first !  
 - Using personal accounts, you'll be able to keep track of your different moderators actions.  
-  You'll also be able to finetune the permissions each moderator has.
+  You'll also be able to finetune the permissions each moderator has.  
   ie :  
-  - "Bob" can kick people, but not ban them
-  - "Teddy" can kick and ban people, but can't unban them
+  - "Bob" can kick people, but not ban them  
+  - "Teddy" can kick and ban people, but can't unban them  
   - "George" can do anything, even changing server's settings
+  - "William" is the CRCON admin : he has "superuser" status and can create/delete moderators account
 
 You now can create as many users as you need, giving them specific roles and permissions.  
 - "Superusers" are the only ones who can manage users  
