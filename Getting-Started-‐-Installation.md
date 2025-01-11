@@ -209,7 +209,7 @@ The services section defines the containers Docker will start on launch :
 - You must have a services definition for each server you are willing to manage.  
 - You can't have a services definition for a server that is not configured in the `.env` file.
 
-Have a look at [this page](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers) for complete `.env` and `compose.yaml` templates for 2 game servers.
+Have a look at [this page](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON) for adding servers in `.env` and `compose.yaml`, and [complete templates for 2 game servers](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Adding-a-game-server-to-manage-in-CRCON#example-templates-for-2-servers).
 
 ## 4. Run CRCON for the first time
 
