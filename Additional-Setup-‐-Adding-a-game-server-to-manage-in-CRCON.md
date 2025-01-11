@@ -57,7 +57,8 @@ networks:
   server2:
 ```
 
-Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end (do not fill any info, just copy-paste it as it is.
+Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml` at the end.  
+⚠️ Do not fill any info, just copy-paste it at the end of your `compose.yaml file` as it is.
 
 ```yaml
   ########### SERVER 2  #############
@@ -202,7 +203,7 @@ HLL_REDIS_DB_2=2
 
 ### `compose.yaml` template
 
-Do not edit anything in it. Just copy it in your CRCON root folder as it is.
+⚠️ Do not edit anything in it. Just copy it in your CRCON root folder as it is.
 
 ```yaml
 include:
@@ -379,5 +380,4 @@ services:
     networks:
       common:
       server2:
-
 ```
