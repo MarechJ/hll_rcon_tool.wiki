@@ -66,9 +66,6 @@ Here we'll use `nano`, a simple text editor that runs in text mode.
     cp default.env .env
     ```
 
-> [!WARNING]
-> The newly created file must be named `.env` or Docker will not detect it.
-
 3. Ask `nano` to edit the `.env` file
     ```shell
     nano .env
