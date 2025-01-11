@@ -143,7 +143,7 @@ You will see repeats of the following in the `.env` file :
 
 ### Save File
 
-Triple-check there is no space before/after the `=` signs, nor in the values you've set.
+⚠️ Triple-check there is no space before/after the `=` signs, nor in the values you've set.
 
 If you're using `nano` :  
 - save the changes with `Ctrl`+`o` (press the `[Enter]`key to validate)  
