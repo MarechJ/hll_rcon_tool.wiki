@@ -366,11 +366,11 @@ Remember :
 
 :tada: Yes ! You did it ! You now have a fully working and secured CRCON ! Congratulations !
 
-Take your time to explore all the menus.  
-You'll find a lot of things to customize.  
+Take your time to explore all the menus and features.  
 
+You'll find a lot of things to customize.  
 Most of the settings are described/explained on their own page and in this Wiki.  
-There is a lot of questions/answers about them on Discord, too.
+There is also a lot of questions/answers about them on CRCON's Discord.
 
 If you have any question (or just want to come and say hi), feel free to join us on Discord.
 
