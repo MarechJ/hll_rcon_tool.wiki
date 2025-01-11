@@ -61,7 +61,7 @@ Here we'll use `nano`, a simple text editor that runs in text mode.
     apt-get update && apt-get install nano
     ```
 
-2. Copy the environnement config file template `default.env` to `.env`
+2. Copy the `default.env` environnement config file template to a new file named `.env`
     ```shell
     cp default.env .env
     ```
