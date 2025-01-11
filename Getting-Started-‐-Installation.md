@@ -357,7 +357,8 @@ This is optional, but heavily recommended.
   - "George" can do anything, even changing server's settings
   - "William" is the CRCON admin : he has "superuser" status and can create/delete moderators account
 
-You now can create as many users as you need, giving them specific roles and permissions.  
+Create as many users as you need, giving them specific roles and/or individual permissions.  
+Remember :  
 - "Superusers" are the only ones who can manage users  
 - "Staff" have ALL the usual permissions
 
