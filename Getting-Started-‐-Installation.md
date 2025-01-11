@@ -151,13 +151,13 @@ If you're using `nano` :
 
 ## 3. Create a Docker compose file
 
-`docker compose` commands need a special file to know what to do.  
+`docker compose` commands need a special `compose.yaml` file to know what to do.  
 This file will be created from a template.  
-If you intend to manage more than one HLL game server, you'll have to modify it to fit your needs.
 
 The `docker-templates/` folder contains two example templates :
 - `one-server.yaml` for a single game server ;
 - `ten-servers.yaml` for up to 10 game servers.
+  (If you intend to manage more than one HLL game server, we'll see how to modify it to fit your needs.)
 
 > [!WARNING] 
 > Do not edit these files.
