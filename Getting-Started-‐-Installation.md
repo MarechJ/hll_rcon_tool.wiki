@@ -162,7 +162,7 @@ The `docker-templates/` folder contains two example templates :
 
 ### 1. If you want to manage a single game server
 
-Make a copy of the `one-server.yaml` compose template :
+Make a copy of `one-server.yaml` to create `compose.yaml` :
 
 ```shell
 cp docker-templates/one-server.yaml compose.yaml
@@ -172,17 +172,18 @@ That's it : go to [4. Run CRCON for the first time !](#4-run-crcon-for-the-first
 
 ### 2. If you want to manage 2 (or more) game servers
 
-Make a copy of a compose template, then edit the newly created `compose.yaml` to fit your needs.
+Make a copy of one of the templates to create `compose.yaml`, then edit it to fit your needs.
 
 You can either :
-  - (easier) copy `ten-servers.yaml` and delete the parts about servers you don't need (see below).
+  - (easier) copy `ten-servers.yaml` and delete the parts concerning servers you don't need (see below).
     ```shell
     cp docker-templates/ten-servers.yaml compose.yaml
     ```
-  - copy `one-server.yaml` and add more servers in it (look at `docker-templates/ten-servers.yaml` for examples)
+  - copy `one-server.yaml` and add server 2, 3, etc parts in it (look at `docker-templates/ten-servers.yaml` for examples)
     ```shell
     cp docker-templates/one-server.yaml compose.yaml
     ```
+
 There are two places that need to be updated for the `compose.yaml` to work properly, according to your number of servers :
 
 #### 1. Networks
