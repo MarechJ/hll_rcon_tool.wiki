@@ -89,7 +89,7 @@ HLL_DB_PASSWORD=anythingwithoutanyspace
 ```
 
 > [!CAUTION]  
-> Do not change this password if CRCON has been started at least one time :  
+> Do not change this string if CRCON has been started at least one time :  
 > your database would not be accessible anymore.
 
 #### 2. CRCON API Secret (`RCONWEB_API_SECRET`)
@@ -101,7 +101,7 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceordollarsign
 ```
 
 > [!CAUTION]  
-> Do NOT change this password if CRCON has been started at least one time :  
+> Do NOT change this string if CRCON has been started at least one time :  
 > all users passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (`HLL_HOST`)
