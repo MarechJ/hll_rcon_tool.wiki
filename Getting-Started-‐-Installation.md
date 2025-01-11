@@ -256,7 +256,7 @@ docker compose up -d --remove-orphans
 > Don't panic, as you do not have to read/do anything.
 
 At the end of launch process, if everything went well, you'll see an output similar to this :  
-(this is an example for a single game server. It has been edited to fit) :  
+(this is an example for a CRCON managing a single game server. It has been edited to fit) :  
 
 ```shell
 ❯ docker compose up -d --remove-orphans
