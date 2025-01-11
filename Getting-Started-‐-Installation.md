@@ -279,16 +279,16 @@ Have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_r
 Due to inner security checks, we need to declare the VPS IP/port as "secure" to be allowed to enter the users management [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
 Failing to do so will result in `CSRF` errors when accessing it.
 
-### 1. Log into CRCON admin panel interface  
+### 1. Log into CRCON web interface  
 
 > [!NOTE]  
-> The CRCON user interface can be reached from all over the world, in any web browser.  
+> The CRCON web interface can be reached from all over the world, in any web browser.  
 > For example (replace `123.123.123.123` with your VPS IP) :  
 > - ***Server 1*** : `http://123.123.123.123:8010/`  
 > - ***Server 2*** : `http://123.123.123.123:8011/`  
 > - ***Server 3*** : `http://123.123.123.123:8012/`
 
-If you can't get into CRCON's interface,  
+If you can't get into CRCON web interface,  
 have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#i-cant-get-into-the-crcon-interface-at-all).
 
 Default login credentials :  
