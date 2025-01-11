@@ -305,9 +305,9 @@ Example : `http://123.123.123.123:8010/`
 
 ![image](https://github.com/user-attachments/assets/56b2a91e-17e6-4629-a654-f752bb065135)
 
-### 3. Click on the "SUBMIT" button
+⚠️ Don't forget to click on the "SUBMIT" button
 
-### 4. Restart CRCON  
+### 3. Restart CRCON  
 
 To be taken in account, the `Server Url` value you've just set has to be read during the CRCON Docker containers start.  
 ```shell
