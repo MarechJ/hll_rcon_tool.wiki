@@ -16,6 +16,8 @@ If you didn't find any relevant information, ask for help on the [tech-support c
 > - this person may not be available  
 > - getting an answer to your question on a public channel may help other users in the future
 
+***
+
 ### Try to explain what is the issue, giving details about the way to reproduce it.
 
 Have these informations handy :
