@@ -18,8 +18,10 @@ If you didn't find any relevant information, ask for help on the [tech-support c
 
 ### Try to explain what is the issue, giving details about the way to reproduce it.
 
-When you're requesting support, it's important to provide relevant details.  
 Have these informations handy :
+
+> [!TIP]  
+> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to automatically gather all these technical infos.
 
 - Your machine specs (CPU, RAM, storage)
 - Your operating system (Windows, Linux, etc) details
@@ -46,6 +48,3 @@ Have these informations handy :
 
 > [!NOTE]  
 > You can share files and logs using a paste bin such as https://privatebin.net/
-
-> [!TIP]  
-> You can use a [third-party tool](https://github.com/ElGuillermo/HLL_CRCON_diagnose) to automatically gather all these technical infos.
