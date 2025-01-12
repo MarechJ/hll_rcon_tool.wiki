@@ -23,40 +23,32 @@ Recommended : 5-10
 ## Autobalance Threshold
 
 The maximum difference in the number of players in the two teams.  
-```
-Min : 0 (the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
-Max : 50 (so you could have 99 players in Axis and 1 in Allies)  
-Recommended : 2-5
-```
+> Min : `0` (the numbers must match, so if there is 40 in Axis and 39 in Allies, any incoming player must enter Allies)  
+> Max : `50` (so you could have 99 players in Axis and 1 in Allies)  
+> Recommended : `2`-`5`
 
 ## Idle Autokick Time
 
 The time, in minutes, the server will wait to kick an idling player.  
-```
-Min : 0 (never)  
-Max : 200  
-Recommended : 5-10
-```
+> Min : `0` (never)  
+> Max : `200`  
+> Recommended : `5`-`10`
 
 ## Max Ping Autokick
 
 The maximum latency ("ping") the player can reach to enter/stay connected to the game server.  
 This will be observed during the whole time the players is connected.  
 So beware of instable connections, where a player may reach a sudden higher ping peak during some seconds : he will be instant kicked.  
-```
-Min : 0 (disable)  
-Max : 2000  
-Recommended : whatever fits your playerbase higher latency value + 100 ms to avoid kicking them during peaks.
-```
+> Min : `0` (disable)  
+> Max : `2000`  
+> Recommended : whatever fits your playerbase higher latency value + 100 ms to avoid kicking them during peaks.
 
 ## Queue Length
 
 The number of queue slots.  
-```
-Min : 1  
-Max : 6  
-Recommended : 6
-```
+> Min : `1`  
+> Max : `6`  
+> Recommended : `6`
 
 ## Vip Slots Num
 
@@ -70,11 +62,9 @@ So, you can set only ONE VIP slot and still be able to satisfy all your VIP play
 This behavior has been verified on a game server with >40 VIPs that is 99% full during 10 hours a day.
 
 Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot...).
-```
-Min : 0 (disabled)
-Max : 100 (only VIP players can enter)
-Recommended : 1
-```
+> Min : `0` (disabled)
+> Max : `100` (only VIP players can enter)
+> Recommended : `1v
 
 ## Votekick Thresholds
 
@@ -114,12 +104,10 @@ hiding the left-part of all the players screen two times on each camera entrance
 > This is a legacy option that shouldn't be used.  
 > [VIP slots](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#vip-slots-num) should be used instead.
 
-You can set a "min" and "max" VIP slots that will allow VIP players to enter.
-```
-Min : 0 (disabled)
-Max : 100 (only VIP players can enter)
-Recommended : 0
-```
+You can set a "min" and "max" VIP slots that will allow VIP players to enter.  
+> Min : `0` (disabled)  
+> Max : `100` (only VIP players can enter)  
+> Recommended : `0`
 
 ## Server Name
 
