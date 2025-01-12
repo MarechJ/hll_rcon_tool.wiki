@@ -81,7 +81,8 @@
     - If you've already set a `HLL_DB_PASSWORD=` value : do NOT change it !
     - If you've already set a `RCONWEB_API_SECRET=` value : do NOT change it !
     - Double check the RCON IP in `HLL_HOST=`
-    - Double check the RCON port in `HLL_PORT=`
+    - Double check the RCON port in `HLL_PORT=`  
+      :warning: It is NOT the same as the game server (query) or SFTP ports.
     - Double check the RCON password in `HLL_PASSWORD=`
     - ... repeat process for server #2, #3, etc if you manage more than one game server.
 
@@ -163,10 +164,9 @@ Yep. That may sound a bit "easy", but... ;)
 #### ● Double-check the game server's parameters values in [`.env` file](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host) :
 
 - `HLL_HOST=`
-- `HLL_PORT=`
+- `HLL_PORT=`  
+  :warning: It is NOT the same as the game server (query) or SFTP ports.
 - `HLL_PASSWORD=`
-
-Remember : the "RCON port" isn't the same as the "query" or the "SFTP" ports.
 
 > [!IMPORTANT]
 > Any change made to the `.env` file requires a CRCON restart to be taken in account.  
