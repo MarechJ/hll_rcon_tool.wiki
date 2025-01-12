@@ -12,7 +12,7 @@
 If you didn't find any relevant information, ask for help on the [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).
 
 > [!IMPORTANT]  
-> ## Please refrain to contact people in private messages  
+> ### Please refrain to contact people in private messages  
 > - this person may not be available  
 > - getting an answer to your question on a public channel may help other users in the future
 
