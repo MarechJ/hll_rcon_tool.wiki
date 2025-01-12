@@ -12,7 +12,7 @@ Unless you're having issues that would be fixed by a reduced pool size (for inst
 > [!WARNING]  
 > The higher the number, the longer it will take for the CRCON backend to start.  
 > Keep in mind these connections will put a load on the game server,  
-> so setting this too high may result in a service degradation,  
+> so setting this too high may, in fact, result in a service degradation,  
 > as the server may refuse to answer, causing connection errors and delays in commands.
 
 Min : `1`  
