@@ -9,7 +9,7 @@ Exposing the `postgres` Docker container port to the outside can be done in the 
 
 Edit `docker-compose-common-components.yaml` and define an external port.
 
-It's located at the end of the `postgres:` part :  
+It has to be located at the end of the `postgres:` part :  
 (in the example below, port 15432 will be exposed)  
 ```yaml
     ports:
