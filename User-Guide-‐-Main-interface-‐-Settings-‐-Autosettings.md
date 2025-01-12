@@ -57,12 +57,15 @@ Here is a blank autosettings set, with the empty main branches :
   "_available_conditions": {}
 }
 ```
-- `always_apply_defaults` (true/false) defines if the default parameters values are to be applied before any rule applying.  
-- `can_invoke_multiple_rules` (true/false) allows multiple rules to be applied when their conditions are met.  
-If set to `false`, only the first rule whose conditions are met is applied.  
-If set to `true`and different rules conditions are met, it will apply their commands.  
-Note : if the same command is present in different met conditions, the last occurence will get over the others.
-- `_available_commands` and `_available_conditions` may contain templates. These aren't used for real and can stay empty.
+- `always_apply_defaults` (true/false)  
+  defines if the default parameters values are to be applied before any rule applying.  
+- `can_invoke_multiple_rules` (true/false)  
+  allows multiple rules to be applied when their conditions are met.  
+  - If set to `false`, only the first rule whose conditions are met is applied.  
+  - If set to `true`and different rules conditions are met, it will apply their commands.  
+    Note : if the same command is present in different met conditions, the last occurence will get over the others.
+- `_available_commands` and `_available_conditions` may contain templates.  
+  These aren't used for real and can stay empty.
 
 ### Defaults
 
