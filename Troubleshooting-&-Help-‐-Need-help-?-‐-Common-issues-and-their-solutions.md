@@ -37,7 +37,7 @@
 
 ***
 
-### *CRCON doesn't start*
+### 🆘 *CRCON doesn't start*
 
 - First check you have pulled the correct Docker containers images and restart :  
   You'll find the current version numbers to use in the `git checkout` command on the Releases [Tags](https://github.com/MarechJ/hll_rcon_tool/tags) page : 
@@ -98,7 +98,7 @@
 
 ***
 
-### *I can't get into the CRCON interface at all*  
+### 🆘 *I can't get into the CRCON interface at all*  
 
 - Check for your CRCON Docker containers statuses : 
   ```shell
@@ -147,7 +147,7 @@
 
 ***
 
-### *I can enter the CRCON interface, but I can't see any data from my game server*
+### 🆘 *I can enter the CRCON interface, but I can't see any data from my game server*
 
 A fully working and well-configured CRCON should display something like this :  
 
@@ -192,7 +192,7 @@ If one of these isn't up and running : please follow [this guide](https://github
 
 ***
 
-### *I can't get into admin panel, CRCON returns a "CSRF" error*
+### 🆘 *I can't get into admin panel, CRCON returns a "CSRF" error*
 
 - First time you're trying to enter ?  
   -> You must have missed the [step #5 of the installation procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup)  
@@ -201,7 +201,7 @@ If one of these isn't up and running : please follow [this guide](https://github
 
 ***
 
-### *I can't update CRCON : I get an error when I enter the `git checkout` command*
+### 🆘 *I can't update CRCON : I get an error when I enter the `git checkout` command*
 
 You may have modified one or more files that need to be updated.  
 As it doesn't want you to loose your modified files, Git refuses to replace them with the newer official versions.  
@@ -222,7 +222,7 @@ You may then redo the modifications you previoulsy made in the files.
 
 ***
 
-### *I've updated CRCON following the official procedure, but its version remains the same*
+### 🆘 *I've updated CRCON following the official procedure, but its version remains the same*
 
 Check your `.env`file for the `TAGGED_VERSION=` parameter value.  
 It should read :  
@@ -235,7 +235,7 @@ Then redo the official update procedure.
 
 ***
 
-### *I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start*
+### 🆘 *I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start*
 
 You changed the PostgreSQL database password in `.env` while the database has already been used ?  
 Now your CRCON can't access it anymore, as the database container still expects the "old" password.
@@ -255,7 +255,7 @@ docker compose up -d --remove-orphans
 
 ***
 
-### *I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore*
+### 🆘 *I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore*
 
 The `RCONWEB_API_SECRET=` parameter value is used to scramble the users passwords before storing them in the database.
 
@@ -270,7 +270,7 @@ As you can't use any existing "superuser" account anymore, you won't be able to 
 
 ***
 
-### *I have lost/don't have access to the admin panel*
+### 🆘 *I have lost/don't have access to the admin panel*
 
 You lost your only "superuser" account's password ?  
 The only person who has "superuser" status is missing ?
@@ -311,6 +311,6 @@ These commands will allow to create a new "superuser"
 
 ***
 
-### *I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors*
+### 🆘 *I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors*
 
 (TODO)
