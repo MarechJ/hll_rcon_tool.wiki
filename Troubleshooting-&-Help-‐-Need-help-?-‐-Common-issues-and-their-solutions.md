@@ -27,13 +27,13 @@
 - [I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start](#ive-changed-hll_db_password-in-the-env-file-now-crcon-doesnt-start)
 - [I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore](#ive-changed-rconweb_api_secret-in-the-env-file-now-i-cant-log-into-crcon-anymore)
 
-#### Tweaking
-
-- I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors
-
 #### Managing users
 
 - [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
+
+#### Tweaking
+
+- I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors
 
 ***
 
@@ -308,3 +308,9 @@ These commands will allow to create a new "superuser"
     python rconweb/manage.py createsuperuser
     ```  
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
+
+***
+
+### *I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors*
+
+(TODO)
