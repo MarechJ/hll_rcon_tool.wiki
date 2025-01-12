@@ -14,11 +14,9 @@ This settings can be automatically enabled/disabled using the [Auto votekick](ht
 ## Team Switch Cooldown
 
 The time, in minutes, the player has to wait before being able to change team.  
-```
-Min : 0 (never)  
-Max : 30  
-Recommended : 5-10
-```
+> Min : `0` (never)  
+> Max : `30`  
+> Recommended : `5`-`10`
 
 ## Autobalance Threshold
 
@@ -62,9 +60,9 @@ So, you can set only ONE VIP slot and still be able to satisfy all your VIP play
 This behavior has been verified on a game server with >40 VIPs that is 99% full during 10 hours a day.
 
 Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot...).
-> Min : `0` (disabled)
-> Max : `100` (only VIP players can enter)
-> Recommended : `1v
+> Min : `0` (disabled)  
+> Max : `100` (only VIP players can enter)  
+> Recommended : `1`
 
 ## Votekick Thresholds
 
@@ -72,11 +70,11 @@ Sets the number of votes needed to validate the kick, based on the number of pla
 
 ![image](https://github.com/user-attachments/assets/8ab19657-2ba5-42fc-8478-bd22b8418750)
 
-In the example above : 
-- 3 votes are needed if the number of players on the server is between 0 and 9
-- 6 votes are needed if the number of players on the server is between 10 and 19
-- 11 votes are needed if the number of players on the server is between 20 and 29
-- 16 votes are needed if the number of players on the server is between 30 and 39
+In the example above :  
+- 3 votes are needed if the number of players on the server is between 0 and 9  
+- 6 votes are needed if the number of players on the server is between 10 and 19  
+- 11 votes are needed if the number of players on the server is between 20 and 29  
+- 16 votes are needed if the number of players on the server is between 30 and 39  
 - 21 votes are needed if the number of players on the server is between 40 and 100
 
 ## Auto Votekick
