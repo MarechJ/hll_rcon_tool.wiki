@@ -73,32 +73,32 @@ Here you'll define the way this selection is made, amongst other things.
 
 ### Player preferences
 
-- Allow user to opt-out of vote map reminders by typing !votemap never
+- Allow user to opt-out of vote map reminders by typing !votemap never  
   Recommended : enabled
 
 ### Excluding
 
-- Consider offensive maps as being the same when excluding
+- Consider offensive maps as being the same when excluding  
   Recommended : enabled
 
-- Consider skirmish maps as being the same when excluding
+- Consider skirmish maps as being the same when excluding  
   Recommended : enabled
 
-- Allow consecutive offensive map
+- Allow consecutive offensive map  
   Recommended : disabled
 
-- Allow consecutive offensive where a team would play defense twice in a row. E.g off_ger followed by off_us
+- Allow consecutive offensive where a team would play defense twice in a row. E.g off_ger followed by off_us  
   Recommended : disabled
 
-- Allow consecutive skirmish map
+- Allow consecutive skirmish map  
   Recommended : enabled
 
 ### Default (no one voted)
 
-- Allow default map to be an offensive
+- Allow default map to be an offensive  
   Recommended : disabled
 
-- Allow default map to be a skirmish
+- Allow default map to be a skirmish  
   Recommended : enabled
 
 ### Displaying the message
