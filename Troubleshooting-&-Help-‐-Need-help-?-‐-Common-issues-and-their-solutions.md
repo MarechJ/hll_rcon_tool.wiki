@@ -313,4 +313,11 @@ These commands will allow to create a new "superuser"
 
 ### 🆘 *I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors*
 
-(TODO)
+As said in the `.env` file, increasing `NB_API_WORKERS` parameter value should get you "better performance".  
+In fact, several people tried to increase it and only got database access errors and/or API commands failures.
+
+This often happens if you are managing more than one game server in CRON, but can occur using only one too.
+
+As the promised "better performance" remains to be proven anyway, you're advised to not increase `NB_API_WORKERS` parameter value.
+
+If you did so, revert it back to `1` and restart CRCON.
