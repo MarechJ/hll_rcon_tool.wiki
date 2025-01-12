@@ -79,7 +79,7 @@ Here you'll define the way this selection is made, amongst other things.
 ### Excluding
 
 - Consider offensive maps as being the same when excluding  
-  Recommended : enabled
+  > Recommended : enabled
 
 - Consider skirmish maps as being the same when excluding  
   Recommended : enabled
