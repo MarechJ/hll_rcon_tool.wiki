@@ -96,7 +96,9 @@ Allows multiple rules to be applied when their conditions are met.
 
 Here you can define the default settings that will be applied on your game server.
 
-To define a parameter, you have to put its corresponding API command in the "defaults" branch.
+To define a command, you have to put its corresponding API command name and its mandatory arguments in the "defaults" branch.  
+You'll find the complete list of available endpoints here : `http://(your VPS IP):8010/api/get_api_documentation`  
+Remember you only can use the endpoints that are `auto_settings_capable`
 
 ie : if you want to set a "Max queue length" of 6 : 
 ```json
