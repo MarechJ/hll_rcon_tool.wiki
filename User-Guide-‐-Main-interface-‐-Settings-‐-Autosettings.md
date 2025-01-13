@@ -62,7 +62,7 @@ Allows multiple rules to be applied when their conditions are met.
 
 > `true` :  
 > If different rules conditions are met, their different commands and parameters values will be applied.  
-> If the same command is present in different met rule's conditions, the last occurrence will get over the others.
+> If the same command or parameter is present in different rules whose conditions are met, the last occurrence will get over the previous.
 
 > `false` :  
 > Only commands and parameters values from the first rule whose conditions are met (if any) will be applied.  
