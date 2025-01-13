@@ -4,7 +4,7 @@
 ## Menu
 
 - [What it is and what it is for](#what-it-is-and-what-it-is-for)
-- [Defaults](#defaults)
+- [defaults](#defaults)
 - [rules](#rules)
   - [commands](#commands)
   - [Conditions](#conditions)
@@ -173,7 +173,7 @@ Here is an usual set of "defaults" commands :
 }
 ```
 
-## Rules
+## rules
 
 Now we've set the "defaults" parameters, it's time to unleash the real power of autosettings !
 
