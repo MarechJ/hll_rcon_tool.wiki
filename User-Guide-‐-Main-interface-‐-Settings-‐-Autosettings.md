@@ -58,7 +58,11 @@ Here is a blank autosettings set :
 }
 ```
 
-On top, you'll fin two parameters :  
+The set has two main branches :
+- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters ;
+- [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
+- `_available_commands` and `_available_conditions` may contain templates.  
+  These aren't used for real and can stay empty.
 
 ### always_apply_defaults
 
@@ -70,7 +74,7 @@ On top, you'll fin two parameters :
 > `false` :  
 > Defaults > Rules  
 > Defaults commands and parameters values will be applied AFTER rules evaluation.  
-> Any parameter defined within a rule will be overwritten if set in Defaults.  
+> Any parameter defined within a rule will be overwritten by what have been set in Defaults.  
 
 Have a look at the [Flow chart](#flow-chart) below.
 
@@ -85,14 +89,6 @@ Allows multiple rules to be applied when their conditions are met.
 > `false` :  
 > Only commands and parameters values from the first rule whose conditions are met (if any) will be applied.  
 > If a rule's conditions are met, the following rules won't be evaluated.
-
-The set has two main branches :
-- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters ;
-- [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
-
-
-- `_available_commands` and `_available_conditions` may contain templates.  
-  These aren't used for real and can stay empty.
 
 ### Defaults
 
