@@ -94,7 +94,7 @@ Allows multiple rules to be applied when their conditions are met.
 
 ## defaults
 
-Here you can define the default parameters settings that will be applied on your game server.
+Here you can define the default settings that will be applied on your game server.
 
 We usually find here the main [General settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) parameters values that should be applied at all time :
 - Max queue length ;
