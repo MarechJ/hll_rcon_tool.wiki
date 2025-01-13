@@ -44,7 +44,7 @@ This lets you do awesome things like enabling or disabling something (such as th
 
 On top, you'll fin two parameters :  
 
-### `always_apply_defaults`
+### always_apply_defaults
 
 > `true` :  
 > Defaults parameters values will be applied BEFORE rules evaluation.  
@@ -56,7 +56,7 @@ On top, you'll fin two parameters :
 
 Have a look at the [Flow chart](#flow-chart) below.
 
-### `can_invoke_multiple_rules`
+### can_invoke_multiple_rules
 
 Allows multiple rules to be applied when their conditions are met.  
   - If set to `false`, only the first rule whose conditions are met is applied.  
