@@ -42,6 +42,27 @@ This lets you do awesome things like enabling or disabling something (such as th
 
 ## Main structure
 
+On top, you'll fin two parameters :  
+
+### `always_apply_defaults`
+
+`true` :  
+Defaults parameters values will be applied BEFORE rules evaluation.  
+A rule can define a new value for this parameter.
+
+`false` :  
+Defaults parameters values will be applied AFTER rules evaluation.  
+Any parameter defined within a rule will be overwritten if present in Defaults.  
+Have a look at the [Flow chart](#flow-chart) below.
+
+### `can_invoke_multiple_rules`
+
+Allows multiple rules to be applied when their conditions are met.  
+  - If set to `false`, only the first rule whose conditions are met is applied.  
+  - If set to `true`and different rules conditions are met, it will apply their commands.  
+    Note : if the same command is present in different met conditions, the last occurence will get over the others.
+
+
 The set has two main branches :
 - [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters ;
 - [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
@@ -57,13 +78,7 @@ Here is a blank autosettings set, with the empty main branches :
   "_available_conditions": {}
 }
 ```
-- `always_apply_defaults` (true/false)  
-  defines if the default parameters values are to be applied before any rule applying.  
-- `can_invoke_multiple_rules` (true/false)  
-  allows multiple rules to be applied when their conditions are met.  
-  - If set to `false`, only the first rule whose conditions are met is applied.  
-  - If set to `true`and different rules conditions are met, it will apply their commands.  
-    Note : if the same command is present in different met conditions, the last occurence will get over the others.
+
 - `_available_commands` and `_available_conditions` may contain templates.  
   These aren't used for real and can stay empty.
 
