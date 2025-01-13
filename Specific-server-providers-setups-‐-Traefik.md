@@ -2,12 +2,14 @@
 ***
 
 # Setting up Traefik
+
 This needs to be written up but here's a quick guide.
 
 ## 1. Create Traefik Docker Instance
+
 Create a directory called traefik and create a file called `compose.yaml`
 
-```
+```yaml
 version: '3'
 
 services:
@@ -49,9 +51,11 @@ networks:
   traefik-proxy:
     external: true
 ```
+
 ## 2. Add Traefik labels to CRCON's `compose.yaml`
+
 Edit the `compose.yaml` for CRCON and add the following labels to the frontend service under networks :
-```
+```yaml
     labels:
       - "traefik.enable=true"
       - "traefik.http.routers.portainer.entrypoints=http"
@@ -77,8 +81,10 @@ Edit the `compose.yaml` for CRCON and add the following labels to the frontend s
 ```
 
 ## 3. Add traefik-proxy network to frontend service
+
 This ensures that traefik can access the frontend Docker instance.
-```
+
+```yaml
   frontend_1: &frontend
     image: ${FRONTEND_DOCKER_REPOSITORY}:${TAGGED_VERSION}
     ports:
@@ -103,9 +109,10 @@ This ensures that traefik can access the frontend Docker instance.
 ```
 
 ## 4. Update Networks in docker-compose.yml
+
 Find the networks section at the top of the docker-compose.yml file and add ```traefik-proxy```
 
-```
+```yaml
 networks:
   server1:
   server2:
