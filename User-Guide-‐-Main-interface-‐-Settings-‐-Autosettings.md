@@ -5,9 +5,10 @@
 
 - [What it is and what it is for](#what-it-is-and-what-it-is-for)
 - [Defaults](#defaults)
-- [Rules (commands and conditions)](#rules-commands-and-conditions)
+- [rules](#rules)
+  - [commands](#commands)
   - [Conditions](#conditions)
-  - [Using the 'not' parameter](#using-the-not-parameter)
+    - [Using the 'not' parameter](#using-the-not-parameter)
   - [Syntax](#syntax)
 - [Uses cases](#uses-cases)
   - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
@@ -172,13 +173,13 @@ Here is an usual set of "defaults" commands :
 }
 ```
 
-### Rules
+## Rules
 
 Now we've set the "defaults" parameters, it's time to unleash the real power of autosettings !
 
 A "rule" is a set of "commands" that will be applied when defined "conditions" are met.
 
-#### Conditions
+### Conditions
 
 Different conditions are available : 
 - `player_count` : the number of connected players, expressed from a "min" and a "max".  
@@ -259,7 +260,7 @@ We define the "other part" of the day (5am to 10pm), then invert it, making it "
 }
 ```
 
-#### Syntax
+### Syntax
 
 To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
 
