@@ -100,7 +100,7 @@ To define a command, you have to put its corresponding API command name and its 
 You'll find the complete list of available endpoints here : `http://(your VPS IP):8010/api/get_api_documentation`  
 Remember you only can use the endpoints that are `auto_settings_capable`
 
-ie : if you want to set a "Max queue length" of 6 : 
+ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#queue-length) of 6 : 
 ```json
 {
   "always_apply_defaults": true,
