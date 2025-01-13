@@ -97,12 +97,16 @@ Allows multiple rules to be applied when their conditions are met.
 Here you can define the default settings that will be applied on your game server.
 
 We usually find here the main [General settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) parameters values that should be applied at all time :
-- Max queue length ;
-- Auto balance enabled ;
-- Autobalance threshold ;
-- Maximum ping (ms) ;
-- Vip slots ;
-- Vote kick threshold.
+- [Auto balance enabled](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled)
+- [Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick)
+- [Team Switch Cooldown](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#team-switch-cooldown)
+- [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-threshold)
+- [Idle Autokick Time](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#idle-autokick-time)
+- [Max Ping Autokick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#max-ping-autokick)
+- [Max queue length](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#queue-length)
+- [Vip Slots Num](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#vip-slots-num)
+- [Vote kick threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick-thresholds)
+- [Auto Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#auto-votekick)
 
 To define a parameter, you have to put its corresponding API command in the "defaults" branch.
 
@@ -135,11 +139,16 @@ Here is an usual set of "defaults" commands :
 
   "defaults": {
 
-    "set_profanities": {
-      "profanities": [
-        "f-word",
-        "n-word"
-      ]
+    "set_autobalance_enabled": {
+      "value": true
+    },
+
+    "set_autobalance_threshold": {
+      "max_diff": 2
+    }
+
+    "set_max_ping_autokick": {
+      "max_ms": 600
     },
 
     "set_queue_length": {
@@ -150,21 +159,16 @@ Here is an usual set of "defaults" commands :
       "value": 1
     },
 
-    "set_max_ping_autokick": {
-      "max_ms": 600
-    },
-
-    "set_autobalance_enabled": {
-      "value": true
+    "set_profanities": {
+      "profanities": [
+        "f-word",
+        "n-word"
+      ]
     },
 
     "set_map_shuffle_enabled": {
       "enabled": false
     },
-
-    "set_autobalance_threshold": {
-      "max_diff": 2
-    }
 
   },
 
