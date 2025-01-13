@@ -53,7 +53,8 @@ On top, you'll fin two parameters :
 > `false` :  
 > Defaults parameters values will be applied AFTER rules evaluation.  
 > Any parameter defined within a rule will be overwritten if present in Defaults.  
-> Have a look at the [Flow chart](#flow-chart) below.
+
+Have a look at the [Flow chart](#flow-chart) below.
 
 ### `can_invoke_multiple_rules`
 
