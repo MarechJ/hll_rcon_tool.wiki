@@ -116,8 +116,6 @@ ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon
 
   "rules": [],
 
-  "_available_commands": {},
-  "_available_conditions": {}
 }
 ```
 
@@ -176,8 +174,6 @@ Here is an usual set of "defaults" commands :
 
   "rules": [],
 
-  "_available_commands": {},
-  "_available_conditions": {}
 }
 ```
 
@@ -302,8 +298,6 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
 
   ],
 
-  "_available_commands": {},
-  "_available_conditions": {}
 }
 ```
 (delete the red comments if you intend to use this as a template)
@@ -408,9 +402,7 @@ So you either can :
         }
       }
     }
-  ],
-  "_available_commands": {},
-  "_available_conditions": {}
+  ]
 }
 ```
 
@@ -480,9 +472,7 @@ So you either can :
         }
       }
     }
-  ],
-  "_available_commands": {},
-  "_available_conditions": {}
+  ]
 }
 ```
 
@@ -527,9 +517,7 @@ You'd like to have a different map set during night hours
         }
       }
     }
-  ],
-  "_available_commands": {},
-  "_available_conditions": {}
+  ]
 }
 ```
 
@@ -600,9 +588,7 @@ So, that would give something like :
         }
       }
     }
-  ],
-  "_available_commands": {},
-  "_available_conditions": {}
+  ]
 }
 ```
 
@@ -631,7 +617,7 @@ All other commands require you to pass every required parameter.
 
 For example : you can pass just the `enabled` parameter, so you don't have to duplicate all of your other settings :
 ```json
-"rules": [
+  "rules": [
     {
       "commands": {
         "set_auto_mod_seeding_config": {
@@ -645,7 +631,7 @@ For example : you can pass just the `enabled` parameter, so you don't have to du
         }
       }
     }
-]
+  ]
 ```
 
 ## Flow chart
