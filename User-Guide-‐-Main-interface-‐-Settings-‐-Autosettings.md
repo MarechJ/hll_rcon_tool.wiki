@@ -301,6 +301,7 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
     } <-- close the ruleset
 
   ],
+
   "_available_commands": {},
   "_available_conditions": {}
 }
