@@ -46,14 +46,14 @@ On top, you'll fin two parameters :
 
 ### `always_apply_defaults`
 
-`true` :  
-Defaults parameters values will be applied BEFORE rules evaluation.  
-A rule can define a new value for this parameter.
+> `true` :  
+> Defaults parameters values will be applied BEFORE rules evaluation.  
+> A rule can define a new value for this parameter.
 
-`false` :  
-Defaults parameters values will be applied AFTER rules evaluation.  
-Any parameter defined within a rule will be overwritten if present in Defaults.  
-Have a look at the [Flow chart](#flow-chart) below.
+> `false` :  
+> Defaults parameters values will be applied AFTER rules evaluation.  
+> Any parameter defined within a rule will be overwritten if present in Defaults.  
+> Have a look at the [Flow chart](#flow-chart) below.
 
 ### `can_invoke_multiple_rules`
 
