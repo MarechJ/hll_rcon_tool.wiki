@@ -58,8 +58,9 @@ Here is a blank autosettings set :
 }
 ```
 
-The set has two main branches :
-- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters ;
+- always_apply_defaults
+- can_invoke_multiple_rules
+- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters
 - [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
 - `_available_commands` and `_available_conditions` may contain templates.  
   These aren't used for real and can stay empty.
