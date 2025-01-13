@@ -89,7 +89,7 @@ Allows multiple rules to be applied when their conditions are met.
 > Only commands and parameters values from the first rule whose conditions are met (if any) will be applied.  
 > If a rule's conditions are met, the following rules won't be evaluated.
 
-## Defaults
+## defaults
 
 Here you can define the default parameters settings that will be applied on your game server.
 
