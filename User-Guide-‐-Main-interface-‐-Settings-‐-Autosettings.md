@@ -42,7 +42,8 @@ This lets you do awesome things like enabling or disabling something (such as th
 
 ## Main structure
 
-Here is a blank autosettings set :  
+Here is a blank autosettings set.  
+It doesn't do anything, as it contains no parameters or commands in `defaults` and has no `rules` to evaluate. 
 
 ```json
 {
