@@ -57,6 +57,8 @@ It doesn't do anything, as it contains no parameters or commands in `defaults` a
 }
 ```
 
+Now we'll see how to populate the different parts.
+
 - [always_apply_defaults](#always_apply_defaults)  
 - [can_invoke_multiple_rules](#can_invoke_multiple_rules)  
 - [defaults](#defaults)  
