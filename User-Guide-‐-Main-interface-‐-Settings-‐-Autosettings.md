@@ -59,12 +59,12 @@ It doesn't do anything, as it contains no parameters or commands in `defaults` a
 }
 ```
 
-- [always_apply_defaults](#always_apply_defaults)
-- [can_invoke_multiple_rules](#can_invoke_multiple_rules)
-- [defaults](#defaults)
-- [rules](#rules), containing commands to be executed when various conditions are met.
+- [always_apply_defaults](#always_apply_defaults)  
+- [can_invoke_multiple_rules](#can_invoke_multiple_rules)  
+- [defaults](#defaults)  
+- [rules](#rules)  
 - `_available_commands` and `_available_conditions` may contain templates.  
-  These aren't used by anything and can stay empty, or even deleted
+  These aren't used by anything and can stay empty, or even deleted.
 
 ### always_apply_defaults
 
