@@ -33,8 +33,9 @@ You're searching for this part :
 ########################################
 ```
 Change the three parameters you'll find under it so they match your "new" game server's infos :
-- `HLL_HOST=` is the game server RCON IP (should be the same as the game server IP) ;
-- `HLL_PORT=` is the game server RCON port ;
+- `HLL_HOST=` is the game server RCON IP (should be the same as the game server IP)  
+- `HLL_PORT=` is the game server RCON port  
+  :warning: It is NOT the same as the game server (query) or SFTP ports.  
 - `HLL_PASSWORD=` is the game server RCON password.
 
 Double check your entered values and make sure there is no spaces before/after the `=` sign.
