@@ -47,11 +47,11 @@ On top, you'll fin two parameters :
 ### always_apply_defaults
 
 > `true` :  
-> Defaults parameters values will be applied BEFORE rules evaluation.  
+> Defaults commands and parameters values will be applied BEFORE rules evaluation.  
 > A rule can define a new value for this parameter.
 
 > `false` :  
-> Defaults parameters values will be applied AFTER rules evaluation.  
+> Defaults commands and parameters values will be applied AFTER rules evaluation.  
 > Any parameter defined within a rule will be overwritten if present in Defaults.  
 
 Have a look at the [Flow chart](#flow-chart) below.
@@ -59,10 +59,13 @@ Have a look at the [Flow chart](#flow-chart) below.
 ### can_invoke_multiple_rules
 
 Allows multiple rules to be applied when their conditions are met.  
-  - If set to `false`, only the first rule whose conditions are met is applied.  
-  - If set to `true`and different rules conditions are met, it will apply their commands.  
-    Note : if the same command is present in different met conditions, the last occurence will get over the others.
 
+> `true` :  
+> If different rules conditions are met, their different commands and parameters values will be applied.  
+> If the same command is present in different met rule's conditions, the last occurrence will get over the others.
+
+> `false` :  
+> Only commands and parameters values from the first rule whose conditions are met (if any) will be applied.  
 
 The set has two main branches :
 - [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters ;
