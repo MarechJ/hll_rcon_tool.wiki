@@ -114,7 +114,7 @@ ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon
 
   },
 
-  "rules": [],
+  "rules": []
 
 }
 ```
@@ -172,7 +172,7 @@ Here is an usual set of "defaults" commands :
 
   },
 
-  "rules": [],
+  "rules": []
 
 }
 ```
