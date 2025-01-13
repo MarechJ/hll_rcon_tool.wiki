@@ -4,12 +4,11 @@
 ## Menu
 
 - [What it is and what it is for](#what-it-is-and-what-it-is-for)
-- [Main structure](#main-structure)
-  - [Defaults](#defaults)
-  - [Rules (commands and conditions)](#rules-commands-and-conditions)
-    - [Conditions](#conditions)
-    - [Using the 'not' parameter](#using-the-not-parameter)
-    - [Syntax](#syntax)
+- [Defaults](#defaults)
+- [Rules (commands and conditions)](#rules-commands-and-conditions)
+  - [Conditions](#conditions)
+  - [Using the 'not' parameter](#using-the-not-parameter)
+  - [Syntax](#syntax)
 - [Uses cases](#uses-cases)
   - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
@@ -40,8 +39,6 @@ This lets you do awesome things like enabling or disabling something (such as th
 > If you want to manually edit them, we advise you use a JSON syntax verifier.  
 > For example : [https://jsonlint.com/](https://jsonlint.com/).
 
-## Main structure
-
 Here is a blank autosettings set.  
 It doesn't do anything, as it contains no parameters or commands in `defaults` and has no `rules` to evaluate. 
 
@@ -66,7 +63,7 @@ It doesn't do anything, as it contains no parameters or commands in `defaults` a
 - `_available_commands` and `_available_conditions` may contain templates.  
   These aren't used by anything and can stay empty, or even deleted.
 
-### always_apply_defaults
+## always_apply_defaults
 
 > `true` :  
 > Rules > Defaults  
@@ -80,7 +77,7 @@ It doesn't do anything, as it contains no parameters or commands in `defaults` a
 
 Have a look at the [Flow chart](#flow-chart) below.
 
-### can_invoke_multiple_rules
+## can_invoke_multiple_rules
 
 Allows multiple rules to be applied when their conditions are met.  
 
@@ -92,7 +89,7 @@ Allows multiple rules to be applied when their conditions are met.
 > Only commands and parameters values from the first rule whose conditions are met (if any) will be applied.  
 > If a rule's conditions are met, the following rules won't be evaluated.
 
-### Defaults
+## Defaults
 
 Here you can define the default parameters settings that will be applied on your game server.
 
