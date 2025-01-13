@@ -58,12 +58,12 @@ Here is a blank autosettings set :
 }
 ```
 
-- always_apply_defaults
-- can_invoke_multiple_rules
-- [defaults](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#defaults) parameters
-- [rules](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#rules-commands-and-conditions), containing commands to be executed when various conditions are met.
+- [always_apply_defaults](#always_apply_defaults)
+- [can_invoke_multiple_rules](#can_invoke_multiple_rules)
+- [defaults](#defaults)
+- [rules](#rules), containing commands to be executed when various conditions are met.
 - `_available_commands` and `_available_conditions` may contain templates.  
-  These aren't used for real and can stay empty.
+  These aren't used by anything and can stay empty, or even deleted
 
 ### always_apply_defaults
 
@@ -162,7 +162,7 @@ Here is an usual set of "defaults" commands :
 }
 ```
 
-### Rules (commands and conditions)
+### Rules
 
 Now we've set the "defaults" parameters, it's time to unleash the real power of autosettings !
 
