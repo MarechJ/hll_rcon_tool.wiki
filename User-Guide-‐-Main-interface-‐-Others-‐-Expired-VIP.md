@@ -1,10 +1,12 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [Expired VIP](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Expired-VIP)
 ***
 
+![image](https://github.com/user-attachments/assets/b9625982-aa84-4b6a-bf85-54c0a2646856)
+
 This feature removes VIP from players when their expiration date is less than the present time.  
 Regardless of whether or not you add an expiration date to a player, for VIP to be removed, this feature must be turned on and the service running.
 
-## Parameters
+## Parameters (CODE view)
 
 ### Enabled
 Either `true`or `false`  
