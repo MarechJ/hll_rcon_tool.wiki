@@ -42,13 +42,14 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
 > you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
 > Example (restarting Docker containers) :  
+> <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
+> <tr><td>```docker compose up -d --remove-orphans```</td><td>``` sudo docker compose up -d --remove-orphans```</td></tr></tbody></table>
 > ```shell  
 > sudo docker compose up -d --remove-orphans  
 > ```
 > 
 > See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
-> <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
-> <tr><td>x</td><td>x</td></tr></tbody></table>
+
 
 2. Enter the CRCON folder
     ```shell
