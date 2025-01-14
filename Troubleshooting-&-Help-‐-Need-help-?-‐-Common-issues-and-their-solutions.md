@@ -27,9 +27,10 @@
 - [I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start](#-ive-changed-hll_db_password-in-the-env-file-now-crcon-doesnt-start)
 - [I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore](#-ive-changed-rconweb_api_secret-in-the-env-file-now-i-cant-log-into-crcon-anymore)
 
-#### Managing users
+#### Using
 
 - [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
+- My Discord webhooks don't work (anymore)
 
 #### Tweaking
 
@@ -308,6 +309,17 @@ These commands will allow to create a new "superuser"
     python rconweb/manage.py createsuperuser
     ```  
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
+
+***
+
+### My Discord webhooks don't work (anymore)
+
+Discord webhooks configurations are pretty straightforward : enter the url in the settings area and they should work.
+
+- If your webhook never worked :  
+You may have a typo in the url, or it hasn't been defined as expected in the json CODE window (though there is a json syntax check that should prevent to enter badly formatted code).
+- If your webhook suddenly stopped from working, you may face a Discord webhook rate limitation.  
+See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration) to verify your Discord server has been limited and get instructions to get out of this limitation.
 
 ***
 
