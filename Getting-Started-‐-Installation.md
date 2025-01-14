@@ -333,7 +333,9 @@ docker compose up -d --remove-orphans
 > [!NOTE]
 > You should be already logged in. If not, the credentials are still `admin`/`admin`.
 
-### 2. Change the admin's default password  
+### 2. Change the admin's default password
+
+Click on the "Change password" link in the top-right header part and follow instructions.
 
 ![Change admin password](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
 
