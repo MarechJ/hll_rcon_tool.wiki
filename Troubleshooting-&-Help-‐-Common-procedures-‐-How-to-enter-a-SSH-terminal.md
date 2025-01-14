@@ -58,7 +58,7 @@ You'll get a password prompt.
 Enter the "root" user's password (it won't display for security reasons), then press the [Enter] key.
 
 > [!TIP]  
-> ### Different SSH port ?  
+> #### Different SSH port ?  
 > If you have a different SSH port than 22 (for example : 1234) :  
 > ```
 > ssh root@123.123.123.123 -p 1234
