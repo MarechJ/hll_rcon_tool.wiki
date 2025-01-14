@@ -87,9 +87,9 @@ Enter a string that will be used as database access password.
 - Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
 - To be sure : only use alphanumerical characters (a-z, 0-9).  
 - You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
-  ```Dotenv
-  HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
-  ```
+```Dotenv
+HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
+```
 
 > [!CAUTION]  
 > Do not change this string if CRCON has been started at least one time :  
@@ -101,9 +101,9 @@ Enter a long string that will be used to scramble users passwords.
 - Avoid characters such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
 - To be sure : only use alphanumerical characters (a-z, 0-9).  
 - You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
-  ```Dotenv
-  RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
-  ```
+```Dotenv
+RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
+```
 
 > [!CAUTION]  
 > Do NOT change this string if CRCON has been started at least one time :  
@@ -112,9 +112,9 @@ Enter a long string that will be used to scramble users passwords.
 #### 3. Hell Let Loose Server RCON IP (`HLL_HOST`)
 
 The RCON IP will be provided by your game server provider.  
-  ```Dotenv
-  HLL_HOST=123.123.123.123
-  ```
+```Dotenv
+HLL_HOST=123.123.123.123
+```
 
 #### 4. Hell Let Loose Server RCON Port (`HLL_PORT`)
 
