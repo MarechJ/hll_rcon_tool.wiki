@@ -132,19 +132,20 @@ You do not have to change all the values. Only these 5 are mandatory :
   ```
 
 ### Multiserver Configuration (optional)
-You can configure up to 10 game servers to be managed in CRCON using the provided `.env` template.  
-You will see repeats of the following in the `.env` file :
 
-```Dotenv
-#########################################################################################
-###                                     SERVER X                                      ###
-#########################################################################################
-```
+> You can configure up to 10 game servers to be managed in CRCON using the provided `.env` template.  
+> You will see repeats of the following in the `.env` file :
 
-- Configure each game server you want to setup :  
-(server 2, server 3, etc, repeating the server 1's steps above for the 2nd/3rd/... server).  
-- You can leave the parameters values as blank in the servers parts you don't intend to use  
-  (you also can delete these unused parts).
+> ```Dotenv
+> #########################################################################################
+> ###                                     SERVER X                                      ###
+> #########################################################################################
+> ```
+
+> - Configure each game server you want to setup :  
+> (server 2, server 3, etc, repeating the server 1's steps above for the 2nd/3rd/... server).  
+> - You can leave the parameters values as blank in the servers parts you don't intend to use  
+>   (you also can delete these unused parts).
 
 ### Save File
 
