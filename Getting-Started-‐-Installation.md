@@ -44,6 +44,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > Example (restarting Docker containers) :  
 > <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
 > <tr><td><pre>docker compose up -d --remove-orphans</pre></td><td><pre>sudo docker compose up -d --remove-orphans</pre></td></tr></tbody></table>
+> 
 > See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 
 
