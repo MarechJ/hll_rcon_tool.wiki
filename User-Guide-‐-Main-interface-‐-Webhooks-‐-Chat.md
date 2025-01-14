@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Webhooks / [Chat](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Chat)
 ***
 
+![image](https://github.com/user-attachments/assets/7dc0c9bd-e72b-41f1-a4d4-ba693a55f3dc)
+
 A list of Discord webhook URLs and user/role IDs to send in game chat to.
 
 > [!NOTE]
@@ -10,7 +12,7 @@ Unfortunately, as of v15.2 of the game, this feature is only available to PC (St
 
 You can set as many URLs as you want, but these are updated sequentially not concurrently, so setting more than one will delay the updates of each one. Therefore, you should probably not set more than a few.
 
-### Example
+### Example (CODE view)
 ```json
 {
   "hooks": [
