@@ -14,6 +14,8 @@
 > [!IMPORTANT]  
 > Make sure you've read and understood the [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements) page before attempting to install CRCON.
 
+***
+
 ## 0. Login to your VPS server via SSH
 
 See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-How-to-enter-a-SSH-terminal) to get into a SSH terminal prompt.
