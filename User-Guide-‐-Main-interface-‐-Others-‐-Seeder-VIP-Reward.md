@@ -5,7 +5,7 @@
 
 This allows to reward the people who play during server's seed time with VIP.
 
-# Parameters
+## Parameters (CODE view)
 
 ## "enabled"
 Enables or disables the whole automod.
