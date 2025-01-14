@@ -17,10 +17,10 @@ You can set as many URLs as you want, but these are updated sequentially not con
     {
       "url": "https://discord.com/api/webhooks/...",
       "user_mentions": [
-        "<@1234>"
+        "<@1234...>"
       ],
       "role_mentions": [
-        "<@&1234>"
+        "<@&1234...>"
       ]
     }
   ]
