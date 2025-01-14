@@ -49,4 +49,4 @@ Have these informations handy :
 - Any relevant log files (in `logs/`)
 
 > [!NOTE]  
-> You can share files and logs using a paste bin such as https://privatebin.net/
+> You can share files contents and logs using a paste bin such as https://privatebin.net/
