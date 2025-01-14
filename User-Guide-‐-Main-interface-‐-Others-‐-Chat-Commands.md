@@ -66,8 +66,7 @@ Chat commmands are in the form below, the `message` is what will be sent to the 
   "enabled": true,
   "describe_words": [
     "!help",
-    "!info",
-    "!aide"
+    "!info"
   ]
 }
 ```
