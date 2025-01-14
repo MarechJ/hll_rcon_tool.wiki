@@ -312,7 +312,7 @@ These commands will allow to create a new "superuser"
 
 ***
 
-### My Discord webhooks don't work (anymore)
+### 🆘 *My Discord webhooks don't work (anymore)*
 
 Discord webhooks configurations are pretty straightforward : enter the url in the settings area and they should work.
 
