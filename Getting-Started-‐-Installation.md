@@ -302,7 +302,7 @@ Default login credentials :
 
 Get into the "Others" menu, then open "CRCON Settings" submenu.  
 Enter your CRCON URL in the second parameter line (`Server Url`).  
-Don't forget the leading `http://` and ending `/` parts.  
+⚠️ Mind the leading `http://` and ending `/` parts.  
 Example : `http://123.123.123.123:8010/`
 
 ![image](https://github.com/user-attachments/assets/56b2a91e-17e6-4629-a654-f752bb065135)
