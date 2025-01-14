@@ -1,7 +1,9 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Webhooks / [Camera](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Camera)
 ***
 
-A list of Discord webhook URLs and user/role IDs to mention when a player enters admin camera.
+![image](https://github.com/user-attachments/assets/9332cb8f-dafa-4c67-b85e-c0d99a4aab6f)
+
+A list of Discord webhooks URLs and user/role IDs to mention when a player enters admin camera.
 
 > [!NOTE]
 > If you don't know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
