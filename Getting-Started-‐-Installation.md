@@ -43,7 +43,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
 > Example (restarting Docker containers) :  
 > <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
-> <tr><td>```docker compose up -d --remove-orphans```</td><td>``` sudo docker compose up -d --remove-orphans```</td></tr></tbody></table>
+> <tr><td><pre>docker compose up -d --remove-orphans</pre></td><td><pre>sudo docker compose up -d --remove-orphans</pre></td></tr></tbody></table>
 > ```shell  
 > sudo docker compose up -d --remove-orphans  
 > ```
