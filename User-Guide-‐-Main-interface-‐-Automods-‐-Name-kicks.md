@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Automods / [Name Kicks](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Name-kicks)
 ***
 
+![image](https://github.com/user-attachments/assets/42c1acc7-143f-4a5d-ad6b-5a4505b33817)
+
 This automod can deny entry to the server to a player because of his pseudo.
 
 Example : you do not want players pseudos with :  
