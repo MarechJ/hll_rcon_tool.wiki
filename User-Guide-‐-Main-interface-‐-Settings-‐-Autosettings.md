@@ -148,7 +148,7 @@ Here is an usual set of "defaults" commands :
     }
 
     "set_max_ping_autokick": {
-      "max_ms": 600
+      "max_ms": 300
     },
 
     "set_queue_length": {
