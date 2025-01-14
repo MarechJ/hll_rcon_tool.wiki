@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Automods / [Level](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Level)
 ***
 
+![image](https://github.com/user-attachments/assets/c24629d4-c7b9-476c-9ace-68a87095b66e)
+
 This automod enforces minimum and maximum level on server's entry and defined roles.
 
 This automod has 2 features :
@@ -15,7 +17,7 @@ This automod has 2 features :
 > The state cycle for a given player only resets once the rule-violation is fixed.  
 > So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still break level thresholds rules.
 
-# Parameters
+# Parameters (CODE view)
 
 ## "enabled"
 Enables or disables the whole automod.
