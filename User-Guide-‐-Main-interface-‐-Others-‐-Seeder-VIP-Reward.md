@@ -202,7 +202,7 @@ The description when adding VIP to a player who does not have VIP.
 ```
 
 ### "timeframe"
-The VIP time to give to the player.  
+The VIP time that will be given to the seeder.  
 Note : all lines add up. So setting `"minutes": 10` and `"hours": 1` means "70 minutes". 
 ```json
     "timeframe": {
