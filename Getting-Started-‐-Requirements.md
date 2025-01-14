@@ -71,9 +71,10 @@ But as VPS plans aren't always upgradable, you'll be forced to [migrate](https:/
 
 The CRCON database of a game server where 95+ players connect for 10 hours per day may grow up to 20 GB in a year.  
 There is [a way to shrink it](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Common-procedures-%E2%80%90-Reduce-database-size), but it implies losing some data (server logs).  
-So aim for some large (150+ GB) storage, as this isn't the most costly option in VPS plans.  
-If you have the choice between "HDD" and "SSD" drives, prefer "SSD".  
-Slower HDDs drives should now only be used for very large storage needs (TBs).
+So :
+- Aim for some comfy (150+ GB) storage, as this isn't the most costly option in VPS plans.  
+- If you have the choice between "HDD" and "SSD" drives, prefer "SSD".  
+  Slower HDDs drives should now only be used for *very* large storage needs (thousands of GBs).
 
 > [!TIP]  
 > - Some VPS providers rent plans that suit a one-game-server needs for ~$8-15/month.  
