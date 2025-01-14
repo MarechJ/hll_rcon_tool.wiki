@@ -274,7 +274,7 @@ At the end of launch process, if everything went well, you'll see an output simi
  ✔ Container hll_rcon_tool-frontend_1-1    Started  0.1s
 ```
 
-If any of the containers report an red `Error` status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
+If any of the containers reports a red `Error` status, and/or if you see messages about `Unhealthy` services, something is misconfigured.  
 Have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
 
 ## 5. CSRF Setup
