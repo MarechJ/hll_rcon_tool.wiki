@@ -16,13 +16,13 @@ You need to match scheme (http/https) hostname (ip, or URL) and port (8010, etc)
 
 For example, if you are hosting using HTTP on 123.123.123.123 on port 8010, you would set :  
 ```json
-  "server_url": "http://123.123.123.123:8010",
+  "server_url": "http://123.123.123.123:8010/",
 ```
 
 If you are hosting using a domain name (example.com), you most likely do not need to include the port.  
 For example, if you are hosting using HTTPS on example.com you would set :  
 ```json
-  "server_url": "https://example.com",
+  "server_url": "https://example.com/",
 ```
 
 ## Discord Invite Url
