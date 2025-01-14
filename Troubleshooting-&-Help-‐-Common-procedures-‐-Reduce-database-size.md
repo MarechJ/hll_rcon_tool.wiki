@@ -21,7 +21,8 @@ and are the most storage-hungry ones in database.
 
 > [!TIP]
 > Managing a huge database doesn't really impact CRCON's performance.  
-> So : don't hope deleting log lines will fix any eventual lagginess or slowdowns in CRCON's operations.
+> So : don't hope deleting log lines will fix any eventual lagginess or slowdowns in CRCON's operations.  
+> If your CRCON is slow, you should first observe the CPU/RAM/network usage on your VPS.
 
 > [!WARNING]
 > CRCON doesn't need old log lines to work, so deleting them won't affect it in any way.  
