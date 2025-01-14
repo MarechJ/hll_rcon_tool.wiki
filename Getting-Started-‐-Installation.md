@@ -178,8 +178,6 @@ That's it : go to [4. Run CRCON for the first time !](#4-run-crcon-for-the-first
 
 ### 2. If you want to manage 2 (or more) game servers
 
-Make a copy of one of the templates to create `compose.yaml`, then edit it to fit your needs.
-
 You can either :
   - (easier) copy `ten-servers.yaml` and delete the parts concerning servers you don't need (see below).
     ```shell
