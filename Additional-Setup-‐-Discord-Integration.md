@@ -8,7 +8,7 @@
   - [Rate limits](#rate-limits)
 - [Create a webhook](#create-a-webhook)
 - [Find user/role IDs](#find-userrole-ids)
-- [How to enter user/role IDs in the CODE settings](#how-to-enter-userrole-ids-in-the-code-settings)
+- [How to enter user/role IDs in the CODE view](#how-to-enter-userrole-ids-in-the-code-view)
 
 ## General useguides for Discord webhooks
 
@@ -85,7 +85,7 @@ https://github.com/user-attachments/assets/99aec62f-48e7-48fb-b85a-695ffdc17c33
 
 https://github.com/user-attachments/assets/bb285bb0-2780-4177-bc7e-0c217d058c39
 
-## How to enter user/role IDs in the CODE settings
+## How to enter user/role IDs in the CODE view
 
 Some CRCON webhook features allow to ping Discord users and/or roles while sending the message.  
 This is really useful if, for example, you want your admins to get a Discord notification when a player enters a trigger word (ie "@admin") in games's chat.
