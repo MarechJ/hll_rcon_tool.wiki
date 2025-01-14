@@ -10,8 +10,9 @@ ie : if your first (or only) server's name is "The mighty battlefield", you may 
 ```
 
 ## Server Url
-You must configure this to match the URL you're hosting CRCON on,  
+⚠️ You must configure this to match the URL you're hosting CRCON on,  
 or you will be unable to access the [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel) due to CSRF errors.  
+
 You need to match scheme (http/https) hostname (ip, or URL) and port (8010, etc).  
 
 For example, if you are hosting using HTTP on 123.123.123.123 on port 8010, you would set :  
