@@ -24,7 +24,7 @@ docker compose down
 docker compose up -d --remove-orphans
 ```
 
-## GTX Server Name Change (in Others / GTX Server Name Change menu) (CODE view)
+## GTX Server Name Change (CODE view)
 
 You have to give your game server IP and the SFTP port, as provided by GTX on the "Services" control panel.
 ```json
