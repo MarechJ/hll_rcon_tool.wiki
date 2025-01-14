@@ -195,7 +195,8 @@ The description when adding VIP to a player who does not have VIP.
 ```
 
 ### "cumulative"
-When `true`, it will add their VIP reward if they have VIP, `false` will overwrite.
+`true` : VIP reward will be added to the existing VIP time if any.  
+`false` : ⚠️ If the player already has a VIP, it will be overwritten !
 ```json
     "cumulative": true,
 ```
