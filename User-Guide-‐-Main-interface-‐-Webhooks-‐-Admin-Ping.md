@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Webhooks / [Admin Ping](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Admin-Ping)
 ***
 
-![image](https://github.com/user-attachments/assets/47850e0d-0dda-4d6d-8270-19d25b2f14f6)
+![image](https://github.com/user-attachments/assets/e477291c-aeea-4ec6-9e90-a2ad935b37d3)
 
 A list of Discord webhook URLs and user/role IDs to mention when one of `trigger_words` is used in game chat.
 
