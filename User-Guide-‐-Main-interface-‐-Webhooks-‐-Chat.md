@@ -5,6 +5,8 @@
 
 A list of Discord webhook URLs and user/role IDs to send ALL ingame chat entries to.
 
+⚠️ This webhook sends a *lot* of messages and may trigger [Discord's webhook rate limitation](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) if used with others spammy webhooks like kill/TK or automods.
+
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
