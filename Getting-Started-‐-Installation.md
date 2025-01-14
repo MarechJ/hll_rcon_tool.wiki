@@ -83,6 +83,9 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 1. CRCON Database Password (`HLL_DB_PASSWORD`)
 
+> [!CAUTION]  
+> Do not change this string if CRCON has been started at least one time :  
+> your database would not be accessible anymore.
 - Enter a string that will be used as database access password.  
   - Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
   - To be sure : only use alphanumerical characters (a-z, 0-9).  
@@ -90,10 +93,6 @@ You do not have to change all the values. Only these 5 are mandatory :
   ```Dotenv
   HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
   ```
-
-> [!CAUTION]  
-> Do not change this string if CRCON has been started at least one time :  
-> your database would not be accessible anymore.
 
 #### 2. CRCON API Secret (`RCONWEB_API_SECRET`)
 
