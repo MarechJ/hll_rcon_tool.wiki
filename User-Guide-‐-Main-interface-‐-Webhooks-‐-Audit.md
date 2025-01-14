@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Webhooks / [Audit](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Audit)
 ***
 
-![image](https://github.com/user-attachments/assets/13a68a3a-a8a4-45fb-8a78-cc6be6c2ff6d)
+![image](https://github.com/user-attachments/assets/0951c2f6-0d02-46eb-8185-64b7aad3020e)
 
 A list of Discord webhooks URLs to send audit messages to.
 
