@@ -8,7 +8,10 @@ A list of Discord webhook URLs to send kill/team kill messages to.
 
 You can set as many URLs as you want, but these are updated sequentially, not concurrently, so setting more than one will delay the updates of each one. Therefore, you should probably not set more than a few.
 
-### Example
+The syntax to enter users/roles IDs is a bit tricky.  
+Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-settings) to get an example.
+
+### Example (CODE view)
 ```json
 {
   "hooks": [
