@@ -292,7 +292,7 @@ Failing to do so will result in `CSRF` errors when accessing it.
 > - ***Server 3*** : `http://123.123.123.123:8012/`
 
 If you can't get into CRCON private web interface,  
-have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#i-cant-get-into-the-crcon-interface-at-all).
+have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#-i-cant-get-into-the-crcon-interface-at-all).
 
 Default login credentials :  
 - Username : `admin`  
