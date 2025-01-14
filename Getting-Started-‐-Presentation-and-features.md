@@ -105,8 +105,8 @@ Change most (but not all) game server/CRCON settings, including but not limited 
   - Player names that end in white space (or end in white space after the game trims the name to RCONs 20 byte maximum)
   - Player names that (due to an RCON bug) have multi byte unicode code points that the game server chops off (pineapple names)
 - [Remove GamePass players on connect](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-CRCON-Settings) (if your GSP hasn't exposed the file to turn it off at the server level)
-- [permaban players who only teamkill](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-TK-Ban-On-Connect) after connecting
-- [permaban steam players with X number of Steam VAC and/or game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-VAC-Game-bans) within Y days (with a Steam API key configured)
+- [Blacklist players who only teamkill](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-TK-Ban-On-Connect) after connecting
+- [Blacklist Steam players with X number of Steam VAC and/or game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-VAC-Game-bans) within Y days (with a Steam API key configured)
 
 ## Chat Commands
 
