@@ -353,7 +353,7 @@ This is optional, but heavily recommended.
   - "Bob" can kick people, but not ban them  
   - "Teddy" can kick and ban people, but can't unban them  
   - "George" has "Staff" status enabled : he can do anything, even changing server's settings
-  - "William" is one of the CRCON admins : he has "superuser" status and can create/delete moderators account
+  - "William" is one of the CRCON admins : he has "Superuser" status enabled and can create/delete moderators account
 
 Create as many users as you need, giving them specific roles and/or individual permissions.  
 Remember :  
