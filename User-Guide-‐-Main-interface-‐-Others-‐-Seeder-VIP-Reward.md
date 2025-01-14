@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [Seeder VIP Reward](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Seeder-VIP-Reward)
 ***
 
+![image](https://github.com/user-attachments/assets/da21fd8c-e6a5-4376-85f2-b6b7c7e83d77)
+
 This allows to reward the people who play during server's seed time with VIP.
 
 # Parameters
