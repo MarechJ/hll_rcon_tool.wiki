@@ -48,7 +48,7 @@ Here are some you can use :
 
 To connect to the VPS, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
 
-> [!TIP]
+> [!IMPORTANT]
 > Any command you'll type in a terminal will have to be "entered", by pressing the [Enter] key.
 
 ```
