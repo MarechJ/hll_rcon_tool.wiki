@@ -132,7 +132,7 @@ docker compose up -d --remove-orphans
 
 Follow [this installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#5-csrf-setup) to configure the `server_url` parameter for the second server.
 
-You may also have to configure Scorebot's settings for the 2nd server if you intend to use it.
+You may also have to configure [Scorebot's settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot) for the 2nd server if you intend to use it.
 
 You don't have to configure users again (README step #8) : the existing ones will have access to the second server.
 
