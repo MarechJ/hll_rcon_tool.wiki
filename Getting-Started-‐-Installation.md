@@ -350,10 +350,10 @@ This is optional, but heavily recommended.
 - Using personal accounts, you'll be able to [keep track of your different moderators actions](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Audit-Logs).  
   You'll also be able to finetune the permissions each moderator has.  
   ie :  
-  - "Bob" can kick people, but not ban them  
+  - "William" can kick people, but not ban them  
   - "Teddy" can kick and ban people, but can't unban them  
   - "George" has "Staff" status enabled : he can do anything, even changing server's settings
-  - "William" is one of the CRCON admins : he has "Superuser" status enabled and can create/delete moderators account
+  - "Bob" is one of the CRCON admins : he has "Superuser" status enabled and can create/delete moderators accounts
 
 Create as many users as you need, giving them specific roles and/or individual permissions.  
 Remember :  
