@@ -21,7 +21,7 @@ This automod has 4 steps :
 > Notes, warnings, punishes and kicks are tracked per player, not at the squad level.  
 > So if a player joins a squad that already received 3 punishes and will be kicked next, the new player will start at the first punish (so he won't be kicked).
 
-# Parameters
+# Parameters (CODE view)
 
 ## "enabled"
 Enables or disables the whole automod.
