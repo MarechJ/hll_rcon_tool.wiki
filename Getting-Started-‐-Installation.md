@@ -83,13 +83,13 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 1. CRCON Database Password (`HLL_DB_PASSWORD`)
 
-Enter a string that will be used as database access password.  
-- Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
-- To be sure : only use alphanumerical characters (a-z, 0-9).  
-- You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
-```Dotenv
-HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
-```
+- Enter a string that will be used as database access password.  
+  - Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
+  - To be sure : only use alphanumerical characters (a-z, 0-9).  
+  - You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
+  ```Dotenv
+  HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
+  ```
 
 > [!CAUTION]  
 > Do not change this string if CRCON has been started at least one time :  
@@ -97,13 +97,13 @@ HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
 
 #### 2. CRCON API Secret (`RCONWEB_API_SECRET`)
 
-Enter a long string that will be used to scramble users passwords.  
-- Avoid characters such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
-- To be sure : only use alphanumerical characters (a-z, 0-9).  
-- You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
-```Dotenv
-RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
-```
+- Enter a long string that will be used to scramble users passwords.  
+  - Avoid characters such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
+  - To be sure : only use alphanumerical characters (a-z, 0-9).  
+  - You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
+  ```Dotenv
+  RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
+  ```
 
 > [!CAUTION]  
 > Do NOT change this string if CRCON has been started at least one time :  
@@ -111,25 +111,25 @@ RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
 
 #### 3. Hell Let Loose Server RCON IP (`HLL_HOST`)
 
-The RCON IP will be provided by your game server provider.  
-```Dotenv
-HLL_HOST=123.123.123.123
-```
+- The RCON IP will be provided by your game server provider.  
+  ```Dotenv
+  HLL_HOST=123.123.123.123
+  ```
 
 #### 4. Hell Let Loose Server RCON Port (`HLL_PORT`)
 
-The RCON port will be provided by your game server provider.  
-:warning: It is NOT the same as the game server (query) or SFTP ports.
-```Dotenv
-HLL_PORT=12345
-```
+- The RCON port will be provided by your game server provider.  
+  :warning: It is NOT the same as the game server (query) or SFTP ports.
+  ```Dotenv
+  HLL_PORT=12345
+  ```
 
 #### 5. Hell Let Loose Server RCON Password (`HLL_PASSWORD`)
 
-The RCON password will be provided by your game server provider.
-```Dotenv
-HLL_PASSWORD=yourrconpassword
-```
+- The RCON password will be provided by your game server provider.
+  ```Dotenv
+  HLL_PASSWORD=yourrconpassword
+  ```
 
 ### Multiserver Configuration (optional)
 You can configure up to 10 game servers to be managed in CRCON using the provided `.env` template.  
