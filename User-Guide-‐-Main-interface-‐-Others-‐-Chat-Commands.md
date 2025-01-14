@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [Chat Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Chat-Commands)
 ***
 
+![image](https://github.com/user-attachments/assets/b7090586-62b7-473d-bc8c-d98c7e030178)
+
 Create your own custom chat commands from a (limited but will grow in the future) set of infos.
 
 > [!NOTE]  
