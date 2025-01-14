@@ -83,9 +83,10 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 1. CRCON Database Password (`HLL_DB_PASSWORD`)
 
-Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
-To be sure : only use alphanumerical characters (a-z, 0-9).  
-You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
+Enter a string that will be used as database access password.  
+- Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
+- To be sure : only use alphanumerical characters (a-z, 0-9).  
+- You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
 ```Dotenv
 HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
 ```
@@ -97,9 +98,9 @@ HLL_DB_PASSWORD=anythingwithoutanyspaceorfunkycharacter
 #### 2. CRCON API Secret (`RCONWEB_API_SECRET`)
 
 Enter a long string that will be used to scramble users passwords.  
-Avoid characters such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
-To be sure : only use alphanumerical characters (a-z, 0-9).  
-You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
+- Avoid characters such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
+- To be sure : only use alphanumerical characters (a-z, 0-9).  
+- You may note it somewhere, but you won't have to enter it to use CRCON on a daily basis.  
 ```Dotenv
 RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
 ```
