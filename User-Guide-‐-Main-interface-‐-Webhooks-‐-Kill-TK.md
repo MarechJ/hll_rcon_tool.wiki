@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Webhooks / [Kill/TK](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Kill-TK)
 ***
 
+![image](https://github.com/user-attachments/assets/b4925b5e-916b-4fa1-b5d4-a61c97de1154)
+
 A list of Discord webhook URLs to send kill/team kill messages to.
 
 ⚠️ This webhook sends a *lot* of messages and may trigger [Discord's webhook rate limitation](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) if used with others spammy webhooks like chat or automods.
