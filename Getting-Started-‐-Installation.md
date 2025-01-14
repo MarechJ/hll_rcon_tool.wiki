@@ -86,6 +86,7 @@ You do not have to change all the values. Only these 5 are mandatory :
 > [!CAUTION]  
 > Do not change this string if CRCON has been started at least one time :  
 > your database would not be accessible anymore.
+
 - Enter a string that will be used as database access password.  
   - Check the comments in the `.env` file for forbidden characters, such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
   - To be sure : only use alphanumerical characters (a-z, 0-9).  
@@ -96,6 +97,10 @@ You do not have to change all the values. Only these 5 are mandatory :
 
 #### 2. CRCON API Secret (`RCONWEB_API_SECRET`)
 
+> [!CAUTION]  
+> Do NOT change this string if CRCON has been started at least one time :  
+> all users passwords would be invalidated.
+
 - Enter a long string that will be used to scramble users passwords.  
   - Avoid characters such as `%`, `@`, `:`, `/`, `?`, `$` or `!`.  
   - To be sure : only use alphanumerical characters (a-z, 0-9).  
@@ -103,10 +108,6 @@ You do not have to change all the values. Only these 5 are mandatory :
   ```Dotenv
   RCONWEB_API_SECRET=anythingwithoutanyspaceorfunkycharacter
   ```
-
-> [!CAUTION]  
-> Do NOT change this string if CRCON has been started at least one time :  
-> all users passwords would be invalidated.
 
 #### 3. Hell Let Loose Server RCON IP (`HLL_HOST`)
 
