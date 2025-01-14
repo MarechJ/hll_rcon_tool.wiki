@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [RCON Game Server Connection](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Game-Server-Connection)
 ***
 
+![image](https://github.com/user-attachments/assets/a3f42790-5f2f-4444-8267-427e482f6227)
+
 The number of concurrent connections to the game server CRCON will open for each worker you've set in your `.env` file (NB_API_WORKERS).
 
 This affects things like the game view that uses multiple connections to pull information faster so it's less likely to be out of date.
