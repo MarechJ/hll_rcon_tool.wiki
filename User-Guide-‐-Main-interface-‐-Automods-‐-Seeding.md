@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Automods / [Seeding](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding)
 ***
 
+![image](https://github.com/user-attachments/assets/a9345026-7bbf-4258-9010-ac4c0a692b8a)
+
 This automod enforces different seeding rules :
 - forbids defined roles
 - forbids defined weapons usage
