@@ -318,7 +318,8 @@ Discord webhooks configurations are pretty straightforward : enter the url in th
 
 - If your webhook never worked :  
 You may have a typo in the url, or it hasn't been defined as expected in the json CODE window (though there is a json syntax check that should prevent to enter badly formatted code).
-- If your webhook suddenly stopped from working, you may face a Discord webhook rate limitation.  
+- If your webhook suddenly stopped from working :  
+you may face a Discord webhook rate limitation.  
 See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration) to verify your Discord server has been limited and get instructions to get out of this limitation.
 
 ***
