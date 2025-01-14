@@ -4,6 +4,7 @@
 Many people have developed their own tools and scripts using CRCON's [API](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-CRCON-API), enhancing CRCON features.  
 These aren't "official" tools, but most of them are quite useful.
 
+As these tools deserve a centralised place to offer their developers and users to talk about them,  
 You'll find the actual tools list on the dedicated CRCON Discord channel :  
 https://discord.com/channels/685692524442026020/1214352488392556626
 
