@@ -3,6 +3,8 @@
 
 A list of Discord webhook URLs to send kill/team kill messages to.
 
+⚠️ This webhook send a *lot* of messages and may trigger Discord's webhook rate limitation pretty fast.
+
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
