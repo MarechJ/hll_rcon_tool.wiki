@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Webhooks / [Log Line](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Webhooks-%E2%80%90-Log-Line)
 ***
 
+![image](https://github.com/user-attachments/assets/fd6e7705-b15b-4a3f-9568-6d5cc0673045)
+
 You can send any type of log(s) into one or several Discord channel(s)
 
 > [!NOTE]
