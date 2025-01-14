@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/7dc0c9bd-e72b-41f1-a4d4-ba693a55f3dc)
 
-A list of Discord webhook URLs and user/role IDs to send in game chat to.
+A list of Discord webhook URLs and user/role IDs to send ALL ingame chat entries to.
 
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
