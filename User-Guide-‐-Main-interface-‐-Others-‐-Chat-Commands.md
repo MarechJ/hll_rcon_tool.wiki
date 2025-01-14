@@ -74,7 +74,7 @@ Chat commmands are in the form below, the `message` is what will be sent to the 
 * If you configure one or more describe_words (these also must start with either ! or @), and you have set a description for each of your command_words, it will message the player with all of your configured commands and their descriptions.
 
 ## Available variables
-```
+```yaml
 player_name 
 player_steam_id_64
 
