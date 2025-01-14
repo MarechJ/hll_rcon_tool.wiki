@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Automods / [No Solo Tank](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-No-Solo-Tank)
 ***
 
+![image](https://github.com/user-attachments/assets/b795171d-2616-4496-b2c9-da11e3e537ef)
+
 This automod enforces the presence of at least 2 players in all armor squads.
 
 This automod has 4 steps :
@@ -13,7 +15,7 @@ This automod has 4 steps :
 > The state cycle for a given player only resets once the rule-violation is fixed.  
 > So, for example, if you disable the kick and have 3 punishes configured, once the 3 punishes are through, that's it : nothing will happen anymore to the players, even if they still alone in their armor squad.
 
-# Parameters
+# Parameters (CODE view)
 
 ## "enabled"
 Enables or disables the whole automod.
@@ -44,7 +46,7 @@ To disable :
 Discord webhook URL where audit logs should be sent.  
 
 > [!NOTE]
-> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
+> If you don't know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 Default : `null`
 ```json
