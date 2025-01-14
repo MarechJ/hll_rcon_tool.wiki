@@ -6,7 +6,10 @@ You can send any type of log(s) into one or several Discord channel(s)
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
-### Examples
+The syntax to enter users/roles IDs is a bit tricky.  
+Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-settings) to get an example.
+
+### Examples (CODE view)
 
 #### Send all `TEAM KILL` to a single channel
 
