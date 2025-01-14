@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Automods / [VAC/Game bans](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-VAC-Game-bans)
 ***
 
+![image](https://github.com/user-attachments/assets/f6ef1d0f-3e35-40cf-80e6-c068d1c44090)
+
 You can choose to automatically blacklist the Steam players having a VAC (Valve anticheat) or a Game (attributed by a game developer) ban.
 
 It's a "Steam only" thing, as GamePass players don't really have an official public profile, so we can't know if they've been banned/marked in any way.
