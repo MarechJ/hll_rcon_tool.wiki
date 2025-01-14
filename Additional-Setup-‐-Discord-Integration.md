@@ -26,7 +26,7 @@ Webhooks are unique links having all permissions on a Discord channel.
 > [!WARNING]
 > Discord enforces some rules about the number or data volume the webhooks can use.  
 
-We don't know the numbers for sure, but having all the CRCON webhook features enabled on a crowded server can trigger Discord's rate limiting process.  
+We don't know the numbers for sure, but having all the CRCON webhook features enabled on a crowded server can trigger Discord's rate limitation process.  
 Your webhooks will stop functioning without any prior alert or notification.  
 The only way to confirm you're actually limited by Discord is to look into `log_even_loop_1.log`,  
 where you'll see this error message repeated for each webhook sending command :
