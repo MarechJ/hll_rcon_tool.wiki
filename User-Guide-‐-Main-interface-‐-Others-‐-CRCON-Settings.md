@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [CRCON Settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-CRCON-Settings)
 ***
 
+![image](https://github.com/user-attachments/assets/54aa5070-a21b-4556-9119-7bf35db2dfc6)
+
 ## Short Name
 This is the name CRCON will use to help you identify your game server in different places (mainly : logs).  
 Prefer a short, simple string, with no space or special characters in it.  
