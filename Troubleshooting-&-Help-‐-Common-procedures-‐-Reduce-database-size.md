@@ -17,7 +17,7 @@ du -sh /root/hll_rcon_tool/db_data/
 
 As you want to regain some storage on your host, you may want to reduce your database size.  
 Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work,  
-and are the most storage hungry ones in database.
+and are the most storage-hungry ones in database.
 
 > [!TIP]
 > Managing a huge database doesn't really impact CRCON's performance.  
