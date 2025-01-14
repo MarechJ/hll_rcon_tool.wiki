@@ -168,7 +168,7 @@ apt install docker-compose-plugin
 
 (optional but highly recommended)
 
-The instructions given in the [Installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation) use `nano`, which is a tiny shell based editor that can be difficult to work with.
+The instructions given in the [Installation guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation) use `nano`, which is a tiny "text only" editor that can be difficult to work with.
 
 You (really) should try [Visual Studio Code](https://code.visualstudio.com/) :  
 - it's free.  
