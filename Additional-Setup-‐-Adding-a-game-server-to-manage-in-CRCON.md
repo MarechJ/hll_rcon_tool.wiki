@@ -134,7 +134,7 @@ Follow [this installation part](https://github.com/MarechJ/hll_rcon_tool/wiki/Ge
 
 You may also have to configure [Scorebot's settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot) for the 2nd server if you intend to use it.
 
-You don't have to configure users again (README step #8) : the existing ones will have access to the second server.
+You don't have to [configure CRCON users](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#6-secure-crcon-admin-account) again : the existing users will have access to the second server.
 
 ## Example templates for 2 servers
 
