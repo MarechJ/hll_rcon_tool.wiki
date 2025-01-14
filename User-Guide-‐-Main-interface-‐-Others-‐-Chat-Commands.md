@@ -22,54 +22,31 @@ Chat commmands are in the form below, the `message` is what will be sent to the 
   "command_words": [
     {
       "words": [
-        "!die"
-      ],
-      "description": "Affiche le nom de la dernière personne qui t'a tué(e).\n",
-      "message": "(Message automatique)\n\nTu viens d'être tué(e) par\n{last_nemesis_name}\n\nqui a utilisé\n{last_nemesis_weapon}"
-    },
-    {
-      "words": [
         "!discord"
       ],
-      "description": "Affiche l'adresse du serveur Discord LvL.\n",
-      "message": "(Message automatique)\n\nTu veux entrer dans la team ?\nActiver un VIP ?\nSuggérer une idée ?\nNous dire qu'on est les meilleurs ?\n\nRetrouve-nous\nsur le serveur Discord\nLes Vieux Loups [LvL]\n\n{discord_invite_url}"
-    },
-    {
-      "words": [
-        "!kill"
-      ],
-      "description": "Affiche le nom de ta dernière victime.\n",
-      "message": "(Message automatique)\n\nTa dernière victime :\n{last_victim_name}\n\nTu l'as tuée avec\n{last_victim_weapon}"
-    },
-    {
-      "words": [
-        "!règles",
-        "!régles",
-        "!regles"
-      ],
-      "description": "Affiche les règles en vigueur sur le serveur.\n",
-      "message": "(Message automatique)\n\n────┤ OBLIGATOIRES ├────\nCourtoisie, communication,\ncache-map (streamers).\nLvl min. : commandant 85,\nreco 60, chef de char 40, équipier de char 30, SL 20\n\n─────┤ INTERDITS ├─────\nTK (+revenge), glitch,\nsquad fermée.\nLe spawnkilling est autorisé\n(même dans les HQ).\n\n──┤ INTERDITS EN SEED (<40) ├──\naller en zone rouge au-delà du 3e point,\ndétruire les garnies ennemies en zone rouge au-delà du 3e point (même à la roquette/satchel depuis la zone centrale),\nartillerie, blindés, reco, bombings\n(mitraillages et frappes de précision\nsont autorisés)."
+      "description": "Displays Discord clan url\n",
+      "message": "Join us on\n{discord_invite_url}"
     },
     {
       "words": [
         "!rules"
       ],
       "description": "Displays the server's rules.\n",
-      "message": "(Message automatique)\n\n────┤ MANDATORY ├────\nPoliteness, fair play, communication,\nmap cache (streamers).\nLvl min. : commander 85,\nreco 60, armor officer 40, armor crew 30, SL 20\n\n─────┤ FORBIDDEN ├─────\nTK (+revenge), glitch,\nlocked squad.\nSpawnkilling allowed\n(even in HQs).\n\n─┤ FORBIDDEN WHILE SEEDING (<40) ├─\nGo beyond the 3rd point,\ndestroying garrisons beyond the central zone (including using a bazooka/satchel from the central zone),\nartillery, armor, reco, bombings\n(straffing runs and precision strikes\nare allowed)."
+      "message": "\n\nThis is our rules..."
     },
     {
       "words": [
         "!seed"
       ],
-      "description": "Affiche le rappel du nombre de joueurs pour activer ou non le seed.\n",
-      "message": "(Message automatique)\n\nLe serveur est en seed\ntant qu'il n'y a pas\n40 joueurs connectés.\n\nIl n'est PLUS en seed\nà partir de 40 joueurs connectés.\n Ex. : 20-20, 21-19 ou 22-18"
+      "description": "Displays the seed conditions.\n",
+      "message": "Seed rules apply if there's less than 20 players in a team."
     },
     {
       "words": [
         "!vip"
       ],
-      "description": "Affiche ton statut VIP.\n",
-      "message": "(Message automatique)\n\nVIP actif ? :\n{vip_status}\n\nExpiration :\n{vip_expiration}"
+      "description": "Displays VIP Status.\n",
+      "message": "Are you VIP ? :\n{vip_status}\n\nExpiration :\n{vip_expiration}"
     },
     {
       "words": [
