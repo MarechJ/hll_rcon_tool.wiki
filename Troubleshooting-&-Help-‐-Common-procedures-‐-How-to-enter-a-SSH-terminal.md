@@ -20,17 +20,18 @@ Here's how to get into it.
 
 > [!NOTE]
 > <details>
-> <summary>Using Ubuntu ? Don't have "root" ? Click me !</summary>
-> Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
-> In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
->  
-> As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
-> you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
-> Example (starting Docker containers) :  
-> <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
-> <tr><td><pre>docker compose up -d --remove-orphans</pre></td><td><pre>sudo docker compose up -d --remove-orphans</pre></td></tr></tbody></table>
+>   <summary>🟠 Using Ubuntu ? Don't have "root" ? Click me !</summary>
 > 
-> See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
+>   Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
+>   In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
+>  
+>   As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
+>   you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
+>   Example (starting Docker containers) :  
+>   <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
+>   <tr><td><pre>docker compose up -d --remove-orphans</pre></td><td><pre>sudo docker compose up -d --remove-orphans</pre></td></tr></tbody></table>
+> 
+>   See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 > </details>
 
 ### 3. An SSH client
