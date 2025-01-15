@@ -82,7 +82,7 @@ Here we'll use `nano`, a simple text editor that runs in text mode.
 ### Edit Configuration Options
 
 > [!TIP]
-> In `nano`, you can move the cursor with the arrow keys.
+> In `nano`, you can move the cursor with the arrow keys (⬅️⬆️⬇️➡️).
 
 You do not have to change all the values. Only these 5 are mandatory :
 
