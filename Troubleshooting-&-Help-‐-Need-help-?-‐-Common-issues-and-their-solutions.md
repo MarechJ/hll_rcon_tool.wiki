@@ -241,7 +241,7 @@ Then redo the official update procedure.
 You changed the PostgreSQL database password in `.env` while the database has already been used ?  
 Now your CRCON can't access it anymore, as the database container still expects the "old" password.
 
-This commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
+These commands can change the database password to match the one you've set for `HLL_DB_PASSWORD=` in the `.env` file.
 
 :warning: Check the comments in the `.env` file for forbidden characters, such as `?`, `%`, `$`, `@`, `:`, `/` or `!`.  
 Keep it "simple", as the postgres Docker container will never be exposed out of the Docker environment :  
