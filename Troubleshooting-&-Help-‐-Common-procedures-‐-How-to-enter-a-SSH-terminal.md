@@ -51,12 +51,12 @@ Here are some you can use :
 To connect to the VPS on SSH port 22, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
 
 <details>
-<summary>Your SSH port isn't 22 ? Click me !</summary>  
-If you have a different SSH port than 22 (for example : 1234),  
-use the `-p` options to specify your port (here is an example using port 1234) :  
-```  
-ssh root@123.123.123.123 -p 1234  
-```  
+  <summary>Your SSH port isn't 22 ? Click me !</summary>  
+  If you have a different SSH port than 22 (for example : 1234),  
+  use the `-p` options to specify your port (here is an example using port 1234) :  
+  ```  
+  ssh root@123.123.123.123 -p 1234  
+  ```  
 </details>
 
 > [!IMPORTANT]
