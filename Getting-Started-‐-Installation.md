@@ -36,6 +36,8 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 >   
 > ---
 >  
+> <details>
+> <summary>Using Ubuntu ? Click me !</summary>
 > Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 > In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >  
@@ -46,7 +48,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > <tr><td><pre>docker compose up -d --remove-orphans</pre></td><td><pre>sudo docker compose up -d --remove-orphans</pre></td></tr></tbody></table>
 > 
 > See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
-
+> </details>
 
 2. Enter the CRCON folder
     ```shell
