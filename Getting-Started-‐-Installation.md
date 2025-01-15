@@ -36,6 +36,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 >  
 >   Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 >   In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
+>   Your CRCON folder will then be `/home/ubuntu/hll_rcon_tool`  
 >  
 >   As "ubuntu" doesn't have "superuser" permissions and can't be promoted to "root", which isn't enabled,  
 >   you'll have to use the `sudo` command as a prefix to ALL commands that require "superuser" permissions.  
