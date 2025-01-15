@@ -86,7 +86,8 @@ So :
 You can install CRCON on any operating system/architecture that is able to run [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/) plugin.  
 
 Unless you have a really good reason not to do so, **you should use Linux**.  
-This will ensure better tech support when you'll search for help on Google, as Docker and CRCON userbases are very scarce on Windows.  
+This will ensure better tech support when you'll search for help on Google,  
+as Docker and CRCON userbases are very scarce on Windows.  
 If you *really* need to run it on Windows and have no other option, try using [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/install).
 
 > [!NOTE]
