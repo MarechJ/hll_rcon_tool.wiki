@@ -286,7 +286,8 @@ Have a look at [this troubleshooting procedure](https://github.com/MarechJ/hll_r
 
 ## 5. CSRF Setup
 
-Due to inner security checks, we need to declare the VPS IP/port as "secure" to be allowed to enter the users management [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
+Due to inner security checks, we need to declare the VPS IP/port as "secure"  
+to be allowed to enter the users management [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
 Failing to do so will result in `CSRF` errors when accessing it.
 
 ### 1. Log into CRCON private web interface  
