@@ -8,7 +8,7 @@ Another reason is to expose your applications from within your home network wher
 
 
 ## 1. Sign up for Cloudflare
-You'll need a Cloudflare account, and you will also need a domain name setup on cloudflare.
+You'll need a Cloudflare account, and you will also need a domain name setup on Cloudflare.
 
 Ensure you have access Zero Trust section so that it's setup in your account.
 
