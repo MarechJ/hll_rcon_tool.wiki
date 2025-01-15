@@ -60,7 +60,7 @@ ssh root@123.123.123.123
 <details>
   <summary>Your SSH port isn't 22 ? Click me !</summary>  
 
-  Use the `-p` options to specify your port (here is an example using port 1234) :  
+  Use the `-p` option to specify your port (here is an example using port 1234) :  
   ```  
   ssh root@123.123.123.123 -p 1234  
   ```  
