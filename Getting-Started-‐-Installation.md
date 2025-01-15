@@ -22,11 +22,6 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 
 ## 1. Download CRCON
 
-1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
-
-    ```shell
-    git clone https://github.com/MarechJ/hll_rcon_tool.git
-    ```
 > [!NOTE]
 > Being logged as "root", the current working directory should be `/root`.  
 > That's where `git` will download you CRCON installation, under `/root/hll_rcon_tool`.  
@@ -50,6 +45,12 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > 
 >   See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 > </details>
+
+1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
+
+    ```shell
+    git clone https://github.com/MarechJ/hll_rcon_tool.git
+    ```
 
 2. Enter the CRCON folder
     ```shell
