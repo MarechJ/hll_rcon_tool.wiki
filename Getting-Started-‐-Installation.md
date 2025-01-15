@@ -32,7 +32,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > ---
 >  
 > <details>
->   <summary>Using Ubuntu ? Don't have "root" ? Click me !</summary>
+>   <summary>🟠 Using Ubuntu ? Don't have "root" ? Click me !</summary>
 >  
 >   Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
 >   In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
