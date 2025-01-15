@@ -48,7 +48,16 @@ Here are some you can use :
 
 ## Entering an SSH session
 
-To connect to the VPS, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
+To connect to the VPS on SSH port 22, enter this command in PowerShell (replace `123.123.123.123` with your VPS IP).  
+
+> <details>
+> <summary>Your SSH port isn't 22 ? Click me !</summary>
+> If you have a different SSH port than 22 (for example : 1234),  
+> Use the `-p` options to specify your port (here is an example using port 1234) :  
+> ```
+> ssh root@123.123.123.123 -p 1234
+> ```
+> </details>
 
 > [!IMPORTANT]
 > Any command you'll type in a terminal will have to be "entered", by pressing the [Enter] key.
@@ -58,13 +67,6 @@ ssh root@123.123.123.123
 ```
 You'll get a password prompt.  
 Enter the "root" user's password (it won't display for security reasons), then press the [Enter] key.
-
-> [!TIP]  
-> #### Non-standard SSH port ?  
-> If you have a different SSH port than 22 (for example : 1234) :  
-> ```
-> ssh root@123.123.123.123 -p 1234
-> ```
 
 ### Result
 
