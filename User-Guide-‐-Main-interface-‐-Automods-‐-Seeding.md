@@ -352,6 +352,9 @@ Recommended : `0`
 ### "weapons"
 A list of "Disallowed weapons"  
 
+The actual version of the game server doesn't give us any way to really disallow weapons usage.  
+All we can do is watching the kills a player gets, and take an action if he has used a "disallowed weapon".  
+
 Available weapons list is far too large to be covered here.  
 You'll find them all [here](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-HLL-RCON-Commands#available-weapons)  
 (This list may/will be outdated with future game versions releases).  
