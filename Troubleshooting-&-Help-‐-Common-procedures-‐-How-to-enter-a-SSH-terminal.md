@@ -86,5 +86,6 @@ You'll get a Linux command terminal prompt, ready to receive commands to execute
 > Remember that your VPS provider offers a procedure to "reinstall" or "reset" your Linux distribution.  
 > So you'll always be able to start again on a new and clean system.
 
-Most SSH enabled servers will close the connection if the user stays idle (don't enter any command) for some time.  
-If you've been kicked out the SSH session, you'll have to connect again.
+> [!NOTE]
+> Most SSH enabled servers will close the connection if the user stays idle (don't enter any command) for some time.  
+> If you've been kicked out the SSH session, you'll have to connect again.
