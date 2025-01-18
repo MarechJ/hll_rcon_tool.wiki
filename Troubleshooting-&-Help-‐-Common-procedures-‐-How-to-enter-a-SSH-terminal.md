@@ -81,7 +81,7 @@ You'll get a Linux command terminal prompt, ready to receive commands to execute
 > 
 > So : do NOT enter funky commands from unknown tutos you've found on the web,  
 > as some commands can screw you Linux install.  
-> If you don't have any idea about what the command do : do not enter it.
+> If you don't have any idea about what the command really does : do not enter it.
 >
 > Most (all) VPS provider offer a procedure to "reinstall" or "reset" your Linux distribution.  
 > So you'll always be able to start again on a new and clean system.
