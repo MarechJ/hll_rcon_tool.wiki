@@ -22,7 +22,7 @@ Here's how to get into it.
 > <details>
 >   <summary>🟠 Using Ubuntu ? Don't have "root" ? Click me !</summary>
 > 
->   Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
+>   Some Ubuntu Linux distributions disable the "root" user (and `/root` folder) by default.  
 >   In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >   Your CRCON folder will then be `/home/ubuntu/hll_rcon_tool`  
 >  
