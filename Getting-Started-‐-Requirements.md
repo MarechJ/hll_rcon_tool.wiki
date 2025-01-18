@@ -110,7 +110,7 @@ Website : <https://git-scm.com/>
 > - You'll have to download the [latest release in .zip format](https://github.com/MarechJ/hll_rcon_tool/releases/latest) and install CRCON manually.  
 > - You won't be able to update CRCON as easily as with `git`.
 
-You can check if `git` is installed by entering this command :  
+Check if `git` is installed :  
 
 ```shell
 git version
@@ -118,7 +118,7 @@ git version
 
 You should get a reply like `git version 2.34.1`
   
-If not : install `git` by entering this command :  
+If not : install `git` :  
 
 ```shell
 apt install git-all
@@ -131,7 +131,7 @@ apt install git-all
 > [!WARNING]
 > You can also try to use [Docker Desktop](https://www.docker.com/products/docker-desktop/), but you may encounter issues with nested virtualization, depending on your computer/server/VPS.
 
-You can check if `Docker engine` is installed by entering this command :  
+Check if `Docker engine` is installed :  
 
 ```shell
 docker version
@@ -151,7 +151,7 @@ Source : <https://docs.docker.com/compose/>
 > `docker-compose` has been deprecated in july 2023.  
 > Errors **WILL** occur if you try to use it.
   
-You can check if Docker `Compose` plugin is installed by entering this command :  
+Check if Docker `Compose` plugin is installed :  
 
 ```shell
 docker compose version
@@ -159,7 +159,7 @@ docker compose version
 
 You should get a reply like `Docker Compose version v2.26.1`
   
-If not : install the Docker `Compose` plugin by entering this command :  
+If not : install the Docker `Compose` plugin :  
 
 ```shell
 apt install docker-compose-plugin
