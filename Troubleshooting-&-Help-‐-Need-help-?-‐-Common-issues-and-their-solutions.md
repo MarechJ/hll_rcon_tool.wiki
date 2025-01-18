@@ -35,7 +35,7 @@
 #### Tweaking
 
 - [I tried to increase `NB_API_WORKERS` in the `.env` file and I get various errors](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#-i-tried-to-increase-nb_api_workers-in-the-env-file-and-i-get-various-errors)
-- I've set a domain name to access CRCON. I can't switch game servers view in UI.
+- [I've set a domain name to access CRCON. I can't switch game servers view in UI.](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#-ive-set-a-domain-name-to-access-crcon-i-cant-switch-game-servers-view-in-ui)
 
 ***
 
