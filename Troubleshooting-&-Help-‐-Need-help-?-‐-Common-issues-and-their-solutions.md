@@ -347,3 +347,11 @@ If you did so, revert it back to `1` and restart CRCON.
 
 Check you can access all you servers using their IP:port addresses.
 
+> [!NOTE]  
+> The CRCON private web interface can be reached from all over the world, in any web browser.  
+> For example (replace `123.123.123.123` with your VPS IP) :  
+> - ***Server 1*** : `http://123.123.123.123:8010/`  
+> - ***Server 2*** : `http://123.123.123.123:8011/`  
+> - ***Server 3*** : `http://123.123.123.123:8012/`
+
+If you can reach all the servers using IP:port, you have a configuration issue in your (sub)domains definitions.
