@@ -227,7 +227,7 @@ You may then redo the modifications you previoulsy made in the files.
 
 Check your `.env`file for the `TAGGED_VERSION=` parameter value.  
 It should read :  
-```env
+```DotEnv
 TAGGED_VERSION=latest
 ```  
 If you have any other string than `latest` after the `=` sign, change it to `latest`.
@@ -283,7 +283,7 @@ This command will enable "Superuser" status on any existing "normal" CRCON accou
 this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
 
 (Change `yourusername` to an existing `username` account in the following command)
-```
+```shell
 cd /root/hll_rcon_tool
 docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
 ```
@@ -305,10 +305,15 @@ These commands will allow to create a new "superuser"
     ```  
 
 3. Create a new "superuser"  
-    ```
+    ```shell
     python rconweb/manage.py createsuperuser
     ```  
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
+
+4. Exit backend container bash
+   ```shell
+   exit
+   ```
 
 ***
 
