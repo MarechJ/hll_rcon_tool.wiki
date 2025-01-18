@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/b4116d8b-2864-4ad7-907d-ca8410378539)
 
-This allows to automatically blacklist the players that only do teamkills when entering a game.
+This allows to automatically blacklist the players that only do teamkills when entering the server.
 
 ## Enabled
 (no description)
