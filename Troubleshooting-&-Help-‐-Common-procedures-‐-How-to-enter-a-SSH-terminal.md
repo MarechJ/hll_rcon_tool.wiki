@@ -83,7 +83,7 @@ You'll get a Linux command terminal prompt, ready to receive commands to execute
 > as some commands can screw you Linux install.  
 > If you don't have any idea about what the command do : do not enter it.
 >
-> Remember that your VPS provider offers a procedure to "reinstall" or "reset" your Linux distribution.  
+> Most (all) VPS provider offer a procedure to "reinstall" or "reset" your Linux distribution.  
 > So you'll always be able to start again on a new and clean system.
 
 > [!NOTE]
