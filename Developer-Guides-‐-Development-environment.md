@@ -104,10 +104,10 @@ export HLL_REDIS_DB=1
 export HLL_REDIS_URL=redis://${HLL_REDIS_HOST}:${HLL_REDIS_HOST_PORT}/1
 ```
 
-Both the `redis` and `postgres` containers should be running (or you should have a `redis` and `postgres` installed/configured if you don't want to use the Docker images):
+Both the `redis` and `postgres` containers should be running (or you should have a `redis` and `postgres` installed/configured if you don't want to use the Docker images) and their ports need to be exposed to the local machine (this is done with the `docker-compose.dev.yml` file):
 
 ```shell
-docker compose up -d redis postgres
+docker compose  -f docker-compose.dev.yml up -d redis postgres
 ```
 
 Start the Django (backend) development web server:
