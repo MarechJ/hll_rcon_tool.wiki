@@ -75,5 +75,16 @@ Enter the "root" user's password (it won't display for security reasons), then p
 You'll get a Linux command terminal prompt, ready to receive commands to execute on the VPS :
 ![image](https://github.com/user-attachments/assets/788c9cac-f159-42d4-82a2-20ddb5ac26c4)
 
+> [!CAUTION]
+> You're logged on your distant VPS as "root"
+> That means you're authorized to do absolutely ANYTHING, even bad things !
+> 
+> So : do NOT enter funky commands from unknown tutos you've found on the web,
+> as some commands can screw you Linux install.
+> If you don't have any idea about what the command do : do not enter it.
+>
+> Remember that your VPS provider offers a procedure to "reinstall" or "reset" your Linux distribution.
+> So you'll always be able to start again on a new and clean system.
+
 Most SSH enabled servers will close the connection if the user stays idle (don't enter any command) for some time.  
 If you've been kicked out the SSH session, you'll have to connect again.
