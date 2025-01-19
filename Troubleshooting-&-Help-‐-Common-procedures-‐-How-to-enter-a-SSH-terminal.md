@@ -79,7 +79,7 @@ You'll get a Linux command terminal prompt, ready to receive commands to execute
 > You're logged on your distant VPS as "root"  
 > That means you're authorized to do absolutely ANYTHING, even bad things !
 > 
-> So : do NOT enter funky commands from unknown tutos you've found on the web,  
+> So : do NOT enter funky commands from an obscure tutorial you've found on the web,  
 > as some commands can screw you Linux install.  
 > If you don't have any idea about what the command really does : do not enter it.
 >
