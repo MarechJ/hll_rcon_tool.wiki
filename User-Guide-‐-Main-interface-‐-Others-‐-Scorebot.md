@@ -33,9 +33,9 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
     ```  
 > [!NOTE]
 > If you're using a (sub)domain to access to your CRCON,  
-> ie : your private interface (port 8010) is on `https://crcon.domain.ext/`, it should look like this :  
+> ie : your private interface (port 9010) is on `https://crcon.domain.ext/`, it should look like this :  
 >   ```json  
->   "base_api_url": "http://crcon.domain.ext/",  
+>   "base_api_url": "https://crcon.domain.ext/",  
 >   ```  
 
 3. `base_scoreboard_url` :  
@@ -48,9 +48,9 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
 
 > [!NOTE]  
 > If you're using a (sub)domain to access to your CRCON,  
-> ie : your public interface (port 7010) is on `https://crcon-stats.domain.ext/`, it should look like this :  
+> ie : your public interface (port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
 >   ```json
->   "base_api_url": "http://crcon-stats.domain.ext/",
+>   "base_api_url": "https://crcon-stats.domain.ext/",
 >   ```  
 
 4. `webhook_urls` :  
