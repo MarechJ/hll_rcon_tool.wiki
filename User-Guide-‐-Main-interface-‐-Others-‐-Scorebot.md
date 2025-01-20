@@ -30,7 +30,12 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
   it should look like this :  
     ```json
     "base_api_url": "http://123.123.123.123:8010/",
-    ```
+    ```  
+  If you're using a (sub)domain to access to your CRCON,  
+  ie : your private interface (port 8010) is on `https://crcon.domain.ext/`, it should look like this :  
+    ```json
+    "base_api_url": "http://crcon.domain.ext/",
+    ```  
 
 3. `base_scoreboard_url` :  
   Same as the previous one, but using the public port.  
@@ -38,7 +43,12 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
   it should look like this :  
     ```json
     "base_scoreboard_url": "http://123.123.123.123:7010/",
-    ```
+    ```  
+  If you're using a (sub)domain to access to your CRCON,  
+  ie : your public interface (port 7010) is on `https://crcon-stats.domain.ext/`, it should look like this :  
+    ```json
+    "base_api_url": "http://crcon-stats.domain.ext/",
+    ```  
 
 4. `webhook_urls` :  
   One (or several) Discord webhook(s) that will display the game stats.  
