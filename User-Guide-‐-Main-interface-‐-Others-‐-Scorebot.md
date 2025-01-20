@@ -50,7 +50,7 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
 > If you're using a (sub)domain to access your CRCON,  
 > ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
 >   ```json
->   "base_api_url": "https://crcon-stats.domain.ext/",
+>   "base_scoreboard_url": "https://crcon-stats.domain.ext/",
 >   ```  
 
 4. `webhook_urls` :  
