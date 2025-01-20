@@ -157,7 +157,7 @@ BACKEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool
 FRONTEND_DOCKER_REPOSITORY=cericmathey/hll_rcon_tool_frontend
 TAGGED_VERSION=latest
 
-HLL_DB_PASSWORD=  <- use your own if you have one, leave blank if not
+HLL_DB_PASSWORD=  <- do not change it if you already have one, leave blank if not
 
 HLL_DB_NAME=rcon
 HLL_DB_USER=rcon
@@ -166,7 +166,7 @@ HLL_DB_HOST_PORT=5432
 HLL_REDIS_HOST=redis
 HLL_REDIS_HOST_PORT=6379
 
-RCONWEB_API_SECRET=  <- use your own if you have one, leave blank if not
+RCONWEB_API_SECRET=  <- do not change it if you already have one, leave blank if not
 
 NB_API_WORKERS=1
 NB_API_THREADS=8
