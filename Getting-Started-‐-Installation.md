@@ -214,7 +214,7 @@ networks:
 
 #### 2. Services
 
-The services section defines the containers Docker will start on launch :  
+The services section defines the containers Docker that will start on launch :  
 - You must have a services definition for each server you are willing to manage.  
 - You can't have a services definition for a server that is not configured in the `.env` file.
 
