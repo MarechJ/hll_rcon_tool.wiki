@@ -19,7 +19,7 @@ You have to edit two files to add a second server part in them :
 ### `.env`
 
 Add a 2nd server part at the end of the file and fill your game server RCON credentials.  
-[See these install notes](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#edit-configuration-options)
+[See these install notes](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation#3-hell-let-loose-server-rcon-ip-hll_host)
 ```DotEnv
 #########################################################################################
 ###                                     SERVER 2                                      ###
