@@ -32,7 +32,7 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
     "base_api_url": "http://123.123.123.123:8010/",  
     ```  
 > [!NOTE]
-> If you're using a (sub)domain to access to your CRCON,  
+> If you're using a (sub)domain to access your CRCON,  
 > ie : your private interface (https port 9010) is on `https://crcon.domain.ext/`, it should look like this :  
 >   ```json  
 >   "base_api_url": "https://crcon.domain.ext/",  
@@ -47,7 +47,7 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
     ```  
 
 > [!NOTE]  
-> If you're using a (sub)domain to access to your CRCON,  
+> If you're using a (sub)domain to access your CRCON,  
 > ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
 >   ```json
 >   "base_api_url": "https://crcon-stats.domain.ext/",
