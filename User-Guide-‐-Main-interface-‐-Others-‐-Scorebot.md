@@ -28,13 +28,13 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
   The URL you use to connect to CRCON's user (private) interface.  
   If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file),  
   it should look like this :  
-    ```json
-    "base_api_url": "http://123.123.123.123:8010/",
+    ```json  
+    "base_api_url": "http://123.123.123.123:8010/",  
     ```  
   If you're using a (sub)domain to access to your CRCON,  
   ie : your private interface (port 8010) is on `https://crcon.domain.ext/`, it should look like this :  
-    ```json
-    "base_api_url": "http://crcon.domain.ext/",
+    ```json  
+    "base_api_url": "http://crcon.domain.ext/",  
     ```  
 
 3. `base_scoreboard_url` :  
