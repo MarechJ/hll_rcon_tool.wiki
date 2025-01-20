@@ -31,11 +31,12 @@ If you want to enable it, there are 4 mandatory settings you have to configure :
     ```json  
     "base_api_url": "http://123.123.123.123:8010/",  
     ```  
-  If you're using a (sub)domain to access to your CRCON,  
-  ie : your private interface (port 8010) is on `https://crcon.domain.ext/`, it should look like this :  
-    ```json  
-    "base_api_url": "http://crcon.domain.ext/",  
-    ```  
+> [!NOTE]
+> If you're using a (sub)domain to access to your CRCON,  
+> ie : your private interface (port 8010) is on `https://crcon.domain.ext/`, it should look like this :  
+>   ```json  
+>   "base_api_url": "http://crcon.domain.ext/",  
+>   ```  
 
 3. `base_scoreboard_url` :  
   Same as the previous one, but using the public port.  
