@@ -12,7 +12,7 @@
 ***
 
 > [!IMPORTANT]  
-> Make sure you've read and understood the [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements) page before attempting to install CRCON.
+> Make sure you've read and understood the [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements) guide before attempting to install CRCON.
 
 ***
 
