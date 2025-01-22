@@ -3,6 +3,16 @@
 
 ![image](https://github.com/user-attachments/assets/a9345026-7bbf-4258-9010-ac4c0a692b8a)
 
+## Menu
+
+- Presentation
+- Parameters
+- Full template
+
+***
+
+# Presentation
+
 This automod enforces different seeding rules :
 - forbids defined roles
 - forbids defined weapons usage
@@ -430,4 +440,112 @@ Due to the lack of data availability (see [note](https://github.com/MarechJ/hll_
 This is a part of the message that will be sent to the player.  
 ```json
     "violation_message": "You can't enter red zone beyond the middle point\n",
+```
+
+# Full template
+
+```json
+{
+  "enabled": true,
+  "dry_run": false,
+  "discord_webhook_url": null,
+  "whitelist_flags": [
+    "🚨"
+  ],
+  "immune_roles": [],
+  "immune_player_level": 0,
+  "dont_do_anything_below_this_number_of_players": 0,
+  "announcement_enabled": true,
+  "announcement_message": "Seed ! (< 40)\n\nTu ne dois pas aller/détruire les garnies (même à la roquette) en zone rouge au-delà du point central.\n\nYou're not allowed to enter red zone or destroy garrisons (even using a bazooka) beyond the middle zone.\n\n[ RÔLES INTERDITS ]\n{disallowed_roles}\n\n[ ARMES INTERDITES ]\n{disallowed_weapons}\n(straffing runs et precision strikes autorisés).",
+  "number_of_warnings": 1,
+  "warning_interval_seconds": 30,
+  "warning_message": "Seed ! (< 40)\n\n{violation}\n\nAvertissement {received_warnings} de {max_warnings} avant punition.\nProchain contrôle dans\nNext check in\n{next_check_seconds}s.",
+  "number_of_punishments": 5,
+  "min_squad_players_for_punish": 0,
+  "min_server_players_for_punish": 0,
+  "punish_interval_seconds": 60,
+  "punish_message": "\n\nSeed ! (< 40)\n\n{violation}\n\nPunition {received_punishes} de {max_punishes} avant exclusion.\nProchain contrôle dans\nNext check in\n{next_check_seconds}s.\n\n",
+  "kick_after_max_punish": true,
+  "min_squad_players_for_kick": 0,
+  "min_server_players_for_kick": 0,
+  "kick_grace_period_seconds": 60,
+  "kick_message": "Tu as été sorti(e) du serveur car tu ne respectais pas les règles de seed malgré les avertissements et punitions.\n\nYou've been kicked out because you were still trespassing seed rules despite warnings and punishments.",
+  "disallowed_roles": {
+    "min_players": 0,
+    "max_players": 40,
+    "roles": {
+      "sniper": "reco",
+      "crewman": "tank",
+      "spotter": "reco",
+      "tankcommander": "tank"
+    },
+    "violation_message": "Tu ne peux pas jouer\nYou're not allowed to play\n{role}"
+  },
+  "disallowed_weapons": {
+    "min_players": 0,
+    "max_players": 40,
+    "weapons": {
+      "Unknown": "bombing",
+      "BOMBING RUN": "bombing",
+      "HULL DT [IS-1]": "tank (canon/gun)",
+      "45MM M1937 [T70]": "tank (canon/gun)",
+      "COAXIAL DT [T70]": "tank (canon/gun)",
+      "D-5T 85MM [IS-1]": "tank (canon/gun)",
+      "HULL DT [T34/76]": "tank (canon/gun)",
+      "19-K 45MM [BA-10]": "tank (canon/gun)",
+      "COAXIAL DT [IS-1]": "tank (canon/gun)",
+      "COAXIAL DT [BA-10]": "tank (canon/gun)",
+      "QF 75MM [Cromwell]": "tank (canon/gun)",
+      "76MM ZiS-5 [T34/76]": "tank (canon/gun)",
+      "COAXIAL DT [T34/76]": "tank (canon/gun)",
+      "HULL BESA [Cromwell]": "tank (canon/gun)",
+      "155MM HOWITZER [M114]": "artillerie",
+      "COAXIAL BESA [Daimler]": "tank (canon/gun)",
+      "M6 37mm [M8 Greyhound]": "tank (canon/gun)",
+      "QF 2-POUNDER [Daimler]": "tank (canon/gun)",
+      "150MM HOWITZER [sFH 18]": "artillerie",
+      "COAXIAL BESA [Cromwell]": "tank (canon/gun)",
+      "COAXIAL BESA [Tetrarch]": "tank (canon/gun)",
+      "COAXIAL M1919 [Firefly]": "tank (canon/gun)",
+      "QF 17-POUNDER [Firefly]": "tank (canon/gun)",
+      "QF 2-POUNDER [Tetrarch]": "tank (canon/gun)",
+      "HULL M1919 [Stuart M5A1]": "tank (canon/gun)",
+      "37MM CANNON [Stuart M5A1]": "tank (canon/gun)",
+      "COAXIAL M1919 [Stuart M5A1]": "tank (canon/gun)",
+      "HULL M1919 [Sherman M4A3E2]": "tank (canon/gun)",
+      "75MM M3 GUN [Sherman M4A3E2]": "tank (canon/gun)",
+      "COAXIAL M1919 [M8 Greyhound]": "tank (canon/gun)",
+      "122MM HOWITZER [M1938 (M-30)]": "artillerie",
+      "QF 25-POUNDER [QF 25-Pounder]": "artillerie",
+      "20MM KWK 30 [Sd.Kfz.121 Luchs]": "tank (canon/gun)",
+      "COAXIAL M1919 [Sherman M4A3E2]": "tank (canon/gun)",
+      "COAXIAL MG34 [Sd.Kfz.234 Puma]": "tank (canon/gun)",
+      "HULL M1919 [Sherman M4A3(75)W]": "tank (canon/gun)",
+      "HULL MG34 [Sd.Kfz.171 Panther]": "tank (canon/gun)",
+      "HULL MG34 [Sd.Kfz.181 Tiger 1]": "tank (canon/gun)",
+      "50mm KwK 39/1 [Sd.Kfz.234 Puma]": "tank (canon/gun)",
+      "75MM CANNON [Sherman M4A3(75)W]": "tank (canon/gun)",
+      "COAXIAL MG34 [Sd.Kfz.121 Luchs]": "tank (canon/gun)",
+      "HULL M1919 [Sherman M4A3E2(76)]": "tank (canon/gun)",
+      "75MM CANNON [Sd.Kfz.171 Panther]": "tank (canon/gun)",
+      "76MM M1 GUN [Sherman M4A3E2(76)]": "tank (canon/gun)",
+      "HULL MG34 [Sd.Kfz.161 Panzer IV]": "tank (canon/gun)",
+      "COAXIAL M1919 [Sherman M4A3(75)W]": "tank (canon/gun)",
+      "COAXIAL MG34 [Sd.Kfz.171 Panther]": "tank (canon/gun)",
+      "COAXIAL MG34 [Sd.Kfz.181 Tiger 1]": "tank (canon/gun)",
+      "75MM CANNON [Sd.Kfz.161 Panzer IV]": "tank (canon/gun)",
+      "COAXIAL M1919 [Sherman M4A3E2(76)]": "tank (canon/gun)",
+      "88 KWK 36 L/56 [Sd.Kfz.181 Tiger 1]": "tank (canon/gun)",
+      "COAXIAL MG34 [Sd.Kfz.161 Panzer IV]": "tank (canon/gun)"
+    },
+    "violation_message": "Tu ne peux pas utiliser\nYou're not allowed to use\n{weapon}"
+  },
+  "enforce_cap_fight": {
+    "min_players": 0,
+    "max_players": 40,
+    "max_caps": 3,
+    "skip_warning": true,
+    "violation_message": "Tu es entré(e) en zone rouge !\nYou've entered red zone !"
+  }
+}
 ```
