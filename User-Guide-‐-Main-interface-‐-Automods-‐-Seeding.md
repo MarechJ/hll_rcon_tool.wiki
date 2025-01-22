@@ -5,9 +5,9 @@
 
 ## Menu
 
-- Presentation
-- Parameters
-- Full template
+- [Presentation](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding#presentation)
+- [Parameters](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding#parameters-code-view)
+- [Full template](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Automods-%E2%80%90-Seeding#full-template)
 
 ***
 
