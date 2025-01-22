@@ -53,14 +53,14 @@ Chat commmands are in the form below, the `message` is what will be sent to the 
         "!wik"
       ],
       "description": "Displays your last victim's name.\n",
-      "message": "(Message automatique)\n\nYou've just killed by\n{last_victim_name}\n\nusing a\n{last_victim_weapon}"
+      "message": "You've just killed by\n{last_victim_name}\n\nusing a\n{last_victim_weapon}"
     },
     {
       "words": [
         "!wkm"
       ],
       "description": "Displays your last killer name and weapon.\n",
-      "message": "(Message automatique)\n\nYou've just been killed by\n{last_nemesis_name}\n\nusing a\n{last_nemesis_weapon}"
+      "message": "You've just been killed by\n{last_nemesis_name}\n\nusing a\n{last_nemesis_weapon}"
     }
   ],
   "enabled": true,
