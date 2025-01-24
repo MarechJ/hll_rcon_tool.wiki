@@ -64,7 +64,7 @@ Some features (searches in logs, automoderation tools) are pretty CPU hungry and
 
 ### Regarding RAM :  
 
-A CRCON that manages only one game server *can* run on a VPS having only 4GB RAM, but you'll have to disable some features (automods, livestats, etc) to avoid experiencing slowdowns.
+A CRCON that manages only one game server *can* run on a VPS having only 4GB RAM, but you'll have to disable some features (automods, livestats, etc) to avoid experiencing slowdowns.  
 As VPS plans rarely are upgradable, you'll be forced to [migrate](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS) to another (beefier) one if you intend to manage another game server or to use third-party custom CRCON plugins.
 
 ### Regarding storage :  
