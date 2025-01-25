@@ -375,7 +375,7 @@ Default (disabled) :
 ```json
   "level_thresholds": {}
 ```
-Example : Commander must be >= lvl 50, Officer >= 30
+Example : Commander, Reco (spotter) and Reco (sniper) must be >= lvl 50, Officer >= 30
 ```json
   "level_thresholds": {
     "armycommander": {
@@ -387,6 +387,16 @@ Example : Commander must be >= lvl 50, Officer >= 30
       "label": "Officer",
       "min_players": 0,
       "min_level": 30
+    },
+    "spotter": {
+      "label": "Reco (spotter)",
+      "min_players": 0,
+      "min_level": 50
+    },
+    "sniper": {
+      "label": "Reco (sniper)",
+      "min_players": 0,
+      "min_level": 50
     }
   }
 ```
