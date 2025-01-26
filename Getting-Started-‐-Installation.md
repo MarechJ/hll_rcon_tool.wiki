@@ -27,7 +27,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > That's where `git` will download you CRCON installation, under `/root/hll_rcon_tool`.  
 >  
 > All the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
-> IF you install CRCON in another place, you'll to adapt any further instructions.
+> If you install CRCON in another place, you'll to adapt any further instructions.
 
 > [!NOTE]
 > <details>
