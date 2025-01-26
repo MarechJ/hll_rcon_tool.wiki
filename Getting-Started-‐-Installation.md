@@ -26,7 +26,8 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 > Being logged as "root", the current working directory should be `/root`.  
 > That's where `git` will download you CRCON installation, under `/root/hll_rcon_tool`.  
 >  
-> You can choose to install it anywhere you'd prefer, but as it is the default place, all the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
+> You can choose to install it anywhere you'd prefer, but as it is the default place,  
+> all the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
 > That's the reason why changing the default installation folder isn't recommended, as it will force you to adapt any further instruction.  
 
 > [!NOTE]
