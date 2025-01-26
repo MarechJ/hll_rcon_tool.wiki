@@ -28,13 +28,12 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 >  
 > You can choose to install it anywhere you'd prefer, but as it is the default place, all the commands given in the documentation will always use `/root/hll_rcon_tool` as default.  
 > That's the reason why changing the default installation folder isn't recommended, as it will force you to adapt any further instruction.  
->   
-> ---
->  
+
+> [!NOTE]
 > <details>
 >   <summary>🟠 Using Ubuntu ? Don't have "root" ? Click me !</summary>
->  
->   Some Ubuntu Linux distributions disable the "root" user and `/root` folder by default.  
+> 
+>   Some Ubuntu Linux distributions disable the "root" user (and `/root` folder) by default.  
 >   In these, your default user is "ubuntu", using `/home/ubuntu` as default folder.  
 >   Your CRCON folder will then be `/home/ubuntu/hll_rcon_tool`  
 >  
@@ -44,7 +43,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 >   <table><tbody><tr><th>As "root"</th><th>As "ubuntu"</th></tr>
 >   <tr><td><pre>docker compose up -d --remove-orphans</pre></td><td><pre>sudo docker compose up -d --remove-orphans</pre></td></tr></tbody></table>
 > 
->   See [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
+>   Follow [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 > </details>
 
 1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
