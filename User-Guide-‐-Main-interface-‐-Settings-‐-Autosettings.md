@@ -117,7 +117,7 @@ ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon
 }
 ```
 
-We usually find here the main [General settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) parameters values that should be applied at all time :
+To avoid logical flaws, you'd be advised to set the `always_apply_defaults` on `true` and put in here the main [General settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) parameters values that should be applied at all time :
 - [Auto balance enabled](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled)
 - [Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick)
 - [Team Switch Cooldown](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#team-switch-cooldown)
