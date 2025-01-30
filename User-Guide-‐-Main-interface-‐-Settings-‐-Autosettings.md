@@ -335,7 +335,7 @@ So you either can :
 
 ```json
 {
-  "always_apply_defaults": false,
+  "always_apply_defaults": true,
   "can_invoke_multiple_rules": false,
   "defaults": {
     "set_queue_length": {
