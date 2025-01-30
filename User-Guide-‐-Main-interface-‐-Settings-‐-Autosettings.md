@@ -326,7 +326,7 @@ As you're trying to seed your server up to 40 players :
 - you want a broadcast message to remind the server is in seed time.
 
 So you either can : 
-- **(method 1)** set 2 rulesets : 
+- **(method 1)** (prefered) set 2 rulesets : 
   - one for 0-39 players ingame ;
   - another one for 40-100 players ingame.
 - **(method 2)** set defaults to the "seeded" conditions and one ruleset that will prevail the defaults if there is less than 40 players ingame.
