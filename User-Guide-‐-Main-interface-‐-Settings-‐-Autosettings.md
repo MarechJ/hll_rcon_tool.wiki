@@ -69,14 +69,12 @@ Now we'll see how to configure the different parts.
 ## always_apply_defaults
 
 > `true` :  
-> Rules > Defaults  
 > Defaults commands and parameters values will be applied BEFORE rules evaluation.  
 > Any parameter defined within a rule will prevail over what have been set in Defaults.  
 
 > `false` :  
-> Defaults > Rules  
-> Defaults commands and parameters values will be applied AFTER rules evaluation.  
-> Any parameter defined within a rule will be overwritten by what have been set in Defaults.  
+> Defaults commands and parameters values will only be applied
+> AFTER rules evaluation and if no rule can be applied.  
 
 Have a look at the [Flow chart](#flow-chart) below.
 
