@@ -121,6 +121,9 @@ To avoid logical flaws, you'd be advised to :
 - set the `always_apply_defaults` on `true`  
 - only put in here the main [General settings](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General) parameters values that should be applied at all times, whatever the conditions.
 
+If you intend to use any of these parameters in your rules,  
+get it out of the defaults and give it a value in each of your rules.
+
 For example :  
 - [Auto balance enabled](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled)
 - [Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick)
