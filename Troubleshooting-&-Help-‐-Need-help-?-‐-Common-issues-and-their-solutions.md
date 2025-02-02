@@ -24,7 +24,7 @@
 
 - [I can't update CRCON : I get an error when I enter the `git checkout` command](#-i-cant-update-crcon--i-get-an-error-when-i-enter-the-git-checkout-command)
 - [I've updated CRCON following the official procedure, but its version remains the same](#-ive-updated-crcon-following-the-official-procedure-but-its-version-remains-the-same)
-- [I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start](#-ive-changed-hll_db_password-in-the-env-file-now-crcon-doesnt-start)
+- [I've changed `HLL_DB_PASSWORD=` in the `.env` file, now CRCON doesn't start](#-ive-changed-hll_db_password-in-the-env-file-now-crcon-doesnt-start) (maintenance is unhealthy)
 - [I've changed `RCONWEB_API_SECRET=` in the `.env` file, now I can't log into CRCON anymore](#-ive-changed-rconweb_api_secret-in-the-env-file-now-i-cant-log-into-crcon-anymore)
 
 #### Using
