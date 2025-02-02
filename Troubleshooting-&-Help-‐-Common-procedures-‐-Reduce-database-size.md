@@ -5,7 +5,7 @@ Every log line the game server has ever sent to CRCON is definitely stored in th
 
 That could represent hundreds of thousands lines if you're using CRCON since some time.  
 
-A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day. That's 14.6 millions lines a year.
+A "normal" 100 slots game server that runs with 95+ players during ~12 hours a day generates about 40,000 lines of logs each day. That's 14.6 millions lines per year.
 
 These lines are "text only", thus they don't individually weight much, but as they are numerous,  
 your database size may have grown up to dozens of GBs after some monthes.
