@@ -75,6 +75,14 @@ Now we'll see how to configure the different parts.
 > Defaults commands and parameters values will only be applied
 > AFTER rules evaluation and if no rule can be applied.  
 
+> [!TIP]  
+> As an autosettings set can get pretty large, with multiple rules and conditions,  
+> you may face logical flaws when using the same values in `defaults` and in rules.  
+> To avoid this :  
+> - Set `always_apply_defaults`to `true`  
+> - Only set in `defaults` the **static** parameters values (those which won't change in any rule)  
+> - Set the **changing** parameters values **in each rule**
+
 Have a look at the [Flow chart](#flow-chart) below.
 
 ## can_invoke_multiple_rules
