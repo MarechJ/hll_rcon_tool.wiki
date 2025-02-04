@@ -14,7 +14,7 @@
   - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
   - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
-  - [Using a maps rotation in seed, a votemap when seeded](#using-a-maps-rotation-in-seed-a-votemap-when-seeded)
+  - [Using a map rotation in seed, a votemap when seeded](#using-a-map-rotation-in-seed-a-votemap-when-seeded)
 - [Flow chart](#flow-chart)
 
 ***
@@ -597,7 +597,7 @@ So, that would give something like :
 }
 ```
 
-### Using a maps rotation in seed, a votemap when seeded
+### Using a map rotation in seed, a votemap when seeded
 
 #### Modifying user settings
 
@@ -642,6 +642,8 @@ You have to set them in "commands" parts, like this :
 You can have different whitelists according to different rules conditions, exactly as map rotations.
 
 #### Complete template
+
+Enables votemap if players number is >= 40, sets a map rotation otherwise.
 
 ```json
 {
