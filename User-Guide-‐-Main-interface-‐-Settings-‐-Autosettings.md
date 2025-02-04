@@ -14,7 +14,6 @@
   - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
   - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
-  - [Votemap whitelist](#votemap-whitelist)
   - Using a maps rotation in seed, a votemap when seeded
 - [Flow chart](#flow-chart)
 
@@ -598,25 +597,9 @@ So, that would give something like :
 }
 ```
 
-### Votemap whitelist
+### Using a maps rotation in seed, a votemap when seeded
 
-> [!NOTE]  
-> Make sure the [Votemap feature](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap) feature is enabled and configured.  
-
-Defining a whitelists in autosettings is similar as map rotation lists :  
-You have to set them in "commands" parts, like this :
-```json
-"set_votemap_whitelist": {
-  "map_names": [
-    "carentan_warfare",
-    "stmariedumont_warfare",
-    "stmereeglise_warfare"
-  ]
-}
-```
-You can have different whitelists according to different rules conditions, exactly as map rotations.
-
-### Modifying user settings
+#### Modifying user settings
 
 **For the `user_config`** endpoints and **only** those settings (for example `set_auto_mod_seeding_config`), you can provide **partial** values, so only the provided values will change.  
 All other commands require you to pass every required parameter.
@@ -640,7 +623,25 @@ For example : you can pass just the `enabled` parameter, so you don't have to du
   ]
 ```
 
-### Using a maps rotation in seed, a votemap when seeded
+#### Votemap whitelist
+
+> [!NOTE]  
+> Make sure the [Votemap feature](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Maps-%E2%80%90-Votemap) feature is enabled and configured.  
+
+Defining a whitelists in autosettings is similar as map rotation lists :  
+You have to set them in "commands" parts, like this :
+```json
+"set_votemap_whitelist": {
+  "map_names": [
+    "carentan_warfare",
+    "stmariedumont_warfare",
+    "stmereeglise_warfare"
+  ]
+}
+```
+You can have different whitelists according to different rules conditions, exactly as map rotations.
+
+#### Complete template
 
 ```json
 {
