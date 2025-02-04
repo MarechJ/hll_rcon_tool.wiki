@@ -22,7 +22,7 @@
 
 ## What it is and what it is for
 
-Autosettings contains a set of parameters and commands that will be automatically applied when defined conditions are met.
+Autosettings contains a set of parameters and `commands` that will be automatically applied when defined `conditions` are met.
 
 You can control almost every feature of CRCON through autosettings.  
 Any `auto_settings_capable` command on the `api/get_api_documentation` endpoint can be used.
@@ -101,16 +101,15 @@ Allows multiple rules to be applied when their conditions are met.
 
 Here you can define the default settings that will be applied on your game server.
 
-To define a command, you have to put its corresponding API command name and its mandatory arguments in the "defaults" branch.  
+To define a command, you have to put its corresponding API command name and its mandatory arguments in the `defaults` branch.  
 You'll find the complete list of available endpoints here : `http://(your VPS IP):8010/api/get_api_documentation`  
-Remember you only can use the endpoints that are `auto_settings_capable`
+Remember : you only can use the endpoints that are `auto_settings_capable`
 
 ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#queue-length) of 6 : 
 ```json
 {
   "always_apply_defaults": true,
   "can_invoke_multiple_rules": true,
-
   "defaults": {
 
     "set_queue_length": {
@@ -118,7 +117,6 @@ ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon
     } 
 
   },
-
   "rules": []
 }
 ```
@@ -142,12 +140,11 @@ For example :
 - [Vote kick threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#votekick-thresholds)
 - [Auto Votekick](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#auto-votekick)
 
-Here is an usual set of "defaults" commands : 
+Here is an usual set of `defaults` commands : 
 ```json
 {
   "always_apply_defaults": true,
   "can_invoke_multiple_rules": true,
-
   "defaults": {
 
     "set_autobalance_enabled": {
@@ -182,15 +179,15 @@ Here is an usual set of "defaults" commands :
 
 ## rules
 
-Now we've set the "defaults" parameters, it's time to unleash the real power of autosettings !
+Now we've set the `defaults` parameters, it's time to unleash the real power of autosettings !
 
-A "rule" is a set of "commands" that will be applied when defined "conditions" are met.
+A "rule" is a set of `commands` that will be applied when defined `conditions` are met.
 
 ### Conditions
 
 Different conditions are available : 
-- `player_count` : the number of connected players, expressed from a "min" and a "max".  
-  You can invert the condition using the "not" parameter.
+- `player_count` : the number of connected players, expressed from a `min` and a `max`.  
+  You can invert the condition using the `not` parameter.
   ```json
           "player_count": {
             "min": 0,
@@ -198,8 +195,8 @@ Different conditions are available :
             "not": false
           }
   ```
-- `online_mods` : the number of moderators logged in a CRCON session, expressed from a "min" and a "max".  
-  You can invert the condition using the "not" parameter.
+- `online_mods` : the number of moderators logged in a CRCON session, expressed from a `min` and a `max`.  
+  You can invert the condition using the `not` parameter.
   ```json
           "online_mods": {
             "min": 0,
@@ -207,8 +204,8 @@ Different conditions are available :
             "not": false
           }
   ```
-- `ingame_mods` : the number of moderators connected on server, expressed from a "min" and a "max".  
-  You can invert the condition using the "not" parameter.
+- `ingame_mods` : the number of moderators connected on server, expressed from a `min` and a `max`.  
+  You can invert the condition using the `not` parameter.
   ```json
           "ingame_mods": {
             "min": 0,
@@ -217,7 +214,7 @@ Different conditions are available :
           }
   ```
 - `current_map` : a list of maps in which we'll search for the current one.  
-  You can invert the condition using the "not" parameter.
+  You can invert the condition using the `not` parameter.
   ```json
           "current_map": {
             "maps": [
@@ -227,8 +224,8 @@ Different conditions are available :
             "not": false
           }
   ```  
-- `time_of_day` : a time period, expressed from a "min" and a "max" hour.
-  You can invert the condition using the "not" parameter.
+- `time_of_day` : a time period, expressed from a `min` and a `max` hour.
+  You can invert the condition using the `not` parameter.
   ```json
           "time_of_day": {
             "min": "00:00",
@@ -241,7 +238,7 @@ Different conditions are available :
 
 #### Using the `not` parameter
 
-Each condition can be inverted with the special parameter `"not": true`.  
+Each condition can be inverted with the special parameter `"not": true`  
 The main use of it is for the `time_of_day` condition.
 
 For example :  
@@ -269,7 +266,7 @@ We define the "other part" of the day (5am to 10pm), then invert it, making it "
 
 ### Syntax
 
-To define a ruleset, you have to put its corresponding commands and conditions in the "rules" branch.
+To define a ruleset, you have to put its corresponding `commands` and `conditions` in the `rules` branch.
 
 ie :  
 You want to set your "Idle autokick" time to 0 when there is less than 40 players connected.
@@ -283,20 +280,16 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
     { <-- open a ruleset
 
       "commands": { <-- open a commands set
-
         "set_idle_autokick_time": {
           "minutes": 0
         }
-
       }, <-- close the commands set
 
       "conditions": { <-- open a conditions set
-
         "player_count": {
           "max": 39,
           "min": 0
         }
-
       } <-- close the conditions set
 
     } <-- close the ruleset
