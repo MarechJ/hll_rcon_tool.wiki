@@ -15,6 +15,7 @@
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
   - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
   - [Votemap whitelist](#votemap-whitelist)
+  - Using a maps rotation in seed, a votemap when seeded
 - [Flow chart](#flow-chart)
 
 ***
@@ -614,6 +615,62 @@ You have to set them in "commands" parts, like this :
 }
 ```
 You can have different whitelists according to different rules conditions, exactly as map rotations.
+
+### Using a maps rotation in seed, a votemap when seeded
+
+```json
+{
+  "always_apply_defaults": true,
+  "can_invoke_multiple_rules": true,
+
+  "defaults": {},
+
+  "rules": [
+
+    {
+      "commands": {
+        "set_votemap_config": {
+          "enabled": false
+        },
+        "set_maprotation": {
+          "map_names": [
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "carentan_warfare"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 40,
+          "min": 0
+        }
+      }
+    },
+    {
+      "commands": {
+        "set_votemap_config": {
+          "enabled": true
+        },
+        "set_votemap_whitelist": {
+          "map_names": [
+            "elalamein_warfare",
+            "foy_warfare",
+            "kursk_warfare"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 41
+        }
+      }
+    }
+
+  ]
+}
+```
 
 ### Modifying user settings
 
