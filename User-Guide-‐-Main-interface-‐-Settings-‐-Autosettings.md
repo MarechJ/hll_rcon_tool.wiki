@@ -224,7 +224,7 @@ Different conditions are available :
             "not": false
           }
   ```  
-- `time_of_day` : a time period, expressed from a `min` and a `max` hour.
+- `time_of_day` : a time period, expressed from a `min` and a `max` hour.  
   You can invert the condition using the `not` parameter.
   ```json
           "time_of_day": {
