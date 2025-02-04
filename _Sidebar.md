@@ -100,7 +100,7 @@
   * [Games](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Stats-%E2%80%90-Games)
 </details>
 
-### 🧑‍🤝‍🧑 Public interface
+### 🧑‍🤝‍🧑 Public (stats) interface
 
 (TODO)
 
