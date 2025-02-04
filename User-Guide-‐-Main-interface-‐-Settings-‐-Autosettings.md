@@ -669,7 +669,7 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
       },
       "conditions": {
         "player_count": {
-          "max": 40,
+          "max": 39,
           "min": 0
         }
       }
@@ -690,7 +690,7 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
       "conditions": {
         "player_count": {
           "max": 100,
-          "min": 41
+          "min": 40
         }
       }
     }
