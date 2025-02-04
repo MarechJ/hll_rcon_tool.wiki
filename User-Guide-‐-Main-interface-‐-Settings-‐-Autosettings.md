@@ -14,7 +14,7 @@
   - [Map rotation based on the number of players (seed)](#map-rotation-based-on-the-number-of-players-seed)
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
   - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
-  - Using a maps rotation in seed, a votemap when seeded
+  - [Using a maps rotation in seed, a votemap when seeded](#using-a-maps-rotation-in-seed-a-votemap-when-seeded)
 - [Flow chart](#flow-chart)
 
 ***
