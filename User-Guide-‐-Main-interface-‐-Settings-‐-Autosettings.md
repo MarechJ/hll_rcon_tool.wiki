@@ -487,6 +487,7 @@ You'd like to have a different map set during night hours
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": false,
   "defaults": {
+
     "set_maprotation": {
       "map_names": [
         "elalamein_warfare",
@@ -494,13 +495,18 @@ You'd like to have a different map set during night hours
         "kursk_warfare"
       ]
     },
+
     "set_broadcast": {
       "message": "Day time map rotation"
     }
+
   },
+
   "rules": [
+
     {
       "commands": {
+
         "set_maprotation": {
           "map_names": [
             "stmariedumont_warfare",
@@ -508,10 +514,13 @@ You'd like to have a different map set during night hours
             "carentan_warfare"
           ]
         },
+
         "set_broadcast": {
           "message": "Night time map rotation"
         }
+
       },
+
       "conditions": {
         "time_of_day": {
           "min": "5:00",
@@ -520,7 +529,9 @@ You'd like to have a different map set during night hours
           "not": true
         }
       }
+
     }
+
   ]
 }
 ```
@@ -536,6 +547,7 @@ So, that would give something like :
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": true,
   "defaults": {
+
     "set_maprotation": {
       "map_names": [
         "stmariedumont_warfare",
@@ -546,8 +558,11 @@ So, that would give something like :
         "kursk_warfare"
       ]
     }
+
   },
+
   "rules": [
+
     {
       "commands": {
         "set_maprotation": {
@@ -557,21 +572,29 @@ So, that would give something like :
             "carentan_warfare"
           ]
         },
+
         "set_broadcast": {
           "message": "Night time map rotation"
         }
+
       },
       "conditions": {
+
         "time_of_day": {
           "min": "5:00",
           "max": "22:00",
           "timezone": "UTC",
           "not": true
         }
+
       }
+
     },
+
     {
+
       "commands": {
+
         "set_maprotation": {
           "map_names": [
             "mortain_skirmish_day",
@@ -581,17 +604,24 @@ So, that would give something like :
             "SMDM_S_1944_Rain_P_Skirmish"
           ]
         },
+
         "set_broadcast": {
           "message": "Less than 40 players ingame - Only skirmish maps"
         }
+
       },
+
       "conditions": {
+
         "player_count": {
           "max": 39,
           "min": 0
         }
+
       }
+
     }
+
   ]
 }
 ```
@@ -606,19 +636,24 @@ All other commands require you to pass every required parameter.
 For example : you can pass just the `enabled` parameter, so you don't have to duplicate all of your other settings :
 ```json
   "rules": [
+
     {
+
       "commands": {
         "set_votemap_config": {
           "enabled": true
         }
       },
+
       "conditions": {
         "player_count": {
           "max": 39,
           "min": 0
         }
       }
+
     }
+
   ]
 ```
 
@@ -630,13 +665,13 @@ For example : you can pass just the `enabled` parameter, so you don't have to du
 Defining a whitelists in autosettings is similar as map rotation lists :  
 You have to set them in "commands" parts, like this :
 ```json
-"set_votemap_whitelist": {
-  "map_names": [
-    "carentan_warfare",
-    "stmariedumont_warfare",
-    "stmereeglise_warfare"
-  ]
-}
+        "set_votemap_whitelist": {
+          "map_names": [
+            "carentan_warfare",
+            "stmariedumont_warfare",
+            "stmereeglise_warfare"
+          ]
+        }
 ```
 You can have different whitelists according to different rules conditions, exactly as map rotations.
 
@@ -652,12 +687,14 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
   "defaults": {},
 
   "rules": [
-
     {
+
       "commands": {
+
         "set_votemap_config": {
           "enabled": false
         },
+
         "set_maprotation": {
           "map_names": [
             "stmariedumont_warfare",
@@ -665,19 +702,24 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
             "carentan_warfare"
           ]
         }
+
       },
       "conditions": {
+
         "player_count": {
           "max": 39,
           "min": 0
         }
+
       }
     },
     {
       "commands": {
+
         "set_votemap_config": {
           "enabled": true
         },
+
         "set_votemap_whitelist": {
           "map_names": [
             "elalamein_warfare",
@@ -685,12 +727,15 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
             "kursk_warfare"
           ]
         }
+
       },
       "conditions": {
+
         "player_count": {
           "max": 100,
           "min": 40
         }
+
       }
     }
 
