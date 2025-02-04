@@ -615,7 +615,7 @@ For example : you can pass just the `enabled` parameter, so you don't have to du
       },
       "conditions": {
         "player_count": {
-          "max": 30,
+          "max": 39,
           "min": 0
         }
       }
