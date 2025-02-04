@@ -6,7 +6,6 @@
 - [What it is and what it is for](#what-it-is-and-what-it-is-for)
 - [defaults](#defaults)
 - [rules](#rules)
-  - [commands](#commands)
   - [Conditions](#conditions)
     - [Using the 'not' parameter](#using-the-not-parameter)
   - [Syntax](#syntax)
