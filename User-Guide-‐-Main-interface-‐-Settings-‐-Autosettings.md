@@ -601,7 +601,7 @@ So, that would give something like :
 
 #### Modifying user settings
 
-**For the `user_config`** endpoints and **only** those settings (for example `set_auto_mod_seeding_config`), you can provide **partial** values, so only the provided values will change.  
+**For the `user_config`** endpoints and **only** those settings (for example `set_votemap_config`), you can provide **partial** values, so only the provided values will change.  
 All other commands require you to pass every required parameter.
 
 For example : you can pass just the `enabled` parameter, so you don't have to duplicate all of your other settings :
@@ -609,7 +609,7 @@ For example : you can pass just the `enabled` parameter, so you don't have to du
   "rules": [
     {
       "commands": {
-        "set_auto_mod_seeding_config": {
+        "set_votemap_config": {
           "enabled": true
         }
       },
