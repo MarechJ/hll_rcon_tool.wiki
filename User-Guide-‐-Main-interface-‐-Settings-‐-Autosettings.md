@@ -112,7 +112,6 @@ ie : if you want to set a [Max queue length](https://github.com/MarechJ/hll_rcon
   },
 
   "rules": []
-
 }
 ```
 
@@ -146,38 +145,30 @@ Here is an usual set of "defaults" commands :
     "set_autobalance_enabled": {
       "value": true
     },
-
     "set_autobalance_threshold": {
       "max_diff": 2
     }
-
     "set_max_ping_autokick": {
       "max_ms": 300
     },
-
     "set_queue_length": {
       "value": 6
     },
-
     "set_vip_slots_num": {
       "value": 1
     },
-
     "set_profanities": {
       "profanities": [
         "f-word",
         "n-word"
       ]
     },
-
     "set_map_shuffle_enabled": {
       "enabled": false
     },
 
   },
-
   "rules": []
-
 }
 ```
 
@@ -279,10 +270,10 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": true,
   "defaults": {},
-
-  "rules": [
+  "rules": [ <-- open rules list
 
     { <-- open a ruleset
+
       "commands": { <-- open a commands set
 
         "set_idle_autokick_time": {
@@ -290,6 +281,7 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
         }
 
       }, <-- close the commands set
+
       "conditions": { <-- open a conditions set
 
         "player_count": {
@@ -298,10 +290,10 @@ You want to set your "Idle autokick" time to 0 when there is less than 40 player
         }
 
       } <-- close the conditions set
+
     } <-- close the ruleset
 
-  ],
-
+  ], <-- close rules list
 }
 ```
 (delete the red comments if you intend to use this as a template)
@@ -487,7 +479,6 @@ You'd like to have a different map set during night hours
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": false,
   "defaults": {
-
     "set_maprotation": {
       "map_names": [
         "elalamein_warfare",
@@ -495,18 +486,13 @@ You'd like to have a different map set during night hours
         "kursk_warfare"
       ]
     },
-
     "set_broadcast": {
       "message": "Day time map rotation"
     }
-
   },
-
   "rules": [
-
     {
       "commands": {
-
         "set_maprotation": {
           "map_names": [
             "stmariedumont_warfare",
@@ -514,13 +500,10 @@ You'd like to have a different map set during night hours
             "carentan_warfare"
           ]
         },
-
         "set_broadcast": {
           "message": "Night time map rotation"
         }
-
       },
-
       "conditions": {
         "time_of_day": {
           "min": "5:00",
@@ -529,9 +512,7 @@ You'd like to have a different map set during night hours
           "not": true
         }
       }
-
     }
-
   ]
 }
 ```
@@ -547,7 +528,6 @@ So, that would give something like :
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": true,
   "defaults": {
-
     "set_maprotation": {
       "map_names": [
         "stmariedumont_warfare",
@@ -558,11 +538,8 @@ So, that would give something like :
         "kursk_warfare"
       ]
     }
-
   },
-
   "rules": [
-
     {
       "commands": {
         "set_maprotation": {
@@ -572,29 +549,21 @@ So, that would give something like :
             "carentan_warfare"
           ]
         },
-
         "set_broadcast": {
           "message": "Night time map rotation"
         }
-
       },
       "conditions": {
-
         "time_of_day": {
           "min": "5:00",
           "max": "22:00",
           "timezone": "UTC",
           "not": true
         }
-
       }
-
     },
-
     {
-
       "commands": {
-
         "set_maprotation": {
           "map_names": [
             "mortain_skirmish_day",
@@ -604,24 +573,17 @@ So, that would give something like :
             "SMDM_S_1944_Rain_P_Skirmish"
           ]
         },
-
         "set_broadcast": {
           "message": "Less than 40 players ingame - Only skirmish maps"
         }
-
       },
-
       "conditions": {
-
         "player_count": {
           "max": 39,
           "min": 0
         }
-
       }
-
     }
-
   ]
 }
 ```
@@ -636,24 +598,19 @@ All other commands require you to pass every required parameter.
 For example : you can pass just the `enabled` parameter, so you don't have to duplicate all of your other settings :
 ```json
   "rules": [
-
     {
-
       "commands": {
         "set_votemap_config": {
           "enabled": true
         }
       },
-
       "conditions": {
         "player_count": {
           "max": 39,
           "min": 0
         }
       }
-
     }
-
   ]
 ```
 
@@ -683,18 +640,13 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
 {
   "always_apply_defaults": true,
   "can_invoke_multiple_rules": true,
-
   "defaults": {},
-
   "rules": [
     {
-
       "commands": {
-
         "set_votemap_config": {
           "enabled": false
         },
-
         "set_maprotation": {
           "map_names": [
             "stmariedumont_warfare",
@@ -702,24 +654,19 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
             "carentan_warfare"
           ]
         }
-
       },
       "conditions": {
-
         "player_count": {
           "max": 39,
           "min": 0
         }
-
       }
     },
     {
       "commands": {
-
         "set_votemap_config": {
           "enabled": true
         },
-
         "set_votemap_whitelist": {
           "map_names": [
             "elalamein_warfare",
@@ -727,18 +674,14 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
             "kursk_warfare"
           ]
         }
-
       },
       "conditions": {
-
         "player_count": {
           "max": 100,
           "min": 40
         }
-
       }
     }
-
   ]
 }
 ```
