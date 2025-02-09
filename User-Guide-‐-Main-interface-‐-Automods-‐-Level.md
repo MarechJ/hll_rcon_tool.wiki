@@ -233,7 +233,7 @@ Default :
 ## Kick
 
 > [!Note]  
-> If you have set `number_of_punishments` to `-1`, it will never reach that step.
+> If you have set `number_of_punishments` to `0` or `-1`, it will never reach that step.
 
 ## "kick_after_max_punish"
 Set to `false` if you don't want to kick players after they reached `number_of_punishments`.  
