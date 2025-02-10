@@ -83,7 +83,7 @@ So :
 
 ## Software requirements
 
-You can install CRCON on any operating system/architecture that is able to run [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/) plugin.  
+You can install CRCON on any operating system/architecture that is able to run [Docker engine](https://docs.docker.com/engine/) and Docker [Compose](https://docs.docker.com/compose/install/linux/#install-using-the-repository) plugin.  
 
 Unless you have a really good reason not to do so, **you should use Linux**.  
 This will ensure better tech support when you'll search for help on Google,  
