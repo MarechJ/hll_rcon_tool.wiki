@@ -48,11 +48,11 @@ Sum it up : renting a low-end VPS will be cheaper* ;
 | Game servers<br />to manage | CPU (threads) | RAM (GB) | Storage (GB) |
 | --- | --- | --- | --- |
 | 1 | min : 2<br />**reco : 4** | min : 6<br />**reco : 8** | min : 50 |
-| 2 | min : 4<br />**reco : 6** | min : 8<br />**reco : 10** | min : 90 |
-| 3 | min : 6<br />**reco : 8** | min : 12<br />**reco : 14** | min : 130 |
+| 2 | min : 4<br />**reco : 6** | min : 8<br />**reco : 12** | min : 90 |
+| 3 | min : 6<br />**reco : 8** | min : 12<br />**reco : 16** | min : 130 |
 | 4 | min : 8<br />**reco : 10** | min : 16<br />**reco : 20** | min : 170 |
 | 5 | min : 10<br />**reco : 12** | min : 20<br />**reco : 24** | min : 210 |
-| +1 | +2 | +3 | +40 |
+| +1 | +2 | +4 | +40 |
 
 These values are a bit on the high side : "Better safe than sorry" ;)
 
