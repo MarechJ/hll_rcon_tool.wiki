@@ -278,8 +278,6 @@ As you can't use any existing "superuser" account anymore, you won't be able to 
 
 You lost your only "superuser" account's password ?  
 The only person who has "superuser" status is missing ?
-- Method 1 -> Get "superuser" status
-- Method 2 -> Create a new "superuser" account.
 
 - Method 1 : get "superuser" status  
   This command will enable "Superuser" status on any existing "normal" CRCON account,  
