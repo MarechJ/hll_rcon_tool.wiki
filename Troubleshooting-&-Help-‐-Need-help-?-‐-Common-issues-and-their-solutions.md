@@ -29,8 +29,8 @@
 
 #### Using
 
-- [I have lost/don't have access to the admin panel](#i-have-lostdont-have-access-to-the-admin-panel)
-- [My Discord webhooks don't work (anymore)](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#-my-discord-webhooks-dont-work-anymore)
+- [I have lost/don't have access to the admin panel](#-i-have-lostdont-have-access-to-the-admin-panel)
+- [My Discord webhooks don't work (anymore)](#-my-discord-webhooks-dont-work-anymore)
 
 #### Tweaking
 
