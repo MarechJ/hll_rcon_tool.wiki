@@ -281,19 +281,16 @@ The only person who has "superuser" status is missing ?
 - Method 1 -> Get "superuser" status
 - Method 2 -> Create a new "superuser" account.
 
-#### Method 1 : get "superuser" status
-
+- Method 1 : get "superuser" status  
   This command will enable "Superuser" status on any existing "normal" CRCON account,  
-  this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
-
+  this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
   (Change `yourusername` to an existing `username` account in the following command)  
     ```shell  
     cd /root/hll_rcon_tool  
     docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"  
     ```
 
-#### Method 2 : create a new "superuser" account
-
+- Method 2 : create a new "superuser" account  
   These commands will allow to create a new "superuser"  
     ```shell  
     cd /root/hll_rcon_tool  
