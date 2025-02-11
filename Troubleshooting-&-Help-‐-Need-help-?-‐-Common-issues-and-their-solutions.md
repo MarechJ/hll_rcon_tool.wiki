@@ -276,10 +276,9 @@ As you can't use any existing "superuser" account anymore, you won't be able to 
 
 ### 🆘 *I have lost/don't have access to the admin panel*
 
-You lost your only "superuser" account's password ?  
 The only person who has "superuser" status is missing ?
 
-- Method 1 : get "superuser" status  
+- Give "superuser" status to an existing user  
   This command will enable "Superuser" status on any existing "normal" CRCON account,  
   this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
   (Change `yourusername` to an existing user name account)  
@@ -288,12 +287,20 @@ The only person who has "superuser" status is missing ?
     docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"  
     ```
 
-- Method 2 : create a new "superuser" account  
+You have lost your only "superuser" account's password ?  
+
+- Method 1 : create a new "superuser" account  
   These commands will allow to create a new "superuser"  
   You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).  
     ```shell  
     cd /root/hll_rcon_tool  
     docker compose exec -it backend_1 python3 rconweb/manage.py createsuperuser  
+    ```  
+- Method 2 : change your "superuser" account's password  
+  You'll get a prompt (2 times) to define a new password for `username`.  
+    ```shell  
+    cd /root/hll_rcon_tool  
+    docker compose exec -it backend_1 python3 rconweb/manage.py changepassword username  
     ```  
 
 ***
