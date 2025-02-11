@@ -279,7 +279,7 @@ As you can't use any existing "superuser" account anymore, you won't be able to 
 The only person who has "superuser" status is missing ?
 
 - Give "superuser" status to an existing user  
-  This command will enable "Superuser" status on any existing "normal" CRCON account,  
+  This command will enable "superuser" status on any existing "normal" CRCON account,  
   this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
   (Change `yourusername` to an existing user name account)  
     ```shell  
@@ -290,7 +290,6 @@ The only person who has "superuser" status is missing ?
 You have lost your only "superuser" account's password ?  
 
 - Method 1 : create a new "superuser" account  
-  These commands will allow to create a new "superuser"  
   You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).  
     ```shell  
     cd /root/hll_rcon_tool  
