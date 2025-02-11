@@ -297,10 +297,11 @@ You have lost your only "superuser" account's password ?
     docker compose exec -it backend_1 python3 rconweb/manage.py createsuperuser  
     ```  
 - Method 2 : change your "superuser" account's password  
-  You'll get a prompt (2 times) to define a new password for `username`.  
+  You'll get a prompt (2 times) to define a new password.  
+  (Change `yourusername` to an existing "superuser" name account)  
     ```shell  
     cd /root/hll_rcon_tool  
-    docker compose exec -it backend_1 python3 rconweb/manage.py changepassword username  
+    docker compose exec -it backend_1 python3 rconweb/manage.py changepassword yourusername  
     ```  
 
 ***
