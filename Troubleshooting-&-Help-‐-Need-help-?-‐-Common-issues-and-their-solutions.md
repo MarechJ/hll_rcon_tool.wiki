@@ -30,6 +30,7 @@
 #### Using
 
 - [I have lost/don't have access to the admin panel](#-i-have-lostdont-have-access-to-the-admin-panel)
+- I have forgotten my password
 - [My Discord webhooks don't work (anymore)](#-my-discord-webhooks-dont-work-anymore)
 
 #### Tweaking
@@ -278,44 +279,28 @@ As you can't use any existing "superuser" account anymore, you won't be able to 
 You lost your only "superuser" account's password ?  
 The only person who has "superuser" status is missing ?
 
--> You can get "superuser" status or create a new "superuser" account.
+Method 1 -> Get "superuser" status
+Method 2 -> Create a new "superuser" account.
 
-#### Get "superuser" status
-This command will enable "Superuser" status on any existing "normal" CRCON account,  
-this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
+#### Method 1 : get "superuser" status
 
-(Change `yourusername` to an existing `username` account in the following command)
-```shell
-cd /root/hll_rcon_tool
-docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
-```
+  This command will enable "Superuser" status on any existing "normal" CRCON account,  
+  this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
 
-#### Create a new "superuser" account
-These commands will allow to create a new "superuser"
-
-1. Get the backend container instance name  
+  (Change `yourusername` to an existing `username` account in the following command)
     ```shell
     cd /root/hll_rcon_tool
-    docker ps
-    ```  
-    -> you'll usually find this : `hll_rcon_tool-backend_1-1`  
+    docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
+    ```
 
-2. Enter backend container bash  
-    (adapt the command if your container has another name)  
-    ```shell
-    docker exec -it hll_rcon_tool-backend_1-1 bash
-    ```  
+#### Method 2 : create a new "superuser" account
 
-3. Create a new "superuser"  
+  These commands will allow to create a new "superuser"  
     ```shell
-    python rconweb/manage.py createsuperuser
-    ```  
+    cd /root/hll_rcon_tool
+    docker compose exec -it backend_1 python3 rconweb/manage.py createsuperuser
+    ```
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
-
-4. Exit backend container bash
-   ```shell
-   exit
-   ```
 
 ***
 
