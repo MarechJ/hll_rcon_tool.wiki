@@ -278,9 +278,8 @@ As you can't use any existing "superuser" account anymore, you won't be able to 
 
 You lost your only "superuser" account's password ?  
 The only person who has "superuser" status is missing ?
-
-Method 1 -> Get "superuser" status
-Method 2 -> Create a new "superuser" account.
+- Method 1 -> Get "superuser" status
+- Method 2 -> Create a new "superuser" account.
 
 #### Method 1 : get "superuser" status
 
@@ -288,17 +287,17 @@ Method 2 -> Create a new "superuser" account.
   this user will then be able to administrate other users in the [Admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).
 
   (Change `yourusername` to an existing `username` account in the following command)  
-    ```shell
-    cd /root/hll_rcon_tool
-    docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"
+    ```shell  
+    cd /root/hll_rcon_tool  
+    docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"  
     ```
 
 #### Method 2 : create a new "superuser" account
 
   These commands will allow to create a new "superuser"  
-    ```shell
-    cd /root/hll_rcon_tool
-    docker compose exec -it backend_1 python3 rconweb/manage.py createsuperuser
+    ```shell  
+    cd /root/hll_rcon_tool  
+    docker compose exec -it backend_1 python3 rconweb/manage.py createsuperuser  
     ```  
     You'll get some prompts where you'll define a username, its e-mail address (can be left blank) and its password (2 times).
 
