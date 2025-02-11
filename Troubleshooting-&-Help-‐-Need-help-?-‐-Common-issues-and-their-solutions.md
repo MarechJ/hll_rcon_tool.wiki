@@ -30,7 +30,6 @@
 #### Using
 
 - [I have lost/don't have access to the admin panel](#-i-have-lostdont-have-access-to-the-admin-panel)
-- I have forgotten my password
 - [My Discord webhooks don't work (anymore)](#-my-discord-webhooks-dont-work-anymore)
 
 #### Tweaking
