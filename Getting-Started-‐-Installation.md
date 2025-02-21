@@ -344,7 +344,7 @@ docker compose up -d --remove-orphans
 
 Click on the "Change password" link in the top-right header part and follow instructions.
 
-![Change admin password](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
+> ![readme_admin_password_1](https://github.com/user-attachments/assets/baf98496-67d9-4171-a4df-74e46f144d3b)
 
 ### 3. Create you own users
 
