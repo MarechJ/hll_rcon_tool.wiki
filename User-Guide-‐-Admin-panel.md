@@ -10,7 +10,6 @@
   - [Change Users Password](#change-users-password)
   - [Change Your Password](#change-your-password)
 
-
 # User Management
 
 ## Login to the CRCON admin interface
@@ -37,7 +36,6 @@ The credentials should not be the default (`admin`/`admin`), as they should have
 1. Click on the `+Add` link.
 > ![readme_admin_account_setup_1](https://github.com/user-attachments/assets/22491507-b1e0-4b33-a3bf-5a6654944502)
 
-
 2. Fill out the `Add User` form  
 * Don't forget to enter the user's Steam ID (see image below) : it will be used by CRCON to identify this user as an admin.
 > ![readme_admin_account_setup_2](https://github.com/user-attachments/assets/f66fdb42-4222-4708-96f4-3a57ad328da7)
@@ -45,10 +43,8 @@ The credentials should not be the default (`admin`/`admin`), as they should have
 3. Click on the `SAVE` link and you'll end up on the following page: 
 > ![readme_admin_account_setup_3](https://github.com/user-attachments/assets/b134c8f7-ca2a-4a25-8fa5-0a08e07b4745)
 
-
 > [!NOTE] 
 > Please note that users won't be allowed to change their password by themselves unless you check `staff status`.
-
 
 ## Providing Superuser and Staff Status
 1. Click on the `Users` link.
@@ -59,7 +55,7 @@ The credentials should not be the default (`admin`/`admin`), as they should have
 
 ## Change Users Password
 To change the password of a user, click on its name, then on this link (see image below).
->![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_4.png)
+> ![readme_admin_account_setup_4](https://github.com/user-attachments/assets/8193b3ec-0427-42b3-960c-f8bfa4ddfabd)
 
 ## Change Your Password
 You also can change *your* current password using the dedicated link (top-right red square below) :  
