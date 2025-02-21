@@ -46,13 +46,17 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 >   Follow [this page](https://documentation.ubuntu.com/server/how-to/security/user-management/)'s instructions if you want to enable "root" on Ubuntu.
 > </details>
 
-1. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
+1. Make sure you're in your user home folder
+    ```shell
+    cd
+    ```
 
+2. Get the CRCON files from the [official repository](https://github.com/MarechJ/hll_rcon_tool/)
     ```shell
     git clone https://github.com/MarechJ/hll_rcon_tool.git
     ```
 
-2. Enter the CRCON folder
+3. Enter the CRCON folder
     ```shell
     cd /root/hll_rcon_tool
     ```
