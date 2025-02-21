@@ -40,7 +40,8 @@ The credentials should not be the default (`admin`/`admin`), as they should have
 
 2. Fill out the `Add User` form  
 * Don't forget to enter the user's Steam ID (see image below) : it will be used by CRCON to identify this user as an admin.
-> ![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_2.png)
+> ![readme_admin_account_setup_2](https://github.com/user-attachments/assets/f66fdb42-4222-4708-96f4-3a57ad328da7)
+
 3. Click on the `SAVE` link and you'll end up on the followingpage: 
 > ![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_3.png)
 
