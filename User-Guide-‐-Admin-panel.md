@@ -59,4 +59,4 @@ To change the password of a user, click on its name, then on this link (see imag
 
 ## Change Your Password
 You also can change *your* current password using the dedicated link (top-right red square below) :  
->![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_password_1.png)
+> ![readme_admin_password_1](https://github.com/user-attachments/assets/0f0bbf70-b6f4-423d-a9d1-e501805dc4f6)
