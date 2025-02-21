@@ -42,8 +42,9 @@ The credentials should not be the default (`admin`/`admin`), as they should have
 * Don't forget to enter the user's Steam ID (see image below) : it will be used by CRCON to identify this user as an admin.
 > ![readme_admin_account_setup_2](https://github.com/user-attachments/assets/f66fdb42-4222-4708-96f4-3a57ad328da7)
 
-3. Click on the `SAVE` link and you'll end up on the followingpage: 
-> ![](https://github.com/MarechJ/hll_rcon_tool/raw/master/images/readme_admin_account_setup_3.png)
+3. Click on the `SAVE` link and you'll end up on the following page: 
+> ![readme_admin_account_setup_3](https://github.com/user-attachments/assets/b134c8f7-ca2a-4a25-8fa5-0a08e07b4745)
+
 
 > [!NOTE] 
 > Please note that users won't be allowed to change their password by themselves unless you check `staff status`.
