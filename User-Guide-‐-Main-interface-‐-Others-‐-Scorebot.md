@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [Scorebot](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot)
 ***
 
-> [INFO]
+> [!INFO]
 > This feature has been replaced by Scoreboard in CRCON v11.4.0
 
 Scorebot was a CRCON's plugin that displays game stats in a dedicated Discord channel.
