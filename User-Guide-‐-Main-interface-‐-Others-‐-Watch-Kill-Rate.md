@@ -2,3 +2,21 @@
 ***
 
 ![image](https://github.com/user-attachments/assets/b04b5358-0efc-4c01-b8e1-9552feafd60a)
+
+This feature will help game admins to detect potential cheaters on the game server.
+
+It will observe the kill-per-minute score of all the players and report in a Discord channel those who get "too much" kills.
+
+## Configuration
+
+If you want to enable it, there is only 1 mandatory setting you have to configure :
+
+### In VISUAL mode
+
+1. Webhooks :  
+  One (or several) Discord webhook(s) to the channel where the suspected players will be reported.  
+
+> [!NOTE]
+> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
+
+### In CODE mode
