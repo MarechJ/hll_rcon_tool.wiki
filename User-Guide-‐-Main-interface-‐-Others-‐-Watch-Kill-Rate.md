@@ -29,6 +29,19 @@ If you want to enable it, there is only 1 mandatory setting you have to configur
       "webhooks": [
         {
           "url": "https://discord.com/api/webhooks/...",
+          "user_mentions": [],
+          "role_mentions": []
+        }
+      ]
+    ```
+> [!NOTE]
+> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
+
+You can define Discord users and/or roles to be pinged when a new message is posted on the channel :  
+    ```json
+      "webhooks": [
+        {
+          "url": "https://discord.com/api/webhooks/...",
           "user_mentions": [
             "<@1234...>"
           ],
@@ -38,8 +51,6 @@ If you want to enable it, there is only 1 mandatory setting you have to configur
         }
       ]
     ```
-> [!NOTE]
-> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 The syntax to enter users/roles IDs is a bit tricky.  
 Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-settings) to get an example.
