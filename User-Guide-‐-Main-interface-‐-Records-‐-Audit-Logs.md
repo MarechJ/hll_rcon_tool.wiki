@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Records / [Audit Logs](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Audit-Logs)
 ***
 
-![image](https://github.com/user-attachments/assets/e7028cb5-a241-4e4d-a2fe-c4010b39b96e)
+![image](https://github.com/user-attachments/assets/afc98164-39d5-4ab7-8789-e5ef1695eb50)
 
 Here you have access to all logs related to admin actions on your game server(s) since they were first launched.
 
