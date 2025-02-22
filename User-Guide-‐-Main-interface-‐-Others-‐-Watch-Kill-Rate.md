@@ -15,6 +15,7 @@ If you want to enable it, there is only 1 mandatory setting you have to configur
 
 1. Webhooks :  
   One (or several) Discord webhook(s) to the channel where the suspected players will be reported.  
+  ![image](https://github.com/user-attachments/assets/2bda6885-5868-41b7-857d-441f09e8c43b)
 
 > [!NOTE]
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
