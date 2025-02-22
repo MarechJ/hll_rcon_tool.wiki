@@ -92,6 +92,7 @@
   * [GTX Server Name Change](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-GTX-server-name-change)
   * [Log Stream](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Log-Stream)
 </details>
+  * Watch Kill Rate
 
 <details>
   <summary>Stats</summary>
