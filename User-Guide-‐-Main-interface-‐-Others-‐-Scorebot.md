@@ -2,7 +2,7 @@
 ***
 
 > [!CAUTION]
-> This feature has been replaced by Scoreboard in CRCON v11.4.0
+> This feature has been replaced by [Scoreboard](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scoreboard) in CRCON v11.4.0
 
 Scorebot was a CRCON's plugin that displays game stats in a dedicated Discord channel.
 
