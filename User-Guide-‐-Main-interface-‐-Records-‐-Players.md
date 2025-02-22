@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Records / [Players](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Records-%E2%80%90-Players)
 ***
 
-![image](https://github.com/user-attachments/assets/cae76325-7e1f-4868-891c-eb9eba56f2df)
+![image](https://github.com/user-attachments/assets/6fc342b3-1f70-4aba-9682-0ab906148783)
 
 Here you can search for any player that once played on your server, either using its name or its ID.
 
