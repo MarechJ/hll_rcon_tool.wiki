@@ -51,15 +51,15 @@ thus avoiding it to spam your Discord channel and trigger the [Discord rate limi
 Increase these to something like `120` (2 minutes) :  
 - `header_gamestate_time_between_refreshes`
     ```json
-    "header_gamestate_time_between_refreshes": 60,
+    "header_gamestate_time_between_refreshes": 120,
     ```
 - `map_rotation_time_between_refreshes`
     ```json
-    "map_rotation_time_between_refreshes": 60,
+    "map_rotation_time_between_refreshes": 120,
     ```
 - `player_stats_time_between_refreshes`
     ```json
-    "player_stats_time_between_refreshes": 60,
+    "player_stats_time_between_refreshes": 120,
     ```
 
 ## Restart Scoreboard service
