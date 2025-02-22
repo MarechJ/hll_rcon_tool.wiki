@@ -1,0 +1,71 @@
+🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [Scorebot](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-Scorebot)
+***
+
+Scoreboard is a CRCON's plugin that displays game stats and infos in a dedicated Discord channel.
+
+> [!NOTE]
+> CRCON doesn't need Scoreboard to work.
+
+![image](https://github.com/user-attachments/assets/49fcc6e9-3c8f-4e68-bac6-4152f0cb5ce9)
+
+## Configuration
+
+If you want to enable it, there is 2 mandatory settings you have to configure :
+
+### In VISUAL mode
+
+![image](https://github.com/user-attachments/assets/060eb88c-b04b-45cd-b690-ee06983e917a)
+
+### In CODE mode
+
+1. `public_scoreboard_url` :  
+  The URL you use to connect to CRCON's stats (public) interface.  
+  If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file),  
+  it should look like this :  
+    ```json  
+    "base_api_url": "http://123.123.123.123:7010/",  
+    ```  
+> [!NOTE]  
+> If you're using a (sub)domain to access your CRCON,  
+> ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
+>   ```json
+>   "base_scoreboard_url": "https://crcon-stats.domain.ext/",
+>   ```  
+
+4. `hooks` :  
+  One (or several) Discord webhook(s) that will display the game stats.  
+  It should look like this :  
+    ```json
+      "webhook_urls": [
+        "https://discord.com/api/webhooks/..."
+      ]
+    ```
+> [!NOTE]
+> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
+
+## Increase refresh delay (optional)
+
+You also can increase the refresh delay of the bot,  
+thus avoiding it to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
+
+Increase these to something like `120` (2 minutes) :  
+- `header_gamestate_time_between_refreshes`
+    ```json
+    "header_gamestate_time_between_refreshes": 60,
+    ```
+- `map_rotation_time_between_refreshes`
+    ```json
+    "map_rotation_time_between_refreshes": 60,
+    ```
+- `player_stats_time_between_refreshes`
+    ```json
+    "player_stats_time_between_refreshes": 60,
+    ```
+
+## Restart Scoreboard service
+
+The new parameters should be enabled as soon as Scoreboard rereads its configuration.
+
+That could take a minute or so. If you don't want to wait, just stop and restart Scoreboard's service in Settings / [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
+
+![image](https://github.com/user-attachments/assets/eeea4eb0-2a44-4dee-a7cd-862d8670b30c)
