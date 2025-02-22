@@ -21,3 +21,18 @@ If you want to enable it, there is only 1 mandatory setting you have to configur
 > If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
 
 ### In CODE mode
+
+1. `webhooks` :  
+  One (or several) Discord webhook(s) that will display the game stats.  
+  It should look like this :  
+    ```json
+      "webhooks": [
+        {
+          "url": "https://discord.com/api/webhooks/...",
+          "user_mentions": [],
+          "role_mentions": []
+        }
+      ]
+    ```
+> [!NOTE]
+> If you dont know how to create a Discord webhook, you can have a look at [this video](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#create-a-webhook).
