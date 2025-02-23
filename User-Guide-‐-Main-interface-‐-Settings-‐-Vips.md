@@ -17,5 +17,5 @@ You may prefer using the dedicated link/icon on [Live](https://github.com/Marech
 
 **For Epic players**, the ID is available in the Options -> the top-right corner 
 
-![epic-id](https://github.com/user-attachments/assets/edc734a6-9c7e-4c4e-8e6b-558a64ee64b6)
+![404660652-d9a39cbe-077d-4fb9-8cd0-79a2194cb4db](https://github.com/user-attachments/assets/59aff0cd-b976-47e6-aa8f-84e57d71114d)
 
