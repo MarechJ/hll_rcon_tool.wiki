@@ -29,8 +29,9 @@ The project is split up into several main components :
     Manages starting and restarting all of the optional/non optional (if you want a fully functioning CRCON) services, all of which are implemented in the `rcon` package or are standalone programs like `rq` or `cron`.
 - `maintenance`, `redis` and `postgres`, that is shared across each image.
 
-It is intended to be run using Docker and `docker compose`.  
-Each CRCON install can manage multiple game servers, and each game server (server 1, server 2, etc.) has its own set of images (backend_1, frontend_1, supervisor_1, etc.).
+It is intended to be run using Docker and Docker `compose` plugin.  
+Each CRCON install can manage multiple game servers.  
+Each game server (server 1, server 2, etc.) has its own set of images (backend_1, frontend_1, supervisor_1, etc).
 
 ## `rcon` package
 
