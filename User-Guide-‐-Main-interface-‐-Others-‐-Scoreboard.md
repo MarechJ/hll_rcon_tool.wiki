@@ -80,6 +80,8 @@ If faction emojis appear as text (e.g., `:ico_US:`) instead of displaying correc
 check your Discord webhook role permissions.  
 By default, webhooks use the `@everyone` role permission, so you must grant the `@everyone` role permission to "Use External Emoji" in the channel where Scoreboard is posting.
 
+![image](https://github.com/user-attachments/assets/6340896e-06e0-47ec-bebd-5b90dd63b659)
+
 ## Restart Scoreboard service
 
 The new parameters should be enabled as soon as Scoreboard rereads its configuration.
