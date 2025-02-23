@@ -45,8 +45,10 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
   One (or several) Discord webhook(s) that will display the game stats.  
   It should look like this :  
     ```json
-      "webhook_urls": [
-        "https://discord.com/api/webhooks/..."
+      "hooks": [
+        {
+          "url": "https://discord.com/api/webhooks/..."
+        }
       ]
     ```
 > [!NOTE]
