@@ -211,7 +211,7 @@ As it doesn't want you to loose your modified files, Git refuses to replace them
 If you have modified these files for a reason, you'll have to make a backup of them (so you'll keep your modifications handy if you want to redo them in the new file).
 
 Let's say Git complains about finding this modified file : `rcon/hooks.py`  
-Her's how to make a backup of it and restore the original version :  
+Here's how to make a backup of it and restore the original version :  
 ```shell
 cd /root/hll_rcon_tool
 cp rcon/hooks.py rcon/hooks.py.old
@@ -220,7 +220,7 @@ git restore rcon/hooks.py
 
 Now you can retry the `git checkout` command and, as long as you've restored all the modified files to their original versions, it should not complain anymore.
 
-You may then redo the modifications you previoulsy made in the files.
+You may then redo the modifications you previously made in the files.
 
 ***
 
