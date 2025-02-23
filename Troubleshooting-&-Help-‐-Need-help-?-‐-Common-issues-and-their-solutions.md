@@ -31,6 +31,7 @@
 
 - [I have lost/don't have access to the admin panel](#-i-have-lostdont-have-access-to-the-admin-panel)
 - [My Discord webhooks don't work (anymore)](#-my-discord-webhooks-dont-work-anymore)
+- CRCON Live view reports strange (negative) times
 
 #### Tweaking
 
@@ -313,6 +314,32 @@ You may have a typo in the url, or it hasn't been defined as expected in the jso
 - If your webhook suddenly stopped from working :  
 You may face a Discord webhook rate limitation.  
 See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) to verify your Discord server has been limited and get instructions to get out of this limitation.
+
+***
+
+### 🆘 *CRCON Live view reports strange (negative) times*
+
+You may see strange arrival times on your [Live view](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) :
+![image](https://github.com/user-attachments/assets/20725f43-7072-4f74-b352-ac3c1c8c326c)
+
+Most common reason for that is : your VPS clock isn't synchronized with UTC timezone.
+
+Check for the `date` command output.
+```shell
+date
+```
+
+If it doesn't report the same time as the one you'll find on <https://utctime.info/>,  
+enter these commands to install and configure a service that will keep  this clock in sync :  
+```shell
+apt install systemd-timesyncd
+systemctl start systemd-timesyncd
+systemctl enable systemd-timesyncd
+timedatectl set-ntp true
+timedatectl set-timezone UTC
+```
+
+Now check for the `date` command output again.
 
 ***
 
