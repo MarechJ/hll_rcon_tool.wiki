@@ -1,6 +1,8 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Settings / [General](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General)
 ***
 
+![image](https://github.com/user-attachments/assets/e54c7078-c962-493c-a652-b5c9af68dc3f)
+
 ## Autobalance enabled
 
 Enable/disable the [Autobalance threshold](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-General#autobalance-enabled) (see below).
