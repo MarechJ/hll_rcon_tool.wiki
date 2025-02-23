@@ -11,7 +11,7 @@ Scoreboard is a CRCON's plugin that displays game stats and infos in a dedicated
   - [In VISUAL mode](#in-visual-mode)
   - [In CODE mode](#in-code-mode)
 - [Additional configuration](#additional-configuration)
-  - [Increase refresh delay (optional)](#increase-refresh-delay-optional)
+  - [Increase refresh delays (optional)](#increase-refresh-delays-optional)
   - [Emojis display issue](#emojis-display-issue)
 - [Restart Scoreboard service](#restart-scoreboard-service)
 
@@ -54,7 +54,7 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
 
 ## Additional configuration
 
-### Increase refresh delay (optional)
+### Increase refresh delays (optional)
 
 You also can increase the refresh delays of the three parts displayed (game info, map rotation players stats),  
 thus avoiding it to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
