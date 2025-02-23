@@ -23,13 +23,13 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
   If you only manage one game server (and didn't change the default ports values in the `hll_rcon_tool/.env` file),  
   it should look like this :  
     ```json  
-    "base_api_url": "http://123.123.123.123:7010/",  
+    "public_scoreboard_url": "http://123.123.123.123:7010/",  
     ```  
 > [!NOTE]  
 > If you're using a (sub)domain to access your CRCON,  
 > ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
 >   ```json
->   "base_scoreboard_url": "https://crcon-stats.domain.ext/",
+>   "public_scoreboard_url": "https://crcon-stats.domain.ext/",
 >   ```  
 
 4. `hooks` :  
