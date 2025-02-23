@@ -6,6 +6,15 @@ Scoreboard is a CRCON's plugin that displays game stats and infos in a dedicated
 > [!NOTE]
 > CRCON doesn't need Scoreboard to work.
 
+## Menu
+- [Configuration](#configuration)
+  - [In VISUAL mode](#in-visual-mode)
+  - [In CODE mode](#in-code-mode)
+- [Additional configuration](#additional-configuration)
+  - [Increase refresh delay (optional)](#increase-refresh-delay-optional)
+  - [Emojis display issue](#emojis-display-issue)
+- [Restart Scoreboard service](#restart-scoreboard-service)
+
 ![image](https://github.com/user-attachments/assets/49fcc6e9-3c8f-4e68-bac6-4152f0cb5ce9)
 
 ## Configuration
