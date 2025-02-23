@@ -35,7 +35,7 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
     "public_scoreboard_url": "http://123.123.123.123:7010/",  
     ```  
     If you're using a (sub)domain to access your CRCON,  
-    ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
+    ie : your public interface is on `https://crcon-stats.domain.ext/`, you don't need to specify the port :  
     ```json
     "public_scoreboard_url": "https://crcon-stats.domain.ext/",
     ```  
