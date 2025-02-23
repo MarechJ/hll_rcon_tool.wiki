@@ -57,7 +57,7 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
 ### Increase refresh delays (optional)
 
 You also can increase the refresh delays of the three parts displayed (game info, map rotation players stats),  
-thus avoiding it to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
+thus avoiding to spam your Discord channel and trigger the [Discord rate limit](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#rate-limits) :
 
 Recommended : not less than `60` (one minute) :  
 - `header_gamestate_time_between_refreshes`
