@@ -54,10 +54,11 @@ The number of slots that will remain free to permit your VIP players to enter wi
 
 This one is a bit tricky, as CRCON uses a clever way to manage the free VIP slots :  
 Any VIP player will be allowed to enter at once as long as there is a free VIP slot.  
-When entered, he will get a "non VIP" slot as soon as a player will leave the server, thus freeing the VIP slot for the next VIP player to enter.
+Once entered, he will get a "non VIP" slot as soon as a player will leave the server, thus freeing the VIP slot for the next VIP player to enter.
 
-So, you can set only ONE VIP slot and still be able to satisfy all your VIP players : as long as there's non VIP players on the server, the VIP slot will always be free.  
-This behavior has been verified on a game server with >40 VIPs that is 99% full during 10 hours a day.
+So, you can set only ONE VIP slot and still be able to satisfy all your VIP players :  
+as long as there's non VIP players on the server, the VIP slot will always be free.  
+This behaviour has been verified on a game server with >40 VIPs that is 99% full during 10 hours a day.
 
 Note there's nothing you can do to force the entrance of a VIP player on a 100% full server (well... You can kick someone to free a slot...).
 > Min : `0` (disabled)  
