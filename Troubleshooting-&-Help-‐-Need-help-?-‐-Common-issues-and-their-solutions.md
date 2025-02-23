@@ -339,7 +339,7 @@ timedatectl set-ntp true
 timedatectl set-timezone UTC
 ```
 
-Now check for the `date` command output again.
+Now check for the `date` command output and your [Live view](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-main-interface-%E2%80%90-Views-%E2%80%90-Live) times again.
 
 ***
 
