@@ -35,19 +35,19 @@ If you want to enable it, there is only 1 mandatory setting you have to configur
       ]
     ```
 
-You can define Discord users and/or roles to be pinged when a new message is posted on the channel :  
-```json
-  "webhooks": [
-    {
-      "url": "https://discord.com/api/webhooks/...",
-      "user_mentions": [
-        "<@1234...>"
-      ],
-      "role_mentions": [
-        "<@&1234...>"
-      ]
-    }
-  ]
+  You can define Discord users and/or roles to be pinged when a new message is posted on the channel :  
+  ```json
+    "webhooks": [
+      {
+        "url": "https://discord.com/api/webhooks/...",
+        "user_mentions": [
+          "<@1234...>"
+        ],
+        "role_mentions": [
+          "<@&1234...>"
+        ]
+      }
+    ]
 ```
 
 The syntax to enter users/roles IDs is a bit tricky.  
