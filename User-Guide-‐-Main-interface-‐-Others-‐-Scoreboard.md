@@ -34,12 +34,11 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
     ```json  
     "public_scoreboard_url": "http://123.123.123.123:7010/",  
     ```  
-> [!NOTE]  
-> If you're using a (sub)domain to access your CRCON,  
-> ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
->   ```json
->   "public_scoreboard_url": "https://crcon-stats.domain.ext/",
->   ```  
+    If you're using a (sub)domain to access your CRCON,  
+    ie : your public interface (https port 7011) is on `https://crcon-stats.domain.ext/`, it should look like this :  
+    ```json
+    "public_scoreboard_url": "https://crcon-stats.domain.ext/",
+    ```  
 
 2. `hooks` :  
   One (or several) Discord webhook(s) that will display the game stats.  
