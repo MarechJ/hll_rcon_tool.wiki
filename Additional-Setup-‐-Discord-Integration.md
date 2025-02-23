@@ -23,11 +23,12 @@ Webhooks are unique links having all permissions on a Discord channel.
 
 ### Rate limits
 
-> [!WARNING]
-> Discord enforces some rules about the number or data volume the webhooks can use.  
+Discord enforces some rules about the number or data volume the webhooks can use.  
 
-We don't know the numbers for sure, but having all the CRCON webhook features enabled on a crowded server can trigger Discord's rate limitation process.  
-Your webhooks will stop functioning without any prior alert or notification.  
+Having all the CRCON webhook features enabled on a crowded game server will trigger Discord's rate limitation process.  
+- Using CRCON <v11.4.0, your webhooks will stop functioning without any prior alert or notification.  
+- Using CRCON >=v11.4.0, the messages sent to webhooks will be delayed or dropped.
+
 The only way to confirm you're actually limited by Discord is to look into `log_even_loop_1.log`,  
 where you'll see this error message repeated for each webhook sending command :
 ```
@@ -37,8 +38,8 @@ Please read our docs at https://discord.com/developers/docs/topics/rate-limits
 to prevent this moving forward.
 ```
 
-If you've been rate limited (or if you do not want to be), you have to disable some webhooks.  
-Keep in mind some are more useful than others, and some are way more spammy than others, too.
+If you've been rate limited (or if you do not want to be), you should disable some webhooks.  
+Some are more useful than others, and some are way more spammy than others, too.
 
 <table>
   <tbody>
