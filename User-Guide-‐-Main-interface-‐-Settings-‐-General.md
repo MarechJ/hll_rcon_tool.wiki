@@ -14,7 +14,7 @@ This settings can be automatically enabled/disabled using the [Auto votekick](ht
 ## Team Switch Cooldown
 
 The time, in minutes, the player has to wait before being able to change team.  
-> Min : `0` (never)  
+> Min : `0` (no restriction)  
 > Max : `30`  
 > Recommended : `5`-`10`
 
