@@ -32,7 +32,7 @@ If you want to enable it, there is 2 mandatory settings you have to configure :
 >   "public_scoreboard_url": "https://crcon-stats.domain.ext/",
 >   ```  
 
-4. `hooks` :  
+2. `hooks` :  
   One (or several) Discord webhook(s) that will display the game stats.  
   It should look like this :  
     ```json
