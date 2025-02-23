@@ -66,6 +66,7 @@ Increase these to something like `120` (2 minutes) :
 
 The new parameters should be enabled as soon as Scoreboard rereads its configuration.
 
-That could take as long as your shortest "time between refresh". If you don't want to wait, just stop and restart Scoreboard's service in Settings / [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
+That could take as long as your shortest "time between refresh".  
+If you don't want to wait, just stop and restart Scoreboard's service in Settings / [Services](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Services).
 
 ![image](https://github.com/user-attachments/assets/eeea4eb0-2a44-4dee-a7cd-862d8670b30c)
