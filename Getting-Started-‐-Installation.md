@@ -61,6 +61,12 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
     cd /root/hll_rcon_tool
     ```
 
+4. Get the latest files version
+    ```shell
+    git fetch --tags
+    git checkout $(git tag -l --contains HEAD | tail -n1)
+    ```
+
 ## 2. Create Configuration file (`.env`)
 
 Now, you're going to create and edit an `.env` file, in which you'll tell CRCON how to connect to your HLL game server(s).  
