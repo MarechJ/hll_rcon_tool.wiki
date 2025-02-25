@@ -69,7 +69,7 @@ Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml`
 ⚠️ Do not fill any info, just copy-paste it as it is.
 
 ```yaml
-  ########### SERVER 2  #############
+########### SERVER 2  #############
   backend_2:
     <<: *backend
     environment: &env_2
@@ -117,7 +117,6 @@ Add the whole "SERVER 2" part you'll find in `docker-templates/ten-servers.yaml`
     networks:
       common:
       server2:
-
 ```
 
 ## Restart CRCON
