@@ -225,6 +225,9 @@ networks:
   server1:
   server2:
 
+volumes:
+  scoreboard_db:
+
 # This is defined here and not in common-components because anchors don't
 # work between files and are prefixed with x- because they are just anchors
 # for merging later, if they're defined under services: docker will want to start them
@@ -249,6 +252,8 @@ x-backend: &backend
     NB_API_THREADS: ${NB_API_THREADS}
     RCONWEB_EXTERNAL_ADDRESS: ${RCONWEB_EXTERNAL_ADDRESS}
     DONT_SEED_ADMIN_USER: ${DONT_SEED_ADMIN_USER}
+    SESSION_COOKIE_DOMAIN: ${SESSION_COOKIE_DOMAIN}
+    CSRF_COOKIE_DOMAIN: ${CSRF_COOKIE_DOMAIN}
   command: web
   restart: on-failure
   healthcheck:
@@ -281,6 +286,7 @@ x-supervisor: &supervisor
     - ./logs:/logs/
     - ./supervisor_data:/data
     - ./config:/config/
+    - scoreboard_db:/scoreboard_db
 x-frontend: &frontend
   build:
     context: .
