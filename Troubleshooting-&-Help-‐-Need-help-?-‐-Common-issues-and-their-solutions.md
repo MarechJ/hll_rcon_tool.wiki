@@ -143,6 +143,7 @@
         docker compose logs postgres --tail 200
         docker compose logs redis --tail 200
         docker compose logs supervisor_1 --tail 200
+        docker compose logs webhook_service --tail 200
         ```
         If you don't see/understand any obvious error message,  
         ask for help on CRCON's Discord [tech-support channel](https://discord.com/channels/685692524442026020/685695097349734469).  
