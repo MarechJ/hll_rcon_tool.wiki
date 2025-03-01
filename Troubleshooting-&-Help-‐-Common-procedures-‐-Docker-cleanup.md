@@ -39,7 +39,7 @@ cd /root/hll_rcon_tool
 docker compose ps
 ```
 You should get something like this :
-![399178463-57413dd2-91f1-4bd3-bd18-864a1cb4fffe](https://github.com/user-attachments/assets/a90a8f99-e439-4b1e-9e0e-2e614cd0d865)
+![image](https://github.com/user-attachments/assets/2b822674-85cb-4a96-8848-426020ffeb54)
 
 If CRCON or one of its containers isn't up, try to restart :
 ```shell
