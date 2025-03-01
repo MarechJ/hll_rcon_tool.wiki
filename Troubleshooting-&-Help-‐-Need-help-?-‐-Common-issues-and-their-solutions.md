@@ -190,7 +190,7 @@ docker compose ps
 
 All should be up and running :  
 
-![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
+![418212540-2b822674-85cb-4a96-8848-426020ffeb54](https://github.com/user-attachments/assets/3f8e5d0f-8456-4364-a484-000786dc0422)
 
 If one of these isn't up and running : please follow [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&-Help-%E2%80%90-Need-help-%3F-%E2%80%90-Common-issues-and-their-solutions#crcon-doesnt-start).
 
