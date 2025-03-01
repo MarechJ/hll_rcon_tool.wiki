@@ -3,12 +3,12 @@
 
 CRCON uses [Docker](https://docs.docker.com/get-started/docker-overview/) to bring its own complete working environment, so you don't have to worry about installing or maintaining anything it needs ([Python](https://www.python.org/), [PostgreSQL](https://www.postgresql.org/), [Redis](https://redis.io/), [Django](https://www.djangoproject.com/), [Nginx](http://nginx.org/), etc) to run it on your machine.
 
-Distributing an application using Docker relies on "images" and "containers" files downloads.  
-For each new release of CRCON, we ask you to "pull" new versions of these on your machine.
+Distributing an application using Docker relies on "images" files.  
+For each new release of CRCON, we ask you to "pull" (download) new versions of these on your machine.
 
-You may also have [built](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images) some local Docker containers and images if you're using [custom scripts](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools) or code in CRCON.
+You may also have [built](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer-Guides-%E2%80%90-Building-your-own-Docker-images) some local Docker images if you're using [custom scripts](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Community-Tools) or code in CRCON.
 
-As time passes, Docker's data folder can get quite large, mostly being filled with replaced containers, images or build cache you'll never use again.
+As time passes, Docker's data folder can get quite large, mostly being filled with obsoleted images, containers, or build cache you'll never use again.
 
 Here's a procedure you can apply to clean Docker's data folders.  
 
