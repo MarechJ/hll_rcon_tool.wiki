@@ -111,7 +111,7 @@
   ```
   All should be up and running :  
   
-  ![image](https://github.com/user-attachments/assets/57413dd2-91f1-4bd3-bd18-864a1cb4fffe)
+  ![image](https://github.com/user-attachments/assets/0be5d24c-cb40-4504-aa60-b9d58387e04a)
   
   If all containers are up :  
   CRCON is working the way it should.
