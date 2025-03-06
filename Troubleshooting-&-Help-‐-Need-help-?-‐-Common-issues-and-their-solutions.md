@@ -286,6 +286,7 @@ The only person who has "superuser" status is missing ?
   (Change `yourusername` to an existing user name account)  
     ```shell  
     cd /root/hll_rcon_tool  
+    docker compose up -d postgres  
     docker compose exec -it postgres psql -U rcon -c "UPDATE auth_user SET is_superuser = true WHERE username = 'yourusername';"  
     ```
 
