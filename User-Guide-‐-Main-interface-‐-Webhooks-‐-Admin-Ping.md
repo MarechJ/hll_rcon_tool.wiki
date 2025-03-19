@@ -16,7 +16,7 @@ So setting more than one will delay the updates of each one.
 Therefore, you should probably not set more than a few.
 
 The syntax to enter users/roles IDs is a bit tricky.  
-Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-settings) to get an example.
+Have a look at [this](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Discord-Integration#how-to-enter-userrole-ids-in-the-code-view) to get an example.
 
 ### Example (CODE view)
 ```json
