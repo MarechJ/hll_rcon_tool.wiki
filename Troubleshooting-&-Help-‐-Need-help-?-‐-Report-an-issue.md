@@ -46,6 +46,7 @@ Have these informations handy :
     `cd /root/hll_rcon_tool && docker compose logs postgres --tail 200`  
     `cd /root/hll_rcon_tool && docker compose logs redis --tail 200`  
     `cd /root/hll_rcon_tool && docker compose logs supervisor_1 --tail 200`  
+    `cd /root/hll_rcon_tool && docker compose logs webhook_service --tail 200`  
 - Any relevant CRCON log files (in `/root/hll_rcon_tool/logs`)
 
 > [!NOTE]  
