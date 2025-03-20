@@ -28,10 +28,10 @@ Have these informations handy :
 - Your machine specs (CPU, RAM, storage)
 - Your operating system (Windows, Linux, etc) details
 - CRCON install method (either `git clone` or zip)
-- `.env` file  
+- `/root/hll_rcon_tool/.env` file  
   ⚠️ this one contains private data, such as passwords :  
   only share it with a person you fully trust, or delete the passwords before sharing.
-- `compose.yaml` file
+- `/root/hll_rcon_tool/compose.yaml` file
 - `docker ps` command output
 - `cd /root/hll_rcon_tool && git status` command output
 - Docker logs :  
