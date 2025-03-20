@@ -33,7 +33,7 @@ Have these informations handy :
   only share it with a person you fully trust, or delete the passwords before sharing.
 - `compose.yaml` file
 - `docker ps` command output
-- `git status` command output
+- `cd /root/hll_rcon_tool && git status` command output
 - Docker logs :  
   ⚠️ Some of these logs contain private data, such as passwords :  
   only share their content with a person you fully trust, or delete the passwords before sharing.
