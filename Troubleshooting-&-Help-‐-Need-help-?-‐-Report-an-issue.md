@@ -46,7 +46,7 @@ Have these informations handy :
     `cd /root/hll_rcon_tool && docker compose logs postgres --tail 200`  
     `cd /root/hll_rcon_tool && docker compose logs redis --tail 200`  
     `cd /root/hll_rcon_tool && docker compose logs supervisor_1 --tail 200`  
-- Any relevant log files (in `/root/hll_rcon_tool/logs`)
+- Any relevant CRCON log files (in `/root/hll_rcon_tool/logs`)
 
 > [!NOTE]  
 > You can share files contents and logs using a paste bin such as https://privatebin.net/
