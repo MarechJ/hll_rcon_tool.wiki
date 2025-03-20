@@ -38,15 +38,15 @@ Have these informations handy :
   ⚠️ Some of these logs contain private data, such as passwords :  
   only share their content with a person you fully trust, or delete the passwords before sharing.
   - either all containers logs :  
-    `docker compose logs -n 200` command output  
+    `cd /root/hll_rcon_tool && docker compose logs -n 200` command output  
   - either a single container log :  
-    `docker compose logs backend_1 --tail 200`  
-    `docker compose logs frontend_1 --tail 200`  
-    `docker compose logs maintenance --tail 200`  
-    `docker compose logs postgres --tail 200`  
-    `docker compose logs redis --tail 200`  
-    `docker compose logs supervisor_1 --tail 200`  
-- Any relevant log files (in `logs/`)
+    `cd /root/hll_rcon_tool && docker compose logs backend_1 --tail 200`  
+    `cd /root/hll_rcon_tool && docker compose logs frontend_1 --tail 200`  
+    `cd /root/hll_rcon_tool && docker compose logs maintenance --tail 200`  
+    `cd /root/hll_rcon_tool && docker compose logs postgres --tail 200`  
+    `cd /root/hll_rcon_tool && docker compose logs redis --tail 200`  
+    `cd /root/hll_rcon_tool && docker compose logs supervisor_1 --tail 200`  
+- Any relevant log files (in `/root/hll_rcon_tool/logs`)
 
 > [!NOTE]  
 > You can share files contents and logs using a paste bin such as https://privatebin.net/
