@@ -82,7 +82,14 @@ Either `true`or `false`
 ### "conditions"
 The command(s) won't be executed if these aren't met.  
 You can have multiple conditions (each one must be met for the command to be executed).  
-Available conditions : `player_count`, `online_mods`, `ingame_mods`, `current_map`, `time_of_day`, `player_flags`, `player_id`.  
+Available conditions :
+- `player_count` : min/max players number.
+- `online_mods` : min//max admins number logged into CRCON.
+- `ingame_mods` : min//max admins number on the game server.
+- `current_map` : the current map is in this list of maps.
+- `time_of_day` : min/max hours.
+- `player_flags` : add a flag or multiple flags to the list, then flag the players that will be able to use the feature.
+- `player_id` : only these players will have access .
 ```json
       "conditions": {
 
