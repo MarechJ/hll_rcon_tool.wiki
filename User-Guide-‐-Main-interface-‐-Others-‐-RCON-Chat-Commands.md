@@ -88,8 +88,8 @@ Available conditions :
 - `ingame_mods` : min//max admins number on the game server.
 - `current_map` : the current map is in this list of maps.
 - `time_of_day` : min/max hours.
-- `player_flags` : add a flag or multiple flags to the list, then flag the players that will be able to use the feature.
-- `player_id` : only these players will have access .
+- `player_flags` : this/these flag(s) are on the player(s) profile(s).
+- `player_id` : only these players.
 ```json
       "conditions": {
 
