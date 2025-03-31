@@ -88,20 +88,43 @@ Available conditions :
 - `ingame_mods` : min//max admins number on the game server.
 - `current_map` : the current map is in this list of maps.
 - `time_of_day` : min/max hours.
-- `player_flags` : this/these flag(s) are on the player(s) profile(s).
+- `player_flag` : this/these flag(s) are on the player(s) profile(s).
 - `player_id` : only these players.
 ```json
       "conditions": {
+
+        "player_count": {
+          "max": 49,
+          "min": 0
+        },
+
+        "online_mods": {
+          "min": 0,
+          "max": 5
+        },
+
+        "ingame_mods": {
+          "min": 0,
+          "max": 5
+        },
+
+        "current_map": {
+          "maps": [
+            "stmariedumont_warfare",
+            "carentan_warfare"
+          ]
+        },
+
+        "time_of_day": {
+          "min": "00:00",
+          "max": "24:00",
+          "timezone": "UTC",
+        },
 
         "player_flag": {
           "flags": [
             "👍"
           ]
-        },
-
-        "player_count": {
-          "max": 49,
-          "min": 0
         },
 
         "player_id": {
