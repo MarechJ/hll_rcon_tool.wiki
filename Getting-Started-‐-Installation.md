@@ -318,8 +318,8 @@ Default login credentials :
 ### 2. Modify the `Server Url` parameter value
 
 - Get into the "Others" menu, then open "CRCON Settings" submenu.  
-- Enter your url you use to access your CRCON interface in the second parameter line (`Server Url`).  
-  - ⚠️ Mind the leading `http://` and ending `/` parts.  
+- Enter the url you use to access your CRCON interface in the second parameter line (`Server Url`).  
+  - ⚠️ Mind the leading `http(s)://` and ending `/` parts.  
     Examples :  
     (raw IP:port) `http://123.123.123.123:8010/`  
     (subdomain) `https://crcon_1.mydomain.ext/`
