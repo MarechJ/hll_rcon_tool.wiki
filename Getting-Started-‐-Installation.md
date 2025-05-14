@@ -319,8 +319,10 @@ Default login credentials :
 
 - Get into the "Others" menu, then open "CRCON Settings" submenu.  
 - Enter your url you use to access your CRCON interface in the second parameter line (`Server Url`).  
-  ⚠️ Mind the leading `http://` and ending `/` parts.  
-  Example : `http://123.123.123.123:8010/`  
+  - ⚠️ Mind the leading `http://` and ending `/` parts.  
+    Examples :  
+    (raw IP:port) `http://123.123.123.123:8010/`  
+    (subdomain) `https://crcon_1.mydomain.ext/`
 - ⚠️ Don't forget to click on the "SUBMIT" button
 
 ![image](https://github.com/user-attachments/assets/56b2a91e-17e6-4629-a654-f752bb065135)
