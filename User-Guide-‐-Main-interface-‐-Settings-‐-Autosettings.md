@@ -700,6 +700,9 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
 - 80-100 players, between 8am and 9pm (day) : all maps, including offensives, no skirmishes ;
 - 80-100 players, between 9pm and 8pm (night) : easy warfare, no offensives or skirmishes.
 
+Don't forget to change the timezone if you're not in `America/Los_Angeles`.  
+You'll find your timezone code here : [https://utctime.info/timezone/](https://utctime.info/timezone/)
+
 #### Complete template
 ```json
 {
