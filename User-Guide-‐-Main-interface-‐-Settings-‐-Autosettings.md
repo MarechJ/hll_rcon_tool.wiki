@@ -14,6 +14,7 @@
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
   - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
   - [Using a map rotation in seed, a votemap when seeded](#using-a-map-rotation-in-seed-a-votemap-when-seeded)
+  - Votemap based on number of players + time of day
 - [Flow chart](#flow-chart)
 
 ***
@@ -684,6 +685,377 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
         "player_count": {
           "max": 100,
           "min": 40
+        }
+      }
+    }
+  ]
+}
+```
+
+### Votemap based on number of players + time of day
+- Disable autokick when player count is 0-89 ;
+- Disable Seeding automod and Seed VIP between 08:00-21:00 PST (night) ;
+- Less than 40 players, whatever the time : easier warfare and all skirmishes, no offensives ;
+- 40-79 players, whatever the time : easy warfare and offensives, no skirmishes ;
+- 80-100 players, between 8am and 9pm (day) : all maps, including offensives, no skirmishes ;
+- 80-100 players, between 9pm and 8pm (night) : easy warfare, no offensives or skirmishes.
+
+```json
+{
+  "always_apply_defaults": true,
+  "can_invoke_multiple_rules": true,
+  "defaults": {
+    "set_max_ping_autokick": {
+      "max_ms": 600
+    },
+    "set_team_switch_cooldown": {
+      "minutes": 30
+    },
+    "set_autobalance_threshold": {
+      "max_diff": 2
+    },
+    "set_votemap_config": {
+      "enabled": true
+    }
+  },
+  "rules": [
+    {
+      "_comment": "Rule 1_1 - Disable autokick when player count is 0-89.",
+      "commands": {
+        "set_idle_autokick_time": {
+          "minutes": 0
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 89,
+          "min": 0
+        }
+      }
+    },
+    {
+      "_comment": "Rule 1_2 - Set 15m autokick when player count is 90-100.",
+      "commands": {
+        "set_idle_autokick_time": {
+          "minutes": 15
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 90
+        }
+      }
+    },
+    {
+      "_comment": "Rule 2_1 - Disable Seeding automod between 08:00-21:00 PST (night)",
+      "commands": {
+        "set_seed_vip_config": {
+          "dry_run": true
+        },
+        "set_auto_mod_seeding_config": {
+          "enabled": false
+        }
+      },
+      "conditions": {
+        "time_of_day": {
+          "max": "21:00",
+          "min": "08:00",
+          "not": true,
+          "timezone": "America/Los_Angeles"
+        }
+      }
+    },
+    {
+      "_comment": "Rule 2_2 - Enable Seeding automod between 08:00-21:00 PST (day time)",
+      "commands": {
+        "set_seed_vip_config": {
+          "dry_run": false
+        },
+        "set_auto_mod_seeding_config": {
+          "enabled": true
+        }
+      },
+      "conditions": {
+        "time_of_day": {
+          "max": "21:00",
+          "min": "08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      }
+    },
+    {
+      "_comment": "Rule 3_1 - Less than 40 players, whatever the time : easier warfare and all skirmishes, no offensives",
+      "commands": {
+        "set_votemap_whitelist": {
+          "map_names": [
+            "elsenbornridge_warfare_morning",
+            "carentan_warfare",
+            "driel_warfare",
+            "elsenbornridge_warfare_day",
+            "kharkov_warfare",
+            "mortain_warfare_day",
+            "omahabeach_warfare",
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "utahbeach_warfare",
+            "mortain_warfare_overcast",
+            "mortain_warfare_dusk",
+
+            "elsenbornridge_skirmish_morning",
+            "PHL_S_1944_Morning_P_Skirmish",
+            "SME_S_1944_Morning_P_Skirmish",
+            "tobruk_skirmish_morning",
+            "CAR_S_1944_Day_P_Skirmish",
+            "DRL_S_1944_Day_P_Skirmish",
+            "DRL_S_1944_P_Skirmish",
+            "ELA_S_1942_P_Skirmish",
+            "elsenbornridge_skirmish_day",
+            "HIL_S_1944_Day_P_Skirmish",
+            "mortain_skirmish_day",
+            "SMDM_S_1944_Day_P_Skirmish",
+            "SME_S_1944_Day_P_Skirmish",
+            "tobruk_skirmish_day",
+            "mortain_skirmish_overcast",
+            "CAR_S_1944_Rain_P_Skirmish",
+            "PHL_S_1944_Rain_P_Skirmish",
+            "SMDM_S_1944_Rain_P_Skirmish",
+            "CAR_S_1944_Dusk_P_Skirmish",
+            "HIL_S_1944_Dusk_P_Skirmish",
+            "mortain_skirmish_dusk",
+            "tobruk_skirmish_dusk",
+            "DRL_S_1944_Night_P_Skirmish",
+            "ELA_S_1942_Night_P_Skirmish",
+            "elsenbornridge_skirmish_night",
+            "PHL_S_1944_Night_P_Skirmish",
+            "SMDM_S_1944_Night_P_Skirmish",
+            "SME_S_1944_Night_P_Skirmish"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 39,
+          "min": 0
+        }
+      }
+    },
+    {
+      "_comment": "Rule 3_2 - 40-79 players, whatever the time : easy warfare and offensives, no skirmishes",
+      "commands": {
+        "set_votemap_whitelist": {
+          "map_names": [
+            "elsenbornridge_warfare_morning",
+            "tobruk_warfare_morning",
+            "carentan_warfare",
+            "driel_warfare",
+            "elsenbornridge_warfare_day",
+            "kharkov_warfare",
+            "mortain_warfare_day",
+            "omahabeach_warfare",
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "tobruk_warfare_day",
+            "utahbeach_warfare",
+            "mortain_warfare_overcast",
+            "carentan_warfare_night",
+            "driel_warfare_night",
+            "elalamein_warfare_night",
+            "elsenbornridge_warfare_night",
+            "kharkov_warfare_night",
+            "omahabeach_warfare_night",
+            "stmariedumont_warfare_night",
+            "stmereeglise_warfare_night",
+            "utahbeach_warfare_night",
+
+            "elsenbornridge_offensiveger_morning",
+            "elsenbornridge_offensiveUS_morning",
+            "tobruk_offensiveger_morning",
+            "tobruk_offensivebritish_morning",
+            "carentan_offensive_ger",
+            "carentan_offensive_us",
+            "driel_offensive_ger",
+            "driel_offensive_us",
+            "elsenbornridge_offensiveger_day",
+            "elsenbornridge_offensiveUS_day",
+            "kharkov_offensive_ger",
+            "kharkov_offensive_rus",
+            "mortain_offensiveger_day",
+            "mortain_offensiveUS_day",
+            "omahabeach_offensive_ger",
+            "omahabeach_offensive_us",
+            "stmariedumont_off_ger",
+            "stmariedumont_off_us",
+            "stmereeglise_offensive_ger",
+            "stmereeglise_offensive_us",
+            "tobruk_offensiveger_day",
+            "tobruk_offensivebritish_day",
+            "utahbeach_offensive_ger",
+            "utahbeach_offensive_us",
+            "mortain_offensiveger_overcast",
+            "mortain_offensiveUS_overcast",
+            "mortain_offensiveger_dusk",
+            "mortain_offensiveUS_dusk",
+            "tobruk_offensiveger_dusk",
+            "tobruk_offensivebritish_dusk",
+            "elsenbornridge_offensiveger_night",
+            "elsenbornridge_offensiveUS_night"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 79,
+          "min": 40
+        }
+      }
+    },
+    {
+      "_comment": "Rule 3_3_1 - 80-100 players, between 8am and 9pm (day) : all maps, including offensives, no skirmishes",
+      "commands": {
+        "set_votemap_whitelist": {
+          "map_names": [
+            "elsenbornridge_warfare_morning",
+            "tobruk_warfare_morning",
+            "carentan_warfare",
+            "driel_warfare",
+            "elalamein_warfare",
+            "elsenbornridge_warfare_day",
+            "foy_warfare",
+            "hill400_warfare",
+            "hurtgenforest_warfare_V2",
+            "kharkov_warfare",
+            "kursk_warfare",
+            "mortain_warfare_day",
+            "omahabeach_warfare",
+            "PHL_L_1944_Warfare",
+            "remagen_warfare",
+            "stalingrad_warfare",
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "tobruk_warfare_day",
+            "utahbeach_warfare",
+            "mortain_warfare_overcast",
+            "carentan_warfare_night",
+            "driel_warfare_night",
+            "elalamein_warfare_night",
+            "elsenbornridge_warfare_night",
+            "foy_warfare_night",
+            "hurtgenforest_warfare_V2_night",
+            "kharkov_warfare_night",
+            "kursk_warfare_night",
+            "omahabeach_warfare_night",
+            "PHL_L_1944_Warfare_Night",
+            "remagen_warfare_night",
+            "stalingrad_warfare_night",
+            "stmariedumont_warfare_night",
+            "stmereeglise_warfare_night",
+            "utahbeach_warfare_night",
+
+            "elsenbornridge_offensiveger_morning",
+            "elsenbornridge_offensiveUS_morning",
+            "tobruk_offensiveger_morning",
+            "tobruk_offensivebritish_morning",
+            "carentan_offensive_ger",
+            "carentan_offensive_us",
+            "driel_offensive_ger",
+            "driel_offensive_us",
+            "elalamein_offensive_CW",
+            "elalamein_offensive_ger",
+            "elsenbornridge_offensiveger_day",
+            "elsenbornridge_offensiveUS_day",
+            "foy_offensive_ger",
+            "foy_offensive_us",
+            "hill400_offensive_ger",
+            "hill400_offensive_US",
+            "hurtgenforest_offensive_ger",
+            "hurtgenforest_offensive_US",
+            "kharkov_offensive_ger",
+            "kharkov_offensive_rus",
+            "kursk_offensive_ger",
+            "kursk_offensive_rus",
+            "mortain_offensiveger_day",
+            "mortain_offensiveUS_day",
+            "omahabeach_offensive_ger",
+            "omahabeach_offensive_us",
+            "PHL_L_1944_OffensiveGER",
+            "PHL_L_1944_OffensiveUS",
+            "remagen_offensive_ger",
+            "remagen_offensive_us",
+            "stalingrad_offensive_ger",
+            "stalingrad_offensive_rus",
+            "stmariedumont_off_ger",
+            "stmariedumont_off_us",
+            "stmereeglise_offensive_ger",
+            "stmereeglise_offensive_us",
+            "tobruk_offensiveger_day",
+            "tobruk_offensivebritish_day",
+            "utahbeach_offensive_ger",
+            "utahbeach_offensive_us",
+            "mortain_offensiveger_overcast",
+            "mortain_offensiveUS_overcast",
+            "mortain_offensiveger_dusk",
+            "mortain_offensiveUS_dusk",
+            "tobruk_offensiveger_dusk",
+            "tobruk_offensivebritish_dusk",
+            "elsenbornridge_offensiveger_night",
+            "elsenbornridge_offensiveUS_night"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 80
+        },
+        "time_of_day": {
+          "max": "21:00",
+          "min": "08:00",
+          "timezone": "America/Los_Angeles"
+        }
+      }
+    },
+    {
+      "_comment": "Rule 3_3_2 - 80-100 players, between 9pm and 8pm (night) : easy warfare, no offensives or skirmishes",
+      "commands": {
+        "set_votemap_whitelist": {
+          "map_names": [
+            "elsenbornridge_warfare_morning",
+            "tobruk_warfare_morning",
+            "carentan_warfare",
+            "driel_warfare",
+            "elalamein_warfare",
+            "elsenbornridge_warfare_day",
+            "kharkov_warfare",
+            "mortain_warfare_day",
+            "omahabeach_warfare",
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "tobruk_warfare_day",
+            "utahbeach_warfare",
+            "mortain_warfare_overcast",
+            "carentan_warfare_night",
+            "driel_warfare_night",
+            "elalamein_warfare_night",
+            "elsenbornridge_warfare_night",
+            "kharkov_warfare_night",
+            "omahabeach_warfare_night",
+            "stmariedumont_warfare_night",
+            "stmereeglise_warfare_night",
+            "utahbeach_warfare_night"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 80
+        },
+        "time_of_day": {
+          "max": "21:00",
+          "min": "08:00",
+          "not": true,
+          "timezone": "America/Los_Angeles"
         }
       }
     }
