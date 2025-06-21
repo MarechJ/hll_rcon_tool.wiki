@@ -700,6 +700,7 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
 - 80-100 players, between 8am and 9pm (day) : all maps, including offensives, no skirmishes ;
 - 80-100 players, between 9pm and 8pm (night) : easy warfare, no offensives or skirmishes.
 
+#### Complete template
 ```json
 {
   "always_apply_defaults": true,
@@ -748,7 +749,7 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
       }
     },
     {
-      "_comment": "Rule 2_1 - Disable Seeding automod between 08:00-21:00 PST (night)",
+      "_comment": "Rule 2_1 - Disable Seeding automod between 9pm and 8am (night)",
       "commands": {
         "set_seed_vip_config": {
           "dry_run": true
@@ -767,7 +768,7 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
       }
     },
     {
-      "_comment": "Rule 2_2 - Enable Seeding automod between 08:00-21:00 PST (day time)",
+      "_comment": "Rule 2_2 - Enable Seeding automod between 8am and 9pm (day)",
       "commands": {
         "set_seed_vip_config": {
           "dry_run": false
