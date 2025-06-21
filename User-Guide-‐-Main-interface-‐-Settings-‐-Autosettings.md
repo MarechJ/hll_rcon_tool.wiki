@@ -14,7 +14,7 @@
   - [Map rotation based on time of day](#map-rotation-based-on-time-of-day)
   - [Map rotation based on number of players + time of day](#map-rotation-based-on-number-of-players--time-of-day)
   - [Using a map rotation in seed, a votemap when seeded](#using-a-map-rotation-in-seed-a-votemap-when-seeded)
-  - Votemap based on number of players + time of day
+  - [Votemap based on number of players + time of day](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Settings-%E2%80%90-Autosettings#votemap-based-on-number-of-players--time-of-day)
 - [Flow chart](#flow-chart)
 
 ***
