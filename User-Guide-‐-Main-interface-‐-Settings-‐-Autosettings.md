@@ -693,12 +693,14 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
 ```
 
 ### Votemap based on number of players + time of day
-- Disable autokick when player count is 0-89 ;
-- Disable Seeding automod and Seed VIP between 08:00-21:00 PST (night) ;
-- Less than 40 players, whatever the time : easier warfare and all skirmishes, no offensives ;
-- 40-79 players, whatever the time : easy warfare and offensives, no skirmishes ;
-- 80-100 players, between 8am and 9pm (day) : all maps, including offensives, no skirmishes ;
-- 80-100 players, between 9pm and 8pm (night) : easy warfare, no offensives or skirmishes.
+- General settings :
+  - Disable autokick when player count is 0-89 ;
+  - Disable Seeding automod and Seed VIP between 08:00-21:00 PST (night) ;
+- Votemap whitelist changes :
+  - Less than 40 players, whatever the time : easier warfare and all skirmishes, no offensives ;
+  - 40-79 players, whatever the time : easy warfare and offensives, no skirmishes ;
+  - 80-100 players, between 8am and 9pm (day) : all maps, including offensives, no skirmishes ;
+  - 80-100 players, between 9pm and 8pm (night) : easy warfare, no offensives or skirmishes.
 
 Don't forget to change the timezone if you're not in `America/Los_Angeles`.  
 You'll find your timezone code here : [https://utctime.info/timezone/](https://utctime.info/timezone/)
