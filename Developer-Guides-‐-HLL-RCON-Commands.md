@@ -881,8 +881,8 @@ Logs are obtained with [`Showlog`](#showlog-timespan-filter), returned as text, 
 | `stalingrad_offensive_rus` | `Stalin` | STALINGRAD Offensive | Stalingrad | Offensive | Day | RUS |
 | `stalingrad_warfare` | `Stalin` | STALINGRAD Warfare | Stalingrad | Warfare | Day | |
 | `stalingrad_warfare_night` | `Stalin_N` | STALINGRAD Warfare | Stalingrad | Warfare | Night | |
-| `stmariedumont_off_ger` | `StMarie` | ST MARIE DU MONT OFF | St. Marie Du Mont | Offensive | Day | GER |
-| `stmariedumont_off_us` | `StMarie` | ST MARIE DU MONT OFF | St. Marie Du Mont | Offensive | Day | US |
+| `stmariedumont_off_ger` | `StMarie` | ST MARIE DU MONT OFFENSIVE | St. Marie Du Mont | Offensive | Day | GER |
+| `stmariedumont_off_us` | `StMarie` | ST MARIE DU MONT OFFENSIVE | St. Marie Du Mont | Offensive | Day | US |
 | `stmariedumont_warfare` | `StMarie` | ST MARIE DU MONT Warfare | St. Marie Du Mont | Warfare | Day | |
 | `stmariedumont_warfare_night` | `StMarie_N` | ST MARIE DU MONT Warfare | St. Marie Du Mont | Warfare | Night | |
 | `stmereeglise_offensive_ger` | `SME` | SAINTE-MÈRE-ÉGLISE Offensive | St. Mere Eglise | Offensive | Dawn | GER |
