@@ -120,7 +120,7 @@
     - If you're using a domain name, try using the IP instead.
     - If you're using `https://`, try using `http://` instead.
     - On your PC : check for any firewall or proxy that could block your VPS IP and/or 8010 port.
-    - On your VPS : check for any firewall or proxy that could block your PC IP.  
+    - On your VPS : check for any firewall or proxy that could block your PC IP and/or the requests sent to the CRCON ports.  
       - Is `firewalld` running and active ?
         ```shell
         sudo systemctl status firewalld
