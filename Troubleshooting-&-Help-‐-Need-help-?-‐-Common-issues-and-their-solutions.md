@@ -120,7 +120,21 @@
     - If you're using a domain name, try using the IP instead.
     - If you're using `https://`, try using `http://` instead.
     - On your PC : check for any firewall or proxy that could block your VPS IP and/or 8010 port.
-    - On your VPS : check for any firewall or proxy that could block your PC IP.
+    - On your VPS : check for any firewall or proxy that could block your PC IP.  
+      - Is `firewalld` running and active ?
+        ```shell
+        sudo systemctl status firewalld
+        ```  
+      - If it's active, make sure the CRCON ports (7010/8010 for server 1) are open :  
+        ```
+        sudo firewall-cmd --zone=public --list-ports
+        ```  
+      - If the ports are closed, you can open them :  
+        ```
+        sudo firewall-cmd --permanent --zone=public --add-port=7010/tcp
+        sudo firewall-cmd --permanent --zone=public --add-port=8010/tcp
+        sudo firewall-cmd --reload
+        ```
   
   If one containers isn't up : 
     - try to relaunch CRCON : 
