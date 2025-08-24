@@ -29,7 +29,7 @@ docker compose down
 ```shell
 cp -r /root/hll_rcon_tool "/root/hll_rcon_tool_backup_$(date '+%Y-%m-%d')"
 ```
-Note : this may take some time, especially on CRCON(s) that have been managing one or several crowded game servers for a while, as their database(s) contain(s) all the logs the game server(s) have sent.
+Note : this may take some time, especially on CRCON(s) that have been managing one or several crowded game servers for a while, as their database(s) contain all the logs the game server(s) have sent.
 
 You now have a full copy of your CRCON installation on your VPS, in the `/root/hll_rcon_tool_backup_XXXX-XX-XX` folder.
 
@@ -43,7 +43,7 @@ docker compose up -d --remove-orphans
 
 ### Compress the backup folder
 
-CRCON's files aren't very large, but its database could grow to several GBs as it has been running for weeks/monthes/years.  
+CRCON's files aren't very large, but its database could grow to several GBs as it has been running for weeks/months/years.  
 So you may want to compress the backup folder, either to minimize the storage space it occupies, or to send a copy of it to another server or your personal computer.
 
 -> Follow the [Migrating](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS) steps.  
@@ -53,13 +53,13 @@ So you may want to compress the backup folder, either to minimize the storage sp
 
 ### Revert to the backup version
 
-If you want to revert your CRCON back to the state it was on backup time, you'll have to enter these commands : 
+If you want to revert your CRCON back to the state it was on backup time, you'll have to enter these commands: 
 ```shell
 cd /root/hll_rcon_tool
 docker compose down
 cd /
 mv /root/hll_rcon_tool /root/hll_rcon_tool_bad
-cp -r /root/hll_rcon_tool/backup_XXXX-XX-XX /root/hll_rcon_tool
+cp -r /root/hll_rcon_tool_backup_XXXX-XX-XX /root/hll_rcon_tool
 cd /root/hll_rcon_tool
 docker compose up -d
 ```
@@ -79,5 +79,5 @@ rm -r /root/hll_rcon_tool_backup_XXXX-XX-XX
 
 Delete the "bad" version
 ```shell
-rm -r /root/hll_rcon_tool_backup_bad
+rm -r /root/hll_rcon_tool_bad
 ```
