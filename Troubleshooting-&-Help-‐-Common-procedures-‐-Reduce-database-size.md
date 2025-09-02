@@ -19,7 +19,7 @@ As you want to regain some storage on your host, you may want to reduce your dat
 Thus, deleting the log lines is the most effective way to do so, as old log lines aren't needed for CRCON to work,  
 and are the most storage-hungry ones in database.
 
-> [!TIP]
+> [!NOTE]
 > Managing a huge database doesn't really impact CRCON's performance.  
 > So : don't hope deleting log lines will fix any eventual lagginess or slowdowns in CRCON's operations.  
 > If your CRCON is slow, you should first observe the CPU/RAM/network usage on your VPS.
