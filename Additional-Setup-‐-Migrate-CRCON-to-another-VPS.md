@@ -42,7 +42,6 @@ Stop the CRCON instance to ensure there is no data getting in/out the Postgres d
 cd /root/hll_rcon_tool
 docker compose down
 ```
-Note : `/root/hll_rcon_tool` is the location of the crcon directory. Yours may be installed elsewhere.
 
 ### 3. Create an archive of CRCON folder
 
