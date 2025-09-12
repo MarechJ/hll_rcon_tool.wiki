@@ -53,7 +53,7 @@ tar -czvf crcon.tar.gz /root/hll_rcon_tool
 > You can choose to send the whole `hll_rcon_tool` uncompressed folder to a new computer.  
 > You may face file permissions issues **if the files are stored on a Windows computer** while transiting.  
 > Some of them will loose the "execution" bit, leading to a non-working CRCON.  
-> To fix it, you'll have to execute `chmod` commands :
+> To fix it, you'll have to execute `chmod` commands ont the "new" VPS on transferred files :
 > ```shell
 > chmod +x /root/hll_rcon_tool/entrypoint.sh
 > chmod +x /root/hll_rcon_tool/manage.py
