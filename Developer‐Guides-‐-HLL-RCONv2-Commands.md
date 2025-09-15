@@ -11,8 +11,6 @@
   * [Factions & Roles](#factions--roles)
 - [Commands](#commands)
   * [Server](#server)
-    + [`GetServerSession`](#getserversession)
-    + [`GetServerConfig`](#getserverconfig)
     + [`GetBannedWords`](#getbannedwords)
     + [`SetWelcomeMessage`](#setwelcomemessage-message)
     + [`ServerBroadcast`](#serverbroadcast-message)
@@ -78,7 +76,8 @@
 
 # Protocol
 
-HLL RCONv2 is a **JSON-over-TCP** protocol with explicit **command versioning**.
+HLL RCONv2 is a TCP-based protocol with explicit command versioning.
+Messages consist of a fixed protocol header followed by a JSON-encoded payload.
 
 ## Executing Commands
 Each request has the shape:
@@ -95,7 +94,7 @@ Each request has the shape:
 - **body** — Object with command parameters; may be `{}` if none.
 
 ### Authorization
-Authentication is performed when establishing the RCON TCP connection (outside the command body). Subsequent commands in the session are authorized automatically.
+Authentication is performed when establishing the RCON TCP connection (outside the command body). The initial ServerConnect and Login commands provide an access token, which must be included in all subsequent commands within the session for authorization. Tools like the hllrcon library handle this token inclusion automatically for convenience.
 
 ### Responses & Errors
 Responses are JSON. When successful, the body structure matches the **Returns** section of each command below. Errors are surfaced as non-2xx statuses internally; some helpers here interpret specific status codes as *falsey outcomes* (see **Notes & Gotchas**).
@@ -113,47 +112,6 @@ Role IDs: `0 Rifleman`, `1 Assault`, `2 Automatic Rifleman`, `3 Medic`, `4 Spott
 # Commands
 
 ## Server
-
-### `GetServerSession`
-Get current match/session information.
-
-**Request**
-```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"session","Value":""}}
-```
-
-**Returns**
-```json
-{
-  "serverName":"...","mapName":"...","gameMode":"Warfare",
-  "remainingMatchTime":1800,"matchTime":3600,
-  "alliedScore":2,"axisScore":3,
-  "playerCount":96,"alliedPlayerCount":48,"axisPlayerCount":48,
-  "maxPlayerCount":100,
-  "queueCount":6,"maxQueueCount":6,"vipQueueCount":1,"maxVipQueueCount":1
-}
-```
-
----
-
-### `GetServerConfig`
-Get server build & platform configuration.
-
-**Request**
-```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"serverconfig","Value":""}}
-```
-
-**Returns**
-```json
-{
-  "serverName":"...",
-  "buildNumber":"...",
-  "buildRevision":"...",
-  "supportedPlatforms":["Steam","WinGDK","eos"],
-  "passwordProtected":false
-}
-```
 
 ---
 
