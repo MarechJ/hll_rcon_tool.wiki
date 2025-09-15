@@ -1,5 +1,3 @@
-# HLL RCONv2 Commands
-
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / **HLL RCONv2 Commands**  
 ***
 
