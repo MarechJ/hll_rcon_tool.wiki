@@ -153,7 +153,7 @@ Here is an usual set of `defaults` commands :
     },
     "set_autobalance_threshold": {
       "max_diff": 2
-    }
+    },
     "set_max_ping_autokick": {
       "max_ms": 300
     },
