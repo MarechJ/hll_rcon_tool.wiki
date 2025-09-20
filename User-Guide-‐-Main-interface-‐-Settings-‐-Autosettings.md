@@ -205,7 +205,7 @@ Different conditions are available :
             "not": false
           }
   ```
-- `ingame_mods` : the number of moderators connected on server, expressed from a `min` and a `max`.  
+- `ingame_mods` : the number of moderators connected on the **game** server, expressed from a `min` and a `max`.  
   You can invert the condition using the `not` parameter.
   ```json
           "ingame_mods": {
