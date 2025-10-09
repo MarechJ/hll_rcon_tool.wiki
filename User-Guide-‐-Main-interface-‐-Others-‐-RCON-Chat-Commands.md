@@ -49,12 +49,12 @@ The syntax is the same as in "auto_settings_capable" commands.
 Parameter values can have context parameters replace.  
 Context parameters are things like `player_name` or `player_id` of the player issuing the command.
 
-#### Example : `switch_player_now` API command and its `player_name` parameter
+#### Example : `switch_player_now` API command and its `player_id` parameter
 ```json
         "commands": {
 
           "switch_player_now": {
-            "player_name": "{player_name}"
+            "player_id": "{player_id}"
 
           },
 ```
@@ -158,7 +158,7 @@ Entering one of these in chat will send a message describing all the available a
       "description": "Switch yourself in side",
       "commands": {
         "switch_player_now": {
-          "player_name": "{player_name}"
+          "player_id": "{player_id}"
         }
       },
       "enabled": false,
