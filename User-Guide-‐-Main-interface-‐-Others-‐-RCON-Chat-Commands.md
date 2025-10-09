@@ -65,6 +65,7 @@ Context parameters are things like `player_name` or `player_id` of the player is
 
         "punish": {
           "player_name": "{player_name}",
+          "player_id": "{player_id}",
           "reason": "Fast redeploy",
           "by": "CRCON chat command"
         }
@@ -204,7 +205,8 @@ Entering one of these in chat will send a message describing all the available a
         "punish": {
           "by": "CRCON chat command",
           "reason": "Fast redeploy",
-          "player_name": "{player_name}"
+          "player_name": "{player_name}",
+          "player_id": "{player_id}"
         }
       },
       "enabled": true,
