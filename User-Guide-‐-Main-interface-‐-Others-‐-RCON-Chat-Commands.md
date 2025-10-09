@@ -59,7 +59,7 @@ Context parameters are things like `player_name` or `player_id` of the player is
           },
 ```
 
-#### Example : `punish` API command and its `player_name`, `reason` and `by` parameters
+#### Example : `punish` API command and its `player_name`, `player_id`, `reason` and `by` parameters
 ```json
       "commands": {
 
