@@ -357,7 +357,7 @@ So you either can :
   "rules": [
     {
       "commands": {
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "stmariedumont_warfare",
             "stmereeglise_warfare",
@@ -383,7 +383,7 @@ So you either can :
     },
     {
       "commands": {
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "elalamein_warfare",
             "foy_warfare",
@@ -433,7 +433,7 @@ So you either can :
     "set_autobalance_threshold": {
       "max_diff": 2
     },
-    "set_maprotation": {
+    "set_map_rotation": {
       "map_names": [
         "elalamein_warfare",
         "foy_warfare",
@@ -450,7 +450,7 @@ So you either can :
   "rules": [
     {
       "commands": {
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "stmariedumont_warfare",
             "stmereeglise_warfare",
@@ -485,7 +485,7 @@ You'd like to have a different map set during night hours
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": false,
   "defaults": {
-    "set_maprotation": {
+    "set_map_rotation": {
       "map_names": [
         "elalamein_warfare",
         "foy_warfare",
@@ -499,7 +499,7 @@ You'd like to have a different map set during night hours
   "rules": [
     {
       "commands": {
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "stmariedumont_warfare",
             "stmereeglise_warfare",
@@ -534,7 +534,7 @@ So, that would give something like :
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": true,
   "defaults": {
-    "set_maprotation": {
+    "set_map_rotation": {
       "map_names": [
         "stmariedumont_warfare",
         "stmereeglise_warfare",
@@ -548,7 +548,7 @@ So, that would give something like :
   "rules": [
     {
       "commands": {
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "stmariedumont_warfare",
             "stmereeglise_warfare",
@@ -570,7 +570,7 @@ So, that would give something like :
     },
     {
       "commands": {
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "mortain_skirmish_day",
             "mortain_skirmish_overcast",
@@ -653,7 +653,7 @@ Enables votemap if players number is >= 40, sets a map rotation otherwise.
         "set_votemap_config": {
           "enabled": false
         },
-        "set_maprotation": {
+        "set_map_rotation": {
           "map_names": [
             "stmariedumont_warfare",
             "stmereeglise_warfare",
