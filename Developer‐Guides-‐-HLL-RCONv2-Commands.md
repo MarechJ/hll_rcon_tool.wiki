@@ -36,6 +36,7 @@
     + [`GetServerInformation: players`](#getserverinformation-players)
     + [`GetServerInformation: player`](#getserverinformation-player)
     + [`MessagePlayer`](#messageplayer-playerid-message)
+    + [`MessageAllPlayers`](#messageallplayers-message)
     + [`PunishPlayer`](#punishplayer-playerid-reason)
     + [`KickPlayer`](#kickplayer-playerid-reason)
     + [`TemporaryBanPlayer` / `PermanentBanPlayer`](#temporarybanplayer--permanentbanplayer)
@@ -414,6 +415,15 @@ Show a top-right message box to a specific player.
 **Request**
 ```json
 {"command":"MessagePlayer","version":2,"body":{"PlayerId":"7656119...","Message":"Read the rules, please."}}
+```
+**Returns**
+- `200 OK` on success.
+
+#### `MessageAllPlayers <Message>`
+Show a top-right message box to all players.
+**Request**
+```json
+{"command":"MessageAllPlayers","version":2,"body":{"Message":"Read the rules, please."}}
 ```
 **Returns**
 - `200 OK` on success.
