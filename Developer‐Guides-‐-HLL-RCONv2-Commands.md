@@ -14,9 +14,12 @@
     + [`SetWelcomeMessage`](#setwelcomemessage-message)
     + [`ServerBroadcast`](#serverbroadcast-message)
     + [`SetHighPingThreshold`](#sethighpingthreshold-ms)
+    + [`GetHighPingThreshold`](#gethighpingthreshold) 
     + [`SetIdleKickDuration`](#setidlekickduration-minutes)
+    + [`GetIdleKickDuration`](#getidlekickduration)
     + [`SetMaxQueuedPlayers`](#setmaxqueuedplayers-num)
     + [`SetTeamSwitchCooldown`](#setteamswitchcooldown-minutes)
+    + [`GetTeamSwitchCooldown`](#getteamswitchcooldown)
   * [Command Introspection](#command-introspection)
     + [`GetDisplayableCommands`](#getdisplayablecommands)
     + [`GetClientReferenceData`](#getclientreferencedata-command)
@@ -57,55 +60,26 @@
     + [`AddVip`](#addvip-playerid-description)
     + [`RemoveVip`](#removevip-playerid)
     + [`SetVipSlotCount`](#setvipslotcount-num)
+    + [`GetVipPlayers`](#getvipplayers)
   * [Auto-balance & Vote-kick](#auto-balance--vote-kick)
     + [`SetAutoBalanceEnabled`](#setautobalanceenabled-enable)
+    + [`GetAutoBalanceEnabled`](#getautobalanceenabled)
     + [`SetAutoBalanceThreshold`](#setautobalancethreshold-autobalancethreshold)
+    + [`GetAutoBalanceThreshold`](#getautobalancethreshold)
     + [`SetVoteKickEnabled`](#setvotekickenabled-enable)
+    + [`GetVoteKickEnabled`](#getvotekickenabled)
     + [`ResetVoteKickThreshold`](#resetvotekickthreshold)
     + [`SetVoteKickThreshold`](#setvotekickthreshold-thresholdvalue)
+    + [`GetVoteKickThreshold`](#getvotekickthreshold)
   * [Match Rules](#match-rules)
     + [`SetMatchTimer` / `RemoveMatchTimer`](#setmatchtimer--removematchtimer)
     + [`SetWarmupTimer` / `RemoveWarmupTimer`](#setwarmuptimer--removewarmuptimer)
     + [`SetDynamicWeatherEnabled`](#setdynamicweatherenabled-mapid-enable)
   * [Logs](#logs)
     + [`GetAdminLog`](#getadminlog-logbacktracktime-filters)
-- [Available Maps](#available-maps)
-- [Map Orientation and Faction Mirroring](#map-orientation-and-faction-mirroring)
-- [Available Weapons](#available-weapons)
-  * [**Firearms**](#firearms)
-  * [**Deployables**](#deployables)
-  * [**Vehicles (Roadkills)**](#vehicles-roadkills)
-  * [**Vehicles (Armament)**](#vehicles-armament)
-    + [**M8 Greyhound**](#m8-greyhound)
-    + [**Stuart M5A1**](#stuart-m5a1)
-    + [**Sherman M4A3(75)W**](#sherman-m4a375w)
-    + [**Sherman M4A3E2 "75mm"**](#sherman-m4a3e2-75mm)
-    + [**Sherman M4A3E2 "76mm"**](#sherman-m4a3e2-76mm)
-    + [**M3 Half-track**](#m3-half-track)
-    + [**Sd.Kfz.234 Puma**](#sdkfz234-puma)
-    + [**Sd.Kfz.121 Luchs**](#sdkfz121-luchs)
-    + [**Sd.Kfz.161 Panzer IV**](#sdkfz161-panzer-iv)
-    + [**Sd.Kfz.171 Panther**](#sdkfz171-panzer)
-    + [**Sd.Kfz.181 Tiger 1**](#sdkfz181-tiger-1)
-    + [**Sd.Kfz 251 Half-track**](#sdkfz-251-half-track)
-    + [**BA-10**](#ba-10)
-    + [**T70**](#t70)
-    + [**T34/76**](#t3476)
-    + [**IS-1**](#is-1)
-    + [**Daimler**](#daimler)
-    + [**Tetrarch**](#tetrarch)
-    + [**M3 Stuart Honey**](#m3-stuart-honey)
-    + [**Cromwell**](#cromwell)
-    + [**Crusader Mk.III**](#crusader-mkiii)
-    + [**Firefly**](#firefly)
-    + [**Churchill Mk.III**](#churchill-mkiii)
-    + [**Churchill Mk.VII**](#churchill-mkvii)
-  * [**Commander Abilities**](#commander-abilities)
-  * [**Removed Weapons**](#removed-weapons)
-  * [**Bugged Weapon Names**](#bugged-weapon-names)
-- [Loadouts](#loadouts)
-- [JSON Schemas (Selected Responses)](#json-schemas-selected-responses)
-- [Notes & Gotchas](#notes--gotchas)
+  * [Server Information](#server-information)
+    + [`GetServerInformation: session`](#getserverinformation-session)
+    + [`GetServerInformation: serverconfig`](#getserverinformation-serverconfig)
 
 ## Protocol
 HLL RCONv2 is a TCP-based protocol with explicit command versioning. Messages consist of a fixed protocol header followed by a JSON-encoded payload.
@@ -211,6 +185,12 @@ Kick players whose ping exceeds threshold (0 disables).
 **Returns**
 - `200 OK` on success.
 
+#### `GetHighPingThreshold`
+**Request**
+```json
+{"command":"GetHighPingThreshold","version":2,"body":""}
+```
+
 #### `SetIdleKickDuration <Minutes>`
 Kick players after being idle for N minutes (0 disables).
 **Request**
@@ -219,6 +199,12 @@ Kick players after being idle for N minutes (0 disables).
 ```
 **Returns**
 - `200 OK` on success.
+
+#### `GetIdleKickDuration (GetKickIdleTime)`
+**Request**
+```json
+{"command":"GetKickIdleTime","version":2,"body":""}
+```
 
 #### `SetMaxQueuedPlayers <Num>`
 Set server-side queue capacity (0–6).
@@ -237,6 +223,13 @@ Minimum delay before players can switch teams again.
 ```
 **Returns**
 - `200 OK` on success.
+
+#### `GetTeamSwitchCooldown`
+**Request**
+```json
+{"command":"GetTeamSwitchCooldown","version":2,"body":""}
+```
+
 
 ### Command Introspection
 
@@ -605,6 +598,18 @@ Set number of reserved VIP queue slots (server-side reserve).
 **Returns**
 - `200 OK` on success.
 
+#### `GetServerInformation: session`
+**Request**
+```json
+{"command":"GetServerInformation","version":2,"body":{"Name":"session","Value":""}}
+```
+
+#### `GetServerInformation: serverconfig`
+**Request**
+```json
+{"command":"GetServerInformation","version":2,"body":{"Name":"serverconfig","Value":""}}
+```
+
 ### Auto-balance & Vote-kick
 
 #### `SetAutoBalanceEnabled <Enable>`
@@ -615,6 +620,12 @@ Enable/disable auto-balance logic.
 ```
 **Returns**
 - `200 OK` on success.
+
+#### `GetAutoBalanceEnabled`
+**Request**
+```json
+{"command":"GetAutoBalanceEnabled","version":2,"body":""}
+```
 
 #### `SetAutoBalanceThreshold <AutoBalanceThreshold>`
 Set max allowed team size delta **without** blocking joins.
@@ -627,6 +638,12 @@ Set max allowed team size delta **without** blocking joins.
 **Note**
 - Setting to `0` **does not** disable auto-balance; use `SetAutoBalanceEnabled` instead.
 
+#### `GetAutoBalanceThreshold`
+**Request**
+```json
+{"command":"GetAutoBalanceThreshold","version":2,"body":""}
+```
+
 #### `SetVoteKickEnabled <Enable>`
 Enable/disable vote-kick system.
 **Request**
@@ -635,6 +652,12 @@ Enable/disable vote-kick system.
 ```
 **Returns**
 - `200 OK` on success.
+
+#### `GetVoteKickEnabled`
+**Request**
+```json
+{"command":"GetVoteKickEnabled","version":2,"body":""}
+```
 
 #### `ResetVoteKickThreshold`
 Restore default threshold curve.
@@ -653,6 +676,12 @@ Define threshold curve as CSV pairs: `players,votes,players,votes,...`
 ```
 **Returns**
 - `200 OK` on success.
+
+#### `GetVoteKickThreshold`
+**Request**
+```json
+{"command":"GetVoteKickThreshold","version":2,"body":""}
+```
 
 ### Match Rules
 
