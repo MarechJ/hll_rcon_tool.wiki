@@ -161,7 +161,7 @@ Entering one of these in chat will send a message describing all the available a
           "player_id": "{player_id}"
         }
       },
-      "enabled": false,
+      "enabled": true,
       "conditions": {
         "player_flag": {
           "flags": [
@@ -186,7 +186,7 @@ Entering one of these in chat will send a message describing all the available a
           "player_name": "{player_name}"
         }
       },
-      "enabled": false,
+      "enabled": true,
       "conditions": {
         "player_id": {
           "player_ids": [
