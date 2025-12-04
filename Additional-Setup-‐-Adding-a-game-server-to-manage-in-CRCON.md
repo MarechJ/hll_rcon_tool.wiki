@@ -184,9 +184,9 @@ DONT_SEED_ADMIN_USER=
 ###                                     SERVER 1                                      ###
 #########################################################################################
 
-HLL_HOST=  <- use your own
-HLL_PORT=  <- use your own
-HLL_PASSWORD=  <- use your own
+HLL_HOST=  <- as provided by your game server provider
+HLL_PORT=  <- as provided by your game server provider
+HLL_PASSWORD=  <- as provided by your game server provider
 
 RCONWEB_PORT=8010
 RCONWEB_PORT_HTTPS=9010
@@ -202,9 +202,9 @@ HLL_REDIS_DB=1
 ###                                     SERVER 2                                      ###
 #########################################################################################
 
-HLL_HOST_2=  <- use your own
-HLL_PORT_2=  <- use your own
-HLL_PASSWORD_2=  <- use your own
+HLL_HOST_2=  <- as provided by your game server provider
+HLL_PORT_2=  <- as provided by your game server provider
+HLL_PASSWORD_2=  <- as provided by your game server provider
 
 RCONWEB_PORT_2=8011
 RCONWEB_PORT_HTTPS_2=9011
