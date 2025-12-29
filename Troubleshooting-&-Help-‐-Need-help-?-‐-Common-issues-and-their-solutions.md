@@ -253,7 +253,7 @@ Then redo the official update procedure.
 
 If you have `latest` as parameter to the `TAGGED_VERSION=`,  
 but your CRCON still reverts to a previous version,  
-you may face a building issue while using modified files or unofficial plugins.
+you may face a building issue while using modified files or unofficial plugins.  
 Make sure you have the latest building files using this command :  
 ```
 cd /rool/hll_rcon_tool
