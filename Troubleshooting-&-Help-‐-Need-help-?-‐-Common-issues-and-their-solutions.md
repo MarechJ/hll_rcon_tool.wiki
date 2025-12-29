@@ -242,7 +242,7 @@ You may then redo the modifications you previously made in the files.
 
 ### 🆘 *I've updated CRCON following the official procedure, but its version remains the same*
 
-Check your `.env`file for the `TAGGED_VERSION=` parameter value.  
+Check your `.env` file for the `TAGGED_VERSION=` parameter value.  
 It should read :  
 ```DotEnv
 TAGGED_VERSION=latest
@@ -250,6 +250,15 @@ TAGGED_VERSION=latest
 If you have any other string than `latest` after the `=` sign, change it to `latest`.
 
 Then redo the official update procedure.
+
+If you have `latest` as parameter to the `TAGGED_VERSION=`,  
+but your CRCON still revert to a previous version,  
+you may face a building issue while using modified files or unofficial plugins.
+Make sure you have the latest building files using this command :  
+```
+cd /rool/hll_rcon_tool
+git pull
+```
 
 ***
 
