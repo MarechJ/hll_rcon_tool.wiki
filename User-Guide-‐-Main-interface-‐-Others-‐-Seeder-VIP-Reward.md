@@ -34,7 +34,7 @@ To disable :
 ## Language
 Entering a language identifier will allow to have the dates and times displayed in your locale format.  
 - Any one of these language codes should work :  
-  `ar_JO`, `ar_DZ`, `de_DE`, `ru_RU`, `sv_SE`, `uk_UA`, `ar_EG`, `ar_MA`, `ja_JP`, `sk_SK`, `ar_BH`, `fr_FR`, `iw_IL`, `sl_SI`, `bn_BD`, `eu_ES`, `ar_AE`, `id_ID`, `ar_KW`, `ca_ES`, `ar_LY`, `it_IT`, `ar_SD`, `ar_SY`, `es_ES`, `ar_SA`, `pt_PT`, `zh_HK`, `da_DK`, `tlh_QS`, `ar_IQ`, `ko_KR`, `pl_PL`, `vi_VN`, `nl_NL`, `ar_OM`, `fa_IR`, `ar_TN`, `ar_LB`, `tr_TR`, `fi_FI`, `ar_QA`, `hu_HU`, `ar_YE`, `in_ID`, `nb_NO`, `zh_CN`, `el_GR`, `he_IL`, `pt_BR`  
+  `ar_AE`, `ar_BH`, `ar_DZ`, `ar_EG`, `ar_IQ`, `ar_JO`, `ar_KW`, `ar_LB`, `ar_LY`, `ar_MA`, `ar_OM`, `ar_QA`, `ar_SA`, `ar_SD`, `ar_SY`, `ar_TN`, `ar_YE`, `bn_BD`, `ca_ES`, `da_DK`, `de_DE`, `el_GR`, `es_ES`, `eu_ES`, `fa_IR`, `fi_FI`, `fr_FR`, `he_IL`, `hu_HU`, `id_ID`, `in_ID`, `it_IT`, `iw_IL`, `ja_JP`, `ko_KR`, `nb_NO`, `nl_NL`, `pl_PL`, `pt_BR`, `pt_PT`, `ru_RU`, `sk_SK`, `sl_SI`, `sv_SE`, `tlh_QS`, `tr_TR`, `uk_UA`, `vi_VN`, `zh_CN`, `zh_HK`  
 - ⚠️ Note there is no `us_US`, nor `en_US` or `en_EN` :  
   you should define a `null` value if you want to select english (and derivatives) language.
 
