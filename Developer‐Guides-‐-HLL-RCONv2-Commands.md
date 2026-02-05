@@ -1,6 +1,7 @@
 🧭 You are here: [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Developer Guides / [HLL RCONv2 Commands](https://github.com/MarechJ/hll_rcon_tool/wiki/Developer‐Guides-‐-HLL-RCONv2-Commands)
 
 ## Table of Contents
+
 - [Table of Contents](#table-of-contents)
 - [Protocol](#protocol)
   * [Executing Commands](#executing-commands)
@@ -11,12 +12,14 @@
 - [Commands](#commands)
   * [Server](#server)
     + [`GetBannedWords`](#getbannedwords)
+    + [`AddBannedWords`](#addbannedwords-words)
+    + [`RemoveBannedWords`](#removebannedwords-words)
     + [`SetWelcomeMessage`](#setwelcomemessage-message)
     + [`ServerBroadcast`](#serverbroadcast-message)
     + [`SetHighPingThreshold`](#sethighpingthreshold-ms)
-    + [`GetHighPingThreshold`](#gethighpingthreshold) 
+    + [`GetHighPingThreshold`](#gethighpingthreshold)
     + [`SetIdleKickDuration`](#setidlekickduration-minutes)
-    + [`GetIdleKickDuration`](#getidlekickduration)
+    + [`GetKickIdleDuration`](#getkickidleduration)
     + [`SetMaxQueuedPlayers`](#setmaxqueuedplayers-num)
     + [`SetTeamSwitchCooldown`](#setteamswitchcooldown-minutes)
     + [`GetTeamSwitchCooldown`](#getteamswitchcooldown)
@@ -80,34 +83,46 @@
   * [Server Information](#server-information)
     + [`GetServerInformation: session`](#getserverinformation-session)
     + [`GetServerInformation: serverconfig`](#getserverinformation-serverconfig)
-
+    + [`GetServerChangelist`](#getserverchangelist)
 ## Protocol
-HLL RCONv2 is a TCP-based protocol with explicit command versioning. Messages consist of a fixed protocol header followed by a JSON-encoded payload.
+
+HLL RCONv2 is a TCP-based protocol with explicit command versioning. Messages consist of a fixed protocol header followed by a JSON-encoded payload. The fixed header is 12 bytes: a 4-byte magic number (0xDE450508), a 4-byte unsigned integer ID (returned in responses), and a 4-byte unsigned integer content length (JSON payload size, excluding header). Payloads after the initial ServerConnect are XOR-encrypted using a Base64-encoded key returned in the ServerConnect response (decode from Base64 to bytes before use).
 
 ### Executing Commands
+
 Each request has the shape:
+
 ```json
 {
-  "command": "CommandName",
-  "version": 2,
-  "body": { "ParamA": "Value", "ParamB": 123 }
+  "AuthToken": "token-from-login",
+  "Version": 2,
+  "Name": "CommandName",
+  "ContentBody": "command_data_or_json_string"
 }
 ```
-- **command** — Exact command identifier.
-- **version** — Must be `2` for RCONv2 endpoints documented here.
-- **body** — Object with command parameters; may be `{}` if none.
+
+- **AuthToken** — Authentication token from Login (empty for ServerConnect and Login).
+- **Version** — Must be `2` for RCONv2 endpoints documented here.
+- **Name** — Exact command identifier.
+- **ContentBody** — String; may be empty, a simple value, or a stringified JSON object for complex parameters (e.g., `"{\"ParamA\":\"Value\",\"ParamB\":123}"`).
+
+Note: In client libraries like hllrcon, this may be abstracted to a simpler `{ "command": "CommandName", "body": {params} }` format, with the library handling stringification, headers, and encryption.
 
 ### Authorization
+
 Authentication is performed when establishing the RCON TCP connection (outside the command body). The initial ServerConnect and Login commands provide an access token, which must be included in all subsequent commands within the session for authorization. Tools like the hllrcon library handle this token inclusion automatically for convenience.
 
 ### Responses & Errors
+
 Responses are JSON. When successful, the body structure matches the **Returns** section of each command below. Errors are surfaced as non-2xx statuses internally; some helpers here interpret specific status codes as *falsey outcomes* (see **Notes & Gotchas**).
 
 ### Platforms
+
 Players can be on multiple platforms:
 - `steam`, `epic`, `xbl`, `psn`, `ps5`, `xsx`
 
 ### Factions & Roles
+
 Faction IDs:
 - `0 GER` (Germany)
 - `1 US` (United States)
@@ -146,110 +161,171 @@ Role IDs and Properties:
 ### Server
 
 #### `GetBannedWords`
+
 List banned words currently configured.
+
 **Request**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"bannedwords","Value":""}}
-```
-**Returns**
-```json
-{ "bannedWords": ["word1","word2", "..."] }
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"bannedwords\",\"Value\":\"\"}"}
 ```
 
-#### `SetWelcomeMessage <Message>`
-Set/Update the welcome message (shown at deploy & on spawn).
+**Returns**
+```json
+{
+  "bannedWords": ["word1","word2", "..."]
+}
+```
+
+#### `AddBannedWords `
+
+Add words to the custom profanity filter (comma-separated).
+
 **Request**
 ```json
-{"command":"SetWelcomeMessage","version":2,"body":{"Message":"Welcome to our server!"}}
+{"AuthToken":"token","Version":2,"Name":"AddBannedWords","ContentBody":"{\"BannedWords\":\"word1,word2\"}"}
 ```
+
 **Returns**
 - `200 OK` with empty JSON body on success.
+
+#### `RemoveBannedWords `
+
+Remove words from the custom profanity filter (comma-separated).
+
+**Request**
+```json
+{"AuthToken":"token","Version":2,"Name":"RemoveBannedWords","ContentBody":"{\"BannedWords\":\"word1,word2\"}"}
+```
+
+**Returns**
+- `200 OK` with empty JSON body on success.
+
+#### `SetWelcomeMessage `
+
+Set/Update the welcome message (shown at deploy & on spawn).
+
+**Request**
+```json
+{"AuthToken":"token","Version":2,"Name":"SetWelcomeMessage","ContentBody":"{\"Message\":\"Welcome to our server!\"}"}
+```
+
+**Returns**
+- `200 OK` with empty JSON body on success.
+
 **Notes**
 - Triggers a brief re-display to currently spawned players.
 
-#### `ServerBroadcast <Message>`
+#### `ServerBroadcast `
+
 Display a broadcast message top-left to all players.
+
 **Request**
 ```json
-{"command":"ServerBroadcast","version":2,"body":{"Message":"Server restart in 10 minutes"}}
+{"AuthToken":"token","Version":2,"Name":"ServerBroadcast","ContentBody":"{\"Message\":\"Server restart in 10 minutes\"}"}
 ```
+
 **Returns**
 - `200 OK` with empty JSON body on success.
 
-#### `SetHighPingThreshold <Ms>`
+#### `SetHighPingThreshold `
+
 Kick players whose ping exceeds threshold (0 disables).
+
 **Request**
 ```json
-{"command":"SetHighPingThreshold","version":2,"body":{"HighPingThresholdMs":180}}
+{"AuthToken":"token","Version":2,"Name":"SetHighPingThreshold","ContentBody":"{\"HighPingThresholdMs\":180}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 #### `GetHighPingThreshold`
+
 **Request**
 ```json
-{"command":"GetHighPingThreshold","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetHighPingThreshold","ContentBody":""}
 ```
 
-#### `SetIdleKickDuration <Minutes>`
+#### `SetIdleKickDuration `
+
 Kick players after being idle for N minutes (0 disables).
+
 **Request**
 ```json
-{"command":"SetIdleKickDuration","version":2,"body":{"IdleTimeoutMinutes":15}}
+{"AuthToken":"token","Version":2,"Name":"SetIdleKickDuration","ContentBody":"{\"IdleTimeoutMinutes\":15}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `GetIdleKickDuration (GetKickIdleTime)`
+#### `GetKickIdleDuration`
+
 **Request**
 ```json
-{"command":"GetKickIdleTime","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetKickIdleDuration","ContentBody":""}
 ```
 
-#### `SetMaxQueuedPlayers <Num>`
+#### `SetMaxQueuedPlayers `
+
 Set server-side queue capacity (0–6).
+
 **Request**
 ```json
-{"command":"SetMaxQueuedPlayers","version":2,"body":{"MaxQueuedPlayers":6}}
+{"AuthToken":"token","Version":2,"Name":"SetMaxQueuedPlayers","ContentBody":"{\"MaxQueuedPlayers\":6}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `SetTeamSwitchCooldown <Minutes>`
+#### `SetTeamSwitchCooldown `
+
 Minimum delay before players can switch teams again.
+
 **Request**
 ```json
-{"command":"SetTeamSwitchCooldown","version":2,"body":{"TeamSwitchTimer":10}}
+{"AuthToken":"token","Version":2,"Name":"SetTeamSwitchCooldown","ContentBody":"{\"TeamSwitchTimer\":10}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 #### `GetTeamSwitchCooldown`
+
 **Request**
 ```json
-{"command":"GetTeamSwitchCooldown","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetTeamSwitchCooldown","ContentBody":""}
 ```
-
 
 ### Command Introspection
 
 #### `GetDisplayableCommands`
+
 List commands recognized by the server.
+
 **Request**
 ```json
-{"command":"GetDisplayableCommands","version":2,"body":""}
-```
-**Returns**
-```json
-{ "entries": [ { "iD":"...", "friendlyName":"...", "isClientSupported":true }, ... ] }
+{"AuthToken":"token","Version":2,"Name":"GetDisplayableCommands","ContentBody":""}
 ```
 
-#### `GetClientReferenceData <Command>`
+**Returns**
+```json
+{
+  "entries": [
+    { "iD":"...", "friendlyName":"...", "isClientSupported":true },
+    ...
+  ]
+}
+```
+
+#### `GetClientReferenceData `
+
 Describe a command’s UI text, description, and parameter schema.
+
 **Request**
 ```json
-{"command":"GetClientReferenceData","version":2,"body":"SetSectorLayout"}
+{"AuthToken":"token","Version":2,"Name":"GetClientReferenceData","ContentBody":"SetSectorLayout"}
 ```
+
 **Returns**
 ```json
 {
@@ -266,477 +342,674 @@ Describe a command’s UI text, description, and parameter schema.
 ### Maps & Rotation
 
 #### `GetServerInformation: maprotation`
+
 Get configured **rotation** (static order).
+
 **Request**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"maprotation","Value":""}}
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"maprotation\",\"Value\":\"\"}"}
 ```
+
 **Returns**
 ```json
-{ "mAPS": [
-  {"name":"...","gameMode":"Warfare","timeOfDay":"Day","iD":"utahbeach_warfare","position":1}
-]}
+{
+  "mAPS": [
+    {"name":"...","gameMode":"Warfare","timeOfDay":"Day","iD":"utahbeach_warfare","position":1}
+  ]
+}
 ```
 
 #### `GetServerInformation: mapsequence`
+
 Get current **sequence** (may be shuffled).
+
 **Request**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"mapsequence","Value":""}}
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"mapsequence\",\"Value\":\"\"}"}
 ```
+
 **Returns**
 - Same shape as **maprotation**.
 
-#### `ChangeMap <MapName>`
+#### `ChangeMap `
+
 Start a 60s countdown and load the target map (skips EoR).
+
 **Request**
 ```json
-{"command":"ChangeMap","version":2,"body":{"MapName":"utahbeach_warfare"}}
+{"AuthToken":"token","Version":2,"Name":"ChangeMap","ContentBody":"{\"MapName\":\"utahbeach_warfare\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
+
 **Notes**
 - Not immediate; visible 60s countdown to players.
 
-#### `AddMapToRotation <MapName> <Index>`
+#### `AddMapToRotation `
+
 Insert a map into the rotation at position `Index` (1-based).
+
 **Request**
 ```json
-{"command":"AddMapToRotation","version":2,"body":{"MapName":"utahbeach_warfare","Index":3}}
+{"AuthToken":"token","Version":2,"Name":"AddMapToRotation","ContentBody":"{\"MapName\":\"utahbeach_warfare\",\"Index\":3}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `RemoveMapFromRotation <Index>`
+#### `RemoveMapFromRotation `
+
 Remove map at `Index` from rotation.
+
 **Request**
 ```json
-{"command":"RemoveMapFromRotation","version":2,"body":{"Index":3}}
+{"AuthToken":"token","Version":2,"Name":"RemoveMapFromRotation","ContentBody":"{\"Index\":3}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `AddMapToSequence <MapName> <Index>`
+#### `AddMapToSequence `
+
 Insert a map into the sequence (the actual next maps list).
+
 **Request**
 ```json
-{"command":"AddMapToSequence","version":2,"body":{"MapName":"utahbeach_warfare","Index":2}}
+{"AuthToken":"token","Version":2,"Name":"AddMapToSequence","ContentBody":"{\"MapName\":\"utahbeach_warfare\",\"Index\":2}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `RemoveMapFromSequence <Index>`
+#### `RemoveMapFromSequence `
+
 Remove map at `Index` from sequence.
+
 **Request**
 ```json
-{"command":"RemoveMapFromSequence","version":2,"body":{"Index":2}}
+{"AuthToken":"token","Version":2,"Name":"RemoveMapFromSequence","ContentBody":"{\"Index\":2}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `MoveMapInSequence <CurrentIndex> <NewIndex>`
+#### `MoveMapInSequence `
+
 Reorder maps in the sequence.
+
 **Request**
 ```json
-{"command":"MoveMapInSequence","version":2,"body":{"CurrentIndex":5,"NewIndex":2}}
+{"AuthToken":"token","Version":2,"Name":"MoveMapInSequence","ContentBody":"{\"CurrentIndex\":5,\"NewIndex\":2}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `SetMapShuffleEnabled <Enable>`
+#### `SetMapShuffleEnabled `
+
 Enable or disable shuffling of the **sequence**.
+
 **Request**
 ```json
-{"command":"SetMapShuffleEnabled","version":2,"body":{"Enable":true}}
+{"AuthToken":"token","Version":2,"Name":"SetMapShuffleEnabled","ContentBody":"{\"Enable\":true}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `SetSectorLayout <Sector_1> <Sector_2> <Sector_3> <Sector_4> <Sector_5>`
+#### `SetSectorLayout `
+
 Immediately restarts the match with the specified sector layout.
+
 **Request**
 ```json
-{"command":"SetSectorLayout","version":2,"body":{
-  "Sector_1":"...", "Sector_2":"...", "Sector_3":"...", "Sector_4":"...", "Sector_5":"..."
-}}
+{"AuthToken":"token","Version":2,"Name":"SetSectorLayout","ContentBody":"{ \"Sector_1\":\"...\", \"Sector_2\":\"...\", \"Sector_3\":\"...\", \"Sector_4\":\"...\", \"Sector_5\":\"...\" }"}
 ```
+
 **Returns**
 - `200 OK` on success.
+
 **Notes / Warning**
 - Use [`GetClientReferenceData("SetSectorLayout")`](#getclientreferencedata-command) to list valid sector names (`dialogueParameters` with `Sector_#` combos).
 
 #### *(Helper)* `GetAvailableMaps`
+
 Enumerate all maps supported by server-side UI for rotation/sequence operations.
+
 **How**
 - Call [`GetClientReferenceData("AddMapToRotation")`](#getclientreferencedata-command), read parameter `MapName.valueMember` (comma-separated).
 
 #### *(Helper)* `GetAvailableSectorNames`
+
 Enumerate valid sector names for the **current map**.
+
 **How**
 - Call [`GetClientReferenceData("SetSectorLayout")`](#getclientreferencedata-command) and read `Sector_1..Sector_5.valueMember` lists.
 
 ### Players
 
 #### `GetServerInformation: players`
+
 Get detailed info for **all online players**.
+
 **Request**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"players","Value":""}}
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"players\",\"Value\":\"\"}"}
 ```
+
 **Returns (excerpt)**
 ```json
-{ "players":[{
-  "name":"(WTH) Abu", "clanTag":"WTH", "iD":"7656...", "platform":"steam", "eosId":"...",
-  "level":174, "team":1, "role":9, "platoon":"Able",
-  "loadout":"NCO", "kills":5, "deaths":3,
-  "scoreData":{"cOMBAT":50,"offense":0,"defense":40,"support":10},
-  "worldPosition":{"x":1234.0,"y":5678.0,"z":90.0}
-}]}
+{
+  "players":[{
+    "name":"(WTH) Abu",
+    "clanTag":"WTH",
+    "iD":"7656...",
+    "platform":"steam",
+    "eosId":"...",
+    "level":174,
+    "team":1,
+    "role":9,
+    "platoon":"Able",
+    "loadout":"NCO",
+    "scoreData":{"cOMBAT":50,"offense":0,"defense":40,"support":10},
+    "stats":{"deaths":3, "infantry kills":5, "vehicle kills":0, "team kills":0, "vehiclesDestroyed":0},
+    "worldPosition":{"x":1234.0,"y":5678.0,"z":90.0}
+  }]
+}
 ```
 
 #### `GetServerInformation: player`
+
 Get detailed info for **one player** by ID (UID).
+
 **Request**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"player","Value":"7656119..."}}
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"player\",\"Value\":\"7656119...\"}"}
 ```
+
 **Returns**
 - Same shape as single entry in **players** list.
 
-#### `MessagePlayer <PlayerId> <Message>`
+#### `MessagePlayer `
+
 Show a top-right message box to a specific player.
+
 **Request**
 ```json
-{"command":"MessagePlayer","version":2,"body":{"PlayerId":"7656119...","Message":"Read the rules, please."}}
+{"AuthToken":"token","Version":2,"Name":"MessagePlayer","ContentBody":"{\"PlayerId\":\"7656119...\",\"Message\":\"Read the rules, please.\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `MessageAllPlayers <Message>`
+#### `MessageAllPlayers `
+
 Show a top-right message box to all players.
+
 **Request**
 ```json
-{"command":"MessageAllPlayers","version":2,"body":{"Message":"Read the rules, please."}}
+{"AuthToken":"token","Version":2,"Name":"MessageAllPlayers","ContentBody":"{\"Message\":\"Read the rules, please.\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `PunishPlayer <PlayerId> [Reason]`
+#### `PunishPlayer [Reason]`
+
 Kill the player (optionally with a reason displayed).
+
 **Request**
 ```json
-{"command":"PunishPlayer","version":2,"body":{"PlayerId":"7656119...","Reason":"Teamkilling"}}
+{"AuthToken":"token","Version":2,"Name":"PunishPlayer","ContentBody":"{\"PlayerId\":\"7656119...\",\"Reason\":\"Teamkilling\"}"}
 ```
+
 **Returns**
 - `200 OK` on success; may be interpreted as **false** in tooling if server returns status `500` (player not alive / not present).
+
 **Note**
 - See **Notes & Gotchas** on boolean casting for `kill_player`.
 
-#### `KickPlayer <PlayerId> <Reason>`
+#### `KickPlayer `
+
 Kick a player with a displayed reason.
+
 **Request**
 ```json
-{"command":"KickPlayer","version":2,"body":{"PlayerId":"7656119...","Reason":"Language"}}
+{"AuthToken":"token","Version":2,"Name":"KickPlayer","ContentBody":"{\"PlayerId\":\"7656119...\",\"Reason\":\"Language\"}"}
 ```
+
 **Returns**
 - `200 OK` on success; may be interpreted as **false** by tooling when status `400` (player not found / already gone).
 
 #### `TemporaryBanPlayer` / `PermanentBanPlayer`
+
 Ban player temporarily or permanently.
+
 **Temporary Request**
 ```json
-{"command":"TemporaryBanPlayer","version":2,"body":{
-  "PlayerId":"7656119...","Duration":2,"Reason":"Toxicity","AdminName":"Some Admin"
-}}
+{"AuthToken":"token","Version":2,"Name":"TemporaryBanPlayer","ContentBody":"{ \"PlayerId\":\"7656119...\",\"Duration\":2,\"Reason\":\"Toxicity\",\"AdminName\":\"Some Admin\" }"}
 ```
+
 **Permanent Request**
 ```json
-{"command":"PermanentBanPlayer","version":2,"body":{
-  "PlayerId":"7656119...","Reason":"Cheating","AdminName":"Some Admin"
-}}
+{"AuthToken":"token","Version":2,"Name":"PermanentBanPlayer","ContentBody":"{ \"PlayerId\":\"7656119...\",\"Reason\":\"Cheating\",\"AdminName\":\"Some Admin\" }"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `RemoveTemporaryBan <PlayerId>`
+**Notes**
+- Duration is in hours.
+
+#### `RemoveTemporaryBan `
+
 Unban a **temporary** ban by player ID.
+
 **Request**
 ```json
-{"command":"RemoveTemporaryBan","version":2,"body":{"PlayerId":"7656119..."}}
+{"AuthToken":"token","Version":2,"Name":"RemoveTemporaryBan","ContentBody":"{\"PlayerId\":\"7656119...\"}"}
 ```
+
 **Returns**
 - `200 OK` on success; tooling interprets status `400` as **false** (no temp ban).
 
-#### `RemovePermanentBan <PlayerId>`
+#### `RemovePermanentBan `
+
 Unban a **permanent** ban by player ID.
+
 **Request**
 ```json
-{"command":"RemovePermanentBan","version":2,"body":{"PlayerId":"7656119..."}}
+{"AuthToken":"token","Version":2,"Name":"RemovePermanentBan","ContentBody":"{\"PlayerId\":\"7656119...\"}"}
 ```
+
 **Returns**
 - `200 OK` on success; tooling interprets status `400` as **false** (no perma ban).
 
 #### *(Helper)* `UnbanPlayer`
+
 Convenience behavior: call both `RemoveTemporaryBan` and `RemovePermanentBan` and return `true` if either succeeded.
 
-#### `ForceTeamSwitch <PlayerId> <ForceMode>`
+#### `ForceTeamSwitch `
+
 Force a player to switch teams.
-- `ForceMode`: `0` = **IMMEDIATE** (kills player if alive), `1` = **AFTER_DEATH**
+- `ForceMode`: `0` = **AFTER_DEATH** (on death), `1` = **IMMEDIATE** (kills player if alive)
+
 **Request**
 ```json
-{"command":"ForceTeamSwitch","version":2,"body":{"PlayerId":"7656119...","ForceMode":0}}
+{"AuthToken":"token","Version":2,"Name":"ForceTeamSwitch","ContentBody":"{\"PlayerId\":\"7656119...\",\"ForceMode\":1}"}
 ```
+
 **Returns**
 - `200 OK` on success; tooling interprets status `500` as **false** (could not switch).
 
-#### `RemovePlayerFromPlatoon <PlayerId> <Reason>`
+#### `RemovePlayerFromPlatoon `
+
 Remove a player from their current squad (shown a message).
+
 **Request**
 ```json
-{"command":"RemovePlayerFromPlatoon","version":2,"body":{"PlayerId":"7656119...","Reason":"AFK"}}
+{"AuthToken":"token","Version":2,"Name":"RemovePlayerFromPlatoon","ContentBody":"{\"PlayerId\":\"7656119...\",\"Reason\":\"AFK\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `DisbandPlatoon <TeamIndex> <SquadIndex> <Reason>`
+#### `DisbandPlatoon `
+
 Disband an entire squad (team + squad index).
+
 **Request**
 ```json
-{"command":"DisbandPlatoon","version":2,"body":{"TeamIndex":1,"SquadIndex":0,"Reason":"No SL"}}
+{"AuthToken":"token","Version":2,"Name":"DisbandPlatoon","ContentBody":"{\"TeamIndex\":1,\"SquadIndex\":0,\"Reason\":\"No SL\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 ### Admins & Permissions
 
 #### `GetAdminGroups`
+
 List admin groups configured in server’s `AdminPermissions.ini`.
+
 **Request**
 ```json
-{"command":"GetAdminGroups","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetAdminGroups","ContentBody":""}
 ```
+
 **Returns**
 ```json
-{ "groupNames":["senior","camera","moderator","..."] }
+{
+  "groupNames":["senior","camera","moderator","..."]
+}
 ```
 
 #### `GetAdminUsers`
+
 List players with admin permissions (group & comment).
+
 **Request**
 ```json
-{"command":"GetAdminUsers","version":2,"body":""}
-```
-**Returns**
-```json
-{ "adminUsers":[{"userId":"7656...","group":"senior","comment":"(WTH) Abu"}, ...] }
+{"AuthToken":"token","Version":2,"Name":"GetAdminUsers","ContentBody":""}
 ```
 
-#### `AddAdmin <PlayerId> <AdminGroup> <Comment>`
+**Returns**
+```json
+{
+  "adminUsers":[{"userId":"7656...","group":"senior","comment":"(WTH) Abu"}, ...]
+}
+```
+
+#### `AddAdmin `
+
 Grant admin permissions to a player.
+
 **Request**
 ```json
-{"command":"AddAdmin","version":2,"body":{"PlayerId":"7656...","AdminGroup":"senior","Comment":"Abu"}}
+{"AuthToken":"token","Version":2,"Name":"AddAdmin","ContentBody":"{\"PlayerId\":\"7656...\",\"AdminGroup\":\"senior\",\"Comment\":\"Abu\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `RemoveAdmin <PlayerId>`
+#### `RemoveAdmin `
+
 Revoke admin permissions from a player.
+
 **Request**
 ```json
-{"command":"RemoveAdmin","version":2,"body":{"PlayerId":"7656..."}}
+{"AuthToken":"token","Version":2,"Name":"RemoveAdmin","ContentBody":"{\"PlayerId\":\"7656...\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 ### Bans & VIP
 
 #### `GetPermanentBans`
+
 List permanent bans.
+
 **Request**
 ```json
-{"command":"GetPermanentBans","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetPermanentBans","ContentBody":""}
 ```
+
 **Returns**
 ```json
-{ "banList":[{"userId":"7656...","userName":"...","timeOfBanning":"...","durationHours":0,"banReason":"...","adminName":"..."}] }
+{
+  "banList":[{"userId":"7656...","userName":"...","timeOfBanning":"...","durationHours":0,"banReason":"...","adminName":"..."}]
+}
 ```
 
 #### `GetTemporaryBans`
+
 List temporary bans.
+
 **Request**
 ```json
-{"command":"GetTemporaryBans","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetTemporaryBans","ContentBody":""}
 ```
+
 **Returns**
 - Same shape as **GetPermanentBans**, with non-zero `durationHours`.
 
-#### `AddVip <PlayerId> <Description>`
+#### `AddVip `
+
 Add a VIP entry.
+
 **Request**
 ```json
-{"command":"AddVip","version":2,"body":{"PlayerId":"7656...","Description":"Frequent donor"}}
+{"AuthToken":"token","Version":2,"Name":"AddVip","ContentBody":"{\"PlayerId\":\"7656...\",\"Comment\":\"Frequent donor\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `RemoveVip <PlayerId>`
+#### `RemoveVip `
+
 Remove a VIP entry.
+
 **Request**
 ```json
-{"command":"RemoveVip","version":2,"body":{"PlayerId":"7656..."}}
+{"AuthToken":"token","Version":2,"Name":"RemoveVip","ContentBody":"{\"PlayerId\":\"7656...\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `SetVipSlotCount <Num>`
+#### `SetVipSlotCount `
+
 Set number of reserved VIP queue slots (server-side reserve).
+
 **Request**
 ```json
-{"command":"SetVipSlotCount","version":2,"body":{"VipSlotCount":5}}
+{"AuthToken":"token","Version":2,"Name":"SetVipSlotCount","ContentBody":"{\"VipSlotCount\":5}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `GetServerInformation: session`
+#### `GetVipPlayers`
+
+List VIP players.
+
 **Request**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"session","Value":""}}
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"vipplayers\",\"Value\":\"\"}"}
 ```
 
-#### `GetServerInformation: serverconfig`
-**Request**
+**Returns**
 ```json
-{"command":"GetServerInformation","version":2,"body":{"Name":"serverconfig","Value":""}}
+{
+  "vipPlayers":[{"id":"7656...","comment":"Frequent donor"}, ...]
+}
 ```
 
 ### Auto-balance & Vote-kick
 
-#### `SetAutoBalanceEnabled <Enable>`
+#### `SetAutoBalanceEnabled `
+
 Enable/disable auto-balance logic.
+
 **Request**
 ```json
-{"command":"SetAutoBalanceEnabled","version":2,"body":{"Enable":true}}
+{"AuthToken":"token","Version":2,"Name":"SetAutoBalanceEnabled","ContentBody":"{\"Enable\":true}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 #### `GetAutoBalanceEnabled`
+
 **Request**
 ```json
-{"command":"GetAutoBalanceEnabled","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetAutoBalanceEnabled","ContentBody":""}
 ```
 
-#### `SetAutoBalanceThreshold <AutoBalanceThreshold>`
+#### `SetAutoBalanceThreshold `
+
 Set max allowed team size delta **without** blocking joins.
+
 **Request**
 ```json
-{"command":"SetAutoBalanceThreshold","version":2,"body":{"AutoBalanceThreshold":2}}
+{"AuthToken":"token","Version":2,"Name":"SetAutoBalanceThreshold","ContentBody":"{\"AutoBalanceThreshold\":2}"}
 ```
+
 **Returns**
 - `200 OK` on success.
+
 **Note**
 - Setting to `0` **does not** disable auto-balance; use `SetAutoBalanceEnabled` instead.
 
 #### `GetAutoBalanceThreshold`
+
 **Request**
 ```json
-{"command":"GetAutoBalanceThreshold","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetAutoBalanceThreshold","ContentBody":""}
 ```
 
-#### `SetVoteKickEnabled <Enable>`
+#### `SetVoteKickEnabled `
+
 Enable/disable vote-kick system.
+
 **Request**
 ```json
-{"command":"SetVoteKickEnabled","version":2,"body":{"Enable":true}}
+{"AuthToken":"token","Version":2,"Name":"SetVoteKickEnabled","ContentBody":"{\"Enable\":true}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 #### `GetVoteKickEnabled`
+
 **Request**
 ```json
-{"command":"GetVoteKickEnabled","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetVoteKickEnabled","ContentBody":""}
 ```
 
 #### `ResetVoteKickThreshold`
+
 Restore default threshold curve.
+
 **Request**
 ```json
-{"command":"ResetVoteKickThreshold","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"ResetVoteKickThreshold","ContentBody":""}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `SetVoteKickThreshold <ThresholdValue>`
+#### `SetVoteKickThreshold `
+
 Define threshold curve as CSV pairs: `players,votes,players,votes,...`
+
 **Request**
 ```json
-{"command":"SetVoteKickThreshold","version":2,"body":{"ThresholdValue":"0,5,25,10,50,15"}}
+{"AuthToken":"token","Version":2,"Name":"SetVoteKickThreshold","ContentBody":"{\"ThresholdValue\":\"0,5,25,10,50,15\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 #### `GetVoteKickThreshold`
+
 **Request**
 ```json
-{"command":"GetVoteKickThreshold","version":2,"body":""}
+{"AuthToken":"token","Version":2,"Name":"GetVoteKickThreshold","ContentBody":""}
 ```
 
 ### Match Rules
 
 #### `SetMatchTimer` / `RemoveMatchTimer`
+
 Set or reset match duration **for a game mode** (future matches).
+
 **Set**
 ```json
-{"command":"SetMatchTimer","version":2,"body":{"GameMode":"Warfare","MatchLength":90}}
+{"AuthToken":"token","Version":2,"Name":"SetMatchTimer","ContentBody":"{\"GameMode\":\"Warfare\",\"MatchLength\":90}"}
 ```
+
 **Remove**
 ```json
-{"command":"RemoveMatchTimer","version":2,"body":{"GameMode":"Offensive"}}
+{"AuthToken":"token","Version":2,"Name":"RemoveMatchTimer","ContentBody":"{\"GameMode\":\"Offensive\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
+
+**Notes**
+- For Offensive, this is per control point phase. Ranges: Warfare (30–180 min), Offensive/Skirmish (10–60 min).
 
 #### `SetWarmupTimer` / `RemoveWarmupTimer`
+
 Set or reset warmup duration **for a game mode** (future matches).
+
 **Set**
 ```json
-{"command":"SetWarmupTimer","version":2,"body":{"GameMode":"Skirmish","WarmupLength":5}}
+{"AuthToken":"token","Version":2,"Name":"SetWarmupTimer","ContentBody":"{\"GameMode\":\"Skirmish\",\"WarmupLength\":5}"}
 ```
+
 **Remove**
 ```json
-{"command":"RemoveWarmupTimer","version":2,"body":{"GameMode":"Warfare"}}
+{"AuthToken":"token","Version":2,"Name":"RemoveWarmupTimer","ContentBody":"{\"GameMode\":\"Warfare\"}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
-#### `SetDynamicWeatherEnabled <MapId> <Enable>`
+**Notes**
+- Supports Warfare/Skirmish only. Range: 1–10 min.
+
+#### `SetDynamicWeatherEnabled `
+
 Toggle dynamic weather for a specific map (future matches; only where supported).
+
 **Request**
 ```json
-{"command":"SetDynamicWeatherEnabled","version":2,"body":{"MapId":"utahbeach","Enable":true}}
+{"AuthToken":"token","Version":2,"Name":"SetDynamicWeatherEnabled","ContentBody":"{\"MapId\":\"utahbeach\",\"Enable\":true}"}
 ```
+
 **Returns**
 - `200 OK` on success.
 
 ### Logs
 
-#### `GetAdminLog <LogBackTrackTime> [Filters]`
+#### `GetAdminLog [Filters]`
+
 Admin activity / moderation log entries within last N **seconds**.
+
 **Request**
 ```json
-{"command":"GetAdminLog","version":2,"body":{"LogBackTrackTime":600,"Filters":"kick,ban"}}
+{"AuthToken":"token","Version":2,"Name":"GetAdminLog","ContentBody":"{\"LogBackTrackTime\":600,\"Filters\":\"kick,ban\"}"}
 ```
+
 **Returns**
 ```json
-{ "entries":[ {"timestamp":"2025-08-30T20:51:02Z","message":"KICK: [...]"}, ... ] }
+{
+  "entries":[ {"timestamp":"2025-08-30T20:51:02Z","message":"KICK: [...]"}, ... ]
+}
 ```
+
 **Notes**
 - `LogBackTrackTime` must be non-negative.
 - `Filters` may be an empty string to include everything.
 
+### Server Information
+
+#### `GetServerInformation: session`
+
+**Request**
+```json
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"session\",\"Value\":\"\"}"}
+```
+
+#### `GetServerInformation: serverconfig`
+
+**Request**
+```json
+{"AuthToken":"token","Version":2,"Name":"GetServerInformation","ContentBody":"{\"Name\":\"serverconfig\",\"Value\":\"\"}"}
+```
+
+#### `GetServerChangelist`
+
+Retrieve the server's changelist build number.
+
+**Request**
+```json
+{"AuthToken":"token","Version":2,"Name":"GetServerChangelist","ContentBody":""}
+```
+
+**Returns**
+```json
+{
+  "changelist": "string"
+}
+```
+
 ## Available Maps
+
 > **NOTE:** Some maps (e.g., `hill400_warfare_night`) are only available in PTEs.
 > **NOTE:** The `Query Name` column corresponds to the `tag` field used in the game's data configuration.
 
@@ -857,9 +1130,12 @@ Admin activity / moderation log entries within last N **seconds**.
 | `utahbeach_warfare` | `UTA` | UTAH BEACH Warfare | Utah Beach | Warfare | Day | |
 | `utahbeach_warfare_night` | `UTA` | UTAH BEACH Warfare | Utah Beach | Warfare | Night | |
 
-<sup>* Appears in `MATCH START` and `MATCH ENDED` logs.<br>** Lowercase in `Get Map` and `Get Gamestate` outputs.<br>*** Only in PTEs.
+* Appears in `MATCH START` and `MATCH ENDED` logs.\
+** Lowercase in `Get Map` and `Get Gamestate` outputs.\
+*** Only in PTEs.
 
 ## Map Orientation and Faction Mirroring
+
 Each map has an **orientation** and **mirror_factions** property that affects gameplay configuration:
 - **Orientation**: Determines how sectors are arranged on the map:
   - `Horizontal`: Sectors are stacked left-to-right.
@@ -867,6 +1143,7 @@ Each map has an **orientation** and **mirror_factions** property that affects ga
 - **Mirror Factions**: Indicates whether faction spawn points are mirrored:
   - `False`: Allies spawn on the left (for Horizontal) or top (for Vertical), Axis spawn on the right (for Horizontal) or bottom (for Vertical).
   - `True`: Faction spawns are reversed (e.g., Axis on left/top, Allies on right/bottom).
+
 These properties impact commands like `SetSectorLayout` and should be considered when configuring map rotations or sector layouts.
 
 **Map Configurations**:
@@ -890,9 +1167,11 @@ These properties impact commands like `SetSectorLayout` and should be considered
 - **Utah Beach**: Horizontal, mirror_factions=True (Allies: US, Axis: GER)
 
 ## Available Weapons
+
 > **NOTE**: The British melee weapon uses an "En Dash" (–) instead of a hyphen (-).
 
 ### Firearms
+
 | Category | United States (US) | Germany (GER) | Soviet Union (RUS) | Great Britain (GB) |
 |-|-|-|-|-|
 | **Submachine Guns** | `M1A1 THOMPSON`, `M3 GREASE GUN` | `MP40` | `PPSH 41`, `PPSH 41 W/DRUM` | `Sten Gun Mk.II`, `Sten Gun Mk.V`, `Lanchester`, `M1928A1 THOMPSON` |
@@ -913,12 +1192,14 @@ These properties impact commands like `SetSectorLayout` and should be considered
 | **Flare Guns** | `FLARE GUN` | `FLARE GUN` | `FLARE GUN` | `No.2 Mk 5 Flare Pistol` |
 
 ### Deployables
+
 | Category | United States (US) | Germany (GER) | Soviet Union (RUS) | Great Britain (GB) |
 |-|-|-|-|-|
 | **Artillery Guns** | `155MM HOWITZER [M114]` | `150MM HOWITZER [sFH 18]` | `122MM HOWITZER [M1938 (M-30)]` | `QF 25-POUNDER [QF 25-Pounder]` |
 | **Anti-Tank Guns** | `57MM CANNON [M1 57mm]` | `75MM CANNON [PAK 40]` | `57MM CANNON [ZiS-2]` | `QF 6-POUNDER [QF 6-Pounder]` |
 
 ### Vehicles (Roadkills)
+
 | Category | United States (US) | Germany (GER) | Soviet Union (RUS) | Great Britain (GB) |
 |-|-|-|-|-|
 | **Recon Vehicles** | `M8 Greyhound` | `Sd.Kfz.234 Puma` | `BA-10` | `Daimler` |
@@ -930,181 +1211,182 @@ These properties impact commands like `SetSectorLayout` and should be considered
 | **Jeeps** | `Jeep Willys` | `Kubelwagen` | `GAZ-67` | `Jeep Willys` |
 
 ### Vehicles (Armament)
+
 > **NOTE**: If a vehicle is destroyed, post-destruction kills omit the vehicle name (e.g., `COAXIAL M1919 [M8 Greyhound]` becomes `COAXIAL M1919`).
 
-#### M8 Greyhound
-Recon Vehicle - United States (US)
+#### M8 Greyhound Recon Vehicle - United States (US)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `M6 37mm [M8 Greyhound]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [M8 Greyhound]` |
 
-#### Stuart M5A1
-Light Tank - United States (US)
+#### Stuart M5A1 Light Tank - United States (US)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `37MM CANNON [Stuart M5A1]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [Stuart M5A1]` |
 | **Hull Machine Gun** | `HULL M1919 [Stuart M5A1]` |
 
-#### Sherman M4A3(75)W
-Medium Tank - United States (US)
+#### Sherman M4A3(75)W Medium Tank - United States (US)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `75MM CANNON [Sherman M4A3(75)W]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [Sherman M4A3(75)W]` |
 | **Hull Machine Gun** | `HULL M1919 [Sherman M4A3(75)W]` |
 
-#### Sherman M4A3E2 "75mm"
-Heavy Tank - United States (US)
+#### Sherman M4A3E2 "75mm" Heavy Tank - United States (US)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `75MM M3 GUN [Sherman M4A3E2]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [Sherman M4A3E2]` |
 | **Hull Machine Gun** | `HULL M1919 [Sherman M4A3E2]` |
 
-#### Sherman M4A3E2 "76mm"
-Heavy Tank - United States (US)
+#### Sherman M4A3E2 "76mm" Heavy Tank - United States (US)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `76MM M1 GUN [Sherman M4A3E2(76)]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [Sherman M4A3E2(76)]` |
 | **Hull Machine Gun** | `HULL M1919 [Sherman M4A3E2(76)]` |
 
-#### M3 Half-track
-Half-track - United States (US), Soviet Union (RUS) & Great Britain (GB)
+#### M3 Half-track Half-track - United States (US), Soviet Union (RUS) & Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Mounted Machine Gun** | `M2 Browning [M3 Half-track]` |
 
-#### Sd.Kfz.234 Puma
-Recon Vehicle - Germany (GER)
+#### Sd.Kfz.234 Puma Recon Vehicle - Germany (GER)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `50mm KwK 39/1 [Sd.Kfz.234 Puma]` |
 | **Coaxial Machine Gun** | `COAXIAL MG34 [Sd.Kfz.234 Puma]` |
 
-#### Sd.Kfz.121 Luchs
-Light Tank - Germany (GER)
+#### Sd.Kfz.121 Luchs Light Tank - Germany (GER)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `20MM KWK 30 [Sd.Kfz.121 Luchs]` |
 | **Coaxial Machine Gun** | `COAXIAL MG34 [Sd.Kfz.121 Luchs]` |
 
-#### Sd.Kfz.161 Panzer IV
-Medium Tank - Germany (GER)
+#### Sd.Kfz.161 Panzer IV Medium Tank - Germany (GER)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `75MM CANNON [Sd.Kfz.161 Panzer IV]` |
 | **Coaxial Machine Gun** | `COAXIAL MG34 [Sd.Kfz.161 Panzer IV]` |
 | **Hull Machine Gun** | `HULL MG34 [Sd.Kfz.161 Panzer IV]` |
 
-#### Sd.Kfz.171 Panther
-Heavy Tank - Germany (GER)
+#### Sd.Kfz.171 Panther Heavy Tank - Germany (GER)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `75MM CANNON [Sd.Kfz.171 Panther]` |
 | **Coaxial Machine Gun** | `COAXIAL MG34 [Sd.Kfz.171 Panther]` |
 | **Hull Machine Gun** | `HULL MG34 [Sd.Kfz.171 Panther]` |
 
-#### Sd.Kfz.181 Tiger 1
-Heavy Tank - Germany (GER)
+#### Sd.Kfz.181 Tiger 1 Heavy Tank - Germany (GER)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `88 KWK 36 L/56 [Sd.Kfz.181 Tiger 1]` |
 | **Coaxial Machine Gun** | `COAXIAL MG34 [Sd.Kfz.181 Tiger 1]` |
 | **Hull Machine Gun** | `HULL MG34 [Sd.Kfz.181 Tiger 1]` |
 
-#### Sd.Kfz 251 Half-track
-Half-track - Germany (GER)
+#### Sd.Kfz 251 Half-track Half-track - Germany (GER)
+
 | Category | Name |
 |-|-|
 | **Mounted Machine Gun** | `MG 42 [Sd.Kfz 251 Half-track]` |
 
-#### BA-10
-Recon Vehicle - Soviet Union (RUS)
+#### BA-10 Recon Vehicle - Soviet Union (RUS)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `19-K 45MM [BA-10]` |
 | **Coaxial Machine Gun** | `COAXIAL DT [BA-10]` |
 
-#### T70
-Light Tank - Soviet Union (RUS)
+#### T70 Light Tank - Soviet Union (RUS)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `45MM M1937 [T70]` |
 | **Coaxial Machine Gun** | `COAXIAL DT [T70]` |
 
-#### T34/76
-Medium Tank - Soviet Union (RUS)
+#### T34/76 Medium Tank - Soviet Union (RUS)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `76MM ZiS-5 [T34/76]` |
 | **Coaxial Machine Gun** | `COAXIAL DT [T34/76]` |
 | **Hull Machine Gun** | `HULL DT [T34/76]` |
 
-#### IS-1
-Heavy Tank - Soviet Union (RUS)
+#### IS-1 Heavy Tank - Soviet Union (RUS)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `D-5T 85MM [IS-1]` |
 | **Coaxial Machine Gun** | `COAXIAL DT [IS-1]` |
 | **Hull Machine Gun** | `HULL DT [IS-1]` |
 
-#### Daimler
-Recon Vehicle - Great Britain (GB)
+#### Daimler Recon Vehicle - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `QF 2-POUNDER [Daimler]` |
 | **Coaxial Machine Gun** | `COAXIAL BESA [Daimler]` |
 
-#### Tetrarch
-Light Tank - Great Britain (GB)
+#### Tetrarch Light Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `QF 2-POUNDER [Tetrarch]` |
 | **Coaxial Machine Gun** | `COAXIAL BESA [Tetrarch]` |
 
-#### M3 Stuart Honey
-Light Tank - Great Britain (GB)
+#### M3 Stuart Honey Light Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `37MM CANNON [M3 Stuart Honey]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [M3 Stuart Honey]` |
 | **Hull Machine Gun** | `HULL M1919 [M3 Stuart Honey]` |
 
-#### Cromwell
-Medium Tank - Great Britain (GB)
+#### Cromwell Medium Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `OQF 75MM [Cromwell]` |
 | **Coaxial Machine Gun** | `COAXIAL BESA [Cromwell]` |
 | **Hull Machine Gun** | `HULL BESA [Cromwell]` |
 
-#### Crusader Mk.III
-Medium Tank - Great Britain (GB)
+#### Crusader Mk.III Medium Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `OQF 57MM [Crusader Mk.III]` |
 | **Coaxial Machine Gun** | `COAXIAL BESA [Crusader Mk.III]` |
 
-#### Firefly
-Heavy Tank - Great Britain (GB)
+#### Firefly Heavy Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `QF 17-POUNDER [Firefly]` |
 | **Coaxial Machine Gun** | `COAXIAL M1919 [Firefly]` |
 
-#### Churchill Mk.III
-Heavy Tank - Great Britain (GB)
+#### Churchill Mk.III Heavy Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `OQF 57MM [Churchill Mk.III]` |
 | **Coaxial Machine Gun** | `COAXIAL BESA 7.92mm [Churchill Mk.III]` |
 | **Hull Machine Gun** | `HULL BESA 7.92mm [Churchill Mk.III]` |
 
-#### Churchill Mk.VII
-Heavy Tank - Great Britain (GB)
+#### Churchill Mk.VII Heavy Tank - Great Britain (GB)
+
 | Category | Name |
 |-|-|
 | **Main Cannon** | `OQF 57MM [Churchill Mk.VII]` |
@@ -1112,27 +1394,33 @@ Heavy Tank - Great Britain (GB)
 | **Hull Machine Gun** | `HULL BESA 7.92mm [Churchill Mk.VII]` |
 
 ### Commander Abilities
+
 Names are the same across factions.
+
 | Category | Name |
 |-|-|
 | **Bombing Run** | `BOMBING RUN` |
 | **Strafing Run** | `STRAFING RUN` |
 | **Precision Strike** | `PRECISION STRIKE` |
 | **Katyusha Barrage** | `Unknown` |
-<sup>* Kills with Katyusha Barrage show as "Unknown".
+
+* Kills with Katyusha Barrage show as "Unknown".
 
 ### Removed Weapons
+
 | Name | Comment |
 |-|-|
 | `Lee-Enfield Pattern 1914` | Removed in U14.5 for SMLE No.1 Mk III |
 
 ### Bugged Weapon Names
+
 | Name | Comment |
 |-|-|
 | `FireSpot` | Rarely seen when a RUS Assault player kills with a Molotov. Cause of "FireSpot" instead of "MOLOTOV" is unknown, needs testing. |
-| `UNKNOWN` | Seen when the killer’s reference is lost, e.g., a bleeding player gives up after their attacker dies or disconnects.
+| `UNKNOWN` | Seen when the killer’s reference is lost, e.g., a bleeding player gives up after their attacker dies or disconnects. |
 
 ## Loadouts
+
 Loadouts define the equipment assigned to players based on their faction and role. Loadout items (e.g., weapons, grenades) correspond to the items listed in the [Available Weapons](#available-weapons) section. Loadout names can be retrieved via the `GetServerInformation: player` or `GetServerInformation: players` commands, which return the `loadout` field as a string (e.g., `"NCO"`, `"Standard Issue"`).
 
 **Available Loadout Names**:
@@ -1167,6 +1455,7 @@ Loadouts define the equipment assigned to players based on their faction and rol
 **Note**: Loadout items are specific to each faction and role, and their names (e.g., `M1A1 THOMPSON`, `Mills Bomb`) align with the weapons listed in the [Available Weapons](#available-weapons) section.
 
 ## JSON Schemas (Selected Responses)
+
 > Shapes shown here are abbreviated for readability.
 
 **Player**
@@ -1174,29 +1463,36 @@ Loadouts define the equipment assigned to players based on their faction and rol
 {
   "name":"string","clanTag":"string|null","iD":"string","platform":"steam|epic|xbl|psn|ps5|xsx","eosId":"string",
   "level":0,"team":0-6,"role":0-13,"platoon":"string|null","loadout":"string",
-  "kills":0,"deaths":0,
   "scoreData":{"cOMBAT":0,"offense":0,"defense":0,"support":0},
+  "stats":{"deaths":0,"infantry kills":0,"vehicle kills":0,"team kills":0,"vehiclesDestroyed":0},
   "worldPosition":{"x":-100000..100000,"y":-100000..100000,"z":float}
 }
 ```
 
 **Map Rotation Entry**
 ```json
-{ "name":"string","gameMode":"id","timeOfDay":"Day|Night|...","iD":"LayerId","position":1 }
+{
+  "name":"string","gameMode":"id","timeOfDay":"Day|Night|...","iD":"LayerId","position":1
+}
 ```
 
 **Bans Entry**
 ```json
-{ "userId":"string","userName":"string","timeOfBanning":"string","durationHours":int,"banReason":"string","adminName":"string" }
+{
+  "userId":"string","userName":"string","timeOfBanning":"string","durationHours":int,"banReason":"string","adminName":"string"
+}
 ```
 
 **Server Config**
 ```json
-{ "serverName":"string","buildNumber":"string","buildRevision":"string","supportedPlatforms":["Steam","WinGDK","eos"],"passwordProtected":bool }
+{
+  "serverName":"string","buildNumber":"string","buildRevision":"string","supportedPlatforms":["Steam","WinGDK","eos"],"passwordProtected":bool
+}
 ```
 
 ## Notes & Gotchas
-- **Versioning**: All commands here use `"version": 2`.
+
+- **Versioning**: All commands here use `"Version": 2`.
 - **Countdown on map change**: `ChangeMap` starts a ~60s countdown; it does not hard-swap immediately.
 - **Sector layout**: Use `GetClientReferenceData("SetSectorLayout")` to retrieve valid sector names before calling `SetSectorLayout`.
 - **Boolean-ish outcomes**: Some client libraries cast certain HTTP-like status codes to `False` instead of raising:
@@ -1204,3 +1500,5 @@ Loadouts define the equipment assigned to players based on their faction and rol
   - `KickPlayer`, `RemoveTemporaryBan`, `RemovePermanentBan`: status `400` → treated as `False` (e.g., not found / not banned).
 - **Auto-balance threshold**: Setting `AutoBalanceThreshold` to `0` does **not** disable auto-balance; use `SetAutoBalanceEnabled` instead.
 - **Dynamic weather**: Only maps that support it will respond; others may no-op.
+- **ContentBody stringification**: Complex parameters must be JSON-stringified within ContentBody.
+- **ForceTeamSwitch modes**: Updated in U20—0 is now after death, 1 is immediate (reversed from prior versions).
