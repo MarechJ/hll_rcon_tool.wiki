@@ -299,6 +299,8 @@ Due to inner security checks, we need to declare the VPS IP/port as "secure"
 to be allowed to enter the users management [admin panel](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Admin-panel).  
 Failing to do so will result in `CSRF` errors when accessing it.
 
+<img width="398" height="125" alt="image" src="https://github.com/user-attachments/assets/c0021035-a46b-4565-a337-1978b6d0d0ff" />
+
 ### 1. Log into CRCON private web interface  
 
 > [!NOTE]  
