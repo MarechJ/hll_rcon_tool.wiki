@@ -6,7 +6,7 @@
 
 * [Presentation and features](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Presentation-and-features)
 * [Requirements](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Requirements)
-* [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-‐-Installation)
+* [Installation](https://github.com/MarechJ/hll_rcon_tool/wiki/Getting-Started-%E2%80%90-Installation)
 
 ## 📖 User Guide
 
