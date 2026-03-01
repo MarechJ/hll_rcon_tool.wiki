@@ -1,23 +1,6 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / Additional Setup / [Migrate CRCON to another VPS](https://github.com/MarechJ/hll_rcon_tool/wiki/Additional-Setup-%E2%80%90-Migrate-CRCON-to-another-VPS)
 ***
 
-# Table of Contents
-
-- [Migrate CRCON to another VPS](#https://github.com/MarechJ/hll_rcon_tool/wiki/Migrating#migrate-crcon-to-another-vps)
-- On your "old" VPS
-  * [1. Login to SSH](#1-login-to-ssh)
-  * [2. Stop CRCON](#2-stop-crcon)
-  * [3. Create an archive of CRCON folder](#3-create-an-archive-of-crcon-folder)
-  * [4. Transfer archive via SCP](#4-transfer-archive-via-scp)
-- On your "new" VPS
-  * [5. Login to SSH](#5-login-to-ssh)
-  * [6. Check software requirements](#6-check-software-requirements)
-  * [7. Extract archive](#7-extract-archive)
-  * [8. Start CRCON](#8-start-crcon)
-  * [9. Change the server_url parameter in CRCON's settings](#9-change-the-server_url-parameter-in-crcons-settings)
-  * [10. Change urls in Scorebot config](#10-optional-change-urls-in-scorebot-config)
-  * [11. Restart CRCON](#11-restart-crcon)
-
 # Migrate CRCON to another VPS
 
 Here's the procedure to migrate your CRCON instance to another server.
