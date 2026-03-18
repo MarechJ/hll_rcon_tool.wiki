@@ -484,30 +484,41 @@ You'd like to have a different map set during night hours
 {
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": false,
-  "defaults": {
-    "set_map_rotation": {
-      "map_names": [
-        "elalamein_warfare",
-        "foy_warfare",
-        "kursk_warfare"
-      ]
-    },
-    "set_broadcast": {
-      "message": "Day time map rotation"
-    }
-  },
+  "defaults": {},
   "rules": [
     {
       "commands": {
+        "set_broadcast": {
+          "message": "Day time map rotation"
+        },
+        "set_map_rotation": {
+          "map_names": [
+            "elalamein_warfare",
+            "foy_warfare",
+            "kursk_warfare"
+          ]
+        }
+      },
+      "conditions": {
+        "time_of_day": {
+          "min": "5:00",
+          "max": "22:00",
+          "timezone": "UTC",
+          "not": false
+        }
+      }
+    },
+    {
+      "commands": {
+        "set_broadcast": {
+          "message": "Night time map rotation"
+        },
         "set_map_rotation": {
           "map_names": [
             "stmariedumont_warfare",
             "stmereeglise_warfare",
             "carentan_warfare"
           ]
-        },
-        "set_broadcast": {
-          "message": "Night time map rotation"
         }
       },
       "conditions": {
