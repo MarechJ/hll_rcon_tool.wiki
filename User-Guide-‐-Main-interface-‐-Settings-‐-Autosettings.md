@@ -543,44 +543,15 @@ So, that would give something like :
 ```json
 {
   "always_apply_defaults": false,
-  "can_invoke_multiple_rules": true,
-  "defaults": {
-    "set_map_rotation": {
-      "map_names": [
-        "stmariedumont_warfare",
-        "stmereeglise_warfare",
-        "carentan_warfare",
-        "elalamein_warfare",
-        "foy_warfare",
-        "kursk_warfare"
-      ]
-    }
+  "can_invoke_multiple_rules": false,
+  "defaults": {}
   },
   "rules": [
     {
       "commands": {
-        "set_map_rotation": {
-          "map_names": [
-            "stmariedumont_warfare",
-            "stmereeglise_warfare",
-            "carentan_warfare"
-          ]
-        },
         "set_broadcast": {
-          "message": "Night time map rotation"
-        }
-      },
-      "conditions": {
-        "time_of_day": {
-          "min": "5:00",
-          "max": "22:00",
-          "timezone": "UTC",
-          "not": true
-        }
-      }
-    },
-    {
-      "commands": {
+          "message": "Less than 40 players ingame - Only skirmish maps"
+        },
         "set_map_rotation": {
           "map_names": [
             "mortain_skirmish_day",
@@ -589,15 +560,67 @@ So, that would give something like :
             "SMDM_S_1944_Night_P_Skirmish",
             "SMDM_S_1944_Rain_P_Skirmish"
           ]
-        },
-        "set_broadcast": {
-          "message": "Less than 40 players ingame - Only skirmish maps"
         }
       },
       "conditions": {
         "player_count": {
           "max": 39,
           "min": 0
+        }
+      }
+    },
+    {
+      "commands": {
+        "set_broadcast": {
+          "message": "Day time map rotation"
+        },
+        "set_map_rotation": {
+          "map_names": [
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "carentan_warfare",
+            "elalamein_warfare",
+            "foy_warfare",
+            "kursk_warfare"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 40
+        },
+        "time_of_day": {
+          "min": "5:00",
+          "max": "22:00",
+          "timezone": "UTC",
+          "not": false
+        }
+      }
+    },
+    {
+      "commands": {
+        "set_broadcast": {
+          "message": "Night time map rotation"
+        },
+        "set_map_rotation": {
+          "map_names": [
+            "stmariedumont_warfare",
+            "stmereeglise_warfare",
+            "carentan_warfare"
+          ]
+        }
+      },
+      "conditions": {
+        "player_count": {
+          "max": 100,
+          "min": 40
+        },
+        "time_of_day": {
+          "min": "5:00",
+          "max": "22:00",
+          "timezone": "UTC",
+          "not": true
         }
       }
     }
