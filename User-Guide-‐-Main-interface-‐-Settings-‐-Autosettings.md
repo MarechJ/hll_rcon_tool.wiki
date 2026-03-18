@@ -545,7 +545,6 @@ So, that would give something like :
   "always_apply_defaults": false,
   "can_invoke_multiple_rules": false,
   "defaults": {}
-  },
   "rules": [
     {
       "commands": {
