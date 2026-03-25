@@ -39,11 +39,11 @@ It is disabled by default, as it does not add any value if no-one actually takes
 
 It captures the following data for a configurable interval:
 - `connection_from_pool`: How often a connection could be reused from the connection pool (thread pool), meaning re-using a connection without needing to establish a new one.
-- `connection_established`: the amount of times, CRCon had to establish a new connection, either because the thread in the pool was used the first time to make rcon requests, or a previous connection for the thread was closed.
-- `connection_closed`: how often CRCon decided to close a connection (e.g. it is terminally broken).
-- `send`: How many commands where send by CRCon to the game-server. This captures "write" as well as "read" commands.
-- `send_size`: the length of the content body of all requests sent. This does not include the protocol header and meta information, but the request body itself, only.
-- `receive_size`: the length of the content body of a response. As send_size this does not include protocol metadata or headers.
+- `connection_established`: the amount of times CRCON had to establish a new connection, either because the thread in the pool was used the first time to make RCON requests, or a previous connection for the thread was closed.
+- `connection_closed`: how often CRCON decided to close a connection (e.g. it is terminally broken).
+- `send`: How many commands where sent by CRCON to the game server. This captures "write" as well as "read" commands.
+- `send_size`: the length of the content body of all requests sent. This does not include the protocol header and meta information, but the request body itself only.
+- `receive_size`: the length of the content body of a response. As `send_size`, this does not include protocol metadata or headers.
 
 This feature requires a restart of the backend and supervisor containers whenever it is changed.
 
