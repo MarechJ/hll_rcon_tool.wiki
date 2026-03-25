@@ -95,7 +95,12 @@ Multiple whitelist flags :
 
 ## "immune_roles"
 This is either an empty list (`[]`), or a list of roles who will be exempt from this automod features.  
-Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`
+- Available roles :
+  - `armycommander`,  
+  - `officer`, `antitank`, `automaticrifleman`, `assault`, `heavymachinegunner`, `support`, `rifleman`, `engineer`, `medic`,  
+  - `tankcommander`, `crewman`,  
+  - `artilleryobserver`, `gunner`, `operator`,  
+  - `spotter`, `sniper`.
 ```json
   "immune_roles": [
     "medic"
@@ -314,12 +319,15 @@ Recommended : `0`
 ### "roles"
 A list of "Disallowed roles"  
 
-Available roles are : `rifleman`, `assault`, `automaticrifleman`, `medic`, `support`, `heavymachinegunner`, `antitank`, `engineer`, `crewman`, `sniper`, `officer`, `tankcommander`, `spotter`, `armycommander`.
+- Available roles :
+  - `armycommander`,  
+  - `officer`, `antitank`, `automaticrifleman`, `assault`, `heavymachinegunner`, `support`, `rifleman`, `engineer`, `medic`,  
+  - `tankcommander`, `crewman`,  
+  - `artilleryobserver`, `gunner`, `operator`,  
+  - `spotter`, `sniper`.
 
 > [!Note]  
 > never use `rifleman`, as it is the default role all the players get when entering the game.  
-
-> [!Note]  
 > never use `officer`, as it would forbid any infantry squad to be created.  
 ```json
     "roles": {
