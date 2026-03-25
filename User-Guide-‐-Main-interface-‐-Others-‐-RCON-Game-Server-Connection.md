@@ -47,6 +47,6 @@ It captures the following data for a configurable interval:
 
 This feature requires a restart of the backend and supervisor containers whenever it is changed.
 
-## performance_statistics_interval_seconds  
+## Performance Statistics Interval_seconds  
 Default : `30`  
 Recommended : `30`
