@@ -5,6 +5,14 @@
 
 ## Parameters (CODE view)
 
+```json
+{
+  "thread_pool_size": 20,
+  "performance_statistics_enabled": false,
+  "performance_statistics_interval_seconds": 30
+}
+```
+
 ## Thread Pool Size
 The number of concurrent connections to the game server CRCON will open for each worker you've set in your `.env` file (NB_API_WORKERS).
 
@@ -37,12 +45,10 @@ It captures the following data for a configurable interval:
 - `send_size`: the length of the content body of all requests sent. This does not include the protocol header and meta information, but the request body itself, only.
 - `receive_size`: the length of the content body of a response. As send_size this does not include protocol metadata or headers.
 
-This feature requires a restart of the backend and supervisor containers whenever it is changed.  
+This feature requires a restart of the backend and supervisor containers whenever it is changed.
 
-```json
-{
-  "thread_pool_size": 20,
-  "performance_statistics_enabled": false,
-  "performance_statistics_interval_seconds": 30
-}
-```
+## performance_statistics_interval_seconds  
+Min : `1`  
+Max : `100`  
+Default : `20`  
+Recommended : `20`
