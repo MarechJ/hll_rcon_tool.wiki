@@ -1,7 +1,7 @@
 🧭 You are here : [Wiki home](https://github.com/MarechJ/hll_rcon_tool/wiki/Home) / User Guide / Main interface / Others / [RCON Game Server Connection](https://github.com/MarechJ/hll_rcon_tool/wiki/User-Guide-%E2%80%90-Main-interface-%E2%80%90-Others-%E2%80%90-RCON-Game-Server-Connection)
 ***
 
-<img width="1668" height="481" alt="image" src="https://github.com/user-attachments/assets/9eb66171-13f8-44bf-bdaf-cb9d48d5e29b" />
+![image](https://github.com/user-attachments/assets/9eb66171-13f8-44bf-bdaf-cb9d48d5e29b)
 
 ## Parameters (CODE view)
 
