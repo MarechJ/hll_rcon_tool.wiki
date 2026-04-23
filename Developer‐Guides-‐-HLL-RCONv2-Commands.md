@@ -86,7 +86,7 @@
     + [`GetServerChangelist`](#getserverchangelist)
 ## Protocol
 
-HLL RCONv2 is a TCP-based protocol with explicit command versioning. Messages consist of a fixed protocol header followed by a JSON-encoded payload. The fixed header is 12 bytes: a 4-byte magic number (0xDE450508), a 4-byte unsigned integer ID (returned in responses), and a 4-byte unsigned integer content length (JSON payload size, excluding header). Payloads after the initial ServerConnect are XOR-encrypted using a Base64-encoded key returned in the ServerConnect response (decode from Base64 to bytes before use).
+HLL RCONv2 is a TCP-based protocol with explicit command versioning. Messages consist of a fixed protocol header followed by a JSON-encoded payload. Current implementations such as `hllrcon` 1.2.0.1 use a 12-byte little-endian header (`<III`): a 4-byte magic number (`0xDE450508`), a 4-byte unsigned request ID (returned in responses), and a 4-byte unsigned content length (JSON payload size, excluding header). Payloads after the initial `ServerConnect` are XOR-encrypted using a Base64-encoded key returned in the `ServerConnect` response (decode from Base64 to bytes before use).
 
 ### Executing Commands
 
@@ -94,27 +94,27 @@ Each request has the shape:
 
 ```json
 {
-  "AuthToken": "token-from-login",
-  "Version": 2,
-  "Name": "CommandName",
-  "ContentBody": "command_data_or_json_string"
+  "authToken": "token-from-login",
+  "version": 2,
+  "name": "CommandName",
+  "contentBody": "command_data_or_json_string"
 }
 ```
 
-- **AuthToken** — Authentication token from Login (empty for ServerConnect and Login).
-- **Version** — Must be `2` for RCONv2 endpoints documented here.
-- **Name** — Exact command identifier.
-- **ContentBody** — String; may be empty, a simple value, or a stringified JSON object for complex parameters (e.g., `"{\"ParamA\":\"Value\",\"ParamB\":123}"`).
+- **authToken** / **AuthToken** - Authentication token from `Login` (empty for `ServerConnect` and `Login`). `hllrcon` sends lower camelCase; many examples and server responses are case-tolerant or shown as PascalCase.
+- **version** / **Version** - Must be `2` for RCONv2 endpoints documented here.
+- **name** / **Name** - Exact command identifier.
+- **contentBody** / **ContentBody** - String; may be empty, a simple value, or a stringified JSON object for complex parameters (e.g., `"{\"ParamA\":\"Value\",\"ParamB\":123}"`).
 
 Note: In client libraries like hllrcon, this may be abstracted to a simpler `{ "command": "CommandName", "body": {params} }` format, with the library handling stringification, headers, and encryption.
 
 ### Authorization
 
-Authentication is performed when establishing the RCON TCP connection (outside the command body). The initial ServerConnect and Login commands provide an access token, which must be included in all subsequent commands within the session for authorization. Tools like the hllrcon library handle this token inclusion automatically for convenience.
+Authentication is a two-step flow after the TCP connection is open. First call `ServerConnect` with an empty body to receive the Base64 XOR key. Then call `Login` with the RCON password in `contentBody`; the response `contentBody` is the auth token. Include that token in all subsequent commands within the session. Tools like the `hllrcon` library handle this token inclusion automatically for convenience.
 
 ### Responses & Errors
 
-Responses are JSON. When successful, the body structure matches the **Returns** section of each command below. Errors are surfaced as non-2xx statuses internally; some helpers here interpret specific status codes as *falsey outcomes* (see **Notes & Gotchas**).
+Responses are JSON inside the same packet framing. The protocol wrapper contains `statusCode`, `statusMessage`, `version`, `name`, and `contentBody`; the command-specific payload shown in the **Returns** sections is normally the decoded JSON inside `contentBody`. Errors are surfaced as non-2xx statuses internally; some helpers here interpret specific status codes as *falsey outcomes* (see **Notes & Gotchas**).
 
 ### Platforms
 
@@ -147,14 +147,27 @@ Role IDs and Properties:
 - `11 Crewman` (Type: Armor, Squad Leader: False, Kill Combat Score: 3, Assist Combat Score: 2)
 - `12 Tank Commander` (Type: Armor, Squad Leader: True, Kill Combat Score: 9, Assist Combat Score: 6)
 - `13 Commander` (Type: Commander, Squad Leader: True, Kill Combat Score: 12, Assist Combat Score: 8)
+- `14 Artillery Observer` (Type: Artillery, Squad Leader: True, Kill Combat Score: 9, Assist Combat Score: 6)
+- `15 Operator` (Type: Artillery, Squad Leader: False, Kill Combat Score: 9, Assist Combat Score: 6; formerly/alias: Artillery Engineer)
+- `16 Gunner` (Type: Artillery, Squad Leader: False, Kill Combat Score: 6, Assist Combat Score: 4; formerly/alias: Artillery Support)
 
 **Role Properties:**
-- **Type**: Indicates the category of the role (`Infantry`, `Armor`, `Recon`, `Commander`).
+- **Type**: Indicates the category of the role (`Infantry`, `Armor`, `Artillery`, `Recon`, `Commander`).
 - **Squad Leader**: Whether the role is exclusive to squad leaders (e.g., Commander, Officer, Tank Commander, Spotter).
 - **Kill Combat Score**: Combat Effectiveness score gained when killing a player with this role.
 - **Assist Combat Score**: Combat Effectiveness score gained when assisting in the kill of a player with this role (e.g., when a player you downed is killed by another).
 
 **Note**: The `Kill Combat Score` and `Assist Combat Score` are relevant for RCON commands like `GetServerInformation: player`, which return player score data (`scoreData.cOMBAT`).
+
+### Artillery Units (U19+ / Patch 19.1)
+
+Update 19 added Artillery units and Self-Propelled Artillery (SPA). Patch 19.1 renamed two roles while keeping the same numeric IDs in current `hllrcon` reference data:
+
+- `14 Artillery Observer` - artillery squad leader.
+- `15 Operator` - previously named `Artillery Engineer`; older tooling may still expose `ARTILLERY_ENGINEER`.
+- `16 Gunner` - previously named `Artillery Support`; older tooling may still expose `ARTILLERY_SUPPORT`.
+
+Artillery-role players can operate static artillery and SPA vehicles. Static artillery and SPA main-gun kills should be treated as artillery-category kills; infantry weapons and SPA machine guns should be categorized separately.
 
 ## Commands
 
@@ -353,11 +366,14 @@ Get configured **rotation** (static order).
 **Returns**
 ```json
 {
+  "currentIndex": 1,
   "mAPS": [
     {"name":"...","gameMode":"Warfare","timeOfDay":"Day","iD":"utahbeach_warfare","position":1}
   ]
 }
 ```
+
+`currentIndex` is present on current servers / `hllrcon` models for rotation and sequence responses.
 
 #### `GetServerInformation: mapsequence`
 
@@ -633,11 +649,11 @@ Convenience behavior: call both `RemoveTemporaryBan` and `RemovePermanentBan` an
 #### `ForceTeamSwitch `
 
 Force a player to switch teams.
-- `ForceMode`: `0` = **AFTER_DEATH** (on death), `1` = **IMMEDIATE** (kills player if alive)
+- `ForceMode` in current `hllrcon` 1.2.0.1: `0` = **IMMEDIATE** (kills player if alive), `1` = **AFTER_DEATH** (on death). Some official/client text has historically shown this reversed; verify against your target server build before automating moderation flows.
 
 **Request**
 ```json
-{"AuthToken":"token","Version":2,"Name":"ForceTeamSwitch","ContentBody":"{\"PlayerId\":\"7656119...\",\"ForceMode\":1}"}
+{"AuthToken":"token","Version":2,"Name":"ForceTeamSwitch","ContentBody":"{\"PlayerId\":\"7656119...\",\"ForceMode\":0}"}
 ```
 
 **Returns**
@@ -1012,6 +1028,7 @@ Retrieve the server's changelist build number.
 
 > **NOTE:** Some maps (e.g., `hill400_warfare_night`) are only available in PTEs.
 > **NOTE:** The `Query Name` column corresponds to the `tag` field used in the game's data configuration.
+> **Source of truth:** Static layer lists can become stale after game updates. For the server's live accepted layer IDs, call `GetClientReferenceData("AddMapToRotation")` and read the `MapName.valueMember` list. The table below is aligned with `hllrcon` 1.2.0.1 where known.
 
 | Map Name | Query Name | Pretty Name* | Base | Gamemode | Environment | Attackers |
 |-|-|-|-|-|-|-|
@@ -1088,23 +1105,40 @@ Retrieve the server's changelist build number.
 | `PHL_L_1944_OffensiveGER` | `PHL` | PURPLE HEART LANE Offensive | Purple Heart Lane | Offensive | Day | GER |
 | `PHL_L_1944_OffensiveUS` | `PHL` | PURPLE HEART LANE Offensive | Purple Heart Lane | Offensive | Day | US |
 | `PHL_L_1944_Warfare` | `PHL` | PURPLE HEART LANE Warfare | Purple Heart Lane | Warfare | Rain | |
+| `PHL_L_1944_Warfare_Night` | `PHL` | PURPLE HEART LANE Warfare | Purple Heart Lane | Warfare | Night | |
 | `PHL_S_1944_Rain_P_Skirmish` | `PHL` | PURPLE HEART LANE Skirmish | Purple Heart Lane | Skirmish | Rain | |
 | `PHL_S_1944_Morning_P_Skirmish` | `PHL` | PURPLE HEART LANE Skirmish | Purple Heart Lane | Skirmish | Morning | |
 | `PHL_S_1944_Night_P_Skirmish` | `PHL` | PURPLE HEART LANE Skirmish | Purple Heart Lane | Skirmish | Night | |
-| `remagen_offensive_ger` | `REM` | REMAGEN Offensive | Remagen | Offensive | Foggy | GER |
-| `remagen_offensive_us` | `REM` | REMAGEN Offensive | Remagen | Offensive | Day | US |
-| `remagen_warfare` | `REM` | REMAGEN Warfare | Remagen | Warfare | Day | |
-| `remagen_warfare_night` | `REM` | REMAGEN Warfare | Remagen | Warfare | Night | |
+| `REM_L_1945_OffensiveGER` | `REM` | REMAGEN Offensive | Remagen | Offensive | Day | GER |
+| `REM_L_1945_OffensiveUS` | `REM` | REMAGEN Offensive | Remagen | Offensive | Day | US |
+| `REM_L_1945_Warfare` | `REM` | REMAGEN Warfare | Remagen | Warfare | Day | |
+| `REM_L_1945_WarfareNight` | `REM` | REMAGEN Warfare | Remagen | Warfare | Night | |
+| `REM_S_1945_P_Skirmish_Day` | `REM` | REMAGEN Skirmish | Remagen | Skirmish | Day | |
+| `REM_S_1945_P_Skirmish_Night` | `REM` | REMAGEN Skirmish | Remagen | Skirmish | Night | |
+| `smolensk_offensiveGer_Day` | `SMO` | SMOLENSK Offensive | Smolensk | Offensive | Day | GER |
+| `smolensk_offensiveGer_dusk` | `SMO` | SMOLENSK Offensive | Smolensk | Offensive | Dusk | GER |
+| `smolensk_offensiveGer_night` | `SMO` | SMOLENSK Offensive | Smolensk | Offensive | Night | GER |
+| `smolensk_offensiveRus_day` | `SMO` | SMOLENSK Offensive | Smolensk | Offensive | Day | SOV |
+| `smolensk_offensiveRus_dusk` | `SMO` | SMOLENSK Offensive | Smolensk | Offensive | Dusk | SOV |
+| `smolensk_offensiveRus_night` | `SMO` | SMOLENSK Offensive | Smolensk | Offensive | Night | SOV |
+| `smolensk_skirmish_day` | `SMO` | SMOLENSK Skirmish | Smolensk | Skirmish | Day | |
+| `smolensk_skirmish_dusk` | `SMO` | SMOLENSK Skirmish | Smolensk | Skirmish | Dusk | |
+| `smolensk_skirmish_night` | `SMO` | SMOLENSK Skirmish | Smolensk | Skirmish | Night | |
+| `smolensk_warfare_day` | `SMO` | SMOLENSK Warfare | Smolensk | Warfare | Day | |
+| `smolensk_warfare_dusk` | `SMO` | SMOLENSK Warfare | Smolensk | Warfare | Dusk | |
+| `smolensk_warfare_night` | `SMO` | SMOLENSK Warfare | Smolensk | Warfare | Night | |
 | `SMDM_S_1944_Day_P_Skirmish` | `SMDM` | ST MARIE DU MONT Skirmish | St. Marie Du Mont | Skirmish | Day | |
 | `SMDM_S_1944_Rain_P_Skirmish` | `SMDM` | ST MARIE DU MONT Skirmish | St. Marie Du Mont | Skirmish | Rain | |
 | `SMDM_S_1944_Night_P_Skirmish` | `SMDM` | ST MARIE DU MONT Skirmish | St. Marie Du Mont | Skirmish | Night | |
 | `SME_S_1944_Day_P_Skirmish` | `SME` | SAINTE-MÈRE-ÉGLISE Skirmish | St. Mere Eglise | Warfare | Day | |
 | `SME_S_1944_Morning_P_Skirmish` | `SME` | SAINTE-MÈRE-ÉGLISE Skirmish | St. Mere Eglise | Warfare | Dawn | |
 | `SME_S_1944_Night_P_Skirmish` | `SME` | SAINTE-MÈRE-ÉGLISE Skirmish | St. Mere Eglise | Warfare | Night | |
-| `stalingrad_offensive_ger` | `STA` | STALINGRAD Offensive | Stalingrad | Offensive | Day | GER |
-| `stalingrad_offensive_rus` | `STA` | STALINGRAD Offensive | Stalingrad | Offensive | Day | RUS |
-| `stalingrad_warfare` | `STA` | STALINGRAD Warfare | Stalingrad | Warfare | Day | |
-| `stalingrad_warfare_night` | `STA` | STALINGRAD Warfare | Stalingrad | Warfare | Night | |
+| `STA_L_1942_OffensiveGER` | `STA` | STALINGRAD Offensive | Stalingrad | Offensive | Day | GER |
+| `STA_L_1942_OffensiveRUS` | `STA` | STALINGRAD Offensive | Stalingrad | Offensive | Day | SOV |
+| `STA_L_1942_Warfare` | `STA` | STALINGRAD Warfare | Stalingrad | Warfare | Day | |
+| `STA_L_1942_Warfare_Night` | `STA` | STALINGRAD Warfare | Stalingrad | Warfare | Night | |
+| `STA_S_1942_P_Skirmish_Dusk` | `STA` | STALINGRAD Skirmish | Stalingrad | Skirmish | Dusk | |
+| `STA_S_1942_P_Skirmish_Overcast` | `STA` | STALINGRAD Skirmish | Stalingrad | Skirmish | Overcast | |
 | `stmariedumont_off_ger` | `SMDM` | ST MARIE DU MONT OFFENSIVE | St. Marie Du Mont | Offensive | Day | GER |
 | `stmariedumont_off_us` | `SMDM` | ST MARIE DU MONT OFFENSIVE | St. Marie Du Mont | Offensive | Day | US |
 | `stmariedumont_warfare` | `SMDM` | ST MARIE DU MONT Warfare | St. Marie Du Mont | Warfare | Day | |
@@ -1160,6 +1194,7 @@ These properties impact commands like `SetSectorLayout` and should be considered
 - **Omaha Beach**: Horizontal, mirror_factions=True (Allies: US, Axis: GER)
 - **Purple Heart Lane**: Vertical, mirror_factions=False (Allies: US, Axis: GER)
 - **Remagen**: Vertical, mirror_factions=True (Allies: US, Axis: GER)
+- **Smolensk**: Horizontal, mirror_factions=True (Allies: SOV, Axis: GER)
 - **St. Marie Du Mont**: Vertical, mirror_factions=False (Allies: US, Axis: GER)
 - **St. Mere Eglise**: Horizontal, mirror_factions=True (Allies: US, Axis: GER)
 - **Stalingrad**: Horizontal, mirror_factions=True (Allies: SOV, Axis: GER)
@@ -1198,6 +1233,8 @@ These properties impact commands like `SetSectorLayout` and should be considered
 | **Artillery Guns** | `155MM HOWITZER [M114]` | `150MM HOWITZER [sFH 18]` | `122MM HOWITZER [M1938 (M-30)]` | `QF 25-POUNDER [QF 25-Pounder]` |
 | **Anti-Tank Guns** | `57MM CANNON [M1 57mm]` | `75MM CANNON [PAK 40]` | `57MM CANNON [ZiS-2]` | `QF 6-POUNDER [QF 6-Pounder]` |
 
+Current static artillery requires Artillery unit roles in `hllrcon` reference data. Older "any infantry can operate artillery" notes are pre-U19 behavior and should not be used for RCON-side role categorization.
+
 ### Vehicles (Roadkills)
 
 | Category | United States (US) | Germany (GER) | Soviet Union (RUS) | Great Britain (GB) |
@@ -1209,6 +1246,19 @@ These properties impact commands like `SetSectorLayout` and should be considered
 | **Half-tracks** | `M3 Half-track` | `Sd.Kfz 251 Half-track` | `M3 Half-track` | `M3 Half-track` |
 | **Trucks** | `GMC CCKW 353 (Transport)`, `GMC CCKW 353 (Supply)` | `Opel Blitz (Transport)`, `Opel Blitz (Supply)` | `ZIS-5 (Transport)`, `ZIS-5 (Supply)` | `Bedford OYD (Transport)`, `Bedford OYD (Supply)` |
 | **Jeeps** | `Jeep Willys` | `Kubelwagen` | `GAZ-67` | `Jeep Willys` |
+
+### Self-Propelled Artillery (SPA)
+
+SPA vehicles are artillery-role vehicles in current `hllrcon` reference data (`VehicleType.SELF_PROPELLED_ARTILLERY`). They require Artillery roles (`Artillery Observer`, `Operator`, `Gunner`) rather than Armor roles.
+
+| Faction | Vehicle ID | Display Name | Main Gun / Key Weapons |
+|-|-|-|-|
+| US | `M4A3 (105mm)` | Sherman M4(105) | `105MM HOWITZER [M4A3 (105mm)]`, `COAXIAL M1919 [M4A3 (105mm)]`, `HULL M1919 [M4A3 (105mm)]` |
+| GER | `Sturmpanzer IV` | Sturmpanzer IV | `StuH 43 L/12 [Sturmpanzer IV]` |
+| DAK | `Panzer III Ausf.N` | Panzer III | `7.5CM KwK 37 [Panzer III Ausf.N]`, `COAXIAL MG34 [Panzer III Ausf.N]`, `HULL MG34 [Panzer III Ausf.N]` |
+| SOV | `KV-2` | KV-2 | `152MM M-10T [KV-2]`, `HULL DT [KV-2]` |
+| CW | `Churchill Mk III A.V.R.E.` | Churchill AVRE | `230MM PETARD [Churchill Mk III A.V.R.E.]`, `COAXIAL BESA 7.92mm [Churchill Mk III A.V.R.E.]`, `HULL BESA 7.92mm [Churchill Mk III A.V.R.E.]` |
+| B8A | `Bishop SP 25pdr` | Bishop | `QF 25 POUNDER [Bishop SP 25pdr]` |
 
 ### Vehicles (Armament)
 
@@ -1423,7 +1473,7 @@ Names are the same across factions.
 
 Loadouts define the equipment assigned to players based on their faction and role. Loadout items (e.g., weapons, grenades) correspond to the items listed in the [Available Weapons](#available-weapons) section. Loadout names can be retrieved via the `GetServerInformation: player` or `GetServerInformation: players` commands, which return the `loadout` field as a string (e.g., `"NCO"`, `"Standard Issue"`).
 
-**Available Loadout Names**:
+**Example Loadout Names (not exhaustive)**:
 - **United States (US)**:
   - **Commander**: Standard Issue, Veteran
   - **Officer**: Standard Issue, Point Man, NCO
@@ -1434,6 +1484,9 @@ Loadouts define the equipment assigned to players based on their faction and rol
   - **Support**: Standard Issue, Ammo Carrier, Flamer
   - **Machine Gunner**: Standard Issue, Fire Support
   - **Anti-Tank**: Standard Issue, Gun Crew
+  - **Artillery Observer**: Standard Issue, NCO
+  - **Operator**: Standard Issue, Pioneer
+  - **Gunner**: Standard Issue, Ammo Carrier
 - **British 8th Army (B8A)**:
   - **Commander**: Standard Issue, Veteran
   - **Officer**: Standard Issue, Point Man, NCO
@@ -1447,10 +1500,13 @@ Loadouts define the equipment assigned to players based on their faction and rol
   - **Engineer**: Standard Issue, Sapper, Field Engineer
   - **Tank Commander**: Standard Issue, Mechanic
   - **Crewman**: Standard Issue, Mechanic
+  - **Artillery Observer**: Standard Issue, NCO
+  - **Operator**: Standard Issue, Pioneer
+  - **Gunner**: Standard Issue, Ammo Carrier
   - **Spotter**: Standard Issue, Scout
   - **Sniper**: Standard Issue, Veteran
-- **Germany (GER), Soviet Union (SOV), Deutsches Afrikakorps (DAK)**:
-  - Loadouts for these factions are not defined in the provided data but may be available in additional configuration files or via the game’s internal data. Use `GetServerInformation: player` or `GetServerInformation: players` to retrieve loadout names for these factions.
+- **Germany (GER), Soviet Union (SOV), Commonwealth (CW), Deutsches Afrikakorps (DAK)**:
+  - Current `hllrcon` reference data includes loadouts for these factions, including Artillery Observer, Operator, and Gunner. Keep this section as examples only; use `GetServerInformation: player` / `players` for live player loadout names and `hllrcon.data.loadouts` for static reference data.
 
 **Note**: Loadout items are specific to each faction and role, and their names (e.g., `M1A1 THOMPSON`, `Mills Bomb`) align with the weapons listed in the [Available Weapons](#available-weapons) section.
 
@@ -1462,7 +1518,7 @@ Loadouts define the equipment assigned to players based on their faction and rol
 ```json
 {
   "name":"string","clanTag":"string|null","iD":"string","platform":"steam|epic|xbl|psn|ps5|xsx","eosId":"string",
-  "level":0,"team":0-6,"role":0-13,"platoon":"string|null","loadout":"string",
+  "level":0,"team":0-6,"role":0-16,"platoon":"string|null","loadout":"string",
   "scoreData":{"cOMBAT":0,"offense":0,"defense":0,"support":0},
   "stats":{"deaths":0,"infantry kills":0,"vehicle kills":0,"team kills":0,"vehiclesDestroyed":0},
   "worldPosition":{"x":-100000..100000,"y":-100000..100000,"z":float}
@@ -1501,4 +1557,4 @@ Loadouts define the equipment assigned to players based on their faction and rol
 - **Auto-balance threshold**: Setting `AutoBalanceThreshold` to `0` does **not** disable auto-balance; use `SetAutoBalanceEnabled` instead.
 - **Dynamic weather**: Only maps that support it will respond; others may no-op.
 - **ContentBody stringification**: Complex parameters must be JSON-stringified within ContentBody.
-- **ForceTeamSwitch modes**: Updated in U20—0 is now after death, 1 is immediate (reversed from prior versions).
+- **ForceTeamSwitch modes**: Current `hllrcon` 1.2.0.1 maps `0` to immediate and `1` to after death. Because older/official client wording has shown the opposite, test this on the target server build before using it in automation.
