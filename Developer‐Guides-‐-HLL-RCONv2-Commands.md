@@ -13,72 +13,72 @@
 - [Commands](#commands)
   * [Server](#server)
     + [`GetBannedWords`](#getbannedwords)
-    + [`AddBannedWords`](#addbannedwords)
-    + [`RemoveBannedWords`](#removebannedwords)
-    + [`SetWelcomeMessage`](#setwelcomemessage)
-    + [`ServerBroadcast`](#serverbroadcast)
-    + [`SetHighPingThreshold`](#sethighpingthreshold)
+    + [`AddBannedWords`](#addbannedwords-)
+    + [`RemoveBannedWords`](#removebannedwords-)
+    + [`SetWelcomeMessage`](#setwelcomemessage-)
+    + [`ServerBroadcast`](#serverbroadcast-)
+    + [`SetHighPingThreshold`](#sethighpingthreshold-)
     + [`GetHighPingThreshold`](#gethighpingthreshold)
-    + [`SetIdleKickDuration`](#setidlekickduration)
+    + [`SetIdleKickDuration`](#setidlekickduration-)
     + [`GetKickIdleDuration`](#getkickidleduration)
-    + [`SetMaxQueuedPlayers`](#setmaxqueuedplayers)
-    + [`SetTeamSwitchCooldown`](#setteamswitchcooldown)
+    + [`SetMaxQueuedPlayers`](#setmaxqueuedplayers-)
+    + [`SetTeamSwitchCooldown`](#setteamswitchcooldown-)
     + [`GetTeamSwitchCooldown`](#getteamswitchcooldown)
   * [Command Introspection](#command-introspection)
     + [`GetDisplayableCommands`](#getdisplayablecommands)
-    + [`GetClientReferenceData`](#getclientreferencedata)
+    + [`GetClientReferenceData`](#getclientreferencedata-)
   * [Maps & Rotation](#maps--rotation)
     + [`GetServerInformation: maprotation`](#getserverinformation-maprotation)
     + [`GetServerInformation: mapsequence`](#getserverinformation-mapsequence)
-    + [`ChangeMap`](#changemap)
-    + [`AddMapToRotation`](#addmaptorotation)
-    + [`RemoveMapFromRotation`](#removemapfromrotation)
-    + [`AddMapToSequence`](#addmaptosequence)
-    + [`RemoveMapFromSequence`](#removemapfromsequence)
-    + [`MoveMapInSequence`](#movemapinsequence)
-    + [`SetMapShuffleEnabled`](#setmapshuffleenabled)
-    + [`SetSectorLayout`](#setsectorlayout)
+    + [`ChangeMap`](#changemap-)
+    + [`AddMapToRotation`](#addmaptorotation-)
+    + [`RemoveMapFromRotation`](#removemapfromrotation-)
+    + [`AddMapToSequence`](#addmaptosequence-)
+    + [`RemoveMapFromSequence`](#removemapfromsequence-)
+    + [`MoveMapInSequence`](#movemapinsequence-)
+    + [`SetMapShuffleEnabled`](#setmapshuffleenabled-)
+    + [`SetSectorLayout`](#setsectorlayout-)
     + *(Helpers)* [`GetAvailableMaps`](#helper-getavailablemaps) · [`GetAvailableSectorNames`](#helper-getavailablesectornames)
   * [Players](#players)
     + [`GetServerInformation: players`](#getserverinformation-players)
     + [`GetServerInformation: player`](#getserverinformation-player)
-    + [`MessagePlayer`](#messageplayer)
-    + [`MessageAllPlayers`](#messageallplayers)
+    + [`MessagePlayer`](#messageplayer-)
+    + [`MessageAllPlayers`](#messageallplayers-)
     + [`PunishPlayer`](#punishplayer-reason)
-    + [`KickPlayer`](#kickplayer)
+    + [`KickPlayer`](#kickplayer-)
     + [`TemporaryBanPlayer` / `PermanentBanPlayer`](#temporarybanplayer--permanentbanplayer)
-    + [`RemoveTemporaryBan`](#removetemporaryban)
-    + [`RemovePermanentBan`](#removepermanentban)
+    + [`RemoveTemporaryBan`](#removetemporaryban-)
+    + [`RemovePermanentBan`](#removepermanentban-)
     + *(Helper)* [`UnbanPlayer`](#helper-unbanplayer)
-    + [`ForceTeamSwitch`](#forceteamswitch)
-    + [`RemovePlayerFromPlatoon`](#removeplayerfromplatoon)
-    + [`DisbandPlatoon`](#disbandplatoon)
+    + [`ForceTeamSwitch`](#forceteamswitch-)
+    + [`RemovePlayerFromPlatoon`](#removeplayerfromplatoon-)
+    + [`DisbandPlatoon`](#disbandplatoon-)
   * [Admins & Permissions](#admins--permissions)
     + [`GetAdminGroups`](#getadmingroups)
     + [`GetAdminUsers`](#getadminusers)
-    + [`AddAdmin`](#addadmin)
-    + [`RemoveAdmin`](#removeadmin)
+    + [`AddAdmin`](#addadmin-)
+    + [`RemoveAdmin`](#removeadmin-)
   * [Bans & VIP](#bans--vip)
     + [`GetPermanentBans`](#getpermanentbans)
     + [`GetTemporaryBans`](#gettemporarybans)
-    + [`AddVip`](#addvip)
-    + [`RemoveVip`](#removevip)
-    + [`SetVipSlotCount`](#setvipslotcount)
+    + [`AddVip`](#addvip-)
+    + [`RemoveVip`](#removevip-)
+    + [`SetVipSlotCount`](#setvipslotcount-)
     + [`GetVipPlayers`](#getvipplayers)
   * [Auto-balance & Vote-kick](#auto-balance--vote-kick)
-    + [`SetAutoBalanceEnabled`](#setautobalanceenabled)
+    + [`SetAutoBalanceEnabled`](#setautobalanceenabled-)
     + [`GetAutoBalanceEnabled`](#getautobalanceenabled)
-    + [`SetAutoBalanceThreshold`](#setautobalancethreshold)
+    + [`SetAutoBalanceThreshold`](#setautobalancethreshold-)
     + [`GetAutoBalanceThreshold`](#getautobalancethreshold)
-    + [`SetVoteKickEnabled`](#setvotekickenabled)
+    + [`SetVoteKickEnabled`](#setvotekickenabled-)
     + [`GetVoteKickEnabled`](#getvotekickenabled)
     + [`ResetVoteKickThreshold`](#resetvotekickthreshold)
-    + [`SetVoteKickThreshold`](#setvotekickthreshold)
+    + [`SetVoteKickThreshold`](#setvotekickthreshold-)
     + [`GetVoteKickThreshold`](#getvotekickthreshold)
   * [Match Rules](#match-rules)
     + [`SetMatchTimer` / `RemoveMatchTimer`](#setmatchtimer--removematchtimer)
     + [`SetWarmupTimer` / `RemoveWarmupTimer`](#setwarmuptimer--removewarmuptimer)
-    + [`SetDynamicWeatherEnabled`](#setdynamicweatherenabled)
+    + [`SetDynamicWeatherEnabled`](#setdynamicweatherenabled-)
   * [Logs](#logs)
     + [`GetAdminLog`](#getadminlog-filters)
   * [Server Information](#server-information)
@@ -502,21 +502,21 @@ Immediately restarts the match with the specified sector layout.
 - `200 OK` on success.
 
 **Notes / Warning**
-- Use [`GetClientReferenceData("SetSectorLayout")`](#getclientreferencedata-command) to list valid sector names (`dialogueParameters` with `Sector_#` combos).
+- Use [`GetClientReferenceData("SetSectorLayout")`](#getclientreferencedata-) to list valid sector names (`dialogueParameters` with `Sector_#` combos).
 
 #### *(Helper)* `GetAvailableMaps`
 
 Enumerate all maps supported by server-side UI for rotation/sequence operations.
 
 **How**
-- Call [`GetClientReferenceData("AddMapToRotation")`](#getclientreferencedata-command), read parameter `MapName.valueMember` (comma-separated).
+- Call [`GetClientReferenceData("AddMapToRotation")`](#getclientreferencedata-), read parameter `MapName.valueMember` (comma-separated).
 
 #### *(Helper)* `GetAvailableSectorNames`
 
 Enumerate valid sector names for the **current map**.
 
 **How**
-- Call [`GetClientReferenceData("SetSectorLayout")`](#getclientreferencedata-command) and read `Sector_1..Sector_5.valueMember` lists.
+- Call [`GetClientReferenceData("SetSectorLayout")`](#getclientreferencedata-) and read `Sector_1..Sector_5.valueMember` lists.
 
 ### Players
 
