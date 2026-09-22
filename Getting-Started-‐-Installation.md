@@ -64,7 +64,7 @@ See [this guide](https://github.com/MarechJ/hll_rcon_tool/wiki/Troubleshooting-&
 4. Get the latest files version
     ```shell
     git fetch --tags
-    git checkout $(git tag -l --contains HEAD | tail -n1)
+    git checkout $(git describe --tags $(git rev-list --tags --max-count=1))
     ```
 
 ## 2. Create Configuration file (`.env`)
