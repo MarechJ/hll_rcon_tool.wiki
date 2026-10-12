@@ -15,7 +15,7 @@ Ensure you have access Zero Trust section so that it's setup in your account.
 ## 2. Create `compose.override.yaml` and add cloudflared to it
 The cloudflared service needs to be configured in your `compose.override.yaml` file.
 
-```
+```yaml
 networks:
   tunnel:
 
@@ -143,12 +143,28 @@ Just like setting up the compose.yaml, delete the parts concerning servers you d
 
 ⚠️ NOTE: This will turn off access from the normal ports since it stops exposing them
 
-## 3. Edit your `.env` to have `CLOUDFLARED_TUNNEL_TOKEN` in it, doesn't matter where:
+## 3. Make an `nginx.conf` with Real client IP configured for Cloudflare
+1. Copy the default-nginx.conf to nginx.conf for editing
+```shell
+cp config/default-nginx.conf config/nginx.conf
 ```
+2. Edit nginx.conf
+```shell
+nano config/nginx.conf
+```
+3. Configure Real client IP for Cloudflare
+Uncomment (remove the #) the following lines and change the values to match:
+```nginx
+set_real_ip_from     tunnel;            # container/service name/proxy IP/CIDR range
+real_ip_header       CF-Connecting-IP;  # or CF-Connecting-IP behind Cloudflare's proxy
+```
+
+## 4. Edit your `.env` to have `CLOUDFLARED_TUNNEL_TOKEN` in it, doesn't matter where:
+```Dotenv
 CLOUDFLARED_TUNNEL_TOKEN=
 ```
 
-## 4. Configure Application on Cloudflare
+## 5. Configure Application on Cloudflare
 ⚠️ See setting up your domain on Cloudflare below if that is not done yet.
 
 * Head to https://dash.cloudflare.com/
